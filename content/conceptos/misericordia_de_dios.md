@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Misericordia de Dios
 tags: ["teología_fundamental", "atributos_divinos"]
 
-timestamp: 2026-08-07
+timestamp: 2026-11-28
 description: "Atributo divino por el cual Dios socorre al hombre en su miseria y pecado, ofreciéndole el perdón y la reconciliación por su infinito amor."
 ---
 # Misericordia de Dios
 
 > Área: Teología Fundamental / Atributos divinos
-> Última actualización: 2026-08-07
+> Última actualización: 2026-11-28
 
 ## Definición
 
@@ -27,6 +27,10 @@ De hecho, el Señor llama a los pecadores —todos los hombres— a la penitenci
 
 En la **prefazione** (2021), Carrón recoge la omelía inicial de Giussani: «Dio ha rivelato l'essenza ultima della sua natura come misericordia, esprime la sua onnipotenza nel perdono» (TACDC, 01). La misericordia es el «volto buono del Mistero» ante el cual la vida se juega (01). En los **Ejercicios 1994**, Giussani cita el Siracide: «Come una goccia d'acqua nel mare… la misericordia del Signore riguarda ogni essere vivente» (Sir 18,8-12; 02). En los **Ejercicios 1995**, la misericordia aparece como fin de la creación: san Ambrosio (*Exameron* IX,76) dice que Dios «creò l'uomo… per essere misericordioso»; Juan Pablo II en *Dives in misericordia* 2: Cristo «è… la misericordia» (Ef 2,4), «l'estrema definizione di Dio che il cristianesimo conosca» (03). La liturgia ambrosiana lo expresa así: «una misericordia più grande della nostra colpa… il peccato… è servito ad elevarci alla vita divina» (03). En los **Ejercicios 1996**, Giussani equipara misericordia y Mistero: «Misericordia è idéntica a Mistero: è il Mistero, quel che non si capisce»; el perdón proporcional «è concepibile anche dalla ragione» mas no «questo perdono senza limite»; la vida de Dios «è amore gratis: *caritas*, senza motivo» (04). La misericordia es, pues, la «injusticia» de Dios que perdona «perfino quello!» (04), superando toda lógica de mérito.
 
+### Según *El diario personal del papa Francisco* (DdPF)
+
+En el diario personal de [[papa_francisco]], la misericordia no aparece como un tema aislado, sino como el centro de la autocomprensión espiritual de Bergoglio. Su lema episcopal *Miserando atque eligendo*, tomado de la vocación de [[san_mateo]], expresa la experiencia de ser mirado por Cristo con misericordia y, a la vez, elegido. El diario recoge la anotación «MISERICORDIA: esto es Dios», junto con la convicción de ser «conducto» de la misericordia divina, no su propietario. Esta misericordia se traduce en compasión concreta por los pobres y en dolor ante las propias faltas de misericordia. En la vejez y ante la muerte, la confianza se desplaza del pecado al refugio en la Misericordia. Se trata de un testimonio espiritual autobiográfico que ilumina la vida interior de Francisco, en continuidad con su magisterio sobre la misericordia.
+
 ## Ver también
 
 [[misericordia_divina]], [[justicia_divina]], [[amor_de_dios]], [[redención]], [[conversión]], [[penitencia]]
@@ -34,4 +38,4 @@ En la **prefazione** (2021), Carrón recoge la omelía inicial de Giussani: «Di
 ## Referencias
 
 - Ele_Xto_Stos, *Elegidos en Cristo para ser santos*, Cap. XI, §9
-- Pendiente de referencias específicas.
+- Fernández, Víctor Manuel, ed. *El diario personal del papa Francisco. El Bergoglio más auténtico a través de sus escritos privados*. Ciudad del Vaticano: Dicasterio para la Comunicación – Librería Editorial Vaticana, 2026.

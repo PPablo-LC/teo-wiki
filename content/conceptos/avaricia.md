@@ -103,6 +103,16 @@ of life is disappointment» y «we have eternity in our heart, but time
 on our hands», de modo que solo Dios llena la capacidad infinita del
 alma.
 
+### Según *The Priest Is Not His Own* (PINO)
+
+**Un pecado «limpio».** Sheen advierte que la avaricia puede ser uno de los grandes pecados del sacerdote y quizá el más insidioso, porque desfila bajo la apariencia de prudencia y de «previsión para la vejez» (cap. 13). Su señal es una inversión de la vocación: el sacerdote bueno vive *para* su vocación, el avaro vive *de* su vocación; en una conferencia pastoral ignora cuanto se dice de santificación del clero, disciplina o visita de enfermos, pero se endereza cuando se habla de salarios, derechos de estola y promociones, y busca siempre una parroquia «mejor», que para él significa más lucrativa (cap. 13). Simón Mago concibió muy pronto la idea de que la imposición de manos era un buen negocio (Hch 8,19).
+
+**Efecto, no causa.** En el caso de Judas, Sheen invierte la lectura habitual: la codicia no fue el comienzo, sino el efecto de un sacerdocio arruinado por la falta de fe en el Pan de Vida. La primera vez que el Evangelio lo llama traidor es cuando el Señor promete la Eucaristía (Jn 6,71-72); la protesta por el perfume de Betania y las treinta monedas vinieron después (cap. 13). La lección se extiende: la podredumbre moral del sacerdocio empieza por una falta de fe viva en la Presencia divina.
+
+**El contagio y la reparación.** Acán se apropió de un manto, plata y oro del anatema, y por un solo culpable fue derrotado todo el ejército en Ay (Jos 7); si el pecado de uno que no era sacerdote afectó a todo Israel, la codicia de un sacerdote afecta a la parroquia (cap. 7). El episodio ocurrió además inmediatamente después de la Pascua, y apropiarse de lo que pertenece al altar es más grave de lo que el pecador cree. Frente a ello, la pobreza de espíritu: el sacerdote es *mendicus* más que *pauper*, y quien pide a los fieles debe meterse primero la mano en el bolsillo.
+
+**La avaricia del tiempo.** Sheen amplía el vicio más allá del dinero: hacer esperar en la sala, retrasar una visita al enfermo, quejarse porque un penitente llega tarde o defender la siesta y el día libre como derechos sagrados son formas de avaricia (cap. 7). El tiempo del sacerdote no es suyo; cuanto más se enriquece de tiempo, más empobrece el Reino de Dios. Y a la avaricia del tiempo sigue la de la satisfacción propia: contar conversos como logros y decir «ya cumplí» olvida que, aun haciendo lo mejor, somos «siervos inútiles» (Lc 17,7-10), porque en el vocabulario del amor no existe la palabra «basta».
+
 ## Distinciones importantes
 
 - **Avaricia vs. liberalidad**: la avaricia es exceso en el amor a las riquezas; la liberalidad modera ese amor
@@ -124,3 +134,4 @@ La avaricia se opone a la [[liberalidad]] y a la [[justicia]]. Es pecado capital
 - [Santo Tomás, II-II, q.118]
 - [IC, Libro VII — Del vicio de la avaricia]
 - CJC (Fulton J. Sheen, *The Cries of Jesus from the Cross. A Fulton Sheen Anthology*, comp. Al Smith), cap. 54
+- PINO, *The Priest Is Not His Own* (Fulton J. Sheen, McGraw-Hill, 1963), caps. 7 y 13

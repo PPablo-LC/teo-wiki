@@ -2,14 +2,14 @@
 type: Concepto Teológico
 title: Confianza en Dios
 tags: ["ascética", "moral"]
-timestamp: 2026-11-25
+timestamp: 2026-11-28
 description: "La confianza en Dios es la disposición del alma que, fundada en la fe en la [[providencia_divina]] y en la [[filiación_divina]] y en el Dios de la alianza, se abandona filialmente en las manos de Dios."
 ---
 
 # Confianza en Dios
 
 > Área: Ascética / Moral
-> Última actualización: 2026-11-25
+> Última actualización: 2026-11-28
 
 ## Definición
 
@@ -75,6 +75,10 @@ El capítulo compara dos reacciones ante la catástrofe: H. G. Wells y Bertrand 
 
 El fundamento último es el amor crucificado: «Only *nailed* love is free» (CJC, `33_confidence_in_victory.md`). El amor que no puede bajar de la Cruz no obliga, pero solicita; y esa solicitud es la que sostiene la confianza del que espera contra toda apariencia.
 
+### Según *El diario personal del papa Francisco* (DdPF)
+
+El diario de [[papa_francisco]] muestra la confianza como fruto de una vida probada por el cansancio, la vejez, la enfermedad y la tentación. Bergoglio confía sus preocupaciones a Dios con gestos sencillos —las notitas bajo la imagen de [[san_josé]] dormido— y en la oración de madrugada con la [[sagrada_escritura]]. La crisis espiritual de 2021-2022, que él mismo nombra como «curiosidad reduccionista», se resuelve no por autosuficiencia, sino por volver a la verdad, a la humildad y a la misericordia. En la etapa final, la lectura de *La segunda llamada* de [[rené_voillaume]] refuerza esta confianza: el desánimo ante la propia miseria no es la última palabra, porque una vida entregada es posible con Cristo. El documento *C’est la confiance* y la devoción mariana aparecen en la fuente como signos de una confianza filial renovada.
+
 ## Distinciones importantes
 
 - **Confianza filial vs. presunción**: la confianza se apoya en la misericordia de Dios con humildad; la presunción espera la salvación sin méritos ni arrepentimiento
@@ -97,3 +101,4 @@ El fundamento último es el amor crucificado: «Only *nailed* love is free» (CJ
 - TPCr, Tercera Parte, Libro II, Cap. II, Art. 2
 - [VocTeoBib, «Confianza»]
 - [7_Lamps, JPI La esperanza — Audiencia general, 20-IX-1978]
+- Fernández, Víctor Manuel, ed. *El diario personal del papa Francisco. El Bergoglio más auténtico a través de sus escritos privados*. Ciudad del Vaticano: Dicasterio para la Comunicación – Librería Editorial Vaticana, 2026.

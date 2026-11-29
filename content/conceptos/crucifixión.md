@@ -35,6 +35,12 @@ La Vida de Jesús (VJ) describe la crucifixión como cumplimiento del Cuarto Poe
 
 [VJ, Cap. VI]
 
+### Según *Life of Christ* (LCh), caps. 48-52
+
+Sheen describe primero el **rito civil** de la ejecución —trompetero que despeja el camino, heraldo que anuncia el nombre del reo, dos testigos del consejo, el centurión a caballo— y lee en él la paradoja de la jornada: el que el domingo había sido aclamado como Rey sale ahora de la ciudad «como el chivo emisario», porque el Levítico ordenaba quemar fuera del campamento las víctimas expiatorias (Lv 16,27; Hb 13,12-14). **Simón de Cirene** recibe el privilegio de ser el primero en compartir la Cruz, aunque lo hiciera forzado —el verbo griego procede del persa que designaba el empleo obligatorio de bestias para el correo imperial—; el detalle de sus hijos Alejandro y Rufo prueba que el yugo le resultó llevadero. Las **mujeres de Jerusalén** reciben la única palabra del camino: no lloren por él, que es inocente, sino por la ciudad y por el «árbol seco» que es el mundo (Lc 23,28-31).
+
+En el Gólgota, Sheen cuenta **siete derramamientos de sangre** —circuncisión, agonía, flagelación, coronación de espinas, camino, crucifixión y lanzada— y lee el título trilingüe (Jn 19,19) como proclamación de la realeza en las lenguas de Jerusalén, Roma y Atenas: el hebreo de lo bueno, el latín de lo verdadero y el griego de lo bello. La desnudez del Crucificado tiene un sentido teológico preciso: despojado del vestido, «ya no está localizado», se hace «el Hombre Universal». La Cruz es, sobre todo, **el último púlpito**: después de los púlpitos de la barca, el monte, las calles, el templo y el banquete, «el Señor había subido a su púlpito por última vez», y bajo él se reúnen los tres tipos de alma que siempre estarán junto a la Cruz —María, Magdalena y Juan: la inocencia, la penitencia y el sacerdocio—. Los capítulos 51-52 cierran la lectura con los **dos velos**: el del templo, rasgado de arriba abajo —de modo que no lo hizo mano de hombre—, y el de la carne, abierto por la lanzada; el Corazón traspasado es el nuevo Santo de los Santos, y de él sale la Iglesia como Eva del costado de Adán dormido (caps. 51-52).
+
 ## Ver también
 
 [[pasión_de_cristo]], [[muerte_de_cristo]], [[cruz]], [[redención]], [[jesucristo]]
@@ -44,3 +50,4 @@ La Vida de Jesús (VJ) describe la crucifixión como cumplimiento del Cuarto Poe
 - CEC §595-623
 - TPCr, Tratado de la pasión
 - [VJ, Cap. VI]
+- LCh (Fulton J. Sheen, *Life of Christ*), caps. 48-52 (el cortejo, Simón de Cirene, el Gólgota, los dos velos y el costado abierto)

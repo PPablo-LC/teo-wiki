@@ -23,6 +23,12 @@ El **primado de Pedro** es la preeminencia que Cristo confirió a [[san_pedro]] 
 - **Parte seconda (archivo `07_parte_seconda_o_è_la_chiesa_che_ha_abbandonato_l_umanità.md`)** — en el aflojarse de la «sequela al Pontefice» Giussani ve «otro reverbero de protestantismo» (congregazionalismo o episcopalismo): una Iglesia local que «tendría capacidad suficiente y autónoma de fundar la relación del hombre con Cristo»; así «el primado real del Vescovo di Roma es rarefacto y con él el único anclaje adecuado de la relación con Dios, que es el misterio de la Iglesia en su totalidad» (07).
 - **Parte seconda** — cita la carta de Montini (futuro Pablo VI) al card. Cicognani antes del Concilio: la plenitud de poderes en Pedro y su sucesor es «el secreto de su unidad, de su fuerza, de su misteriosa capacidad de desafiar al tiempo y hacer de los hombres una Iglesia» (07).
 
+### Según *Life of Christ* (LCh), cap. 57
+
+Sheen lee Jn 21 como el acto de **reparación jurídica y afectiva** del primado, y su aportación propia es la tesis que da título al capítulo: «el amor como condición de la autoridad». La escena se prepara en el marco de Caná: el primer milagro ocurrió donde «no había vino» y el último donde «no había peces»; en ambos el Señor manda —llenar las tinajas, echar las redes— y en ambos la obediencia produce la abundancia. La triple pregunta no es una repetición retórica: repara la triple negación y, sobre todo, examina la calidad del amor. Sheen se detiene en los **dos verbos griegos**: el Señor pregunta primero por el amor sobrenatural y Pedro responde con el amor natural; en la tercera pregunta el Señor **adopta la palabra de Pedro** —*phileo*—, y es precisamente esa condescendencia la que «lo hirió y entristeció más». De ahí el principio formulado sin matices: «la confesión de amor debe preceder al otorgamiento de la autoridad; la autoridad sin amor es tiranía».
+
+La consecuencia es que la negación no revoca el decreto divino: «la negación de Pedro no había cambiado el decreto divino que lo hacía la Roca de la Iglesia», y por eso el encargo se repite tres veces con su doble objeto —corderos y ovejas—, que Sheen lee como el rebaño entero, no una parte. El capítulo añade la dimensión martirial: al que había querido apartarlo de la Cruz se le anuncia ahora su propia Cruz (Jn 21,18), y la primacía se confirma en una serie de «primeros» —primero en la lista, en confesar la divinidad, en ver al Resucitado, en predicar tras Pentecostés, en acoger a los gentiles— que culmina en la crucifixión cabeza abajo en el Vaticano, «puesto en la tierra como fundamento inconmovible de la Iglesia» (2 P 1,14-15).
+
 ## Relaciones
 
 [[san_pedro]], [[apóstoles]], [[papa]], [[iglesia]], [[unidad_de_la_iglesia]], [[sucesión_apostólica]], [[papado]], [[roca]], [[concilio_vaticano_i]]
@@ -36,3 +42,4 @@ El **primado de Pedro** es la preeminencia que Cristo confirió a [[san_pedro]] 
 - Mt 16,18–19; Jn 21,15–17
 - CEC 552–553, 880–882
 - Concilio Vaticano I, *Pastor Aeternus*
+- LCh (Fulton J. Sheen, *Life of Christ*), cap. 57

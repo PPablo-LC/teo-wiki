@@ -3,13 +3,13 @@ type: Documento
 title: "Life of Christ"
 description: "Vida de Cristo de Fulton Sheen (1958): meditación teológica en 62 capítulos donde la Cruz precede a Belén y la divinidad se oculta donde nadie la busca."
 tags: [cristología, vida_de_cristo, fulton_sheen, encarnación, cruz]
-timestamp: 2026-11-27
+timestamp: 2026-11-28
 ---
 
 # Life of Christ
 
 > Área: Cristología / Teología espiritual
-> Última actualización: 2026-11-27
+> Última actualización: 2026-11-28
 
 ## Identificación
 
@@ -38,7 +38,7 @@ El diagnóstico cultural del prefacio es el otro eje: el mundo moderno, que nieg
 
 ## Estado del procesamiento
 
-**Fases 1, 2, 3 y 4 cerradas (2026-11-27):** archivos `00`-`45` (46 archivos; preliminares y capítulos 1-45). Índice `archivo → temas` verificado **46/46** (`verificar-indice-raw.py`), **46 resúmenes** en `wiki/Resúmenes/Life_of_Christ_capitulos/` validados con `validar_resumenes.py --verbose --check-wikilinks` (**46/46, 0 placeholders**). Fase pendiente: 5 = `46`-`62`.
+**Fuente cerrada (2026-11-28).** Cinco fases procesadas con el flujo de lectura única: `00`-`08` (27-nov), `09`-`16` (27-nov), `17`-`30` (27-nov), `31`-`45` (27-nov) y `46`-`62` (28-nov). Índice `archivo → temas` verificado **63/63** (`verificar-indice-raw.py`), **63 resúmenes** en `wiki/Resúmenes/Life_of_Christ_capitulos/` validados con `validar_resumenes.py --verbose --check-wikilinks` (**63/63, 0 placeholders**). Detalle por fase en `progreso/LCh_progress.md`.
 
 ### Resúmenes
 
@@ -90,6 +90,23 @@ El diagnóstico cultural del prefacio es el otro eje: el mundo moderno, que nieg
 | 44 | 43. El juicio religioso | [[44_el_juicio_religioso]] |
 | 45 | 44. Las negaciones de Pedro | [[45_las_negaciones_de_pedro]] |
 | 46 | 45. El juicio ante Pilato | [[46_el_juicio_ante_pilato]] |
+| 47 | 46. Judas, al fondo de la lista | [[47_judas_al_fondo_de_la_lista]] |
+| 48 | 47. Segundo juicio ante Pilato | [[48_segundo_juicio_ante_pilato]] |
+| 49 | 48. La crucifixión | [[49_la_crucifixion]] |
+| 50 | 49. Las siete palabras desde la Cruz | [[50_las_siete_palabras_desde_la_cruz]] |
+| 51 | 50. Siete palabras a la Cruz | [[51_siete_palabras_a_la_cruz]] |
+| 52 | 51. El velo rasgado del templo | [[52_el_velo_rasgado_del_templo]] |
+| 53 | 52. El costado traspasado | [[53_el_costado_traspasado]] |
+| 54 | 53. Los amigos nocturnos de Cristo | [[54_los_amigos_nocturnos_de_cristo]] |
+| 55 | 54. La herida más grave de la tierra: el sepulcro vacío | [[55_la_herida_mas_grave_de_la_tierra]] |
+| 56 | 55. Las puertas cerradas | [[56_las_puertas_cerradas]] |
+| 57 | 56. Dedos, manos y clavos | [[57_dedos_manos_y_clavos]] |
+| 58 | 57. El amor como condición de la autoridad | [[58_el_amor_condicion_de_la_autoridad]] |
+| 59 | 58. El mandato divino | [[59_el_mandato_divino]] |
+| 60 | 59. Última aparición en Jerusalén | [[60_ultima_aparicion_en_jerusalen]] |
+| 61 | 60. El arrepentimiento | [[61_el_arrepentimiento]] |
+| 62 | 61. La Ascensión | [[62_la_ascension]] |
+| 63 | 62. Cristo toma un cuerpo nuevo | [[63_cristo_toma_un_cuerpo_nuevo]] |
 
 ## Conceptos tratados en la fase 1
 
@@ -124,8 +141,8 @@ Encarnación y unión hipostática (dos naturalezas en una Persona, «the taking
 
 ## Referencias
 
-- Raw: `raw/Bases_doctrinales-raw/Life_of_Christ_capitulos/` (63 archivos; fases 1-4: `00`-`45`).
+- Raw: `raw/Bases_doctrinales-raw/Life_of_Christ_capitulos/` (63 archivos; `00`-`62`, fuente completa).
 - Índice de la fuente: [[raw/Bases_doctrinales-raw/Life_of_Christ_capitulos/índice]].
-- Resúmenes: `wiki/Resúmenes/Life_of_Christ_capitulos/01`-`46`.
+- Resúmenes: `wiki/Resúmenes/Life_of_Christ_capitulos/01`-`63`.
 - Progreso: `progreso/LCh_progress.md`.
 - Fulton J. Sheen, *Life of Christ* (prólogo de B. J. Groeschel; introducción de A. Apostoli), trad. bíblica de R. Knox.

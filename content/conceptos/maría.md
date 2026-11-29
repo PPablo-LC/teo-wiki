@@ -80,6 +80,20 @@ El libro sigue tres hilos marianos: (1) **María y la Cruz**: en la presentació
 - «Do whatever He tells you» (Jn 2,5) es su última palabra en la Escritura; después queda en sombra, «like the moon» (cap. 5).
 - Afirma expresamente que «Mary had no other children in the flesh» (cap. 2).
 
+Los capítulos de la Pasión completan esta mariología con la **tercera palabra**. Sheen la llama «la segunda Anunciación»: el Señor retoma el título de Caná —«Mujer»— y desde la Cruz le da por hijo a Juan, que en su anonimato representa a toda la humanidad (cap. 49). La clave está en el discurso que el libro pone en labios de Cristo en Caná: al pedirle el milagro, María pide sin saberlo el comienzo del camino de la Cruz, y por eso la respuesta «Mi Hora aún no ha llegado» es también una pregunta sobre si consiente en enviarlo; desde ese momento «ya no somos sólo María y Jesús, somos el nuevo Adán y la nueva Eva». De ahí la división en dos períodos: del pesebre a Caná, María tiene a Jesús como una madre tiene un hijo; de Caná a la Cruz, «comenzó a ser la madre de todos los que Jesús redimió». El Calvario consuma el cambio: «allí se hizo nuestra madre en el momento en que perdió a su Hijo divino», y le costó tener hijos —pudo dar a luz a Jesús «con gozo en un establo», pero a los cristianos sólo en el Calvario y con dolores «bastantes para hacerla Reina de los Mártires»—; no hubo lugar en la posada para el primer nacimiento, pero «María tuvo el mundo entero para el segundo». La maternidad no es título de cortesía ni figura jurídica: el Señor no llama a Juan por su nombre precisamente para que en él quede comprendida toda la humanidad, y el sentido pleno se verifica en Pentecostés, cuando «María, madre de la humanidad redimida, estaba en medio de los apóstoles» (cap. 49).
+
+El capítulo de la sepultura añade la escena complementaria: bajado de la Cruz, el Cuerpo es puesto en los brazos de la Madre, y Sheen la resume en una frase que condensa toda madre: «para una madre ningún hijo crece nunca». El contraste es el de Belén: «por un momento debió de parecer que Belén volvía», pero ya no era blanco como vino del Padre, sino «rojo como venía de las manos de los hombres» (cap. 53).
+
+### Según *The Priest Is Not His Own* (PINO)
+
+Sheen dedica el libro «a María, que fue madre de Cristo —Sacerdote y Víctima— y que es madre de todos los sacerdotes, tanto de los que ofrecen como de los ofrecidos con su Hijo divino», y le pide que repita al lector lo que dijo a los sirvientes de Caná: «haced lo que Él os diga» (Jn 2,5) (cap. 0). La dedicatoria no es ornamento: el par «oferentes y ofrecidos» es el eje de toda la obra.
+
+**Dos madres.** Todo sacerdote tiene dos madres, una en la carne y otra en el espíritu, sin más rivalidad entre ellas que la que hay entre su padre terreno y su Padre celestial. Antiguamente la madre ponía a su hijo a los pies de la Santísima Madre para simbolizar la entrega de la filiación, y si es verdad, como dicen los Padres, que María concibió en su corazón antes de concebir en su seno, algo semejante puede decirse de las madres de muchos sacerdotes (cap. 17).
+
+**El «no conozco varón» y Caná.** El sacerdote renuncia al amor terreno de una mujer como María al de un hombre: su «no conozco varón» (Lc 1,34) equilibra el de ella. En Caná, la que hasta entonces es «la madre de Jesús» se convierte en «mujer» (Jn 2,4) y desaparece como madre particular para ser madre universal; su última palabra en la Escritura es «haced lo que él os diga», y desde ahí el sacerdote aprende que no pertenece a su familia, a su parroquia ni a su diócesis, sino a las almas (cap. 17).
+
+**La compasión y la hora de la muerte.** En la Pasión María enseña la compasión: la Inmaculada está con los manchados, la sin pecado con el pecador, de pie junto a la Cruz mientras la Magdalena está postrada. Y está presente en la muerte del sacerdote como estuvo en Belén y en el Calvario: los dos amores de su vida fueron el amor a la vida de su Hijo y el amor a su muerte, y los mismos dos amores tiene a cada sacerdote. El sacerdote que siempre fue *sacerdote* llega a ser también *víctima*, y ella lo recibe como recibió a Cristo: «Este es mi cuerpo, mi víctima, mi hostia» (cap. 17).
+
 ### Distinciones importantes
 
 - **Culto de hiperdulía ≠ culto de latría**: solo Dios recibe culto de latría; a María se le tributa el culto más alto de veneración que corresponde a una criatura.
@@ -108,3 +122,4 @@ El libro sigue tres hilos marianos: (1) **María y la Cruz**: en la presentació
 - [TPCr, Parte V — Tratado de mariología]
 - [Redemptoris Mater, Juan Pablo II]
 - [TdC, Catequesis marianas]
+- PINO, *The Priest Is Not His Own* (Fulton J. Sheen, McGraw-Hill, 1963), caps. 0 y 17

@@ -95,6 +95,16 @@ ordinaria de su pueblo. Ser padre es ser mentor: los sacerdotes no se casan
 ni tienen hijos, pero pueden ser pastores y transmitir la experiencia de
 Cristo.
 
+### Según *The Priest Is Not His Own* (PINO)
+
+**La ley de la fecundidad.** «Creced y multiplicaos» es ley de la vida sacerdotal no menos que de la biológica: engendrar no es impulso de abajo sino don de arriba (Is 66,9), y toda madre, todo obispo que ordena y todo sacerdote que fomenta una vocación reflejan el acto eterno en que el Padre engendra al Hijo (Sal 2,7). La analogía más precisa es la del entendimiento que «concibe» ideas: así Dios, Pensador eterno, tiene una Palabra engendrada (cap. 3).
+
+**El celibato como transformación.** El sacerdote se obliga al celibato no porque la generación humana sea mala, sino porque debe ceder ante una generación superior: traer a Cristo a los que no le conocían, restaurar a los perdidos y suscitar en los que ya le aman el deseo de servirle más plenamente. La energía que se emplearía en la carne no se entierra: se transforma en generación casta en el Espíritu (cap. 3).
+
+**«Padre» y sus deberes.** Ningún tratamiento es tan adecuado como «padre», que subraya la relación con Dios, «de quien toma nombre toda paternidad en el cielo y en la tierra» (Ef 3,14-15). Pero si es padre, Dios puede preguntarle dónde están sus hijos: solo el obispo engendra al sacerdote en la ordenación, aunque todo sacerdote tiene el poder y el deber de fomentar la vocación, y ante el tribunal de Dios se preguntará «¿a quién has engendrado en Cristo?» (cap. 3). La paternidad tampoco se limita al redil: «tengo otras ovejas que no son de este redil» (Jn 10,16), y la administración no puede suplantar a la evangelización, pues «no es justo que abandonemos la palabra de Dios para servir a las mesas» (Hch 6,2).
+
+**Padre de todos, no de una parroquia.** Con la mirada puesta en María en Caná, Sheen concluye que el sacerdote no es ordenado para una diócesis sino para las almas: pertenece a las misiones y al mundo, y «no pertenece a nuestra parroquia» es razón jurisdiccional válida, pero no razón para no considerar al peticionario miembro de Cristo (cap. 17). La fecundidad tiene coste: «hijos míos, por quienes vuelvo a sufrir dolores de parto hasta ver a Cristo formado en vosotros» (Gal 4,19) (cap. 3).
+
 ## Distinciones importantes
 
 - **Paternidad divina, paternidad natural y paternidad sacerdotal**: la
@@ -134,3 +144,4 @@ Se relaciona con [[sacerdocio]], [[sacerdocio_ministerial]],
   (lín. 45-51).
 - Índice raw:
   `raw/Bases_doctrinales-raw/Priests_What_Lies_Ahead/índice.md`.
+- PINO, *The Priest Is Not His Own* (Fulton J. Sheen, McGraw-Hill, 1963), caps. 3 y 17.

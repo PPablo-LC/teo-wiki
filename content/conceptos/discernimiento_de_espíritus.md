@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Discernimiento de espíritus
 tags: ["ascética", "mística"]
 
-timestamp: 2026-07-13
+timestamp: 2026-11-28
 description: "El discernimiento o discreción de espíritus es la capacidad de distinguir qué espíritu mueve al alma en un momento determinado: si el Espíritu Santo, la naturaleza humana o el demonio."
 ---
 # Discernimiento de espíritus
 
 > Área: Ascética / Mística
-> Última actualización: 2026-07-13
+> Última actualización: 2026-11-28
 
 ## Definición
 
@@ -49,6 +49,10 @@ Cita la advertencia del Señor: «Muchos me dirán aquel día: ¿No profetizamos
 
 El documento «Consideraciones sobre los carismas, la sanación y la vida en el Espíritu» (2023) recoge y sistematiza los criterios de discernimiento de los carismas. De Juan Pablo II (Audiencia General, 24 de junio de 1992) presenta cuatro criterios: a) conformidad con la fe de la Iglesia en Jesucristo (1Co 12,3; 1Jn 4,2-3); b) presencia del «fruto del Espíritu: amor, alegría, paz» (Ga 5,22) —si un carisma provoca turbación y confusión, no es auténtico o no se usa correctamente—; c) armonía con la autoridad de la Iglesia y aceptación de sus disposiciones; d) uso de los carismas para la edificación de la comunidad (1Co 14,26). De Iuvenescit Ecclesia (CDF, 2016, 18) añade: primado de la vocación a la santidad, compromiso misionero, confesión de la fe católica, testimonio de comunión activa, respeto y complementariedad mutua, aceptación de la prueba, presencia de frutos espirituales y dimensión social de la evangelización. Un criterio fundamental: si un don conduce a la comunión eclesial o si, por el contrario, aísla a la persona o la separa de su comunidad. Además, recoge la enseñanza de San Juan de la Cruz: cuanto más visible y sensible es un fenómeno, tanto más se presta a error; por ello recomienda no centrar la vida espiritual en manifestaciones sensibles, sino en el silencio y la modestia [RC-Carismas-2023, 4.2].
 
+### Según *El diario personal del papa Francisco* (DdPF)
+
+El diario personal de [[papa_francisco]], editado por [[víctor_manuel_fernández]], ofrece un testimonio autobiográfico de discernimiento ignaciano. Bergoglio registra consolaciones, desolaciones, acedia, miedo, paz y tentaciones, sometiéndolos a examen ante Dios. La «acusación de sí mismo» aparece como verdad dolorosa pero liberadora cuando pasa por la [[misericordia_de_dios]]. La crisis de 2021-2022, denominada por él «curiosidad reduccionista», es discernida como tentación de poder y autosuficiencia; su salida se reconoce en la humildad, la [[confianza_en_dios]] y la compasión por los pobres. La fuente también relata sueños, signos y experiencias espirituales intensas, presentados con cautela y dentro de la vida de [[oración]], no como criterios autónomos de certeza.
+
 ## Distinciones importantes
 
 - Discernimiento de espíritus ordinario (para la vida cotidiana) vs. extraordinario (para fenómenos místicos).
@@ -72,3 +76,4 @@ Se relaciona con la [[fidelidad_a_la_gracia]], la [[dirección_espiritual]], la 
 - TPCr, Tercera Parte, Libro II, Cap. IV, Art. 6, n.638; Cap. V, Apéndice, n.707ss
 - ColCas-II, Conferencia XV, §§1-10
 - [RC-Carismas-2023, 4.2]
+- Fernández, Víctor Manuel, ed. *El diario personal del papa Francisco. El Bergoglio más auténtico a través de sus escritos privados*. Ciudad del Vaticano: Dicasterio para la Comunicación – Librería Editorial Vaticana, 2026.

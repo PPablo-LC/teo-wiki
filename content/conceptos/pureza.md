@@ -86,6 +86,16 @@ insiste en que la **[[castidad]]** y la pureza no son negaciones del deseo,
 sino su educación: el deseo se purifica cuando se ordena al don, y se corrompe
 cuando se convierte en consumo.
 
+### Según *The Priest Is Not His Own* (PINO)
+
+**Una pureza teológica antes que fisiológica.** Sheen formula la tesis con tres comparaciones: la pureza del sacerdote es «espiritual antes que física; teológica antes que fisiológica; eucarística antes que higiénica». Es reflejo de la fe, actitud antes que acto, interioridad reverente más que integridad biológica (cap. 16). El punto de partida es eucarístico: quien toca cada mañana el Cuerpo de Cristo no puede mirar su propio cuerpo como cosa propia, porque «vuestros cuerpos no están hechos para la lujuria, están hechos para el Señor» (1 Cor 6,13) y «un gran precio se pagó para rescataros» (1 Cor 6,19-20).
+
+**El cuerpo como templo.** La imagen que ordena el capítulo es arquitectónica: «el cuerpo del sacerdote es la pared del templo, sus sentidos su puerta, su mente la nave, su corazón el sacerdote del altar y su alma el santo de los santos». De ahí el cuidado del vestir, de la disciplina del cuerpo y hasta del rostro, que es la puerta del alma y no debe desacreditar al templo (cap. 16).
+
+**La pureza como reverencia al misterio de la creatividad.** La definición propia de Sheen es positiva: pureza es «tal reverencia ante el misterio de la creatividad que no tolera ningún cisma entre el uso del poder de engendrar y su propósito divinamente ordenado» (cap. 16). Como en los sacramentos, también aquí hay un elemento visible —ser varón o mujer— y otro invisible: la capacidad de creatividad, participación en el poder con que Dios hizo el mundo. Por eso la obscenidad no es principalmente una falta de higiene moral, sino «convertir el misterio interior en una broma»; y por eso, dada la presencia oculta de un don de Dios en cada persona, «cada persona se convierte en una hostia» (cap. 16).
+
+**Consecuencia pedagógica.** Al hablar con los jóvenes no basta la técnica del «no» ni el ideal abstracto de imitar a la Santísima Madre: hay que mostrar el misterio, explicar que el pudor y la caballerosidad son formas de asombro ante él y que ciertos poderes solo pueden usarse en las relaciones queridas por Dios (cap. 16).
+
 ## Distinciones importantes
 
 - **Pureza del cuerpo vs. pureza del espíritu**: la primera se refiere a la castidad externa; la segunda, a la rectitud de los pensamientos y deseos internos.
@@ -110,3 +120,4 @@ La pureza se relaciona con la [[templanza]], la [[castidad]], el [[celibato]], l
 - [TdC 18.03.1981]
 - [PyH, Cap. II]
 - [PyH, Cap. III]
+- PINO, *The Priest Is Not His Own* (Fulton J. Sheen, McGraw-Hill, 1963), cap. 16

@@ -41,6 +41,12 @@ La Ascensión marca el final de la presencia visible de Cristo en la tierra. Des
 
 La Ascensión causa nuestra salvación abriendo el camino al cielo, donde Cristo entró como Sumo Pontífice para interceder por nosotros: el Padre se apiada de nosotros al ver la naturaleza humana que Cristo llevó consigo. Aumenta la fe (eleva la mente a lo invisible), la esperanza (de llegar a donde Él subió) y la caridad (ordena el amor a lo de arriba). «Condujo cautiva la cautividad» (Ef 4,8): llevó consigo a los justos del Sheol, liberados por su descenso.
 
+### Según *Life of Christ* (LCh), cap. 61
+
+Sheen lee la Ascensión como el **fruto de la Cruz** y no como su compensación extrínseca: «la Ascensión era el fruto de su crucifixión», y por eso el camino de la subida pasa por Betania, es decir, por Getsemaní y por el lugar donde había llorado sobre Jerusalén. El gesto final es el de las **manos traspasadas que bendicen**: se alzan al cielo y se atraen hacia la tierra «como para atraer sus bendiciones sobre los hombres», con la observación de que «sólo las manos traspasadas distribuyen bien la bendición». El paralelo litúrgico es explícito: como en el Levítico a la lectura de la promesa mesiánica seguía la bendición del sumo sacerdote, así él, después de mostrar cumplidas las profecías, entra en el santuario celestial bendiciendo.
+
+Dos tesis estrictamente teológicas. La primera: **no depone la carne**. La Encarnación hizo posible sufrir y redimir; la Ascensión exalta «esa misma naturaleza humana que fue humillada hasta la muerte», y esa humanidad es «el modelo de la gloria futura de otras naturalezas humanas». La segunda: la Ascensión **vindica el triple oficio** burlado en la Pasión —fue escarnecido como Profeta cuando le vendaron los ojos, como Rey con el manto y la caña, como Sacerdote cuando le pidieron que bajara de la Cruz—, y la vindicación será completa cuando venga como Juez «en la naturaleza humana que tomó de los hombres», de modo que nadie pueda decir que Dios no conoce las pruebas humanas. A ello se añade la razón de la abogacía: Cristo lleva al Padre «nuestras necesidades» con una humanidad común, y envía al Espíritu como Abogado del hombre con él; las cicatrices quedan así «como emblemas de intercesión», no sólo como trofeos (Hb 4,14-15).
+
 ## Distinciones importantes
 
 - **Ascensión vs. Resurrección**: la Resurrección es vuelta a la vida; la Ascensión es la entrada en el cielo
@@ -60,3 +66,4 @@ La Ascensión se relaciona con la [[resurrección_de_jesucristo]], la [[gloria]]
 - [CEC §512, §659-667, §1067]
 - [TPCr, Parte I, Cap. 3]
 - [VocTeoBib, «Ascensión»]
+- LCh (Fulton J. Sheen, *Life of Christ*), cap. 61

@@ -145,6 +145,14 @@ La homilía sobre Jn 6,48-66 califica el discurso de Cafarnaúm como el sermón 
 
 Quien se sitúa en la tradición católica honra esas palabras sin explicarlas away y afirma la doctrina de la Presencia Real: en los elementos consagrados Cristo está «real, verdadera y substancialmente» presente —cuerpo y sangre, humanidad y divinidad—. Tomás de Aquino lo formula diciendo que en los demás sacramentos está la virtud de Cristo, mientras que en la Eucaristía está *ipse Christus*. La explicación de Barron es la palabra creadora: como la palabra del agente debidamente autorizado cambia la realidad —el policía que detiene, el árbitro que canta «fuera»—, y como la palabra de Dios hace ser lo que dice («hágase la luz»; Is 55,10-11), las palabras de Jesús sobre el pan y el vino penetran hasta las raíces del ser de esos elementos y los cambian en su cuerpo y su sangre. Tomás compara ese cambio substancial con el acto de creación, pues ambos se fundan en el poder único de la Palabra divina.
 
+### Según *The Priest Is Not His Own* (PINO)
+
+**«¿Dónde vives?».** Sheen hace de la pregunta de los primeros discípulos (Jn 1,38) el camino hacia la presencia real. A lo largo de los siglos se ha preguntado a los creyentes «¿dónde está tu Dios?» (Sal 42,3); Juan y Andrés, en cambio, preguntan al Señor mismo dónde vive. Saber que su poder está en los montes y su sabiduría en las leyes de la naturaleza no es conocer su Presencia, sino solo sus efectos; cuerpo, sangre, alma y divinidad: eso es lo que busca la pregunta. La respuesta —«venid y ved» (Jn 1,39)— distingue una visita («venid») de un gozo («ved»), y las primeras palabras del Pan de Vida son, por tanto, una invitación a la unión mayor (cap. 12).
+
+**El sagrario como morada.** Una vez ante el sagrario, el sacerdote puede decir con Job: «te he oído con mis oídos, pero ahora mis ojos te ven» (Job 42,5). Se puede conocer toda la teología del Cordero de Dios y no recorrer la milla extra de ir a ver dónde vive; venir exige dejar la rectoría o la revista, ver exige estar en su Presencia. Sheen lo ilustra con el sacerdote que alojó pobremente a un huésped desconocido y lo vio canonizado —Don Bosco—: «si hubiera sabido que era un santo, le habría dado una habitación mejor» (cap. 12).
+
+**La reverencia debida.** El Antiguo Testamento contiene siete casos de juicio súbito relacionados con el tabernáculo o su culto: el fuego extraño de Nadab y Abihu (Lv 10,1-2), las plagas de los filisteos por retener el arca (1 Sam 5,11-12), la muerte de los de Betsemes por curiosear en ella (1 Sam 6,19) y la de Ozah por tocarla (2 Sam 6,7). Si Dios castigó así a quienes solo tenían la figura, «qué reverencia no debe despertar la Eucaristía misma» (Hb 10,31). Pero esa reverencia no ha de ser temor servil, sino temor santo engendrado por el amor a Aquel que habita entre nosotros (cap. 12).
+
 ## Distinciones importantes
 
 - Presencia real no es solo presencia simbólica ni espiritual
@@ -168,3 +176,4 @@ Quien se sitúa en la tradición católica honra esas palabras sin explicarlas a
 - O'Malley, Timothy P. «Eucharistic Personhood», en *Evangelization & Culture* 13 (Autumn 2022).
 - EMA (Mons. Tihamér Tóth, *Eucaristía, misterio de amor*), caps. 2-3.
 - Tomás de Kempis, *La imitación de Cristo*, IV, 2, 5, 11, 18 (ImC)
+- PINO, *The Priest Is Not His Own* (Fulton J. Sheen, McGraw-Hill, 1963), cap. 12

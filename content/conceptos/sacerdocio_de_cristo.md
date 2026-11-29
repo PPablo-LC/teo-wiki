@@ -57,6 +57,16 @@ La paradoja que el libro explota es judicial: el **verdadero Sumo Sacerdote es e
 
 De ahí la síntesis de las tres funciones que cierra el capítulo: en el proceso religioso Cristo comparece como **Profeta** que es juzgado por su doctrina, como **Rey** que es coronado de espinas y como **Sacerdote** que se ofrece; y el juicio ante Pilato añade la dimensión sacerdotal del silencio, pues «como cordero llevado al matadero no abrió su boca» (Is 53,7) ante Herodes (cap. 45).
 
+### Según *The Priest Is Not His Own* (PINO)
+
+Sheen condensa el misterio en la fórmula *Sacerdos-Victima*: Cristo no ofreció un cordero, un novillo ni palomas, sino que «no ofreció nada excepto a sí mismo» (Ef 5,2), de modo que en él sacerdocio y victimidad quedaron unidos inseparablemente, cosa que no había ocurrido en ningún sacerdocio anterior (cap. 1). La consecuencia cristológica es que su gloria como Sacerdote le vino de haber estado en estado de víctima, y que su sacerdocio no cesa con la muerte: conserva las llagas precisamente para mostrarlas al Padre, pues «no soy solo *Sacerdos in aeternum*; soy *Victima in aeternum*» (cap. 2).
+
+**Por qué según Melquisedec y no según Aarón.** Hebreos 7,11 da la razón: si el sacerdocio levítico hubiera llevado a la plenitud, no habría hecho falta otro sacerdote. Sheen ordena los argumentos: el de Aarón era carnal, temporal, sucesivo y perecedero, mientras que de Melquisedec la Escritura no nombra padre ni madre ni fecha de muerte, y así lo constituye «figura verdadera del Hijo de Dios» (Hb 7,3); en Melquisedec se unen realeza y sacerdocio, como en Cristo; su grandeza la reconoció Abraham al pagarle el diezmo (Hb 7,4-8); su ofrenda fue sacramental e incruenta —«sacó pan y vino» (Gn 14,18)—, recordada en la Misa como *sanctum sacrificium immaculatam hostiam*; y el Señor era de ascendencia distinta, de la tribu de Judá (Hb 7,14-18) (cap. 12).
+
+**El velo desgarrado.** El sumo sacerdote entra en el santuario celestial por el desgarro del velo de su carne (Hb 9,11; 10,19-20). El Viernes Santo hubo un doble desgarro: el del velo del templo, de arriba abajo (Mt 27,51), que abrió el Santo de los Santos a todos, y el de la carne del Señor traspasada por la lanza, que reveló el Corazón del Amor eterno. Mientras el velo estuvo en pie, el hombre solo veía «confusamente, como en un espejo» (1 Cor 13,12) (cap. 2).
+
+**El Calvario universalizado.** El acto de amor del Cordero es eterno —«inmolado desde el origen del mundo» (Ap 13,8)—, de modo que cada consagración aplica el sacrificio a un lugar y un tiempo concretos: el Calvario, localizado en un punto de la historia, se universaliza en cada altar (cap. 2).
+
 ## Relaciones doctrinales
 
 El sacerdocio de Cristo es la fuente del [[sacerdocio]] ministerial y común, y se ejerce plenamente en el [[sacrificio_eucarístico]]. Jesucristo, como Sumo Sacerdote, es el único Mediador, y los presbíteros participan de su [[orden_sacerdotal]].
@@ -75,3 +85,4 @@ El sacerdocio de Cristo es la fuente del [[sacerdocio]] ministerial y común, y 
 - CEC §1564
 - TPCr, Tercera Parte
 - CJeS (1987-1988), catequesis sobre el Mesías-Sacerdote
+- PINO, *The Priest Is Not His Own* (Fulton J. Sheen, McGraw-Hill, 1963), caps. 1-2 y 12

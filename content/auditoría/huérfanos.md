@@ -6,6 +6,10 @@ description: "Registro acumulativo de wikilinks sin artículo propio: secciones 
 ---
 # Auditoría de wikilinks huérfanos
 
+> **Actualización 2026-11-28 (DdPF) — *El diario personal del papa Francisco* (Víctor Manuel Fernández / Jorge Mario Bergoglio):** procesada la fuente completa (8/8 archivos, índice `archivo → temas` verificado, 8/8 resúmenes validados, documento descriptivo, 4 fichas de persona nuevas —[[víctor_manuel_fernández]], [[pedro_favre]], [[rené_voillaume]], [[león_xiv]]— y 5 documentos magisteriales —[[fratelli_tutti]], [[dignitas_infinita]], [[dilexit_nos]], [[aparecida]], [[puebla]]— además de 3 conceptos de piedad mariana —[[salus_populi_romani]], [[virgen_de_fátima]], [[virgen_de_luján]]—). Se enriquecieron los canónicos [[papa_francisco]], [[discernimiento_de_espíritus]], [[confianza_en_dios]], [[misericordia_de_dios]], [[dignidad_humana]], [[pena_de_muerte]], [[curiosidad]] y [[mundanidad_espiritual]]. **No se sembraron huérfanos nuevos**: los enlaces de la fuente se resolvieron a artículos existentes o creados en la misma unidad. Medición tras el lote: **3.793 huérfanos únicos** (3.785 antes de DdPF; el aumento corresponde al recuento global del detector, no a enlaces nuevos de esta fuente).
+
+> **Actualización 2026-11-28 (LCh) — *Life of Christ* (Fulton J. Sheen), fase 5 — cierra la fuente:** procesados los archivos `46`-`62` (17 fichas nuevas, 63/63 resúmenes validados, índice verificado), se enriquecen ocho canónicos: `siete_palabras_de_cristo`, `resurrección`, `crucifixión`, `ascensión`, `cuerpo_místico_de_cristo`, `primado_de_pedro`, `sagrado_corazón` y `maría`. Quedan sembrados **quince wikilinks nuevos sin artículo**: `[[barrabás]]`, `[[claudia_procula]]`, `[[centurión]]`, `[[corona_de_espinas]]`, `[[descendimiento]]`, `[[emmaús]]`, `[[flagelación]]`, `[[josé_de_arimatea]]`, `[[longino]]`, `[[mujeres_de_jerusalén]]`, `[[pastoreo]]`, `[[sed_de_cristo]]`, `[[soldado_romano]]`, `[[título_de_la_cruz]]` y `[[velo_del_templo]]`. **Medición tras el lote: 3.785 huérfanos únicos** (3.772 tras la fase 4). Detalle en «Sembrados por LCh — *Life of Christ* (fase 5)».
+
 > **Actualización 2026-11-27 (LCh) — *Life of Christ* (Fulton J. Sheen), fase 4:** procesados los archivos `31`-`45` (15 fichas nuevas, 46/46 resúmenes validados, índice verificado 15/15), se enriquecen nueve canónicos: `eucaristía`, `sacerdocio_de_cristo`, `lavatorio_de_los_pies`, `pasión_de_cristo`, `juicio`, `resurrección_de_lázaro`, `entrada_en_jerusalén`, `espíritu_santo` y `san_pedro`. Quedan sembrados **seis wikilinks nuevos sin artículo**: `[[lázaro]]`, `[[betania]]`, `[[caifás]]`, `[[agonía_de_cristo]]`, `[[traición_de_judas]]` y `[[negación_de_pedro]]`. **Retargets aplicados** en los resúmenes y el índice: `san_agustín_de_hipona`→[[agustín_de_hipona]], `nombre_de_jesús`→[[nombre_de_jesus]], `humillación`→[[humillación_de_cristo]], `pueblo_de_israel`→[[israel]] y `mandamiento_nuevo`→[[mandamiento_del_amor]]. **Medición tras el lote: 3.772 huérfanos únicos** (3.767 tras la fase 3). Detalle en «Sembrados por LCh — *Life of Christ* (fase 4)».
 >
 > **Actualización 2026-11-27 (LCh) — *Life of Christ* (Fulton J. Sheen), fase 2:** procesada la fase 2 de LCh (archivos `09`-`16`: capítulos 9-16; 8 fichas nuevas, 17/17 resúmenes validados, índice verificado), se enriquecen `bienaventuranzas`, `eucaristía`, `pobreza` y `celibato`. Quedan sembrados **doce wikilinks nuevos sin artículo**: `[[banquete]]`, `[[herodes_antipas]]`, `[[judas_iscariote]]`, `[[san_andrés]]`, `[[san_bartolomé]]`, `[[san_felipe]]`, `[[santiago_el_mayor]]`, `[[santiago_el_menor]]`, `[[simón_el_zelote]]`, `[[tomás_el_apóstol]]`, `[[unción_de_betania]]` y `[[abandono]]` (ya sembrado por CJC, sólo suma referencias). **Retargets aplicados** en el índice y los resúmenes: `maría_magdalena`→[[santa_maría_magdalena]], `judas_tadeo`→[[san_judas_tadeo]], `riqueza`→[[riquezas]], `recompensa`→[[recompensa_celestial]], `deuda`→[[perdón]], `tempestad`→[[tempestad_calmada]], `bartolomé`→[[san_bartolomé]] y `felipe`→[[san_felipe]]. **Medición tras el lote: 3.763 huérfanos únicos** (3.760 tras la fase 1). Detalle en «Sembrados por LCh — *Life of Christ* (fase 2)».
@@ -8229,3 +8233,50 @@ Los capítulos 31-45 añaden seis enlaces sin artículo propio. Se enriquecieron
 **Retargets aplicados** en los 15 resúmenes y en el índice de la fuente: `san_agustín_de_hipona`→[[agustín_de_hipona]], `nombre_de_jesús`→[[nombre_de_jesus]], `humillación`→[[humillación_de_cristo]], `pueblo_de_israel`→[[israel]] y `mandamiento_nuevo`→[[mandamiento_del_amor]].
 
 **Medición al cerrar la fase 4: 3.772 huérfanos únicos** (3.767 tras la fase 3). El aumento neto de cinco refleja los seis sembrados nuevos menos los enlaces absorbidos por los retargets y los que ya contaban desde otras fuentes; tomar siempre la cifra del detector.
+
+### Sembrados por LCh — *Life of Christ* (fase 5, 2026-11-28)
+
+La fase final (caps. 46-62) añade quince enlaces sin artículo propio. Se enriquecieron ocho canónicos (`siete_palabras_de_cristo`, `resurrección`, `crucifixión`, `ascensión`, `cuerpo_místico_de_cristo`, `primado_de_pedro`, `sagrado_corazón`, `maría`); el resto de los wikilinks de la fase apunta a artículos existentes (`santa_maría_magdalena`, `san_juan_evangelista`, `san_pedro`, `nicodemo`, `sepultura_de_cristo`, `pentecostés`, `notas_de_la_iglesia`, `humanismo`, `profesión_de_tomás`, `bautismo_de_sangre`, `nueva_eva`) o a huérfanos ya registrados (`judas_iscariote`, `simón_de_cirene`, `tomás_el_apóstol`, `túnica_inconsútil`, `sepulcro_vacío`).
+
+| Wikilink | Dónde aparece | Contenido disponible en el raw |
+|---|---|---|
+| `barrabás` | resumen 48, índice LCh, cap. 47 | El sedicioso y homicida liberado en lugar de Cristo; su mirada que «ya no se atreve a subir»; el símbolo de la libertad comprada por la muerte del Justo (cap. 47, L17-91) |
+| `claudia_procula` | resumen 48, índice LCh, cap. 47 | La mujer de Pilato: hija de Julia y nieta de Augusto, el matrimonio que aseguró la carrera de Pilato, el mensaje del sueño como delito castigable y el epítome de lo que el cristianismo haría por la mujer pagana (cap. 47, L163-198) |
+| `centurión` | resumen 51, índice LCh, cap. 50 | El que confiesa «verdaderamente este hombre era Hijo de Dios» tras el terremoto; el pagano que cree sin sueños, frente a Claudia (cap. 50, L143-156) |
+| `corona_de_espinas` | resumen 48, índice LCh, cap. 47 | La corona trenzada por los soldados, el manto de púrpura y la caña como insignias de la realeza burlada (Is 53,4-5) (cap. 47, L93-135) |
+| `descendimiento` | resumen 54, índice LCh, cap. 53 | El Cuerpo bajado y puesto en brazos de la Madre; Nicodemo y José de Arimatea desclavando y retirando la corona (cap. 53, L3-9) |
+| `emmaús` | resumen 55, índice LCh, cap. 54 | Los dos discípulos, Cleofás y la interpretación de las Escrituras desde Moisés; el reconocimiento «al partir el pan» y el camino como catequesis pascual (cap. 54, L228-326) |
+| `flagelación` | resumen 48, índice LCh, cap. 47 | El «bautismo de sangre»; el azote como componenda de Pilato; el cuerpo abierto antes de la púrpura y las espinas (cap. 47, L93-135) |
+| `josé_de_arimatea` | resumen 54, índice LCh, cap. 53 | El rico que pide el Cuerpo a Pilato y da el sepulcro nuevo; «rico en su muerte» (Is 53,9); el huerto y el sepulcro virgen (cap. 53, L5-17) |
+| `longino` | resumen 53, índice LCh, cap. 52 | El soldado que abre el costado: curado de una enfermedad de la vista según san Agustín, obispo y mártir, fiesta el 15 de marzo (cap. 52, L27-33) |
+| `mujeres_de_jerusalén` | resumen 49, índice LCh, cap. 48 | Las que lloraban en el camino y fueron enviadas a llorar por sí mismas y por sus hijos; el árbol verde y el árbol seco (Lc 23,28-31) (cap. 48, L50-104) |
+| `pastoreo` | resumen 58, índice LCh, cap. 57 | «Apacienta mis corderos, apacienta mis ovejas»: el triple encargo que repara la triple negación y la autoridad que nace del amor (cap. 57, L32-49) |
+| `sed_de_cristo` | resumen 50, índice LCh, cap. 49 | La quinta palabra: la sed física y la sed de almas; el hisopo, la esponja y el Salmo 68,21-22; «dadme de beber» como «dame tu corazón» (cap. 49, L144-203) |
+| `soldado_romano` | resumen 51, índice LCh, cap. 50 | Los legionarios que se burlan del «Rey de los judíos» pensando que cada nación tiene su dios; los que sortean la túnica y los que guardan el sepulcro (cap. 50, L120-143) |
+| `título_de_la_cruz` | resumen 49, índice LCh, cap. 48 | «Jesús Nazareno, Rey de los judíos» en hebreo, latín y griego; las tres ciudades y las tres lenguas; «lo que he escrito, escrito está» (Jn 19,19-22) (cap. 48, L104-133) |
+| `velo_del_templo` | resumen 52, índice LCh, cap. 51 | Los dos velos rasgados: el del templo, de arriba abajo, y el de la carne; el fin del sacerdocio levítico y el acceso al Santo de los Santos (Hb 9-10) (cap. 51, L3-54) |
+
+**Medición al cerrar la fase 5: 3.785 huérfanos únicos** (3.772 tras la fase 4). **La fuente LCh queda cerrada por completo** (63/63 archivos).
+
+## Sembrados por DdPF — *El diario personal del papa Francisco* (2026-11-28)
+
+Fuente procesada por completo (8/8 archivos, 8/8 resúmenes, índice verificado). No se sembraron wikilinks huérfanos nuevos: los conceptos, personas y documentos citados por la fuente se resolvieron contra artículos existentes o se crearon en la misma unidad (`víctor_manuel_fernández`, `pedro_favre`, `rené_voillaume`, `león_xiv`, `fratelli_tutti`, `dignitas_infinita`, `dilexit_nos`, `aparecida`, `puebla`, `salus_populi_romani`, `virgen_de_fátima`, `virgen_de_luján`). Los candidatos temáticos (`curiosidad reduccionista`, `acusación de sí mismo`, `diario espiritual`) se integraron en artículos canónicos existentes (`curiosidad`, `discernimiento_de_espíritus`, `confianza_en_dios`, `papa_francisco`) en lugar de crear artículos separados.
+
+## Sembrados por PINO — *The Priest Is Not His Own* (2026-11-29)
+
+Fuente procesada por completo (19/19 archivos, índice `archivo → temas` verificado, 19/19 resúmenes validados, documento descriptivo `wiki/documentos/the_priest_is_not_his_own.md`). La mayoría de los conceptos de la fuente se resolvieron contra artículos canónicos existentes (`sacerdocio_ministerial`, `sacerdocio_de_cristo`, `eucaristía`, `presencia_real`, `sacrificio_de_la_misa`, `hora_santa`, `adoración_eucarística`, `sagrario`, `melquisedec`, `víctima`, `kenosis`, `paternidad_sacerdotal`, `virginidad`, `pureza`, `ex_opere_operato`, `liturgia_de_las_horas`, `dirección_espiritual`, `conciencia_moral`, `confesión`, `espíritu_santo`, `pobreza`, `predicación`, `avaricia`, `desesperación`, `contrición`, `maría`). Quedan **siete wikilinks nuevos sin artículo**:
+
+| Huérfano | Ubicación | Descripción |
+|---|---|---|
+| `escalera_de_jacob` | índice PINO cap. 2, resumen 04 | La imagen de Gn 28,12 aplicada al sacerdote: sube con las almas y baja con las gracias; mediación vertical (con Cristo) y horizontal (con el pueblo) (cap. 2) |
+| `pan_de_la_presencia` | índice PINO cap. 12, resumen 14 | El «pan de la faz» (Lv 24,7; Ex 25,30): doce panes por las doce tribus, memorial continuo; figura de la Presencia eucarística (cap. 12) |
+| `sacrificio_vivo` | resumen 18, cap. 16 | Rom 12,1 aplicado al cuerpo del sacerdote: la Misa no termina en el altar; lo presentado místicamente de mañana se presenta corporalmente todo el día (cap. 16) |
+| `vocaciones_sacerdotales` | resúmenes 03, 05, 06 | La vocación como llamada y respuesta; el sacerdote santo como primer semillero y la oración de las familias (caps. 1, 3 y 4) |
+| `fracción_del_pan` | resumen 03, cap. 1 | La fracción de la hostia como símbolo de la inmolación: ser víctima en la fracción del pan (cap. 1) |
+| `activismo` | resumen 12, cap. 10 | Sustituir la acción por la oración, segunda causa de la caída del sacerdote (cap. 10) |
+
+**Cerrado el 29-nov:** `judas_iscariote` (resúmenes 12 y 15) tiene ya artículo propio en `wiki/personas/judas_iscariote.md`, redactado con PINO (cap. 13) y LCh (caps. 38 y 46). No recrearlo ni reabrirlo.
+
+Los enlaces `[[abel]]` (resumen 03), `[[oveja_perdida]]` (resumen 08) y `[[resurrección_de_los_muertos]]` corresponden a huérfanos ya registrados o a artículos existentes, y solo suman referencias.
+
+**Medición tras el lote: 3.816 huérfanos únicos** (3.793 antes de PINO; el aumento corresponde al recuento global del detector).

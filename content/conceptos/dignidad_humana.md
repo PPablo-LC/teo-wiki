@@ -10,7 +10,7 @@ description: "La dignidad humana es el valor intrínseco e inalienable de la per
 # Dignidad humana
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-11-04
+> Última actualización: 2026-11-28
 
 ## Definición
 
@@ -140,6 +140,10 @@ Melina (Cap. V, Introducción) presenta la dignidad humana como fundamento de la
 
 Bobby Ángel cita a Viktor Frankl (*Man's Search for Meaning*) al tratar la comedia frente al problema del mal: «El hombre inventó las cámaras de gas de Auschwitz; pero también es ese ser que entró en ellas erguido, con el Padrenuestro o el Shemá Israel en los labios». La dignidad humana permanece incluso en el abismo del mal: libertad y sentido sobreviven al sufrimiento extremo, y con ellas el humor como una de las formas de esa última libertad interior.
 
+### Según *El diario personal del papa Francisco* (DdPF)
+
+En el diario personal de [[papa_francisco]], la dignidad humana aparece como una convicción inquebrantable nacida de la misericordia y de la acusación de sí mismo: quien reconoce su propia miseria ante Dios no puede despreciar al otro. Fernández subraya cómo esta convicción se traduce en gestos concretos: atención a presos, sensibilidad ante los humillados, dolor por la dureza o la falta de delicadeza, y rechazo de la [[pena_de_muerte]] en continuidad con *Fratelli tutti* y *Dignitas infinita*. El diario también muestra la importancia de los nombres concretos de enfermos y difuntos, recordados con la misma seriedad que los hechos eclesiales. Es un testimonio espiritual que ilumina la coherencia entre vida interior y juicio moral.
+
 ## Distinciones importantes
 
 - **Dignidad natural**: la que posee todo ser humano por haber sido creado a imagen de Dios
@@ -177,4 +181,5 @@ Bobby Ángel cita a Viktor Frankl (*Man's Search for Meaning*) al tratar la come
 - [EAC-8, Issue 8 «Humor», archivo 15]
 - [RH §8, §10, §13-17]
 - [EAC-19, 04_midnight_oil.md; 06_stacks.md; 16_feature_vukov.md; 17_feature_stewart.md]
+- Fernández, Víctor Manuel, ed. *El diario personal del papa Francisco. El Bergoglio más auténtico a través de sus escritos privados*. Ciudad del Vaticano: Dicasterio para la Comunicación – Librería Editorial Vaticana, 2026.
 - EPL, *The Epiphany of Love* (Livio Melina, Eerdmans, 2010), índice en `raw/Bases_doctrinales-raw/The_Epiphany_of_Love/índice.md`.

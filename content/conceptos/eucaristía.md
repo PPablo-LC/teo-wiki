@@ -555,6 +555,16 @@ Su aportación más original es la **escala de la comunión**: comulgar es recib
 - **Comunión y caridad** (cap. 36): el mandato de repetir el gesto une en un solo acto la unidad de los fieles, el sufrimiento ofrecido y el alimento del camino.
 - **Presencia y adoración** (cap. 36): el Memorial mira hacia atrás, a la Cruz; la fe que adora es la que reconoce en el pan al mismo Cristo glorificado.
 
+### Según *The Priest Is Not His Own* (PINO)
+
+**Sacramento y sacrificio inseparables.** Para Sheen la «herejía última de la Reforma» consistió en divorciar sacrificio y sacramento, convirtiendo la Misa en un «servicio de comunión», como si pudiera haber donación de vida sin muerte (cap. 1). El proceso es doble: junto al anabólico hay un catabólico; antes de ser nuestra vida, Cristo tuvo que morir, y por eso la consagración precede a la comunión. La fórmula que recoge de la tradición —la Eucaristía como *fons et caput* de todos los bienes espirituales de la Iglesia, de la que reciben su eficacia los demás sacramentos— es la razón por la que el sacerdote no puede negarse a ser encendido por ella una hora al día (cap. 14).
+
+**El pan de la presencia.** El santuario antiguo tenía dos elementos significativos, el candelabro y el pan de la presencia; Juan aplica ambos a Cristo, Luz del mundo (Jn 8,12) y Pan de vida (Jn 6) (Hb 9,2). Aquel pan, literalmente «pan de la faz», era memorial colocado continuamente ante Dios (Lv 24,7) y renovado cada sábado en doce panes, uno por tribu: representaba la **presencia del pueblo ante el Señor**. El Pan del Nuevo Testamento invierte el sentido: es la **Presencia del Señor ante el pueblo**, y desde entonces una lámpara anuncia esa Presencia (cap. 12).
+
+**La primera grieta.** La caída de Judas no empezó en la avaricia sino en la falta de fe ante la promesa del Pan de Vida: la primera vez que el Evangelio lo llama traidor es cuando el Señor se declara Pan bajado del cielo (Jn 6,71-72), y la avaricia vino después, como efecto y no como causa (cap. 13). De ahí la tesis que Sheen aplica a todo sacerdote: la primera grieta del sacerdocio se da en la actitud ante la Eucaristía —la santidad con que se celebra, la sensibilidad de la devoción al Santísimo—, y la podredumbre moral empieza por una falta de fe viva en la Presencia divina, del mismo modo que la santidad empieza también allí.
+
+**Comunión y victimidad.** La Eucaristía no es solo incorporación a la vida de Cristo, sino también a su muerte; sin la prolongación del sacrificio en el cuerpo del sacerdote queda solo un recuerdo especulativo. No existe una «Misa de las seis»: lo que se presenta místicamente en la Misa de la mañana debe presentarse corporalmente a lo largo del día (cap. 16).
+
 ## Distinciones importantes
 
 - **Transubstanciación**: cambio de sustancia, permaneciendo los accidentes
@@ -627,3 +637,4 @@ Su aportación más original es la **escala de la comunión**: comulgar es recib
 - PWL, *Priests—What Lies Ahead?* (Carlos Granados, ed., Ignatius Press), índice en `raw/Bases_doctrinales-raw/Priests_What_Lies_Ahead/índice.md`.
 - EPL, *The Epiphany of Love* (Livio Melina, Eerdmans, 2010), índice en `raw/Bases_doctrinales-raw/The_Epiphany_of_Love/índice.md`.
 - CAM (Fulton J. Sheen, *Calvary and the Mass*), prólogo y cap. 5; Maurice de la Taille, SJ, citado en el prólogo.
+- PINO, *The Priest Is Not His Own* (Fulton J. Sheen, McGraw-Hill, 1963), caps. 1, 12, 13 y 16.

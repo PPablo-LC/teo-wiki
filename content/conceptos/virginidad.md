@@ -111,6 +111,14 @@ Tóth subraya, además, que la virginidad solo una vez puede perderse: «No hay 
 
 Véase también: [[castidad]], [[matrimonio]], [[continencia]], [[virginidad_de_maría]].
 
+### Según *The Priest Is Not His Own* (PINO)
+
+**La cumbre del amor, no su negación.** El mundo yerra al suponer que la virginidad se opone al amor como la pobreza a la riqueza: se relacionan más bien como una educación universitaria con una de escuela primaria —«la virginidad es la cumbre del amor, como el matrimonio es su colina»—. Como suele asociarse a la ascesis, se piensa que consiste solo en renunciar a algo; en realidad «la ascesis es solo la cerca alrededor del jardín de la virginidad»: hay guardia junto a las joyas de la corona no porque Inglaterra ame a los soldados, sino porque los necesita para custodiarlas (cap. 16).
+
+**Fecundidad, no esterilidad.** Tampoco es lo contrario de la generación: la bendición cristiana de la virginidad no abrogó el «creced y multiplicaos» (Gn 1,22), porque tiene su propia generación. La consagración virginal de María fue única en producir una generación física, pero marcó el modelo de la generación espiritual, pues engendró también a los que son como Cristo; de igual modo el amor virginal debe poder decir con Pablo: «Fui yo quien os engendré en Jesucristo» (1 Cor 4,15) (cap. 16). Sin esa fecundidad —conversos o almas salvadas— la virginidad se vuelve el talento enterrado que Dios desprecia.
+
+**Virginidad y paternidad en el sacerdote.** Sheen lee la respuesta de María al ángel —«no conozco varón» (Lc 1,34)— como el equilibrio de la respuesta del sacerdote, que renuncia al amor terreno de una mujer como ella al de un hombre. Y como en María se unieron virginidad y maternidad por obra del Espíritu, así en el sacerdote deben unirse virginidad y paternidad: «esto no es esterilidad, sino fecundidad; no la ausencia de amor, sino su éxtasis» (cap. 17). El amor verdadero, además, impone por su naturaleza restricciones: el casado las acepta respecto de todas las mujeres menos una, el sacerdote no admite excepción, y lo hace en el ejercicio de una libertad perfecta (cap. 17).
+
 ## Distinciones importantes
 
 - Virginidad ≠ castidad: la castidad es virtud para todos; la virginidad es estado de vida
@@ -137,3 +145,4 @@ Véase también: [[castidad]], [[matrimonio]], [[continencia]], [[virginidad_de_
 - AED, 22 (§119-121) — Tischrede 102: *L'adorazione possibile* — la virginidad como posesión con un desapego dentro.
 - AED, 07 (§77) — Tischrede 147: *Incollamenti e strappi* — la vocación virginal como ejercicio consciente.
 - [PyH, Cap. I; Cap. II; Cap. VII]
+- PINO, *The Priest Is Not His Own* (Fulton J. Sheen, McGraw-Hill, 1963), caps. 16-17

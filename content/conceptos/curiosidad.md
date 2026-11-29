@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Curiosidad
 tags: ["moral", "ascética"]
 
-timestamp: 2026-09-12
+timestamp: 2026-11-28
 description: "La curiosidad es, en teología moral, el vicio opuesto a la virtud de la estudiosidad; actitud de domanda y apertura al ser según Giussani."
 ---
 # Curiosidad
 
 > Área: Moral / Ascética
-> Última actualización: 2026-09-12
+> Última actualización: 2026-11-28
 
 ## Definición
 
@@ -52,12 +52,17 @@ Royo Marín, siguiendo a Santo Tomás, dedica el número 470 de TPCr a la estudi
 
 **El positivismo como antítesis de la curiosidad (cap. VI).** La mentalidad positivista «bloquea lo humano»: al limitar el conocimiento a lo verificable, sofoca la pregunta por el Misterio que define al hombre —la curiosidad última no puede ser cancelada sin mutilar la razón (SR, `13_capitolo_sesto.md`, §81-100).
 
+### Según *El diario personal del papa Francisco* (DdPF)
+
+En el diario personal de [[papa_francisco]], editado por [[víctor_manuel_fernández]], aparece la «curiosidad reduccionista», identificada por Bergoglio como una tentación grave en 2021-2022. No se trata de la curiosidad intelectual clásica ni de la estudiosidad desordenada en sentido tomista, sino de una tentación espiritual de poder: querer ser como Dios, manejar personas, comprar respeto o resolverlo todo desde la autosuficiencia. El propio Bergoglio la interpreta en clave de [[discernimiento_de_espíritus]], ligada a la [[mundanidad_espiritual]], al olvido de la [[misericordia_de_dios]] y a la pérdida de humildad; la salida pasa por la verdad, la [[confianza_en_dios]] y la compasión por los pobres. Es un testimonio espiritual autobiográfico, no una categoría doctrinal magisterial.
+
 ## Distinciones importantes
 
-- **Curiosidad vs. studiosidad**: la primera es vicio (exceso desordenado); la segunda es virtud (deseo moderado de saber)
-- **Curiosidad vs. negligencia**: ambas son vicios opuestos a la studiosidad; una por exceso, otra por defecto
-- **Curiosidad santa**: el deseo de conocer a Dios y las verdades de la fe no es curiosidad, sino sabiduría
-- **Curiosidad malsana**: la que busca lo oculto, lo prohibido, lo vano o lo dañino
+- **Curiosidad vs. estudiosidad**: la primera es vicio (exceso desordenado); la segunda es virtud (deseo moderado de saber).
+- **Curiosidad vs. negligencia**: ambas son vicios opuestos a la estudiosidad; una por exceso, otra por defecto.
+- **Curiosidad santa**: el deseo de conocer a Dios y las verdades de la fe no es curiosidad, sino sabiduría.
+- **Curiosidad malsana**: la que busca lo oculto, lo prohibido, lo vano o lo dañino.
+- **Curiosidad reduccionista (DdPF)**: testimonio espiritual de Bergoglio sobre una tentación de poder y autosuficiencia; debe distinguirse de la categoría moral tomista de curiosidad.
 
 ## Relaciones doctrinales
 
@@ -72,3 +77,4 @@ Se opone a la [[estudiosidad]] (virtud) y se relaciona con la [[virtud_de_la_tem
 - [SmTh II-II, q.167]
 - [TPCr, Tercera Parte, Libro II, Cap. 2 (n.470)]
 - [CEC §1809, §2517-2519, §2530]
+- Fernández, Víctor Manuel, ed. *El diario personal del papa Francisco. El Bergoglio más auténtico a través de sus escritos privados*. Ciudad del Vaticano: Dicasterio para la Comunicación – Librería Editorial Vaticana, 2026.

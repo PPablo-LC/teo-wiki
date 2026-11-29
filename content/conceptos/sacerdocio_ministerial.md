@@ -71,6 +71,18 @@ El sacerdocio ministerial en San Francisco se distingue por una reverencia extre
 
 Ladaria subraya que el sacerdote «es» antes de «hacer»: el sacerdocio configura su persona con Cristo y esa configuración es la fuente de toda acción misionera. Los tres *munera* —santificar, enseñar y gobernar— se ejercen como *diakonia*. La ordenación produce una transformación real, no la mera asignación de un rol, frente a la concepción luterana del ministro como simple medio. Pell insiste en que el sacerdote representa a Cristo Cabeza, hermano y líder, y que su paternidad no es una función utilitaria. Chaput precisa que la visión católica del ministerio es configuración, no liderazgo: el orden sagrado produce una configuración literal a Cristo que hace del sacerdote un icono suyo. Melina añade que la persona se identifica con su misión y que el sacerdocio es vocación, no oficio.
 
+### Según *The Priest Is Not His Own* (PINO)
+
+**Sacerdote y víctima, una sola realidad.** Sheen parte de un vacío de lenguaje: a los ordenados se los llama «sacerdotes», pero nadie dice «fui ordenado víctima» ni el seminarista estudia «para ser víctima» (cap. 1). En el culto pagano y en el levítico el oferente y la ofrenda eran distintos —el animal perdía la vida y el sacerdote no perdía nada—; en la Encarnación el Hijo de Dios unió en sí mismo sacerdocio y victimidad y «no ofreció nada excepto a sí mismo» (Ef 5,2). De ahí el término que vertebra el libro, *Sacerdos-Victima*, y su consecuencia: quien ofrece la Misa como si presentara una víctima ajena —como el macho cabrío o el ave— es un sacerdote incompleto, porque la fórmula *Age quod agitis* obliga a reproducir en el alma el misterio que se representa en el altar (cap. 1).
+
+**Las tres ofrendas del Canon como tres modos del ministerio.** Abel (sacrificio de sangre), Abraham (sacrificio voluntario) y Melquisedec (sacrificio sacramental) tipifican, respectivamente, al mártir, al que padece sin derramar su sangre y al sacerdote que vive el misterio que celebra: al decir «esto es mi Cuerpo» debe poder decir «este es *mi* cuerpo; esta es *mi* sangre» (cap. 1).
+
+**La escalera de Jacob.** El sacerdote es mediador con dos relaciones: vertical con Cristo —de quien recibe la vocación (Hb 5,4) y toda la eficacia de los sacramentos, la predicación y la gracia— y horizontal con los hombres, a quienes representa en el ofertorio (*pro nostra et totius mundi salute*). Como Jacob, solo ve Betel («casa de Dios») quien antes ha aceptado la Luza («separación») del espíritu del mundo (cap. 2).
+
+**Instrumento y personalidad.** En los sacramentos el ministro actúa *ex opere operato* —«un Judas bautiza tan válidamente como un Pedro»—, pero las tareas que reclaman su propia entrega (predicar, confesar, consolar, fomentar vocaciones) dependen del *ex opere operantis*. La humanidad de Cristo era *instrumentum conjunctum divinitatis*; por analogía, el sacerdote debe dejar que la Persona de Cristo ocupe el lugar de su ego. La herejía nestoriana reaparece aquí como diagnóstico: dos personas en un mismo sacerdote, el que quiere ser rico y el Cristo que no tenía dónde reclinar la cabeza (cap. 2).
+
+**El poder viene del altar.** El sacerdote puede enseñar, regir y santificar porque consagra el Cuerpo físico de Cristo: su poder sobre el [[cuerpo_místico_de_cristo]] deriva de su poder sobre el *corpus physicum* (cap. 14, con santo Tomás). De ahí que confesonario, púlpito, catequesis y curia fluyan del sagrario, y se debiliten en la medida en que se toman atajos desde el altar a los demás deberes.
+
 ## Distinciones importantes
 
 - Difiere esencialmente — no solo en grado — del sacerdocio común
@@ -96,3 +108,4 @@ Se relaciona con [[sacerdocio]], [[sacerdocio_bautismal]], [[sacerdocio_común]]
 - [SFrAs, Test. 14-15 — Fe en los sacerdotes]
 - [SFrAs, CFr. 19-20, 25, 27, 29 — Dignidad y exigencia sacerdotal]
 - PWL, *Priests—What Lies Ahead?* (Carlos Granados, ed., Ignatius Press), índice en `raw/Bases_doctrinales-raw/Priests_What_Lies_Ahead/índice.md`.
+- PINO, *The Priest Is Not His Own* (Fulton J. Sheen, McGraw-Hill, 1963), caps. 1-2 y 14; índice en `raw/Bases_doctrinales-raw/The_Priest_Is_Not_His_Own_capitulos/índice.md`.

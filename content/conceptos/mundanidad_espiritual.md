@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Mundanidad espiritual
 tags: ["espiritualidad", "eclesiología"]
 
-timestamp: 2026-08-09
+timestamp: 2026-11-28
 description: "Tentación que afecta a los creyentes y comunidades eclesiales cuando la fe se reduce a apariencias externas y se busca la gloria humana en vez de la gloria de Dios."
 ---
 # Mundanidad espiritual
 
 > Área: Espiritualidad / Eclesiología
-> Última actualización: 2026-08-09
+> Última actualización: 2026-11-28
 
 ## Definición
 
@@ -41,6 +41,10 @@ Pablo VI anticipó advertencias contra esta tentación al enseñar que la evange
 
 Mons. Munilla aplica el riesgo de la mundanidad espiritual al sacerdote mediante la imagen de la fachada. La fachada «no puede convertirse en espectáculo, ni en autorreferencia»: el riesgo de la sobreexposición —especialmente en las redes sociales— y de buscar el protagonismo. Como ejemplo, analiza el caso del sacerdote joven de Milán que anunció su secularización en Instagram: un estudio de sus mensajes mostró cómo «con el paso del tiempo ha pasado de ser Jesucristo el centro de los mensajes» a acabar siendo él mismo, «autoreferencial». El riesgo opuesto es la invisibilización por timidez o por el peso de la vocación pública. La visibilidad del sacerdote debe ser «auténtica pero humilde», un «sacramento de una presencia de Dios»: mostrar «un rostro convencido de sí mismo, pero al mismo tiempo humilde, porque remitimos a un misterio». También la caridad sin la verdad —advierte Munilla con la carta del Papa— «es un engaño que, con frecuencia, esconde la búsqueda de reconocimiento o también la mundanización» [CIS, 2026].
 
+### Según *El diario personal del papa Francisco* (DdPF)
+
+El diario personal de [[papa_francisco]], presentado por [[víctor_manuel_fernández]], ilumina desde dentro la resistencia a la mundanidad espiritual. Bergoglio identifica en 2021-2022 la tentación de la «curiosidad reduccionista» como deseo de poder, autosuficiencia y manipulación, una forma espiritualizada de querer ser como Dios. Frente a ella, el diario opone la acusación de sí mismo, la [[humildad]], la [[confianza_en_dios]] y la [[misericordia]] hacia los pobres. La fuente es testimonial: no define doctrinalmente la mundanidad espiritual, pero muestra su dinámica interior y su antídoto espiritual.
+
 ## Distinciones importantes
 
 - **Mundanidad espiritual vs. mundanidad secular:** La mundanidad secular es la tentación de acomodarse al mundo sin fe. La mundanidad espiritual es la tentación de vivir la fe como una realidad que busca satisfacer el ego en lugar de glorificar a Dios.
@@ -61,3 +65,4 @@ Se relaciona con [[conversión_pastoral]], [[conversión_eclesial]], [[clericali
 - [Henri de Lubac, *Méditation sur l'Église* (1953)]
 - [Pablo VI, EN §§18, 29]
 - [CIS, «La catedral interior del sacerdote», 2026]
+- Fernández, Víctor Manuel, ed. *El diario personal del papa Francisco. El Bergoglio más auténtico a través de sus escritos privados*. Ciudad del Vaticano: Dicasterio para la Comunicación – Librería Editorial Vaticana, 2026.
