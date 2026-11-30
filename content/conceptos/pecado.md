@@ -216,6 +216,16 @@ El diagnóstico del pecado es uno de los hilos más firmes del volumen. Barron d
 
 La fuente de 2024 repite el núcleo —pecado frente a pecados, cura de Ars, Pascal, distinción respecto de la depresión— y lo completa con dos aportaciones propias. La primera es el *mysterium iniquitatis*: en la meditación de Judas, el mal se presenta como una tendencia anómala, sin fundamento racional ni razón de ser, que sin embargo está siempre a la sombra del bien y lo parasita; no extraña que, cuando el banquete sagrado llega a su expresión más rica, el mal lo acompañe. La segunda es la formulación del hijo pródigo: el pecado es ruptura, y su dinámica consiste en querer convertir el don divino en posesión del ego, lo que conduce al *chora makra*, «el gran vacío», la nada. El pecado no es así solo una transgresión de normas, sino una operación antropológica fallida: el intento de retener lo que solo existe dándose.
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Barron distingue **pecado original** y **pecado actual**. El original es el estado desordenado, la infelicidad fundamental que es fuente de la tendencia a pecar; la guerra interior que describe Romanos 7 muestra que estamos enfermos y camino de la muerte, y que no podemos salvarnos con recursos propios (cap. 6).
+
+Su diagnóstico sigue a Pascal y a Agustín: somos grandes porque anhelamos lo más alto y miserables porque estamos lejos de ello; estamos «curved» sobre nosotros mismos y miramos bienes transitorios en vez de los eternos. El orgullo, dice, es mucho más común de lo que pensamos: el soberbio no puede tener éxtasis y, por tanto, no puede percibir lo real (cap. 6).
+
+Los siete pecados capitales son «various modes of willfulness, diverse ways in which the ego blocks the deepest appropriation and activation of the center»; cada uno tiene su remedio: la envidia se sana con la admiración, la ira con la visión justa, la acedia con la búsqueda de Dios, la avaricia con el desapego, la lujuria aprendiendo a no usar nunca al otro como medio (cap. 6).
+
+Dante es su gran guía: el *Infierno* no es un relato vengativo sobre los pecados ajenos, sino el mapa de la propia pecaminosidad, que capacita para medir «the destructiveness that dwells within». El pecado se afronta en la confesión y en la verdad, sabiendo que Cristo, juez y Salvador, muestra las llagas como signo de misericordia y no de venganza (caps. 4 y 6).
+
 ## Distinciones importantes
 
 - Pecado mortal: muerte del alma (aversión del último fin)

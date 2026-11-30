@@ -34,6 +34,14 @@ Los ejemplos que aduce son históricos y políticos, no solo interpersonales: en
 
 La conclusión es una exhortación, no un análisis de casos límite. Barron cita a Maritain, que sugirió a Pío XI montar un asno y entrar en Berlín para protestar contra las políticas nazis, y cierra con Chesterton: «el ideal cristiano no se ha probado y hallado falto; se ha hallado difícil y se ha dejado sin probar».
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Barron no es pacifista estricto, pero insiste en poner en primer plano «the integral Christian metaphysics of peace». Frente al realismo que destaca la violencia del mundo, sostiene que en el corazón del universo no están la violencia y la dominación, sino la coinherencia, la participación y la no violencia arraigada en el amor (cap. 5).
+
+Su lectura de Merton y de Agustín es matizada: la guerra justa y ciertas violencias coercitivas se permiten solo como «tragic acknowledgment that sometimes goods have to be protected through the use of force». La posición agustiniana por defecto nunca es la aceptación de la guerra, sino la no violencia, aunque en circunstancias limitadas los cristianos puedan participar en guerra y coerción (cap. 5).
+
+La razón teológica es que la paz cristiana no es un ideal irreal: «The Christian call for peace is, therefore, not whistling in the dark, but an evocation of the deepest grain of the universe». Es una consecuencia de la coinherencia trinitaria, del ser-para-el-otro que constituye la realidad (cap. 5).
+
 ## Distinciones importantes
 
 - **No violencia y pacifismo absoluto:** la primera es una práctica fundada en la caridad y compatible con el derecho de legítima defensa; el segundo es una posición teórica que la Iglesia no impone ni prohíbe.

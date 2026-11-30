@@ -16,6 +16,18 @@ description: "La esperanza es la virtud teologal que espera de Dios la vida eter
 
 La esperanza es la segunda de las virtudes teologales, virtud infusa sobrenatural por la que deseamos y esperamos de Dios la vida eterna y los medios necesarios para alcanzarla, confiando en sus promesas y en su misericordia infinita, no en nuestras propias fuerzas.
 
+## Desarrollo doctrinal
+
+La esperanza es la virtud del que todavía camina. De las tres teologales es la única que tiene por condición el no poseer: su acto supone un bien futuro, arduo y alcanzable, de modo que en la patria cesa y deja su lugar a la posesión, y ni los bienaventurados ni los condenados la tienen (SmTh IIª-IIae q.18 a.2-3). Esa condición de virtud viadora define su función en la economía de la salvación: no añade un objeto nuevo al que propone la fe, sino que introduce al sujeto en el tiempo de la promesa. La fe dice qué y de quién; la esperanza sostiene el intervalo, y por eso es la virtud que más directamente se prueba en la historia.
+
+Su originalidad está en la doble referencia de su objeto. No se espera solo «el cielo» como un estado futuro, ni solo «la ayuda» como un recurso disponible: se espera a Dios de Dios. La bienaventuranza es el bien que se desea y el auxilio divino aquello por lo que puede desearse; de ahí que la virtud sea teologal no por el premio sino por Aquel que lo da, y que solo Dios pueda ser su causa principal, mientras las criaturas se sostienen únicamente como causas segundas e instrumentales (SmTh IIª-IIae q.17 a.2, a.4-5). La consecuencia atraviesa todo el artículo: la esperanza no se mide por la magnitud de lo esperado, sino por la calidad de quien promete.
+
+La certeza que produce no es la del cálculo ni la del sentimiento, sino una certeza participada: no se apoya en la gracia ya poseída ni en los indicios de la propia vida, sino en la omnipotencia y la misericordia divinas, que no pueden fallar (SmTh IIª-IIae q.18 a.4). Eso la vuelve compatible con la oscuridad y con la prueba prolongada, y la separa a la vez del optimismo, que se fía del pronóstico, y de la presunción, que se fía de las propias fuerzas o de una misericordia sin conversión. Como el precepto que la manda pertenece al primer mandamiento, esperar es un acto de culto: reconocer que la salvación viene de otro (CEC §2090-2092; SmTh IIª-IIae q.22 a.1). Su contrario, la desesperación, no es lucidez sino un juicio contra la bondad, la justicia y la fidelidad de Dios.
+
+El crecimiento de la virtud sigue una gramática que las fuentes describen con constancia: memoria de lo ya recibido, petición confiada, paciencia en la tribulación y entrega a los demás. La esperanza no se desarrolla por introspección sino por ejercicio; quien la vive aprende a leer su propia historia como el lugar donde Dios sigue actuando y deja de exigir señales. Su prueba es doble: la cruz, que la purifica de toda expectativa inmediata, y la caridad, que es a la vez su fruto y su criterio, porque la esperanza auténtica dilata el corazón y desemboca en el amor (CEC §1818). Por eso la falsa esperanza se reconoce por lo que produce: hastío o violencia, nunca caridad.
+
+Finalmente, la esperanza no es una virtud solitaria. Puede esperarse para otro en virtud de la unión de amor (SmTh IIª-IIae q.17 a.3), y de ahí su forma intercesora y su lugar en la oración por los difuntos y en el acompañamiento de los que sufren. Es virtud eclesial: la liturgia la alimenta y la expresa, y su grito último es el del Apocalipsis, «¡Ven, Señor Jesús!». Su horizonte es la resurrección de Cristo, sin la cual el conjunto de la vida cristiana perdería su razón de ser (TBRB, cap. 3); y su consumación coincide con el fin de su propio acto, cuando lo esperado se ve.
+
 ## Perspectivas por fuente
 
 ### Según el Catecismo (CEC)
@@ -285,6 +297,23 @@ sentido.
 ### F. J. Selman — St Thomas Aquinas: Teacher of Truth (STA)
 
 El objeto de la esperanza es doble: el bien futuro deseado (la beatitud eterna) y la ayuda divina para alcanzarlo — por eso Dios mismo es su objeto, como virtud teologal. Hace inhere en Dios como fuente de la bondad perfecta, confiando en su auxilio; la desesperación, su contraria, no tiene verdadera idea de Dios (no cree que de Él venga la salvación y el perdón). La esperanza y el don de temor van juntos: ambos producen humildad — la esperanza, porque no nos atrevemos a fiarnos de nuestras fuerzas; el temor, porque vence la presunción que da por segura la misericordia y desprecia la justicia.
+
+### Según *The Theology of Robert Barron* (TBRB)
+
+En la moral de Barron la esperanza no es optimismo sobre las circunstancias sino virtud infusa: nace «only when that supreme Good invades our souls», es decir, cuando Dios mismo se comunica como término del deseo. Su fundamento no es el pronóstico sino la bondad de Dios, y su cultivo pertenece a la formación de la libertad «for excellence» —el disciplinamiento del deseo— más que a la gestión de expectativas (cap. 5).
+
+En la vida espiritual se prueba en la oración de petición y en la prueba: el que espera no exige señales, sino que aprende a leer su historia como el lugar donde Dios sigue actuando, y se deja educar por las pruebas que no elige (cap. 6).
+
+Su horizonte es escatológico y cristológico: la resurrección de Cristo, pues sin ella «everything in Christian theology, philosophy, social action, art, spirituality, and morality loses its *raison d'être*». La esperanza cristiana no es un añadido piadoso, sino la consecuencia de que el crucificado vive y reina (cap. 3).
+
+## Distinciones importantes
+
+- **Esperanza teologal ≠ optimismo.** El optimismo se apoya en el cálculo de las circunstancias; la esperanza, en la fidelidad de Dios y en sus promesas (CEC §1817). Por eso puede convivir con el realismo más severo sobre el presente.
+- **Esperanza ≠ presunción.** Presumir es esperar de las propias capacidades o de la misericordia divina sin conversión (CEC §2092); esperar es aguardar de Dios lo que solo Dios puede dar.
+- **Esperanza ≠ desesperación.** La desesperación no es lucidez, sino un juicio contra la Bondad, la Justicia y la misericordia de Dios (CEC §2091); por eso es pecado contra el primer mandamiento.
+- **Certeza de la esperanza ≠ posesión.** La virtud sostiene «en todo desfallecimiento» y se prueba en la tribulación (CEC §1820): su firmeza no excluye la oscuridad subjetiva ni la prueba prolongada.
+- **Esperanza cristiana ≠ «paraíso perdurable aquí en la tierra».** Compromete en la construcción de un mundo más justo sin confundir la ciudad histórica con el Reino (CompDS §579).
+- **Esperanza infusa ≠ confianza natural.** En Barron nace «only when that supreme Good invades our souls»: es la irrupción del Bien supremo la que hace posible desear lo que ninguna experiencia previa autorizaba (TBRB, cap. 5).
 
 ## Relaciones doctrinales
 

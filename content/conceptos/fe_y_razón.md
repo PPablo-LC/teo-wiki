@@ -145,6 +145,14 @@ La homilía sobre Heb 11,1 parte de la queja de Tillich —«fe» es la palabra 
 
 Contra la exigencia moderna —formulada por Locke— de un vínculo estrecho entre inferencia y asentimiento, Barron sigue a Newman: en *The Grammar of Assent* muestra que incluso el razonamiento más ordinario implica algo semejante a la fe; quien afirma que Inglaterra es una isla se apoya en mapas, historias y testimonios que no puede verificar, y sin embargo no afirma con vacilación. Lonergan extendió el argumento al científico, que depende de la exactitud de materiales que no comprueba. La conclusión es que la línea entre fe y razón no es tan nítida como pensó la Ilustración, y que se cree en Dios como se llega a cualquier convicción seria: por experiencias, deducciones, argumentos, testimonios e intuiciones que convergen. Newman llamó «sentido ilativo» (*illative sense*) a ese instinto de la mente para la coherencia de las evidencias probables: un cable no levanta un gran peso, pero cincuenta entrelazados sí.
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Barron combate la definición de fe como «aceptar algo sin evidencia», aceptada por interlocutores como Bill Maher, y responde con las cinco vías: sin pretensiones racionales, la fe sería credulidad o superstición. La fe no es irracional, sino que está «above» la razón: no la contradice, pero incluye un conocimiento que Dios ha dado personalmente, y la razón lo examina después, pues «takes in what faith has accepted, turns it over, analyzes it, meditates upon it, and draws conclusions from it» (cap. 1).
+
+Con Newman añade que la razón misma vive de testimonios —fiarse de que Gran Bretaña es una isla—, y que la tesis positivista según la cual solo lo verificable empíricamente tiene sentido no es ella misma verificable empíricamente (cap. 1).
+
+En el plano teológico rechaza el **método de correlación**, que somete las afirmaciones cristianas al tribunal de la experiencia humana: «Correlationalism assumes that, at the end of the day, the questioning or adjudicating subject has the final word», lo que es incompatible con la centralidad de Cristo. La epistemología es secundaria respecto de la cristología, y si «the theological mind is the paradigmatic mind», todo conocer humano está llamado a esa confianza y a esa capacidad de éxtasis (cap. 3).
+
 ## Distinciones importantes
 
 - **Preámbulos de la fe**: verdades racionales que preparan para la fe (existencia de Dios, inmortalidad del alma).

@@ -17,7 +17,7 @@ tags: ["resumen", "cristología", "resurrección", "eucaristía", "perdón", "ev
 - [[eucaristía]] — fracción del pan en Emaús y comida con los Once
 - [[perdón_de_los_pecados]] — *shalom* del Resucitado y misión de la Iglesia
 - [[jean_luc_marion]] — *Theo*logy frente a theo*logy
-- [[bernard_longergan]] — la percepción de los hechos y la visión del patrón
+- [[bernard_lonergan]] — la percepción de los hechos y la visión del patrón
 - [[hans_urs_von_balthasar]] — el desaparecer de Jesús abre el «acting-area»
 - [[sacramentalidad]] — la física del Resucitado funda la imaginación sacramental
 - [[evangelización]] — desde Jerusalén a todas las naciones

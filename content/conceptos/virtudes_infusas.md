@@ -42,6 +42,16 @@ Las virtudes infusas crecen con el aumento de la gracia santificante y se pierde
 **Concilio de Vienne** (1312, D-483) definió, contra los begardos que negaban la necesidad de las virtudes infusas, que «en el bautismo se infunde la gracia santificante y las virtudes en los niños». Este decreto afirma explícitamente que las virtudes sobrenaturales (virtudes infusas) son infundidas por Dios en el alma junto con la gracia santificante, incluso en los niños que no tienen uso de razón, rechazando así el error de quienes sostenían que solo la fe era necesaria para la justificación.
 
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Barron muestra, con Tomás, que Aristóteles nunca concibió virtudes morales *infusas*: el marco de virtudes y vicios viene de la tradición clásica, pero en los cristianos las virtudes morales no quedan simplemente naturales, sino transformadas para reflejar la caridad. «Under the influence of grace, ordinary courage becomes the boldness of the martyr, ordinary temperance becomes the chastity of the monk, ordinary justice becomes the poverty of the ascetic mendicant, and ordinary prudence becomes the canny attunement to love characteristic of the saint» (cap. 5).
+
+Su originalidad es narrativa: retrata cada virtud infusa en una santa reciente. Edith Stein ejemplifica el valor infuso; Teresa de Lisieux, la prudencia infusa —«a feel for the expression of divine love in concrete situations»—; Katharine Drexel, la justicia infusa, entendida como «a total gift of self, a willingness to render to the other beyond what is merely his due»; la Madre Teresa, la templanza infusa, hecha posible por la virginidad consagrada y el ayuno (cap. 5).
+
+La gracia hace la virtud a la vez más fácil y más difícil: más fácil porque la sostiene el organismo de la gracia, incluida la caridad; más difícil porque las apuestas son mayores y los efectos de los vicios persisten. El soldado ejercita el valor adquirido; el mártir, el infuso (cap. 5).
+
+A las virtudes teologales dedica el capítulo su análisis más especulativo: la fe es un contacto real con la vida de Dios; la esperanza nace «only when that supreme Good invades our souls and reconfigures them»; la caridad es participación en el modo divino de ser y actuar, porque la Trinidad es comunión de amor y la bienaventuranza consiste en participar de ella (1 Cor 13,13). Las virtudes infusas reflejan, en suma, el movimiento hacia la coinherencia: el ser-para-el-otro que constituye la realidad (cap. 5).
+
 ## Distinciones importantes
 
 - **Virtudes teologales**: tienen a Dios como objeto inmediato (fe, esperanza, caridad).

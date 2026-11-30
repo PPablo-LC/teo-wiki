@@ -96,6 +96,14 @@ Sheen construye la apologética de la Resurrección sobre una inversión que no 
 
 El **sepulcro vacío** se lee por sus detalles: los lienzos en sus pliegues y el sudario aparte excluyen el robo —quien roba no se detiene a desvendar— y muestran que la salida fue «con decoro y orden»; el epitafio del ángel, «no está aquí», sustituye el *Hic jacet* de las lápidas. La **primera aparición** es a María Magdalena, y su reconocimiento pasa por una sola palabra —«María»— y por la prohibición de retenerlo (Jn 20,17), que inaugura la relación con el Resucitado: de ahí en adelante se le tendrá no según la carne (2 Co 5,16; Col 3,2). En **Emaús** el criterio de reconocimiento es sacramental: los discípulos lo reconocen «al partir el pan» (Lc 24,30-32), y Sheen subraya el paralelo con la Última Cena —acción de gracias, mirada al cielo, fracción y entrega—: la fracción del pan «los había introducido en la experiencia del Cristo glorificado». El cuerpo glorificado, finalmente, se acredita comiendo (Lc 24,41-43) y conserva las cicatrices «no como signos de debilidad, sino como gloriosas cicatrices de victoria»; una vieja leyenda lo resume: a Satanás, que se presenta como Cristo, se le responde «¿dónde están las marcas de los clavos?» (cap. 55). La duda de Tomás —el único pasaje del Nuevo Testamento que menciona los clavos junto al Salvador— se interpreta como «prueba añadida de la realidad de la Resurrección»: «el último en creer fue el primero en confesar la divinidad» (cap. 56).
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Para Barron la resurrección es el quicio de todo: «The Resurrection of Jesus Christ from the dead is the fulcrum on which all Christian faith turns. If Jesus did not rise, everything in Christian theology, philosophy, social action, art, spirituality, and morality loses its *raison d'être*». Confirma la verdad de sus palabras y obras y, con ellas, su Encarnación, que es el fundamento de la doctrina trinitaria; sin resurrección no hay derramamiento del Espíritu, ni Iglesia, ni sacramentos, ni esperanza de compartir la vida de Dios (cap. 3).
+
+Con N. T. Wright, Barron distingue la resurrección de las concepciones del Segundo Templo y del mundo helenístico, y sobre todo de las reanimaciones —como la de Lázaro—, que devuelven a la vida terrena y a la muerte. Lo que proclamaron los Apóstoles es un cuerpo reconocible y transformado, presente en la carne y glorificado; contra Schillebeeckx, «attempts to argue that the Resurrection is merely a symbol for inner convictions of the Apostles … are simply untenable»: nadie muere por un sentimiento interior (cap. 3).
+
+Levering señala el rendimiento teológico de esa insistencia: la resurrección permite entender la potencia transhistórica de la vida de Jesús y su señorío, y sostiene la entera arquitectura cristocéntrica y teocéntrica de su teología (cap. 3).
+
 ## Distinciones importantes
 
 - No es una reanimación (como la de Lázaro, que volvió a morir)

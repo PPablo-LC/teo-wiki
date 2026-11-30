@@ -6,6 +6,14 @@ description: "Registro acumulativo de wikilinks sin artículo propio: secciones 
 ---
 # Auditoría de wikilinks huérfanos
 
+> **Actualización 2026-11-30 (cierre de los cuatro enlaces rotos de los lotes TBRB/LTL):** `[[stanley_hauerwas]]` se retargeteó a [[hauerwas]] en el documento de TBRB y en sus dos resúmenes (caps. 5 y 11); `[[teleologismo_moral]]` deja de enlazarse en [[proporcionalismo]] y en [[absolutos_morales]] y queda como texto plano, porque no tiene artículo ni lo tendrá a corto plazo; y se crean [[deborah_savage]] (`wiki/personas/`: LTL cap. 7 y apartado de contribuidores) y [[amoris_laetitia]] (`wiki/documentos/`: TBRB cap. 5, PWL caps. 4-5 y Ele_Xto_Stos caps. I y VII). Los tres artículos citados quedan sin enlaces roto salientes.
+
+> **Actualización 2026-11-30 (TPC/TBRB, cierre de cuatro huérfanos con dos fuentes):** creados los artículos de [[deontologismo]] (`wiki/conceptos/`: TPC cap. 15 y TBRB cap. 5), [[jean_luc_marion]] (TPC caps. 3 y 13; TBRB caps. 2 y 3) y [[bruce_marshall]] (TPC cap. 7; TBRB cap. 3), y ampliada [[bernard_lonergan]] con la sección de TPC cap. 10 (antes solo tenía la de TBRB cap. 6). El sembrado de TPC había registrado la variante errónea `[[bernard_longergan]]`, que se retargeteó a [[bernard_lonergan]] en los tres resúmenes de TPC donde aparecía (caps. 6, 10 y bibliografía); el detector la seguía contando porque solo coteja nombres de archivo, no alias ni erratas. Todos los enlaces de los tres artículos nuevos apuntan a canónicos existentes: no se siembra ningún huérfano nuevo.
+
+> **Actualización 2026-11-30 (PINO, cierre de huérfanos):** creados los artículos de los seis wikilinks que PINO había sembrado y seguían sin ficha: [[escalera_de_jacob]], [[pan_de_la_presencia]], [[sacrificio_vivo]], [[vocaciones_sacerdotales]], [[activismo]] y [[fracción_del_pan]] (este último existía y solo se enriqueció). No se sembraron enlaces nuevos: todos sus wikilinks resuelven a artículos existentes. **Medición tras el lote: 3.825 huérfanos únicos** (3.826 antes). Detalle en «Sembrados por PINO».
+
+> **Actualización 2026-11-30 (TBRB) — *The Theology of Robert Barron* (Matthew Levering), fase de artículos:** creados cuatro conceptos —[[dios_no_competitivo]], [[teología_posliberal]], [[theo_drama]] y [[coinherencia]]— y tres fichas de persona —[[alasdair_macintyre]], [[george_lindbeck]] y [[richard_rohr]]—; enriquecidos **quince canónicos** con sección TBRB en el primer pase (`tradición`, `dogma`, `belleza`, `liturgia`, `virtud`, `gracia`, `pecado`, `conversión`, `infierno`, `oración`, `espiritualidad`, `misión`, `no_violencia`, `santidad`, `eclesiología`), a los que el segundo pase sumó doce —`eucaristía`, `encarnación`, `resurrección`, `matrimonio`, `sexualidad`, `maría`, `razón`, `fe_y_razón`, `hermenéutica`, `exégesis`, `esperanza` y `providencia`— más `vida_moral_cristiana`: **veintiocho canónicos en total**. **No se sembraron huérfanos nuevos:** los seis conceptos restantes del relevo (`catolicismo_beige`, `opción_fundamental`, `proporcionalismo`, `virtudes_infusas`, `obras_de_misericordia`, `discernimiento`) ya existían, y los enlaces de la fuente se resolvieron a artículos existentes o con otro nombre canónico (`hauerwas`, `beata_edith_stein`, `santa_teresa_de_lisieux`, `santa_katharine_mary_drexel`, `madre_teresa_de_calcuta`, `benedicto_xvi`, `josef_fuchs`, `raymond_brown`), que no deben duplicarse. **Medición tras el lote: 3.826 huérfanos únicos** (3.833 antes; la bajada corresponde a los siete artículos creados).
+
 > **Actualización 2026-11-28 (DdPF) — *El diario personal del papa Francisco* (Víctor Manuel Fernández / Jorge Mario Bergoglio):** procesada la fuente completa (8/8 archivos, índice `archivo → temas` verificado, 8/8 resúmenes validados, documento descriptivo, 4 fichas de persona nuevas —[[víctor_manuel_fernández]], [[pedro_favre]], [[rené_voillaume]], [[león_xiv]]— y 5 documentos magisteriales —[[fratelli_tutti]], [[dignitas_infinita]], [[dilexit_nos]], [[aparecida]], [[puebla]]— además de 3 conceptos de piedad mariana —[[salus_populi_romani]], [[virgen_de_fátima]], [[virgen_de_luján]]—). Se enriquecieron los canónicos [[papa_francisco]], [[discernimiento_de_espíritus]], [[confianza_en_dios]], [[misericordia_de_dios]], [[dignidad_humana]], [[pena_de_muerte]], [[curiosidad]] y [[mundanidad_espiritual]]. **No se sembraron huérfanos nuevos**: los enlaces de la fuente se resolvieron a artículos existentes o creados en la misma unidad. Medición tras el lote: **3.793 huérfanos únicos** (3.785 antes de DdPF; el aumento corresponde al recuento global del detector, no a enlaces nuevos de esta fuente).
 
 > **Actualización 2026-11-28 (LCh) — *Life of Christ* (Fulton J. Sheen), fase 5 — cierra la fuente:** procesados los archivos `46`-`62` (17 fichas nuevas, 63/63 resúmenes validados, índice verificado), se enriquecen ocho canónicos: `siete_palabras_de_cristo`, `resurrección`, `crucifixión`, `ascensión`, `cuerpo_místico_de_cristo`, `primado_de_pedro`, `sagrado_corazón` y `maría`. Quedan sembrados **quince wikilinks nuevos sin artículo**: `[[barrabás]]`, `[[claudia_procula]]`, `[[centurión]]`, `[[corona_de_espinas]]`, `[[descendimiento]]`, `[[emmaús]]`, `[[flagelación]]`, `[[josé_de_arimatea]]`, `[[longino]]`, `[[mujeres_de_jerusalén]]`, `[[pastoreo]]`, `[[sed_de_cristo]]`, `[[soldado_romano]]`, `[[título_de_la_cruz]]` y `[[velo_del_templo]]`. **Medición tras el lote: 3.785 huérfanos únicos** (3.772 tras la fase 4). Detalle en «Sembrados por LCh — *Life of Christ* (fase 5)».
@@ -8135,17 +8143,17 @@ sin artículo**, sembrados desde los resúmenes, el índice y el documento:
 |----------|----------------|
 | [[agnosticismo_teológico]] | cap. 11 — agnosticismo en Tomás y James |
 | [[anarquismo]] | cap. 11 — posición moderna frente a la teología natural |
-| [[bernard_longergan]] | caps. 6, 10 y bibliografía — *Method in Theology* |
+| [[bernard_longergan]] ✅ retargeteado a [[bernard_lonergan]] (2026-11-30) | caps. 6, 10 y bibliografía — *Method in Theology* |
 | [[bonaventura]] | índice analítico — entrada «Bonaventure» |
-| [[bruce_marshall]] | cap. 7 y contraportada — *The Priority of Christ* |
+| [[bruce_marshall]] ✅ resuelto 2026-11-30 | cap. 7 y contraportada — *The Priority of Christ* |
 | [[concilio_de_efeso]] | cap. 1 y bibliografía — Marian dogmas |
 | [[david_tracy]] | cap. 8 — hermenéutica de la correlación |
-| [[deontologismo]] | cap. 15, documento e índice — ética kantiana y occamista |
+| [[deontologismo]] ✅ resuelto 2026-11-30 | cap. 15, documento e índice — ética kantiana y occamista |
 | [[edmund_husserl]] | cap. 17 y bibliografía — fenomenología y Edith Stein |
 | [[emmanuel_levinas]] | caps. 16-17 y bibliografía — el rostro y la alteridad |
 | [[fundacionalismo]] | documento — criterio epistémico moderno |
 | [[guillermo_de_occam]] | cap. 15 — origen del deontologismo |
-| [[jean_luc_marion]] | cap. 3, índice y bibliografía — *God without Being* |
+| [[jean_luc_marion]] ✅ resuelto 2026-11-30 | cap. 3, índice y bibliografía — *God without Being* |
 | [[jürgen_habermas]] | cap. 10 y bibliografía — *The Theory of Communicative Action* |
 | [[pequeño_camino]] | cap. 18 — espiritualidad de Teresa de Lisieux |
 | [[relaciones_subsistentes]] | cap. 14 — Tomás contra los arrianos |
@@ -8264,16 +8272,18 @@ Fuente procesada por completo (8/8 archivos, 8/8 resúmenes, índice verificado)
 
 ## Sembrados por PINO — *The Priest Is Not His Own* (2026-11-29)
 
-Fuente procesada por completo (19/19 archivos, índice `archivo → temas` verificado, 19/19 resúmenes validados, documento descriptivo `wiki/documentos/the_priest_is_not_his_own.md`). La mayoría de los conceptos de la fuente se resolvieron contra artículos canónicos existentes (`sacerdocio_ministerial`, `sacerdocio_de_cristo`, `eucaristía`, `presencia_real`, `sacrificio_de_la_misa`, `hora_santa`, `adoración_eucarística`, `sagrario`, `melquisedec`, `víctima`, `kenosis`, `paternidad_sacerdotal`, `virginidad`, `pureza`, `ex_opere_operato`, `liturgia_de_las_horas`, `dirección_espiritual`, `conciencia_moral`, `confesión`, `espíritu_santo`, `pobreza`, `predicación`, `avaricia`, `desesperación`, `contrición`, `maría`). Quedan **siete wikilinks nuevos sin artículo**:
+Fuente procesada por completo (19/19 archivos, índice `archivo → temas` verificado, 19/19 resúmenes validados, documento descriptivo `wiki/documentos/the_priest_is_not_his_own.md`). La mayoría de los conceptos de la fuente se resolvieron contra artículos canónicos existentes (`sacerdocio_ministerial`, `sacerdocio_de_cristo`, `eucaristía`, `presencia_real`, `sacrificio_de_la_misa`, `hora_santa`, `adoración_eucarística`, `sagrario`, `melquisedec`, `víctima`, `kenosis`, `paternidad_sacerdotal`, `virginidad`, `pureza`, `ex_opere_operato`, `liturgia_de_las_horas`, `dirección_espiritual`, `conciencia_moral`, `confesión`, `espíritu_santo`, `pobreza`, `predicación`, `avaricia`, `desesperación`, `contrición`, `maría`). **Cerrados el 30-nov:** los seis wikilinks sembrados tienen ya artículo propio, redactado con citas verificadas en el raw y formato canónico:
 
-| Huérfano | Ubicación | Descripción |
+| Artículo | Contenido | Capítulos |
 |---|---|---|
-| `escalera_de_jacob` | índice PINO cap. 2, resumen 04 | La imagen de Gn 28,12 aplicada al sacerdote: sube con las almas y baja con las gracias; mediación vertical (con Cristo) y horizontal (con el pueblo) (cap. 2) |
-| `pan_de_la_presencia` | índice PINO cap. 12, resumen 14 | El «pan de la faz» (Lv 24,7; Ex 25,30): doce panes por las doce tribus, memorial continuo; figura de la Presencia eucarística (cap. 12) |
-| `sacrificio_vivo` | resumen 18, cap. 16 | Rom 12,1 aplicado al cuerpo del sacerdote: la Misa no termina en el altar; lo presentado místicamente de mañana se presenta corporalmente todo el día (cap. 16) |
-| `vocaciones_sacerdotales` | resúmenes 03, 05, 06 | La vocación como llamada y respuesta; el sacerdote santo como primer semillero y la oración de las familias (caps. 1, 3 y 4) |
-| `fracción_del_pan` | resumen 03, cap. 1 | La fracción de la hostia como símbolo de la inmolación: ser víctima en la fracción del pan (cap. 1) |
-| `activismo` | resumen 12, cap. 10 | Sustituir la acción por la oración, segunda causa de la caída del sacerdote (cap. 10) |
+| `escalera_de_jacob` | Gn 28,12: Cristo, escalera de mediación; el sacerdote como *alter Christus* con relaciones verticales y horizontales; Luza y Bethel | cap. 2 |
+| `pan_de_la_presencia` | El «pan de la faz» (Lv 24,7; Ex 25,30): doce panes por las doce tribus, memorial continuo; figura de la Presencia eucarística y de la lámpara del santuario | cap. 12 |
+| `sacrificio_vivo` | Rom 12,1 aplicado al cuerpo del sacerdote: la Misa continua, *sarx* y *soma*, la Víctima que marca al ministro | caps. 1 y 16 |
+| `vocaciones_sacerdotales` | La vocación como llamada de Dios (Hb 5,4); la oración como medio primario; Ana, Samuel y Timoteo; la santidad como semillero | caps. 2 y 4 |
+| `activismo` | La espada de Pedro como símbolo; la «herejía de la acción» (Pío XI y Pío XII); activismo frente a quietismo | caps. 5, 10 y 14 |
+| `fracción_del_pan` | La fracción como símbolo de la inmolación; los cántaros de Gedeón; «no unbroken bread, no unbroken bodies» | cap. 1 |
+
+`fracción_del_pan` ya existía (con la IGMR §83) y se enriqueció con la perspectiva de PINO, añadiendo «Distinciones importantes» y «Relaciones doctrinales»; no se duplicó. Los otros cinco son artículos nuevos.
 
 **Cerrado el 29-nov:** `judas_iscariote` (resúmenes 12 y 15) tiene ya artículo propio en `wiki/personas/judas_iscariote.md`, redactado con PINO (cap. 13) y LCh (caps. 38 y 46). No recrearlo ni reabrirlo.
 

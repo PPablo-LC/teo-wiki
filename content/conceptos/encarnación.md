@@ -290,6 +290,14 @@ Su aportación propia es la lectura de la Encarnación como **humillación** y c
 - «What would it profit if He was born a thousand times in Bethlehem unless He was born again in man?».
 - El pensamiento divino no es abstracto como el de los griegos, sino **personal**: el Verbo es la sabiduría subsistente en que están «all the treasures of wisdom».
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Levering muestra que la Encarnación es, para Barron, el dato primero de la historia de Jesús y la clave para descifrarla, confirmada por la resurrección (cap. 3). Su lectura de Calcedonia no la usa como fórmula defensiva sino como guía para leer los Evangelios: en ellos hay que buscar «a meeting of two ecstasies, divine and human» —la autoentrega siempre previa y mayor de Dios ante la respuesta agradecida del hombre—, pues en Cristo se percibe «the human ecstasy awakened by God's ecstatic gift of self» (cap. 3).
+
+De ahí su respuesta a la objeción de que la Encarnación ahoga la autonomía del mundo: como Dios no es un ente entre entes, puede encarnarse sin competir con lo criatural, y como es bondad infinita, le es propio darse; «God's being is *fully ecstatic*» (caps. 2 y 3). La unión hipostática tampoco se entiende desde abajo, como si una naturaleza humana hubiera alcanzado tal perfección: solo puede ser don radical de Dios, y la persona del Verbo es la que sostiene la unidad de las dos naturalezas (cap. 3).
+
+Con Jean-Luc Marion, Barron añade que la teología cristocéntrica no hace un «ídolo» de Jesús: en los Evangelios es icono que nos llama a entrar en él para ver al Padre, de modo que la visión recta termina en no-ver y en escuchar una palabra de mandato, como en la Transfiguración (cap. 3).
+
 ## Distinciones importantes
 
 - **Encarnación vs. unión hipostática**: la Encarnación es el acto de asumir la naturaleza humana; la unión hipostática es el estado permanente de la unión de las dos naturalezas en la persona del Verbo.

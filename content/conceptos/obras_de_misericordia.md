@@ -57,6 +57,16 @@ Lo que le interesa es el carácter «denso» de esa descripción: el seguimiento
 
 Teológicamente, las obras de misericordia son el antídoto práctico del *curvatus in se* agustiniano: «es notablemente difícil aferrarse a la ilusión de que tu vida es sobre ti cuando estás enfocado, cuerpo y alma, en las necesidades de otro». Frente a la ontología social antagonista que Barron atribuye a Hobbes, Locke y Jefferson —la guerra de todos contra todos y el individuo autoabsorbido—, las obras de misericordia presuponen que todos estamos enraizados en la misma fuente divina: «no existe “tu” problema; siendo tuyo, es mío».
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+En TBRB las obras de misericordia aparecen como la forma concreta de la «cultura católica». Citando a Dorothy Day, Barron las presenta como las prácticas con las que nos vamos «apprenticing to the Master» y accedemos a «the culture of Christianity»: no son un apéndice devocional, sino el aprendizaje en el que se entra en la tradición (cap. 4).
+
+Su concreción es deliberada: «Christian justice and peace looks like something—it is giving food to the hungry (yes, that hungry man whom you meet downtown), and sheltering the homeless … and visiting the sick». Frente al catolicismo beige, que diluye la fe en abstracciones, las obras de misericordia devuelven corporeidad al seguimiento (cap. 1).
+
+Tienen además una dimensión eclesial. Barron enumera los vínculos de unidad de la Iglesia: la profesión pública del Credo, la participación en la liturgia y los sacramentos, las devociones y las obras de misericordia corporales y espirituales (cap. 4). Y en la conclusión de la obra, los miembros del Cuerpo de Cristo realizan su obra en el mundo «especially by practicing the corporal and spiritual works of mercy» (cap. 6).
+
+En el marco del theo-drama, su función es descentrar el ego: quien se concentra cuerpo y alma en la necesidad del otro difícilmente puede sostener la ilusión de que su vida es sobre sí mismo (cap. 6).
+
 ## Distinciones importantes
 
 - Obras corporales vs espirituales

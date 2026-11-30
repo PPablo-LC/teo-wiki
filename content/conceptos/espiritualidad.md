@@ -29,6 +29,16 @@ Hay muchas formas de espiritualidad: vida consagrada, espiritualidad de los dive
 
 La perfección cristiana consiste esencialmente en la caridad. Las tres vías son etapas progresivas: la purgativa (purificación del pecado y las imperfecciones), la iluminativa (práctica de las virtudes y seguimiento de Cristo) y la unitiva (unión íntima con Dios por la caridad perfecta). Los dones del Espíritu Santo son el elemento dinámico que perfecciona las virtudes y dispone al alma para las mociones divinas. La dirección espiritual es un medio importante para el progreso espiritual (TPCr, Segunda Parte, Caps. I-III; Tercera Parte, Libros I-IV).
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+La espiritualidad de Barron se ordena en los tres pasos de *The Strangest Way* (2002): **encontrar el centro**, **saber que uno es pecador** y **comprender que la vida no es sobre uno mismo**. Los tres están presentes, con contenido muy distinto, en la obra de Richard Rohr; la fuente común es Thomas Merton (cap. 6).
+
+El primer paso exige desprenderse de los apegos que funcionan como adicciones y arraigar la vida en Cristo. Barron propone prácticas encarnadas: la oración cristocéntrica, las peregrinaciones y procesiones, llevar crucifijos o medallas, y el ayuno unido a la limosna. «We find the center with the whole self—praying, breathing, fingering beads, walking, processing, pilgrimaging, and fasting» (cap. 6).
+
+El segundo paso solo es posible desde el centro: mientras estamos atrapados en el pecado no reconocemos ni el amor de Dios ni que pecamos. Los santos suelen proclamarse los mayores pecadores porque, al conocer la inmensidad de la bondad de Dios, advierten su imperfección (cap. 6).
+
+El tercer paso es el theo-drama: la vida cristiana no es un proyecto autónomo del yo, sino una misión recibida dentro del drama trinitario. Barron quiere presentar «the way of Jesus Christ as unsettling, unnerving, and unfamiliar» frente a un cristianismo «toothless» y «harmless» (caps. 4 y 6).
+
 ## Relaciones doctrinales
 
 [[vida_espiritual]], [[oración]], [[dones_del_espíritu_santo]], [[virtudes_infusas]], [[unión_transformante]], [[vía_purgativa]], [[vía_iluminativa]], [[vía_unitiva]], [[ascética]], [[mística]]

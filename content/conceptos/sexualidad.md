@@ -88,6 +88,23 @@ La tercera —**liberación de la ley y el orden**— se refuta con una analogí
 
 (LIWL, 40_the_liberation_of_sex)
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Barron une a Francisco y a Juan Pablo II en la expresión «the language of the body» (AL 284): hay que enseñar «how to make their bodies and their sexuality a gift», y eso supone una «bodily grammar of love» que incluye tanto la inteligibilidad biológica y teleológica de los órganos sexuales como el modo en que el cuerpo comunica, sobre todo en la intimidad, verdades psicológicas y espirituales profundas (cap. 5).
+
+Su blanco polémico es el neognosticismo contemporáneo, que hace de la libertad una autoinvención sin bienes objetivos a los que conformarse. Con AL 285 recuerda que «objective values exist, one of which is the body itself, which carries an intrinsic intelligibility and finality»: la corporeidad se recibe como don y no se elige ni se reinventa, y de ahí la urgencia de la castidad y también de la modestia (AL 282) frente a la noción anticonceptiva de «sexo seguro» (cap. 5).
+
+El criterio último no es la prohibición sino la vocación: el cuerpo está ordenado a la entrega, y su sentido «nupcial» —su ordenación al don— es lo que la moral sexual católica protege (cap. 5).
+
+## Distinciones importantes
+
+- **Sexualidad ≠ genitalidad.** Afecta al núcleo íntimo de la persona y no a una función aislada (FC §11); de ahí que el acto conyugal tenga un significado personal y no solo biológico.
+- **Significado unitivo y significado procreador: distintos, pero inseparables.** Se distinguen en su contenido y no pueden separarse en el acto conyugal (FC §32); el anticoncepcionismo los separa, la continencia periódica los respeta.
+- **Ser cuerpo ≠ ser varón o mujer.** La corporeidad pertenece a la estructura del sujeto personal más profundamente que la diferencia sexual (TdC 07.11.1979): la diferencia sexual es modo de la persona, no su totalidad.
+- **Excitación ≠ emoción.** La primera es reacción corpórea que tiende al acto conyugal; la segunda se refiere a la persona entera y admite otras manifestaciones del afecto (TdC 31.10.1984). Confundirlas hace leer todo afecto como acto.
+- **Tendencia buena ≠ uso recto.** El mal no está en la facultad creada, sino en el uso que de ella se hace en circunstancias que Dios no permite (PyH, cap. I).
+- **Castidad ≠ represión.** La castidad conyugal es «vida según el Espíritu» que ordena las manifestaciones afectivas a su justa proporción (TdC 14.11.1984).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[amor_conyugal]], [[matrimonio]], [[castidad]], [[educación_sexual]], [[significado_esponsal_del_cuerpo]], [[anticoncepción]], [[paternidad_responsable]]

@@ -83,6 +83,14 @@ La virtud es *habitus electivus*, no automatismo: perfecciona la orientación mo
 
 En clave teológica, la caridad es forma y corazón de las virtudes: sin ella las virtudes son verdaderas, pero incompletas; los dones del Espíritu las adaptan a sus mociones [SCV, 03]. La tesis central de la obra lleva esto a su término: la vida moral cristiana es **participación en las virtudes de Cristo** por la gracia de la incorporación eclesial, doctrina que Melina desarrolla con San Buenaventura —Cristo como *exemplar excitativum virtutum*, la *cruciformitas* y el *incendium amoris*— [SCV, 01; 06].
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+La ética de Barron es una ética de la virtud arraigada en la Escritura y en la comunidad, no en un fundamento antropológico universal. Su guía principal para el contenido de las virtudes es Tomás de Aquino, para quien la teología moral es inseparable de las doctrinas y de los sacramentos: la vida moral es compartir la vida de Dios por Jesucristo (cap. 5).
+
+Frente a Kant y a los moralistas de la opción fundamental, Barron insiste en que el agente no legisla libre de naturaleza, comunidad, hábitos y consecuencias. La virtud se aprende en una tradición y se ve en modelos concretos: los santos son los «iconos» que muestran el patrón de la vida recta, y las virtudes infusas —fe, esperanza y caridad— liberan para encarnar la entrega de Cristo (cap. 5).
+
+Con MacIntyre, subraya que las comunidades cultivan ciertos tipos de virtudes y que estas son constituidas por la tradición. Las catedrales lo enseñaban visualmente: en la fachada de Notre-Dame, la valentía triunfa sobre la cobardía; en Amiens, la caridad se alza sobre la avaricia. Esas imágenes inculcaban las prácticas que hacen posible «jugar el juego del cristianismo» (cap. 4).
+
 ## Distinciones importantes
 - Virtud infusa (dada por Dios) ≠ virtud adquirida (por repetición de actos humanos)
 - Virtud teologal (tiene a Dios por objeto) ≠ virtud moral (ordena los medios al fin)

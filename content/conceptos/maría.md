@@ -100,6 +100,14 @@ Sheen dedica el libro «a María, que fue madre de Cristo —Sacerdote y Víctim
 - **Mediación de María ≠ mediación de Cristo**: Cristo es el único Mediador (1 Tm 2,5); la mediación de María es participada, subordinada y dependiente de la de Cristo.
 - **Corredención ≠ obra salvadora independiente**: María cooperó a la redención de Cristo, pero toda su eficacia proviene de los méritos del Redentor.
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+En su lectura de las catedrales, Barron nota que muchas están dedicadas a la Virgen —Notre-Dame entre ellas— porque el seno de María fue templo del Señor; y como Jesús en la cruz (Jn 19) dio a María al discípulo amado, los creyentes son hijos adoptivos en el Hijo (Rm 8) y su madre es también madre nuestra (cap. 4).
+
+La arquitectura gótica le sirve para expresar esa maternidad: su vastedad y oscuridad hacen sentir un templo materno y seguro, en el que «we gestate in the womb of the mother-cathedral [the Marian Church], taking in the nourishment of her stories, pictures, and doctrines», creciendo incómodos con este mundo y preparados para el que Dios prepara (cap. 4).
+
+Levering presenta así una mariología no devocionalista sino eclesial y arquitectónica: María es figura de la Iglesia que gesta a los hijos de Dios, y su maternidad se ejerce mediante la Escritura, las imágenes y la doctrina que la Iglesia transmite (cap. 4).
+
 ## Relaciones doctrinales
 
 - [[virgen_maría]] — el artículo hub sobre el misterio de María.

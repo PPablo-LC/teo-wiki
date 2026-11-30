@@ -91,7 +91,7 @@ La monografía misma desarrolla el principio en cinco partes que invierten el or
 ## Ver también
 
 - [[hermenéutica_bíblica]]
-- [[no_competitividad_divina]]
+- [[trascendencia_no_competitiva]]
 - [[ressourcement]]
 - [[ortodoxia_afirmativa]]
 - [[experiencialismo_expresivo]]

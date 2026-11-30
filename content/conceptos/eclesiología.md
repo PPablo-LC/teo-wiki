@@ -55,6 +55,16 @@ La eclesiología de comunión (*communio*) ha sido desarrollada por el Magisteri
 
 Melina (Cap. VI) presenta la Iglesia como morada y camino de la acción cristiana: la moral es una cuestión eclesial. Los modelos eclesiológicos (jurídico-doctrinal, narrativo, ontológico, dinámico) se evalúan a la luz de *Veritatis Splendor*. La Iglesia es madre y maestra porque es esposa de Cristo.
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Barron describe la Iglesia como **Cuerpo Místico de Cristo**, que comparte «in the very being, life, and energy of Christ», y como el pueblo que Dios congrega: «The biblical God is a great gathering force. In his own nature he is a community of love, a unity in difference» (cap. 4). Frente a Babel y a la *libido dominandi*, la Iglesia es el arca que atraviesa las aguas del pecado, no para retirarse del mundo, sino para que la vida brote cuando bajen las aguas.
+
+Su unidad se sostiene en la profesión pública del Credo, la liturgia y los sacramentos, las devociones y las obras de misericordia. La Iglesia no rechaza sin más lo de fuera: hay semillas del Verbo en todas partes y los santos han empleado intuiciones de filósofos no católicos (cap. 4).
+
+Barron no oculta los pecados de sus miembros. Ante las Cruzadas, la Inquisición, la esclavitud o los abusos sexuales, distingue entre las enseñanzas, sacramentos y oficios santos de la Iglesia y el hecho de que somos pecadores: «The holiness of the church comes from Christ and therefore endures despite the weakness of those who are charged with bearing it to the world». Pero añade que esa respuesta, siendo verdadera, puede ser existencialmente insuficiente para las víctimas, y en *Letter to a Suffering Church* (2019) afronta el escándalo sin evasivas (cap. 4).
+
+Su eclesiología exige además una Iglesia con «a sharp, oppositional quality»: una comunidad que no se funde con la cultura circundante, porque precisamente así puede anunciar el amor de Jesús (cap. 5).
+
 ## Distinciones importantes
 
 - **Iglesia-institución vs. Iglesia-misterio**: la Iglesia es simultáneamente sociedad jerárquica visible y comunión sobrenatural invisible (CEC §771)

@@ -250,6 +250,14 @@ La conversión es, en este volumen, *metanoia*: mucho más que reforma moral, au
 
 La fuente de 2024 insiste en el carácter de umbral: las primeras palabras de Jesús en Marcos —«el tiempo se ha cumplido, el Reino está cerca; convertíos y creed en el Evangelio»— son un *kairós*, una campana de alarma en la noche, y no un consejo de mejora moral. La conversión, dice la meditación del jueves después de Ceniza, es «un cambio completo de conciencia», y el obstáculo es el yo convertido en dios. El comentario al padre pródigo (Lc 15) ofrece la formulación más precisa: el pecado es ruptura, y el intento de convertir el don divino en posesión del ego conduce al *chora makra*, «el gran vacío»; la conversión es el regreso a la casa donde el ser crece entregándose, según la «ley del don». La mujer adúltera (Jn 8,1-11) cierra el arco con la misma fórmula de 2022 —«vete y no peques más»—, precedida por la negativa de Jesús a alimentar la violencia acusadora.
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Para Barron la conversión es el movimiento por el que una vida pasa del «ego-drama» al «theo-drama». No se reduce a un cambio moral: es el reencuentro con el centro, Cristo, y la consiguiente reorganización de todos los deseos en torno a él. «Kierkegaard said that to be an integral person is to desire *one thing*. The saint is someone whose entire life … circles like a vortex around one center of gravity: the broken heart of the divine compassion» (cap. 6).
+
+Su ilustración literaria es *Retorno a Brideshead* de Evelyn Waugh, con Sebastian Flyte y Charles Ryder «both deeply converted». La conversión no es un episodio puntual, sino un camino que se prolonga: encontrar el centro no dispensa de la lucha ascética, y la vida cristiana consiste en volver una y otra vez a él (cap. 6).
+
+La conversión exige verdad sobre uno mismo. Como en el cuento «Revelation» de Flannery O'Connor, la gracia rompe la coraza de la justicia propia y permite reconocerse pecador; y exige el sacramento de la Reconciliación, la confesión concreta de los pecados. Sin esa verdad, dice Barron, no hay libertad real (cap. 6).
+
 ## Distinciones importantes
 
 - Conversión primera (Bautismo) vs. segunda conversión (penitencia continua)

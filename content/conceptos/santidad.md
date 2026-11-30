@@ -145,6 +145,14 @@ Lo contrario es la concupiscencia agustiniana: hemos sido hechos para Dios y nad
 
 El otro movimiento es saberse pecador: la proximidad a la luz revela las manchas, como el parabrisas al sol del mediodía; conocerlo no humilla, libera, y el engaño más peligroso es «estoy bien, tú estás bien». El tercer paso es descubrir que la vida no es sobre uno: frente al «ego-drama», el «teo-drama» de Balthasar, en el que cada uno tiene un papel —a veces mínimo y decisivo— que solo Dios ha escrito. El infierno, entonces, no es un castigo externo sino la elección libre de vivir fuera del amor; como decía Lewis, es el mismo amor de Dios el que enciende su fuego cuando se lo resiste. Las virtudes completan el cuadro: la libertad como disciplina del deseo, la «física espiritual» que hace que cada acto configure el carácter, y la caridad como participación en la vida misma de Dios, que es amor.
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Los santos son, para Barron, **iconos**: la demostración concreta de que la doctrina cristiana puede vivirse y de que el patrón de toda realidad es el «being-for-the-other». Han aprendido esa lección: «Through the Incarnation, the coinherence of the Father and the Logos seeks to provoke a coinherence of creation with God and of creatures with one another» (cap. 5).
+
+La santidad no es una perfección autónoma, sino una vida centrada. «Kierkegaard said that to be an integral person is to desire *one thing*. The saint is someone whose entire life, in all of its multifacetedness, circles like a vortex around one center of gravity: the broken heart of the divine compassion» (cap. 6). Por eso los santos suelen experimentarse como los mayores pecadores: al conocer la bondad de Dios advierten su propia imperfección.
+
+En *Catholicism* (2011), Barron recorre los santos desde la generación apostólica hasta Edith Stein, la Madre Teresa y Karol Wojtyła, y los presenta unidos a las prácticas y al arte de la tradición: las procesiones de Lourdes, los penitentes de Lough Derg, quienes entran de rodillas en la iglesia de Guadalupe (cap. 4). La santidad es la forma bella que toma la doctrina cuando se encarna.
+
 ## Distinciones importantes
 
 - **Santidad ontológica**: la gracia santificante en el alma (santidad de estado).

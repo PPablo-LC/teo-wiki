@@ -18,7 +18,7 @@ tags: ["resumen", "bibliografía", "fuentes", "teología", "inventario"]
 - [[san_anselmo]] — *Proslogion* y el argumento ontológico
 - [[emmanuel_levinas]] — ética del rostro y substrato fenomenológico
 - [[hans_urs_von_balthasar]] — estética teológica y *Mysterium Paschale*
-- [[bernard_longergan]] — método teológico y cognición
+- [[bernard_lonergan]] — método teológico y cognición
 - [[jean_luc_marion]] — fenomenología de la donación y «Dios sin ser»
 - [[caridad]] — corpus sobre moral y virtudes
 - [[beata_edith_stein]] — autobiografía y biografías

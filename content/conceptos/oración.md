@@ -268,6 +268,14 @@ En la **adoración** responde a la objeción de que Dios no necesita alabanzas: 
 
 (LIWL, 47_prayer)
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+La oración cristiana es, para Barron, **cristocéntrica y trinitaria**: no nos dirigimos a Dios desde fuera de Dios, sino que hablamos al Padre en Cristo y por el Espíritu Santo, desde dentro de la Trinidad. Su fin no es tanto producir experiencias cuanto escuchar la palabra íntima de Dios sobre nuestra vida (cap. 6).
+
+Frente a una concepción puramente interior o cartesiana, insiste en la **corporeidad** de la oración: gestos, posturas y movimientos importan porque no somos seres desencarnados. La oración de Jesús —inhalar «Señor Jesucristo, Hijo de Dios» y exhalar «ten piedad de mí, pecador»— expulsa del corazón los apegos y los espíritus inmundos; el rosario, con sus cuentas y su ritmo, calma la mente y relativiza las preocupaciones del ego (cap. 6).
+
+La oración es además **comunitaria** por su misma estructura: quien ora desde el centro participa de la coinherencia trinitaria, y orar por otros u ofrecer el sufrimiento unido al de Cristo es participar de la comunión del centro (cap. 6). De ahí que Barron una la oración a las peregrinaciones, las procesiones eucarísticas y el ayuno: la conversión interior necesita estímulo y expresión encarnados.
+
 ## Distinciones importantes
 
 - Oración en sentido amplio: cualquier movimiento del alma hacia Dios por cualquier virtud infusa.

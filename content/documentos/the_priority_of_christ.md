@@ -101,7 +101,7 @@ La arquitectura del libro invierte deliberadamente la de la *Summa theologiae*: 
 - [[encarnación]]
 - [[iconos]]
 - [[coinherencia]]
-- [[no_competitividad_divina]]
+- [[trascendencia_no_competitiva]]
 - [[hans_urs_von_balthasar]]
 - [[john_henry_newman]]
 - [[santo_tomás_de_aquino]]

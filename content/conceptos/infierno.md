@@ -79,6 +79,14 @@ En el archivo 13 (*Mi alegría es estar en tu presencia*) Ratzinger trata el inf
 
 **La esperanza cristiana frente al infierno:** Ratzinger denuncia en el mismo archivo 13 cómo la fe en la vida eterna se marchita «simplemente, como el reverso del marchitamiento de la fe en el Dios vivo» (GINU, archivo 13, §1). Negar el juicio y el infierno no es señal de madurez de la fe sino de su debilitamiento; la respuesta cristiana es el compromiso presente: «trabajar con compromiso total para fortalecer los factores que mantienen a raya el mal en el presente» (GINU, archivo 13, §3).
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Barron afirma a la vez la **realidad del infierno** y la **esperanza de la salvación de todos**, sin convertir ninguna de las dos en certeza. El infierno es una posibilidad real y terrible para cada uno, porque es posible rechazar el amor de Cristo; pero también sería un error espiritual estar seguros de que Dios no salvará a todos los pecadores (cap. 6).
+
+Se guía por Balthasar, que, «without going so far as to embrace Origen's *apokatastasis pantōn*», también «moved away from Augustine's *massa damnata*» y sostuvo que «we may *hope* that all people might be saved». Barron cree que esa posición concuerda con el *Catecismo*, que enseña: «In hope, the Church prays that all men might be saved» (1821) (cap. 6).
+
+La tradición ofrece indicios en ambas direcciones, y los santos mismos no coinciden: muchas santas —Catalina de Siena, Teresa de Lisieux— piden a Dios que a nadie le toque el infierno, mientras otros santos afirman claramente que algunos se condenarán. Barron concluye que la vida espiritual se guía mejor dejando la cuestión sin resolver y ocupándose de la propia salvación «with fear and trembling» (Flp 2,12) (cap. 6).
+
 ## Distinciones importantes
 
 - Infierno de los condenados: estado eterno de separación de Dios

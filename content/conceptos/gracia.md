@@ -215,6 +215,14 @@ La imagen que ordena el capítulo es la del anzuelo invisible de Chesterton: «l
 
 La consecuencia pastoral es que la gracia no ahorra el camino, pero lo vuelve posible: la belleza de Dios «no está destinada meramente a hechizarnos; está diseñada también para rehacernos a su imagen». Y el pecado, correlativamente, es el agarrar prometeico de lo que solo puede recibirse: la capacidad de recibir con alegría el don de Dios se encoge y se vuelve recelosa cuando se cree la mentira de que Dios es un rival celoso.
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+La gracia se comprende en Barron desde la **causalidad no competitiva**: la acción de Dios no desplaza la libertad de la criatura, la funda. Por eso puede escribir que «no creature, great or small, virtuous or vicious, is ever anything but grace»: todo ser criatural está radicado en la energía del Espíritu divino (cap. 2).
+
+Esta convicción tiene consecuencias morales y espirituales. Las virtudes infusas no son añadidos extrínsecos, sino la forma concreta en que la vida divina se hace presente en el obrar humano; los santos son la prueba de que la gracia no destruye la naturaleza, sino que la eleva y la hace florecer (cap. 5).
+
+En el camino espiritual, la gracia es lo que permite reconocerse pecador sin desesperar: solo en la luz del amor misericordioso de Cristo se advierte la propia imperfección, y solo la gracia sostiene el arrepentimiento y la reparación (cap. 6). Barron insiste en que no podemos salvarnos con recursos propios porque están desordenados; la salvación es don.
+
 ## Distinciones importantes
 
 - Gracia santificante (habitual) vs. gracias actuales

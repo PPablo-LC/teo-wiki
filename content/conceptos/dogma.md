@@ -37,6 +37,14 @@ De Lubac establece una distinción fundamental entre dogma y teología: «No deb
 
 PLDC resitúa el dogma dentro de la vida de la Iglesia como organismo (Parte III, cap. 3, §1b): el dogma (de *dokéo*, creer, retener) es la «explicitación de la madurez de la conciencia eclesial» — como en la persona, que llega un punto en el que expresa con claridad aquello que desde siempre la constituía. La autoridad, antes de definir, «sondea la coscienza della comunità» (la definición de la Asunción en 1950 fue precedida de repetidas consultas a los obispos del mundo). La función del dogma es primariamente pedagógica dentro de la «grande pedagogía dell'uomo a Cristo»: se hace necesaria cuando la cultura dominante niega gravemente una verdad (la Inmaculada en 1854, ante el orgullo ilustrado; la infalibilidad en 1870, ante el racionalismo). «Non tutto è dogma»: en el último siglo y medio, tres definiciones; y existe una «traiettoria di autocoscienza» de la Iglesia en la que el Espíritu la asiste indefectiblemente «perché non definisca mai un errore» — sin eximirla del trabajo de la investigación, como muestra el caso de Lagrange y la tardía justicia de *Divino afflante Spiritu* (1943). «La parola 'dogma' non ha affatto quel senso dittatoriale che tanti commentatori le attribuiscono».
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Barron lee la doctrina con Lindbeck como **discurso de segundo orden**: regula y clarifica las prácticas de primer orden —oración, alabanza, liturgia, testimonio— en las que el creyente se alinea con lo que cree. El ejemplo clásico es el cruzado que grita «Jesús es Señor» mientras degüella: tiene la proposición correcta, pero ha perdido su sentido porque no está inserta en la vida que la hace verdadera (cap. 4).
+
+Esto no rebaja el dogma, lo sitúa. Siguiendo a Dante, Barron sostiene que las doctrinas tienen una **función mistagógica**: «they are to move believers from an errant, sinful consciousness to a renewal of soul; they are to draw them through death into life». El dogma no es un dato neutral, sino una palabra que acompaña el itinerario de conversión (cap. 4).
+
+De ahí su crítica a los dos extremos: el liberalismo que diluye el dogma en experiencia religiosa y el conservadurismo que lo ama como proposición rígida separada de las personas. Barron quiere valorar el dogma «más que los conservadores», porque une a Cristo Redentor, y la experiencia creyente y la justicia «más que los liberales», por la misma razón (cap. 1).
+
 ## Distinciones importantes
 
 - Dogma vs. doctrina teológica: el dogma es infalible e irrevocable; la doctrina teológica puede ser opinión libre

@@ -3,13 +3,14 @@ type: Concepto Teológico
 title: "Trascendencia no competitiva"
 description: "Modo propio de la causalidad divina: Dios, por ser Creador y no un ente entre los entes, actúa en las criaturas y a través de ellas sin desplazar ni violentar su causalidad propia."
 tags: ["dogmática", "teología_de_la_historia", "providencia"]
-timestamp: 2026-10-26
+aliases: ["no competitividad divina", "Dios no competitivo", "causalidad no competitiva", "co-agencia no competitiva"]
+timestamp: 2026-11-30
 ---
 
 # Trascendencia no competitiva
 
 > Área: Dogmática / Teología de la historia
-> Última actualización: 2026-10-26
+> Última actualización: 2026-11-30
 
 ## Definición
 
@@ -69,6 +70,26 @@ De ahí la consecuencia que Barron destaca: la creación no es un acontecimiento
 
 Y el paradigma de esa cercanía es la Encarnación: Dios entra en una unión indecible con Jesús sin abrumar ni comprometer su humanidad y sin negar su propia divinidad. A la luz de ese acontecimiento, lo que antes se veía como oposición o rivalidad puede verse como cooperación íntimísima. Podemos afirmar que Dios está en las cosas sin colapsar a Dios en el mundo ni el mundo en Dios: el universo es plenamente sí mismo precisamente cuando se reconoce descansando en la energía de Dios. El Dios presente es, en palabras de Barron, el poder que no nos deja solos, que se insinúa en nuestra sangre y nuestros huesos (TAM, cap. 2).
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+**La polémica con Michel Corbin.** Levering expone la cuestión en el capítulo dedicado al teocentrismo, con Corbin —director de la tesis doctoral de Barron— como interlocutor. Corbin acusa a Tomás de haber pensado a Dios como «ser supremo» cautivo de la lógica causa-efecto, y de separar la Trinidad de la economía. Barron responde que la crítica confunde al Doctor Común con las objeciones que él mismo rechaza: niega expresamente que Dios sea «un ser junto al mundo», y su proyecto entero —incluidas las cinco vías— está rectorado por la revelación de Jesucristo. La unión hipostática, y no Aristóteles, es la clave desde la que Tomás piensa el ser creador (TBRB, cap. 2).
+
+**El punto de partida bíblico.** El Dios vivo no es un ídolo, es decir, no es un ente entre entes al que se pueda manipular, aplacar o superar. Tratarlo como tal es el pecado de la idolatría, que recorre el Antiguo Testamento y que Tomás asume al escribir sus cuestiones sobre Dios: buena parte de su enseñanza consiste en mostrar **qué no hay que pensar** de Dios (TBRB, cap. 2).
+
+**No un ente, sino el poder que no compite.** De ahí la consecuencia ontológica: si Dios no pertenece al conjunto de las cosas, tampoco mantiene con el mundo una relación de rivalidad. Barron lo formula así: «Not a being, God is the power that cannot express itself as rivalry, aggression or competition. Not one existent over and against another, God is the power that enhances and sustains the otherness of the other» (TBRB, cap. 2).
+
+**La creación como *puro rapport*.** La creación no es el resultado de una causalidad eficiente que compita con las causas segundas, sino una relación de dependencia total y unilateral: la criatura recibe el ser sin que su acto de recibir añada nada a la actualidad divina. Por eso Tomás puede hablar de la creación como «puro rapport» y negar que Dios tenga una relación real con el mundo en el sentido en que las criaturas se relacionan entre sí (TBRB, cap. 2).
+
+Barron radicaliza además esa doctrina: lo que recibe el ser es el mismo ser recibido, de modo que la categoría de sustancia resulta insuficiente y la relación con el Creador pasa a tener primacía en la definición de lo criatural. La creación «no le ocurre» a nada ni comienza en un tiempo: es la dependencia constitutiva de todo lo que es. De ahí que el poder divino se manifieste en los milagros no como violación del orden creado, sino como apertura de posibilidades nuevas dentro de él, y que Dios, obrando siempre conforme a su sabiduría y bondad, nunca sea causa del pecado (TBRB, cap. 2).
+
+**El ídolo de Freud, Marx y Feuerbach.** El Dios imaginado por esos autores —el que solo crece a costa de empequeñecer al mundo— es un ídolo, no el «Yo soy» de la zarza. El Dios verdadero es bondad infinita que no necesita nada y que, por no necesitar nada, todo lo hace por puro don (TBRB, cap. 2).
+
+**Consecuencia espiritual.** En el capítulo sobre la vida espiritual la tesis reaparece como fundamento de la libertad cristiana: «God is not a competing supreme being but the power whose very closeness to us enhances our humanity» (TBRB, cap. 6). Reconocer a Dios en Cristo es descubrir que su proximidad nos hace más plenamente nosotros mismos, y que la obediencia al Padre no es la sumisión de un esclavo a un amo, sino la entrada en la libertad del amor (TBRB, cap. 6).
+
+### Según *The Mystery of God* (TMO)
+
+En la lección sobre la providencia, Barron y Horn distinguen causalidad primaria y causalidad secundaria: Dios crea y sostiene el universo como causa primera, mientras las criaturas obran como causas segundas. Frente al deísmo, la teología del proceso y el ocasionalismo, sostienen la posición tomista: la acción de Dios no desplaza la acción de la criatura, sino que la hace posible. Así se puede afirmar que Dios gobierna el mundo sin anular la libertad humana, y que la oración es realmente eficaz porque Dios la incluye como causa dentro de su providencia (TMO, lección 4).
+
 ## Distinciones importantes
 
 - **No competitividad ≠ panteísmo.** Dios no se identifica con el mundo ni con las criaturas; su inmanencia no absorbe la distinción creador-criatura.
@@ -76,14 +97,17 @@ Y el paradigma de esa cercanía es la Encarnación: Dios entra en una unión ind
 - **No competitividad ≠ ocasionalismo.** Las causas segundas son causas verdaderas, no ocasiones para la única causalidad divina (CEC §306-308).
 - **No competitividad ≠ indiferencia ante el mal.** Que Dios obre a través de agentes libres implica que el pecado procede de la criatura, no de Dios; la providencia lo permite y lo ordena al bien sin ser su causa (2SamBr, Introducción y 2 Sm 12).
 - **No competitividad ≠ anulación de la libertad.** La gracia no sustituye la respuesta humana; la hace posible y la eleva (SmTh Iª q.105 a.4; CEC §307).
+- **Causalidad primaria / secundaria.** Dios es causa universal del ser y del obrar; las criaturas son causas reales en su propio orden (TMO, lección 4).
+- **Oración eficaz / intervención mágica.** La oración obra dentro de la providencia, no como fuerza que obliga a Dios desde fuera (TMO, lección 4).
+- **Dios no causa el pecado.** Su acción es siempre conforme a su sabiduría y bondad; el mal no tiene en él causa eficiente (TBRB, cap. 2).
 
 ## Relaciones doctrinales
 
-La trascendencia no competitiva es la bisagra entre la doctrina de Dios ([[trascendencia_divina]], [[creación]], [[providencia_divina]]), la antropología teológica ([[causas_segundas]], [[libertad_humana]], [[gracia]]) y la teología de la historia ([[teología_de_la_historia]], [[historia_de_la_salvación]]). Ilumina la inteligencia de la [[encarnación]] y del [[concilio_de_calcedonia]], la elección de [[david]] y la [[alianza_davídica]], y la acción de Dios en la [[historia_de_israel]]. Es también el presupuesto de una recta comprensión de la [[omnisciencia]] divina: las cosas no son porque Dios las conoce como un observador supremo, sino que son porque Dios las conoce creadoramente (2SamBr, 2 Sm 7).
+La trascendencia no competitiva es la bisagra entre la doctrina de Dios ([[trascendencia_divina]], [[creación]], [[providencia_divina]]), la antropología teológica ([[causas_segundas]], [[libertad_humana]], [[gracia]]) y la teología de la historia ([[teología_de_la_historia]], [[historia_de_la_salvación]]). Ilumina la inteligencia de la [[encarnación]] y del [[concilio_de_calcedonia]], la elección de [[david]] y la [[alianza_davídica]], y la acción de Dios en la [[historia_de_israel]]. Es también el presupuesto de una recta comprensión de la [[omnisciencia]] divina: las cosas no son porque Dios las conoce como un observador supremo, sino que son porque Dios las conoce creadoramente (2SamBr, 2 Sm 7). En el orden de la omnipotencia y de la oración, el principio explica por qué la [[omnipotencia]] no se manifiesta como coacción y por qué la [[oración]] es causa dentro del designio ([[causas_segundas]], TMO, lección 4); de un Dios así se sigue la [[coinherencia]] de todo lo real y el modo [[analogía|analógico]] de nombrarlo. Las voces [[dios_no_competitivo]] y [[causalidad_no_competitiva]] quedan como redirecciones a este artículo, que reúne su material.
 
 ## Ver también
 
-[[trascendencia_divina]], [[providencia_divina]], [[causas_segundas]], [[creación]], [[gracia]], [[libertad_humana]], [[encarnación]], [[concilio_de_calcedonia]], [[teología_de_la_historia]], [[omnisciencia]], [[david]], [[alianza_davídica]], [[arguing_religion]], [[catholicism-word-on-fire]], [[segundo_libro_de_samuel_barron]]
+[[trascendencia_divina]], [[providencia_divina]], [[causas_segundas]], [[creación]], [[gracia]], [[libertad_humana]], [[encarnación]], [[concilio_de_calcedonia]], [[teología_de_la_historia]], [[omnisciencia]], [[david]], [[alianza_davídica]], [[arguing_religion]], [[catholicism-word-on-fire]], [[segundo_libro_de_samuel_barron]], [[omnipotencia]], [[oración]], [[coinherencia]], [[analogía]]
 
 ## Referencias
 
@@ -92,3 +116,6 @@ La trascendencia no competitiva es la bisagra entre la doctrina de Dios ([[trasc
 - Barron, Robert. *2 Samuel* (Brazos Theological Commentary on the Bible). Grand Rapids: Brazos Press, 2015.
 - Barron, Robert. *Catholicism: A Journey to the Heart of the Faith*. New York: Image, 2011, caps. 5, 6 y 11.
 - Barron, Robert. *Arguing Religión: A Bishop Speaks at Facebook and Google*. Word on Fire Catholic Ministries, 2016, cap. 9.
+- Barron, Robert. *Thomas Aquinas: Spiritual Master*. New York: Crossroad, 1996, cap. 2.
+- Levering, Matthew. *The Theology of Robert Barron*. Word on Fire Academic, 2023, caps. 2 y 6.
+- Barron, Robert; Horn, Trent. *The Mystery of God: Who God Is and Why He Matters* (Word on Fire), lección 4.

@@ -21,7 +21,7 @@ tags: ["resumen", "cristología", "epistemología", "fe_y_razón", "newman", "lo
 - [[pecado_original]] — mente caída, *curvatus in se*
 - [[encarnación]] — epistemología encarnada, no dualista
 - [[profecía]] — autocrítica desde dentro de la tradición
-- [[bernard_longergan]] — los cuatro imperativos del conocedor
+- [[bernard_lonergan]] — los cuatro imperativos del conocedor
 - [[john_henry_newman]] — inferencia informal y sentido ilativo
 - [[jürgen_habermas]] — situación ideal de habla y sus límites
 

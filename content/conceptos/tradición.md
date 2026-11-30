@@ -67,6 +67,14 @@ Elementos centrales en REG:
 - **Tradición y [[verificación]]**: la tradición es una hipótesis que el joven debe verificar en su experiencia; sin verificación no hay educación (16).
 - **Tradición y [[cultura]]**: la educación es comunicación de una tradición y de una cultura, no de instrumentos (17).
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Para Barron, la tradición no es un depósito de fórmulas sino una **cultura**: un conjunto denso de relatos, prácticas, imágenes y doctrinas que se aprenden desde dentro, como se aprende una lengua materna. Su lección de método es que entender el cristianismo se parece a aprender a jugar un juego: hay que entrar en su cultura, sus reglas y sus prácticas, con «apprenticeship, obedience, and embodied imitation» (cap. 4).
+
+La tradición se sostiene en las dos narraciones de Israel y de Jesucristo, y se transmite en la liturgia, el Credo, los santos y el arte. Barron insiste en que no puede sustituirse por un fundamento experiencial o antropológico universal que luego sirva para reinterpretar las afirmaciones cristianas: es Cristo quien establece una tradición, continuada en la Iglesia, donde el cristianismo se aprende y cobra sentido (cap. 4).
+
+Esa recuperación no es nostalgia. Barron sabe que la cultura católica ha albergado elementos humanos caídos —piensa, por ejemplo, en el antijudaísmo grabado en las catedrales medievales— y que su recuperación incluye penitencia y purificación, no glorificación acrítica (cap. 4). La tradición viva es la que transmite el Evangelio y configura la recepción existencial de la doctrina.
+
 ## Relaciones doctrinales
 
 Se relaciona con la [[tradición_apostólica]], la [[sagrada_escritura]], el [[magisterio_de_la_iglesia]], el [[depósito_de_la_fe]], la [[revelación_divina]], la [[sucesión_apostólica]] y la [[patrística]].

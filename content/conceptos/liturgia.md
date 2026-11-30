@@ -119,6 +119,14 @@ El modelo es la liturgia celestial del Apocalipsis: el aula del trono, los ancia
 
 Recorre después la estructura del rito como secuencia de los tres caminos: la señal de la cruz y la invocación trinitaria, en que oramos *dentro* de Dios y nos anidamos en el espacio abierto por las personas divinas; el *Kyrie*, práctica del segundo camino —«solo el santo centrado puede decir “Señor, ten piedad”»—; la lectura de la Escritura, porque *fides ex auditu* y la fe no brota de la experiencia común sino de una revelación que desvela lo inaccesible; la homilía, que no correlaciona preguntas seculares con respuestas sagradas, sino que eleva el mundo vivido a los patrones bíblicos; la oración por los enfermos y difuntos, obra espiritual de misericordia; y la fase eucarística, en que el sacerdote *in persona Christi* pronuncia las palabras de la institución y «el centro se abre para que entremos». El envío final —«podéis ir en paz»— es, después de las palabras de la consagración, lo más sagrado del rito, porque envía a santificar el mundo. Con Maritain, Hillenbrand, Virgil Michel y Dorothy Day, sostiene que la conexión entre Eucaristía y justicia social es esencial: «la alabanza recta de Dios produce en nosotros semejanza con Dios».
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+La liturgia es para Barron la matriz primera de la fe: antes de que los cristianos formulen doctrina, ya están inmersos en la alabanza, el relato kerigmático y el seguimiento de Cristo. De ahí su lema «*lex orandi, lex vivendi*»: la liturgia es fuente de la vida moral, no un apéndice ceremonial de ella (cap. 4).
+
+En *Heaven in Stone and Glass* el simbolismo de la catedral se cumple en la liturgia: gentes de toda condición se reúnen para compartir sacramentalmente la muerte y resurrección de Cristo. La Liturgia de la Palabra, culminada en el Evangelio, revela «a properly biblical world of experience» e invita a conformar el alma a ese mundo; en la Eucaristía se actualiza la Pascua (cap. 4).
+
+Barron denuncia como «catolicismo beige» la pérdida de riqueza litúrgica y devocional del postconcilio —estatuas, vidrieras, incienso, gregoriano, procesiones—, recordando que nada de eso lo ordenó el Concilio (cap. 1). Su recuperación de la belleza litúrgica no es nostalgia, sino condición para que la fe tenga cuerpo y no se vuelva un conjunto de abstracciones desechables.
+
 ## Ver también
 
 [[sacramentos]], [[eucaristía]], [[oración_litúrgica]], [[iglesia_cuerpo_místico]], [[sacramentales]]

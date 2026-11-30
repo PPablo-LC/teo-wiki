@@ -25,9 +25,33 @@ El problema de fondo está en la concepción del objeto moral: los proporcionali
 
 El editorial de «L'Osservatore Romano» precisaba que estas teorías realizan una indebida neutralización moral de la acción elegida y una sucesiva redefinición de la moralidad en base a las intenciones o consecuencias ulteriores: constituyen un contexto argumentativo que no niega el principio de que el fin no justifica los medios, pero lo hace prácticamente inaplicable (Ele_Xto_Stos, Cap. VI, §4e).
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Barron estudia el proporcionalismo en su crítica a la ética católica de los setenta, representada por Timothy O'Connell. Este define el acto moral como la acción voluntaria con la que el sujeto intenta realizar ciertos bienes «premorales» y evitar ciertos males «premorales», sabiendo que la realización perfecta es imposible; la acción buena maximiza valores y minimiza disvalores y se evalúa por «a reasonable calculation of the actual goods and evils that have flowed as consequences from it». De ahí que no haya actos excluidos en toda circunstancia: «What matters finally is not the nature of the act in itself but the quality of the proportionate calculation that informs the judgment» (cap. 5).
+
+Barron comparte con von Hildebrand que hay valores objetivos —vida, verdad, salud, conocimiento, belleza— que no inventamos, y reconoce que esos bienes entran en conflicto: el celibato renuncia a la vida familiar y ayudar a un amigo puede costar la amistad. Pero rechaza el paso decisivo de O'Connell: llamar «premorales» a esos bienes neutraliza moralmente el acto y convierte la moralidad en un cálculo de consecuencias. Su objeción es doble. Primera, el cálculo es impracticable: «How . . . is one to determine whether or to what degree the loss of civilian lives in Iraq is proportionate to the good of putting an end to terrorism…?»; esos juicios, cuando se hacen, los hace la prudencia, no la aritmética. Segunda, el modelo es subjetivista: si cada agente pondera en su interioridad, ¿cómo podría otro discrepar con razones? (cap. 5).
+
+Frente a ello, Barron defiende la existencia de actos intrínsecamente malos y un marco de virtudes arraigado en la naturaleza y ordenado por la ley natural al florecimiento. Su diagnóstico coincide con el de Hauerwas: el proporcionalismo comparte con el deontologismo kantiano tres movimientos —enfocar los actos de modo atomístico, centrar la moral en los casos difíciles y pretender una ética universal no constituida por la tradición— y deja fuera «issues of character, community, and virtue» (cap. 5).
+
+## Distinciones importantes
+
+- **Bien premoral / bien moral**: para el proporcionalismo los bienes son «premorales» y la moralidad surge del balance; para Barron el objeto del acto ya es moralmente calificable.
+- **Cálculo / prudencia**: la ponderación proporcional pretende medir consecuencias; la prudencia juzga en la situación concreta a la luz de las virtudes.
+- **Acto intrínsecamente malo / acto justificable por el balance**: el proporcionalismo tiende a negar los primeros; Barron los afirma.
+- **Proporcionalismo / consecuencialismo**: comparten el esquema de balance de bienes y males, aunque el primero hable de proporción y el segundo de consecuencias.
+
+## Relaciones doctrinales
+
+- [[mal_intrínseco]]: la noción que el proporcionalismo debilita.
+- [[opción_fundamental]]: la antropología del yo trascendental con la que se combina en O'Connell.
+- [[consecuencialismo]]: la familia ética a la que pertenece.
+- [[virtud]]: el marco alternativo que propone Barron.
+- [[prudencia]]: la virtud que realmente gobierna el juicio moral concreto.
+- [[ley_natural]]: el orden al que se remite la evaluación del acto.
+
 ## Ver también
 
-[[consecuencialismo]], [[mal_intrínseco]], [[teleologismo_moral]], [[moral_cristiana]], [[opción_fundamental]]
+[[consecuencialismo]], [[mal_intrínseco]], teleologismo moral, [[moral_cristiana]], [[opción_fundamental]], [[timothy_oconnell]]
 
 ## Referencias
 

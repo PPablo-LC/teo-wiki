@@ -1,0 +1,61 @@
+---
+type: ResumenFuente
+title: "04. Capítulo 2 — El camino del amor en la misión de la Iglesia"
+fuente: The_Way_of_Love
+capítulo: 2
+timestamp: 2026-11-30
+description: "Schindler expone la caridad como participación en el amor trinitario y precisa la relación entre justicia y caridad, y la especificidad del servicio eclesial."
+tags: ["resumen", "caridad", "justicia", "eclesiología", "deus_caritas_est"]
+---
+
+# 04. Capítulo 2 — El camino del amor en la misión de la Iglesia
+
+## Conceptos básicos referenciados
+
+- [[caridad]] — participación en el amor misionero del Hijo; servicio esencial de la Iglesia
+- [[justicia]] — fin y criterio intrínseco de la política; nunca sustituye al amor
+- [[diakonia]] — junto al *kerygma-martyria* y la *leitourgia*, constitutiva de la Iglesia
+- [[eucaristía]] — «mística» sacramental de carácter social: no se puede poseer a Cristo para sí
+- [[razón]] — purificada por la fe; nunca neutral, ordenada al Logos que es amor
+- [[santos]] — Teresa de Calcuta, Delbrêl, Dorothy Day: la caridad hecha forma de vida
+- [[maría]] — el programa de vida que deja espacio a Dios y sirve al prójimo
+
+## El amor que «mueve el sol y las estrellas» y tiene rostro humano
+
+Schindler parte de la presentación que Benedicto XVI hizo de su encíclica con las palabras de Dante: la luz que es a la vez «the love that moves the sun and the other stars» (*Paraíso* 33,145). Esa luz y ese amor, en su unidad, «are the primordial creative powers that move the universe». En Dante hay Aristóteles —que «saw in eros the power that moves the world»— y algo «completely new and inconceivable for the Greek philosopher»: la revelación de Dios como «trinitarian circle of knowledge and love» (cap. 2).
+
+Dante vio además que ese Dios trinitario de amor tiene rostro humano, y corazón humano, en Jesucristo: muestra así la continuidad entre la fe cristiana y la búsqueda de la razón y de las religiones, y a la vez la novedad de un amor que llevó a Dios a «take on flesh and blood, the entire human being». El *érōs* de Dios no es sólo «primordial cosmic force»: es el amor que creó al hombre y que se inclina ante él, como el buen samaritano ante el herido (cap. 2).
+
+El amor es hoy una palabra muy manoseada, pero Benedicto insiste en retomarla y purificarla, para mostrar cómo la fe en ese amor puede volverse «a vision-understanding that transforms us». En una época en que «hostility and greed have become superpowers» y la religión se ha usado «to the point of deifying hatred», la encíclica sostiene que una «neutral rationality alone» ya no nos protege: «we need the living God, who loved us even to death» (cap. 2).
+
+La encíclica suelda los temas «Dios», «Cristo» y «Amor» para mostrar la humanidad de la fe, sobre todo mostrando cómo el *érōs* se transforma en *agápē*: amor al otro que ya no se busca a sí mismo, sino que se convierte en preocupación por el otro, dispuesto al sacrificio y abierto al don de una nueva vida humana. Ese *érōs* ordenado a la autotrascendencia del *agápē* se manifiesta primero «in an indissoluble matrimony between man and woman [that] finds its form rooted in creation», y en esa relación se ve sobre todo que «man is created for love». El Cantar y el Nuevo Testamento profundizan esa imaginería esponsal hasta el Logos encarnado que se hace alimento en la Eucaristía (cap. 2).
+
+La segunda parte subraya que el acto personal del *agápē* no puede quedar aislado: debe convertirse también en «an essential act of the Church as community» y requiere una forma institucional. Esa labor comunitaria no es «a form of social assistance that is casually added to the Church's reality», porque en su comunicación del amor al prójimo la caridad eclesial debe «make the living God in some way visible»: en la organización caritativa, «God and Christ must not be foreign words», y por eso «charitable commitment has a meaning that goes well beyond simple philanthropy» (cap. 2).
+
+## Justicia y caridad
+
+Las dos partes de la encíclica sólo se entienden como un todo. La unidad se ve en que Benedicto sitúa la misión caritativa de la Iglesia a la luz de la Trinidad y del envío del Hijo en el Espíritu: la caridad es participación en el amor misionero del Hijo en anticipación del don del Espíritu (DCE 19). Toda la actividad de la Iglesia expresa un amor que busca el bien integral del hombre —evangelización por la Palabra y los sacramentos, y promoción humana en los diversos ámbitos—, y el «servicio de la caridad» es el aspecto que la segunda parte aborda (cap. 2).
+
+**La «mística» sacramental de la Eucaristía es social.** La unión con Dios implica «union with all those to whom he gives himself. I cannot possess Christ just for myself... Communion draws me out of myself». El paso al doble mandamiento «is not simply a matter of morality»: «Faith, worship and ethos are interwoven as a single reality», y por eso «the usual contraposition between worship and ethics simply falls apart». Una Eucaristía que no pasa a la práctica concreta del amor «is intrinsically fragmented». Y la clave: «Love can be "commanded" because it has first been given» (DCE 14). De ahí las parábolas: el buen samaritano universaliza el concepto de prójimo sin volverlo abstracto, y en los más pequeños se encuentra a Jesús y en Jesús a Dios (DCE 15).
+
+**Los santos y María.** Los santos muestran la inseparabilidad de ambos amores: renuevan su capacidad de amar al prójimo en el encuentro eucarístico y ese encuentro gana realismo en el servicio (DCE 18). Benedicto subraya la necesidad urgente de la oración frente al activismo y la secularización de muchos agentes de caridad (DCE 36-37), y pone a María como revelación del sentido unificado del doble mandamiento: «My soul magnifies the Lord» expresa su programa —no ponerse en el centro, dejar espacio a Dios, encontrado en la oración y en el servicio—; sus gestos discretos en Caná la muestran como mujer que ama (DCE 41). «Those who draw near to God do not withdraw from men, but rather become truly close to them» (DCE 42).
+
+**La responsabilidad eclesial.** El amor al prójimo es responsabilidad de cada fiel y de toda la comunidad en cada nivel (DCE 20). La Iglesia lo vivió desde el principio (Hch 2,44-45) y lo organizó con el diaconado: los siete no debían cumplir la tarea «tantummodo technicum ministerium», sino ser hombres «full of the Spirit and of wisdom», de modo que el servicio social fuera a la vez «a spiritual service» (DCE 21). De ahí dos hechos esenciales: la triple responsabilidad de la Iglesia —anuncio (*kerygma-martyria*), sacramentos (*leitourgia*) y caridad (*diakonia*), que «presuppose each other and are inseparable»— y que la Iglesia es «God's family in the world», sin que la *caritas-agape* se limite a sus fronteras (DCE 25).
+
+**La objeción de la justicia.** Desde el siglo XIX se objeta que los pobres no necesitan caridad sino justicia, y que la caridad mantiene el *statu quo* (DCE 26). Benedicto concede parte de razón y mucho de error: la búsqueda de la justicia debe ser norma fundamental del Estado y garantizar a cada uno su parte según la subsidiaridad; la cuestión se agravó con la industrialización, la Iglesia tardó en advertirlo, pero surgieron órdenes religiosas dedicadas a pobres, enfermos y educación, y luego las encíclicas sociales, de *Rerum novarum* a *Centesimus annus* (DCE 27).
+
+De ahí los dos principios que Schindler examina con detalle: (a) «the just ordering of society and the State is a central responsibility of politics» (DCE 28a); (b) «love—caritas—will always prove necessary, even in the most just society» (DCE 28b). La distinción Iglesia-Estado, fundamental en el cristianismo y formulada por *Gaudium et spes* 36, «does not entail embrace of a purely juridical state»: la justicia sigue siendo «both the aim and the intrinsic criterion of all politics», que por naturaleza tiene que ver con la ética. Y la Iglesia no queda al margen: la razón práctica «needs constant purification» por el poder y los intereses, y ahí «politics and faith meet», porque la fe «is also a purifying force for reason itself» y le permite ser más plenamente ella misma (DCE 28).
+
+La doctrina social no da a la Iglesia poder sobre el Estado: formar estructuras justas no es su «statim officium», sino del ámbito de la política (DCE 29); pero tiene un «officium intermedium»: purificar la razón y despertar las fuerzas morales sin las cuales las estructuras justas no se establecen ni duran. Schindler conecta esto con la eclesiología de *communio* del Vaticano II: la Iglesia realiza su compromiso por la justicia no por medios jurídico-institucionales, sino como comunión de amor eucarístico-misionero, formando conciencias y suscitando la disposición a actuar (DCE 28a). Sigue vigente el compromiso con las «estructuras de pecado» denunciadas por Juan Pablo II; lo que cambia es el modo.
+
+La segunda principio añade que ningún Estado justo elimina la necesidad del amor: «There will always be suffering which cries out for consolation and help», y lo que más necesita el que sufre es «loving personal concern» (DCE 28b). Los «santos» contemporáneos de la caridad —Teresa de Calcuta, Madeleine Delbrêl, Dorothy Day— insisten en que el sufrimiento más hondo es la ausencia de sentido, y la encíclica lo dice: «Often the deepest cause of suffering is the very absence of God» (DCE 31c). El deber directo de trabajar por el orden justo corresponde a los laicos (DCE 29), cuya actividad política debe quedar animada por la caridad como «social charity»; y la razón a la que apelan no es neutral: está ordenada al amor (DCE 10), que tiene su primer sentido en el matrimonio y, en el Nuevo Testamento, en la Eucaristía (cap. 2).
+
+**La especificidad de la caridad eclesial.** La encíclica reafirma la cooperación con otras agencias caritativas y entre Estado e Iglesia (DCE 30). El aumento de organizaciones dedicadas a las necesidades humanas se debe a que el mandato del amor está inscrito por el Creador en la naturaleza humana y a la presencia del cristianismo en el mundo; por eso la caridad eclesial debe conservar su esplendor «and does not become just another form of social assistance» (DCE 31). Sus notas: competencia profesional, que es requisito primario pero «sola non sufficit», y antes que nada una «formation of the heart» (*cordis formatio*), porque la atención técnicamente correcta no basta (DCE 31a); independencia de partidos e ideologías, sin servir a estrategias mundanas (DCE 31b), con la crítica a las filosofías del progreso y al marxismo que rechazan la caridad por considerarla obstáculo; y no proselitismo: el amor es libre y no se practica para lograr otros fines, pero eso no significa dejar a Dios y a Cristo al margen, porque «often the deepest cause of suffering is the very absence of God» (DCE 31c).
+
+Schindler añade una tesis propia: la formación del corazón no es una intención sobreañadida a métodos seculares intactos; es la actividad misma la que cambia en su forma interior cuando es asumida por cristianos, como se ve en los santos de la caridad, en los que el «cómo» y el «qué» del servicio, y hasta el sentido de la competencia, se transforman. Esa transformación afecta también a las instituciones: la justicia exige, por ejemplo, colocar a los niños abandonados en matrimonios monógamos entre un hombre y una mujer, e integrar la asistencia en la enseñanza entera de la Iglesia. No es insensibilidad ante el sufrimiento, sino protección del *érōs* más profundo de cada persona —también de los más débiles—, cuyo anhelo se realiza sólo si se integra en el *agápē* que en Jesús toma la forma del sacrificio hasta la muerte (cap. 2).
+
+## Fuente original
+
+*The Way of Love*, cap. 2, «The Way of Love in the Church's Mission to the World», por David L. Schindler, decano y catedrático Gagnon de Teología Fundamental en la sesión americana del Instituto (San Francisco: Ignatius Press, 2006).
+
+Secciones del capítulo: I. El amor que «mueve el sol y las estrellas» y tiene rostro y corazón humanos; II. La relación entre justicia y caridad y la especificidad de la actividad caritativa de la Iglesia (1. la «mística» sacramental de la Eucaristía; 2. los santos y María; 3. la responsabilidad eclesial; 4. justicia y caridad; 5. la especificidad de la caridad eclesial); Bibliografía.

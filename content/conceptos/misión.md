@@ -79,6 +79,16 @@ Para articular las formas concretas de la misión recurre a Balthasar, que disti
 
 El horizonte es el theo-drama: Dios es autor y director de un drama que implica toda la creación y quiere que cada uno encuentre su papel; la tragedia del pecado es preferir el ego-drama, «insistir en el papel protagonista del drama que yo escribo y dirijo».
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+La misión, en Barron, se comprende desde el **theo-drama** de Balthasar: la misión temporal de Cristo manifiesta su procesión eterna desde el Padre, y cada ser humano recibe una misión única que de algún modo sirve y refleja la de Cristo. La vocación no es un añadido extrínseco: es el lugar donde la libertad se inserta en el drama divino (cap. 6).
+
+De ahí la fórmula que Barron toma de Rohr y resignifica: «your life is not about you». En su versión, no conduce a la disolución cósmica del yo, sino a la obediencia al director del drama: «we must surrender to the goodness and wisdom of the director who sees and grasps both» el escenario y el libreto (cap. 6).
+
+La misión tiene forma cruciforme. Encontrarse a sí mismo coincide con amar como Cristo ama, y eso exige salir del propio centro: «He who finds his life will lose it, and he who loses his life for my sake will find it» (Mt 10,39). El que existe completamente para el bien del otro —el «esclavo»— es Dios mismo, cuyo ser es don radical al mundo (cap. 6).
+
+En la Iglesia, esa misión se despliega como evangelización: mostrar la belleza de Cristo desde dentro de la tradición, con la narración, el arte y las obras de misericordia como caminos concretos (caps. 1 y 4).
+
 ## Distinciones importantes
 
 - **Misión ad gentes**: anuncio inicial a quienes no conocen a Cristo

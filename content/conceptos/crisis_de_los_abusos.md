@@ -55,7 +55,7 @@ La crisis de los abusos afecta a la [[eclesiología]] entera: a la comprensión 
 
 ## Ver también
 
-[[abuso_sexual_de_menores]], [[protección_de_menores_en_la_iglesia]], [[cultura_cero_abuso]], [[abuso_de_autoridad]], [[abuso_espiritual]], [[acompañamiento_de_víctimas]], [[reparación_integral]], [[verdad_justicia_y_sanacion]], [[reforma_de_la_iglesia]], [[sacerdocio_ministerial]], [[clericalismo]], [[corresponsabilidad]], [[escándalo]], [[letter_to_a_suffering_church]]
+[[abuso_sexual_de_menores]], [[protección_de_menores_en_la_iglesia]], [[cultura_cero_abuso]], [[abuso_de_autoridad]], [[abuso_espiritual]], [[acompañamiento_de_víctimas]], [[reparación_integral]], [[verdad_justicia_y_sanacion]], [[reforma_de_la_iglesia]], [[sacerdocio_ministerial]], [[clericalismo]], [[corresponsabilidad]], [[escándalo]], [[crisis_de_la_iglesia]], [[letter_to_a_suffering_church]]
 
 ## Referencias
 

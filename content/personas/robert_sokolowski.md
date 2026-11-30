@@ -79,7 +79,7 @@ La influencia de Sokolowski en Barron se manifiesta en varios aspectos centrales
 - Se relaciona con la [[sensibilidad_católica]] como disposición filosófica
 - Se conecta con la [[prioridad_de_cristo]] como respuesta al experiencialismo
 - Se nutre de la tradición tomista y de la fenomenología husserliana
-- Su concepto de «Dios más el mundo no es mayor que Dios solo» fundamenta la [[no_competitividad_divina]]
+- Su concepto de «Dios más el mundo no es mayor que Dios solo» fundamenta la [[trascendencia_no_competitiva]]
 - Se articula con la [[hermenéutica_bíblica]] en la medida en que las distinciones filosóficas sirven para interpretar la Escritura
 
 ## Ver también

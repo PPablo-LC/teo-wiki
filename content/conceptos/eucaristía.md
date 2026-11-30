@@ -565,6 +565,14 @@ Su aportación más original es la **escala de la comunión**: comulgar es recib
 
 **Comunión y victimidad.** La Eucaristía no es solo incorporación a la vida de Cristo, sino también a su muerte; sin la prolongación del sacrificio en el cuerpo del sacerdote queda solo un recuerdo especulativo. No existe una «Misa de las seis»: lo que se presenta místicamente en la Misa de la mañana debe presentarse corporalmente a lo largo del día (cap. 16).
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Levering lee la eucaristía barroniana como el punto en que su teología y su vida cristocéntricas alcanzan su plenitud: lo que Barron dice del sacramento es, en el fondo, cristología. De ahí la tesis de que «the Eucharist is not a luxury but a necessity, for without it we would, in the spiritual sense, starve to death», que la pandemia, con las iglesias cerradas y las misas televisadas, volvió casi escandalosa (cap. 3).
+
+El sacrificio eucarístico recapitula toda la historia sacrificial de Israel —de Noé y Abraham a David e Isaías— y la hace presente en la misa; por eso «we don't fully understand who Jesus is until we sit down with him at the sacred, sacrificial banquet that makes present his saving cross». La presencia real, a su vez, es prolongación sacramental de la densidad física de la Encarnación (Ireneo): sin ella la eucaristía no sería la autoofrenda de Cristo ni nuestra participación en su cruz y, por ella, en su resurrección gloriosa (cap. 3).
+
+El criterio hermenéutico de Levering es que el libro de Barron sobre la eucaristía es un libro sobre Jesús, cumplimiento de las alianzas y anticipo del banquete mesiánico en que Dios será todo en todos (cap. 3).
+
 ## Distinciones importantes
 
 - **Transubstanciación**: cambio de sustancia, permaneciendo los accidentes

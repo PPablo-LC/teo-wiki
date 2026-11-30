@@ -166,6 +166,14 @@ Sheen aborda la providencia desde la Sexta Palabra, «It is finished» (Jn 19,30
 
 La providencia, sin embargo, no suprime la cooperación humana. La obra de la redención está terminada por Cristo, pero la aplicación a cada vida no: «our masterpiece — a happy death — must be prepared for by practice» (cap. 45). El plan de Dios incluye la cruz diaria, la hora de la mortificación y la confianza que permanece cuando no hay pruebas visibles (caps. 45 y 49).
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Para Barron la providencia no es intervención puntual sino gobierno no invasivo: en 2 Samuel «God is consistently portrayed as acting noninvasively through a bevy of ordinary and secondary agents», de modo que la ascensión de David se lee como acción divina a través de causas segundas (cap. 6). El presupuesto es su teocentrismo no competitivo: un Dios que no es un ente entre entes puede mover la historia sin desplazar la libertad de los agentes (caps. 2 y 6).
+
+La contrapartida espiritual es la confianza: la existencia cristiana se entiende como vida sostenida por un plan que no coarta, y el discernimiento de los propios dones y de las circunstancias concretas es el modo de habitarlo. En las catedrales encuentra la imagen de esa existencia: la vida cristiana como participación en el misterio y la providencia de Dios, no como proyecto autónomo (caps. 4 y 6).
+
+Levering subraya que esa confianza no es fatalismo: como el Dios providente se revela en la cruz como amor autoentregado, el mal y la libertad humana siguen siendo reales, pero no tienen la última palabra (cap. 6).
+
 ## Distinciones importantes
 
 - **Providencia (razón del orden) vs. gobierno (ejecución del orden)**: la primera es eterna; la segunda, temporal.

@@ -106,6 +106,14 @@ La belleza no es tan subjetiva como se supone: el gusto por un plato es merament
 
 Por eso la belleza es «quizá hoy la ruta privilegiada de evangelización», y por eso el arte sacro —la Capilla Sixtina, Chartres, *Guernica*, las Misioneras de la Caridad en Calcuta— obra una alquimia en el alma que despierta el deseo de participar e imitar. A ello se une la narración: no hay relato más bello ni más poderoso que el que presenta la Escritura entera —el Creador que por amor envía a su Hijo para elevar a los hombres caídos a su propia vida—.
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+En la evangelización de Barron la belleza **viene primero**, porque lo bello atrae y abre al bien y a la verdad. Su tesis, tomada de Tomás, Platón, Agustín, Dante, Maritain y Joyce, es que «God is a maker of beautiful things»: la belleza no es un adorno del cristianismo, sino una de sus ideas rectoras (cap. 1).
+
+El teólogo hace algo semejante al artista: cuenta historias e interpreta las de la cultura, porque el artista es quien «scouts out and describes moments of beauty, times when the harmony and essentiality of a thing or event shines with revelatory brightness» (cap. 1). De ahí que Barron evangelice con Dylan, el cine y la cultura popular, y que su apologética empiece a menudo por relatos culturalmente valorados que se abren al Evangelio.
+
+*Heaven in Stone and Glass* (2000) desarrolla la lección de las catedrales góticas: son «embodiments and expressions of Christ», catequesis visual donde la luz, el rosetón, la cruz y la verticalidad enseñan la fe. Barron deplora que las iglesias recientes se hayan vuelto «largely empty spaces, void of imagery and color, places where people gather but not places that, themselves, tell a story» (cap. 4). La belleza que le interesa no es esteticismo vago: es la que brilla en la tradición católica en cuanto transmite el Evangelio, como muestra la conversión de Claudel ante el rosetón norte de Notre-Dame (cap. 4).
+
 ## Relaciones doctrinales
 
 La belleza se relaciona con el [[arte_sacro]], con [[dios]] como fuente de toda belleza, con la [[gloria]] divina, y con la [[cultura]] como expresión de la creatividad humana elevada por la gracia.

@@ -335,6 +335,14 @@ Para los **matrimonios difíciles** —alcoholismo, infidelidad, mal genio— la
 
 (LIWL, 12_for_better_or_worse)
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Comentando los capítulos 7, 8 y 9 de *Amoris Laetitia*, Barron acepta la concepción del matrimonio como templo donde habita la Trinidad (AL 314): los esposos se aman no solo entre sí sino en Dios, y es ese amor el que los une, porque sin Dios el vínculo puede volverse «shared egotism». Los hijos no sirven a los fines de los padres sino que han de ser amados en Dios, pues «the love of family must be subordinated to a higher and more expansive love», o la familia se derrumba bajo el peso de sí misma (cap. 5).
+
+De ahí su lectura del #MeToo: lo que encendió la indignación legítima de las mujeres fue «the use of sexuality as an expression of pure power and domination», el divorcio entre sexo y cualquier forma de fidelidad, compromiso y amor; la respuesta no es una moral de la sospecha sino la comprensión católica del matrimonio como don recíproco y permanente (cap. 5).
+
+Levering subraya que esta ética nupcial es cristocéntrica y no meramente natural: el amor conyugal se entiende desde el amor de Cristo a la Iglesia y se ordena a la alabanza de Dios, de modo que la familia sana en la medida en que su amor se deja ampliar por el de Dios (cap. 5).
+
 ## Distinciones importantes
 
 - **Matrimonio como contrato natural vs. como sacramento**: entre bautizados, el contrato válido es ipso facto sacramento

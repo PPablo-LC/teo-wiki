@@ -3,7 +3,7 @@ tags:
   - meta
   - index
 title: Wiki Index
-updated: '2026-11-29'
+updated: '2026-11-30'
 note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts/regenerar-indice.py'
 ---
 
@@ -76,6 +76,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[actitud_penitente_vs._autoperdón]]
 - [[actividad_misionera]]
 - [[actividades_moralmente_indiferentes]]
+- [[activismo]]
 - [[acto]]
 - [[acto_administrativo_canónico]]
 - [[acto_conyugal]]
@@ -528,6 +529,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[cobardía]]
 - [[codicia]]
 - [[coherencia]]
+- [[coinherencia]]
 - [[colación_canónica]]
 - [[colegialidad_episcopal]]
 - [[colegio_apostólico]]
@@ -789,6 +791,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[crisis]]
 - [[crisis_de_fe]]
 - [[crisis_de_identidad]]
+- [[crisis_de_la_iglesia]]
 - [[crisis_de_la_teología_moral]]
 - [[crisis_de_los_abusos]]
 - [[crisis_del_mundo_moderno]]
@@ -928,6 +931,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[demonios]]
 - [[demonología]]
 - [[demostracion_de_la_existencia_de_dios]]
+- [[deontologismo]]
 - [[dependencia_de_dios]]
 - [[deporte]]
 - [[deposición]]
@@ -1055,6 +1059,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[diócesis]]
 - [[dios]]
 - [[dios_con_nosotros]]
+- [[dios_no_competitivo]]
 - [[dios_oculto]]
 - [[dios_padre]]
 - [[dirección_espiritual]]
@@ -1259,6 +1264,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[eros]]
 - [[eros_y_ethos]]
 - [[error]]
+- [[escalera_de_jacob]]
 - [[escándalo]]
 - [[escándalo_de_la_cruz]]
 - [[escapulario]]
@@ -2562,6 +2568,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[palabra_humana]]
 - [[palabras_de_cristo_en_la_cruz]]
 - [[pan]]
+- [[pan_de_la_presencia]]
 - [[pan_de_vida]]
 - [[pan_eucarístico]]
 - [[panteísmo]]
@@ -3178,6 +3185,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[sacrificio_de_la_misa]]
 - [[sacrificio_eucarístico]]
 - [[sacrificio_expiatorio]]
+- [[sacrificio_vivo]]
 - [[sacrilegio]]
 - [[sacrosanctum_concilium]]
 - [[sagacidad]]
@@ -3484,6 +3492,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[teología_nupcial]]
 - [[teología_pastoral]]
 - [[teología_política]]
+- [[teología_posliberal]]
 - [[teología_trinitaria]]
 - [[teólogo]]
 - [[tercer_mandamiento]]
@@ -3499,6 +3508,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[testimonio_cristiano]]
 - [[tetragrama]]
 - [[theo-drama]]
+- [[theo_drama]]
 - [[theotokos]]
 - [[tibieza]]
 - [[tiempo]]
@@ -3797,6 +3807,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[vocación_religiosa]]
 - [[vocación_sacerdotal]]
 - [[vocación_universal_a_la_santidad]]
+- [[vocaciones_sacerdotales]]
 - [[voluntad]]
 - [[voluntad_angélica]]
 - [[voluntad_de_cristo]]
@@ -3859,6 +3870,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[agustín_de_hipona]]
 - [[ajab]]
 - [[ajaz]]
+- [[alasdair_macintyre]]
 - [[albino_menéndez-reigada]]
 - [[alcuino_de_york]]
 - [[alejandro_iii]]
@@ -3891,6 +3903,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[asa]]
 - [[atalía]]
 - [[augusto_del_noce]]
+- [[avery_dulles]]
 
 ### B (Personas)
 
@@ -3933,6 +3946,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[benedicto_xv]]
 - [[benedicto_xvi]]
 - [[bernadette_soubirous]]
+- [[bernard_lonergan]]
 - [[bernhard_häring]]
 - [[betsabé]]
 - [[billy_swan]]
@@ -3946,6 +3960,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[brenda_lorena_garcía]]
 - [[brett_salkeld]]
 - [[brian_farrell]]
+- [[bruce_marshall]]
 - [[burke_masters]]
 
 ### C (Personas)
@@ -4003,6 +4018,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[dante_alighieri]]
 - [[david]]
 - [[david_rinaldi]]
+- [[deborah_savage]]
 - [[demóstenes]]
 - [[descartes]]
 - [[deuteroisaías]]
@@ -4019,6 +4035,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[edward_bouverie_pusey]]
 - [[edward_feser]]
 - [[edward_gibbon]]
+- [[edward_schillebeeckx]]
 - [[elías]]
 - [[elipando]]
 - [[eliseo]]
@@ -4070,6 +4087,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[gelasio_i]]
 - [[geoffrey_chaucer]]
 - [[georg_wilhelm_friedrich_hegel]]
+- [[george_lindbeck]]
 - [[george_orwell]]
 - [[george_pell]]
 - [[george_weigel]]
@@ -4146,6 +4164,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[jason_paone]]
 - [[jean_danielou]]
 - [[jean_guitton]]
+- [[jean_luc_marion]]
 - [[jeconías]]
 - [[jehoyadá]]
 - [[jehú]]
@@ -4165,6 +4184,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[john_henry_newman]]
 - [[john_keble]]
 - [[john_neumann]]
+- [[john_p_meier]]
 - [[john_stuart_mill]]
 - [[jonathan_askonas]]
 - [[jorge_loring]]
@@ -4268,6 +4288,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 
 ### N (Personas)
 
+- [[n_t_wright]]
 - [[naamán]]
 - [[nabot]]
 - [[nabucodonosor]]
@@ -4344,6 +4365,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[ricardo_blázquez]]
 - [[riccardo_pampuri]]
 - [[richard_declue]]
+- [[richard_rohr]]
 - [[richard_whittington]]
 - [[robert_barron]]
 - [[robert_cording]]
@@ -4529,6 +4551,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[thomas_merton]]
 - [[thomas_o'loughlin]]
 - [[tihámer_tóth]]
+- [[timothy_oconnell]]
 - [[timothy_omalley]]
 - [[tod_worner]]
 - [[tom_hoopes]]
@@ -4593,6 +4616,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[advent_meditations_with_fulton_j_sheen]]
 - [[affezione_e_dimora]]
 - [[allorigine_della_pretesa_cristiana]]
+- [[amoris_laetitia]]
 - [[and_now_i_see]]
 - [[aparecida]]
 - [[arguing_religion]]
@@ -4827,6 +4851,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[the_priest_is_not_his_own]]
 - [[the_priority_of_christ]]
 - [[the_strangest_way]]
+- [[the_theology_of_robert_barron]]
 - [[thomas_aquinas_spiritual_master]]
 
 ### U (Documentos)

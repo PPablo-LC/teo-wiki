@@ -120,6 +120,14 @@ Elementos centrales en REG:
   razonable que se verifica en la [[experiencia]]; la razón es la medida
   del «proprio» del hombre (09).
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Barron defiende el carácter racional de la fe sin contraponer verdad y belleza: evangelizar por la verdad y evangelizar por la belleza no se oponen (cap. 1). Su argumento más técnico es el de la contingencia: una serie de causas contingentes ordenadas *per se* —las que deben actuar ahora para producir el efecto— no puede remontarse al infinito y exige un ser necesario, infinitamente actual, que no es «la materia del cosmos» ni una «nada» cuántica; no es un «Dios de los huecos», porque trasciende la cadena causal como su fuente y solo se conoce metafísicamente (cap. 1).
+
+Con Éx 3 añade que «I Am cannot be defined; he is not a being among many, not the highest instance of the genus of existing things»: precisamente por no delimitarse puede acercarse sin amenazar la libertad ni el ser, como la zarza que arde sin consumirse (cap. 1).
+
+Levering subraya el punto epistemológico: para Barron no hay una «razón natural» neutra fuera del Verbo y, menos aún, fuera del Verbo encarnado; la filosofía verdadera no contradice la teología revelada, y cuando la teología no tiene lugar en la universidad, todo el espectro del saber queda distorsionado (caps. 1 y 3).
+
 ## Distinciones importantes
 
 - **Razón natural**: capacidad de conocer verdades accesible a la naturaleza humana sin revelación

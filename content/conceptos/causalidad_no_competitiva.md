@@ -1,50 +1,26 @@
 ---
 type: Concepto Teológico
 title: "Causalidad no competitiva"
-description: "Principio tomista según el cual la causalidad divina funda y posibilita la causalidad creada, sin competir con ella ni anularla."
+description: "Voz consolidada en «trascendencia no competitiva»; se conserva como redirección para no romper los enlaces existentes."
 tags: ["metafísica", "providencia", "tomismo", "libertad"]
-timestamp: "2026-11-24"
+timestamp: "2026-11-30"
+aliases: ["causalidad no competitiva", "causalidad primaria y secundaria"]
 ---
 
 # Causalidad no competitiva
 
 > Área: Metafísica / Teología dogmática
-> Última actualización: 2026-11-24
+> Última actualización: 2026-11-30
 
-## Definición
+## Redirección
 
-La causalidad no competitiva afirma que Dios, causa primera y universal, no actúa en competencia con las causas segundas creadas. Su acción no ocupa el mismo «espacio causal» que la criatura: antes bien, la funda, la sostiene y la hace capaz de obrar.
+Esta voz designa la formulación metafísica del mismo principio que [[trascendencia_no_competitiva]], artículo canónico que reúne el material con todas sus fuentes. El contenido que antes tenía esta página se conserva íntegro allí: la distinción entre causalidad primaria y secundaria, el rechazo del deísmo y del ocasionalismo, la relación entre gracia y libertad, la eficacia de la oración dentro de la providencia y la exposición de *The Mystery of God* (lección 4), que ahora forma la sección «### Según *The Mystery of God* (TMO)».
 
-## Desarrollo doctrinal
-
-Este principio evita dos errores opuestos. El deísmo aleja a Dios de la acción creada, como si tras crear el mundo lo dejara funcionar solo. El ocasionalismo, en cambio, absorbe la causalidad creada en Dios, negando la eficacia real de las criaturas. La doctrina católica sostiene que Dios obra en todo, y precisamente por eso las criaturas obran verdaderamente.
-
-En el ámbito humano, la causalidad no competitiva es clave para pensar la relación entre gracia y libertad, providencia y oración, gobierno divino y responsabilidad moral. Dios no necesita disminuir la criatura para manifestar su poder; su omnipotencia se muestra también comunicando causalidad real.
-
-## Perspectivas por fuente
-
-### Según *The Mystery of God* (TMO)
-
-En la lección sobre providencia, Barron y Horn explican que Dios crea y sostiene el universo mediante causalidad primaria, mientras las criaturas actúan por causalidad secundaria. Frente al deísmo, la teología del proceso y el ocasionalismo, presentan la posición tomista: la acción de Dios no desplaza la acción de la criatura, sino que la hace posible. Así se puede afirmar que Dios gobierna el mundo sin anular la libertad humana, y que la oración es realmente eficaz porque Dios la incluye como causa dentro de su providencia [TMO, 04, lín. 5-51].
-
-## Distinciones importantes
-
-- **Causalidad primaria / secundaria**: Dios es causa universal del ser y del obrar; las criaturas son causas reales en su orden.
-- **Providencia / determinismo cerrado**: el gobierno divino no elimina la contingencia ni la libertad.
-- **Oración eficaz / intervención mágica**: la oración obra dentro de la providencia, no como fuerza que obliga a Dios desde fuera.
-
-## Relaciones doctrinales
-
-- [[providencia]]: Dios gobierna todas las cosas por su causalidad universal.
-- [[libre_albedrío]]: la libertad creada no compite con la causalidad divina.
-- [[gracia]]: la acción de Dios en el alma no destruye la acción humana, sino que la eleva.
-- [[creación]]: las criaturas reciben de Dios no solo el ser, sino la capacidad de obrar.
+Se mantiene el archivo para que los enlaces ya escritos a [[causalidad_no_competitiva]] resuelvan y lleguen al artículo canónico.
 
 ## Ver también
 
-- [[omnipotencia]]
-- [[causalidad]]
-- [[oración]]
+[[trascendencia_no_competitiva]], [[dios_no_competitivo]], [[omnipotencia]], [[causas_segundas]], [[oración]], [[gracia]], [[libre_albedrío]]
 
 ## Referencias
 

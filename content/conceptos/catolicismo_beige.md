@@ -61,6 +61,14 @@ Cush identifica tres componentes del catolicismo beige:
 
 - **Francisco, *Evangelii Gaudium* (2013):** El Papa Francisco critica el «prospectivismo clerical» y el «prosaísmo pastoral» que reducen la fe a moralismo.
 
+### Según *The Theology of Robert Barron* (TBRB)
+
+Levering documenta que el término lo acuñó Barron antes de que Greeley lo popularizara en *The Catholic Revolution* (2004), donde describe la «segunda revolución» postconciliar: la prohibición de estatuas, vidrieras, velas votivas, crucifijos y arte figurativo; el arrinconamiento del rosario, los ángeles, los santos, el purgatorio y María; la sustitución de la herencia imaginativa católica por «cold and cliché-ridden textbooks» y un catolicismo «colorless, odorless, tasteless, unimaginative, unpoetic» (cap. 1).
+
+Greeley subraya que nada de eso lo ordenó el Concilio: «The Council never said, never even hinted that Catholic churches should be made to look like Protestant churches or Quaker meeting halls». Barron hace suyo el diagnóstico y lo radicaliza: el beige es «the parish-level fruit of Rahnerian religious liberalism», porque empieza por la experiencia religiosa en vez de por el relato bíblico y la gran cultura católica, y el resultado es «a relative banalization and watering-down» (cap. 1).
+
+En «The Trouble with a Beige Catholicism» (2000) añade la clave kierkegaardiana: si el cristianismo no es falso, ha de estar marcado por «prickliness, colorfulness, and spicy uniqueness». El remedio no es moderar, sino recuperar prácticas densas —el rosario tanto como las obras de misericordia— y sostener los dos polos, dogma y experiencia, sin quedarse en una síntesis insípida (cap. 1).
+
 ## Distinciones importantes
 
 - **Catolicismo beige vs. conservadurismo:** El conservadurismo puede ser intelectualmente riguroso y estéticamente bello. El catolicismo beige es mediocre en todos los sentidos.
@@ -81,6 +89,7 @@ Cush identifica tres componentes del catolicismo beige:
 - [[ortodoxia_afirmativa]]
 - [[sensibilidad_católica]]
 - [[evangelización]]
+- [[crisis_de_la_iglesia]]
 
 ## Referencias
 
