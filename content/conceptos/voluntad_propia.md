@@ -8,6 +8,9 @@ timestamp: 2026-12-01
 
 # Voluntad propia
 
+> Área: Moral / Antropología teológica
+> Última actualización: 2026-12-01
+
 ## Definición
 
 La **voluntad propia** es la capacidad del ser humano de querer: la facultad de ordenar sus deseos hacia fines y de adherirse a bienes, incluida la voluntad de Dios. Es la voluntad como acto del hombre, distinta de la voluntad divina pero creada y capacitada por ella.
@@ -22,22 +25,26 @@ Jesús ejemplifica la sumisión de la voluntad propia: «...siendo él mismo sum
 
 ### Según la Sagrada Escritura
 
-- **Fil 2,5-11**: la sumisión voluntaria de la voluntad humana en la obediencia redentora.
-- **Rom 5,5-6**: la gracia produce justicia, capacitando a la voluntad humana para amar y obrar.
-- **Heb 10,5-7**: la fe aguanta las penas y sostiene la esperanza.
-
-### Según la Summa Theologiae
-
-- **SmTh II-I, q. 14**: la voluntad humana y su relación con la razón y con Dios.
+- **Fil 2,5-11**: Cristo, «sumiso hasta la muerte, y la muerte de la cruz», es el modelo de la voluntad humana entregada al Padre.
+- **Rom 5,5-6**: «la esperanza no defrauda, porque el amor de Dios ha sido derramado en nuestros corazones por el Espíritu Santo»; cuando aún éramos débiles, Cristo murió por nosotros: la gracia capacita a la voluntad para amar y obrar.
+- **Heb 10,5-7**: Cristo dice al entrar en el mundo: «he aquí que vengo para hacer tu voluntad, oh Dios»; la obediencia, no la fe como aguante de las penas, es el centro del pasaje.
 
 ### Según el Catecismo
 
-- **CEC §2515**: la dignidad de la persona como fundamento de la responsabilidad voluntaria.
+- **CEC 1738**: la libertad se ejercita en las relaciones humanas; el derecho al ejercicio de la libertad es «una exigencia inseparable de la dignidad de la persona humana, especialmente en materia moral y religiosa».
+
+### Según el Concilio Vaticano II
+
+- ***Gaudium et Spes*, n. 14**: la dignidad humana pide glorificar a Dios en el cuerpo y no someterse a las inclinaciones del pecado; la voluntad se ordena al bien cuando reconoce al Creador.
+
+### Según la Summa Theologiae
+
+- **SmTh I, q. 82**: la voluntad como potencia apetitiva; **I-II, q. 9**: el entendimiento mueve la voluntad presentándole el bien como motivo.
 
 ## Distinciones importantes
 
 - **Voluntad propia vs. voluntad divina**: la primera es la capacidad del hombre de querer; la segunda es la voluntad de Dios como fin.
-- **Voluntad propia vs. voluntad de Cristo**: la de Cristo incluye la sumisión redentora; la del hombre es creata y capacitada por la gracia.
+- **Voluntad propia vs. voluntad de Cristo**: la de Cristo incluye la sumisión redentora; la del hombre es creada y capacitada por la gracia.
 - **Voluntad propia y ordenación**: la razón y la fe ordenan la voluntad hacia el bien; la desordenación es la falta de amor.
 
 ## Relaciones doctrinales
@@ -56,5 +63,6 @@ Jesús ejemplifica la sumisión de la voluntad propia: «...siendo él mismo sum
 ## Referencias
 
 - Fil 2,5-11; Rom 5,5-6; Heb 10,5-7
-- Santo Tomás de Aquino, *Summa Theologiae*, II-I, q. 14
-- Concilio Vaticano II, *Gaudium et Spes*, n. 14
+- Santo Tomás de Aquino, *Summa Theologiae*, I, q. 82; I-II, q. 9
+- CEC 1738
+- Concilio Vaticano II, *Gaudium et Spes*, n. 14 (la dignidad humana pide glorificar a Dios en el cuerpo)

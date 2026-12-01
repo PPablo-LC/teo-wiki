@@ -85,7 +85,7 @@ El libro entero está construido sobre la convicción de que Cristo es una **pre
 
 Referencia: `wiki/Resúmenes/Sulle_tracce_di_Cristo_capitulos/09_jerusalen.md`.
 
-### Giussani — *Una presenza che cambia* (UPC)
+### Según *Una presenza che cambia* (UPC)
 
 El título del volumen es la tesis: la presencia **cambia**. No se trata de un recuerdo piadoso sino de una presencia viviente que se puede percibir: «Cristo no es un nombre, ni siquiera una idea, ni un ideal: es una presencia viviente, que se ve, se toca, se siente» (cap. 16).
 

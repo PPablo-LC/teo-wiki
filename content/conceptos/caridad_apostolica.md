@@ -8,37 +8,45 @@ timestamp: 2026-12-01
 
 # Caridad apostólica
 
+> Área: Moral / Espiritualidad
+> Última actualización: 2026-12-01
+
 ## Definición
 
-La **caridad apostólica** es la forma de caridad vivida en el apostolado: la entrega de la vida y los bienes al servicio del prójimo, inspirada en el mandamiento del amor (Mt 25,40) y ejercida por los apóstoles en la comunidad primitiva.
+La **caridad apostólica** es la forma de caridad vivida en el apostolado: el amor de Cristo que apremia a evangelizar y a servir, entregando la vida y los bienes al servicio del prójimo. Es «como el alma de todo apostolado» (*Apostolicam Actuositatem*, n. 3).
 
 ## Desarrollo doctrinal
 
-La caridad apostólica se manifiesta en los relatos apostólicos: la comunidad de Roma se entrega «con gran intensidad» (2 Cor 13,13), y Pablo describe los «sacrificios de alabanza... por los santos» que son «sacrificios espirituales» (1 Cor 14,26). La caridad no es un sentimiento aislado sino la operación del amor en la misión: «...que nada se haga por el apóstol en persona, sino por la caridad...» (1 Cor 9,3).
+La caridad apostólica se manifiesta en la comunidad primitiva: los creyentes «perseveraban en la enseñanza de los apóstoles, en la comunión, en la fracción del pan y en las oraciones» y «los que creían estaban juntos y lo tenían todo en común» (Hch 2,42-47). El Señor se identifica con los necesitados: «cuanto hicisteis a uno de estos hermanos míos más pequeños, a mí me lo hicisteis» (Mt 25,40; cf. CEC 1932). Pablo, por su parte, no predica «a sí mismo», sino «a Cristo Jesús como Señor» y «nosotros como siervos vuestros por Jesús» (2 Cor 4,5); en el servicio a los santos se ofrecen «hostias espirituales» (cf. 1 P 2,5; LG 10) y todo se hace «para edificación del cuerpo en la caridad» (Ef 4,16; cf. *Apostolicam Actuositatem*, n. 3).
 
-La doctrina moral y espiritual ha sistematizado la caridad como virtud teologal: el Catecismo la ubica entre las virtudes (nn. 1822-1829), la extiende a la caridad fraterna (nn. 1931-1937) y la vincula con el mandamiento (n. 2447). La *Summa Theologiae* la desarrolla como «ordo caritatis» (II-II, q. 25-27, q. 26), y la Tercera Parte de la Teología de la Perfección Cristiana la contempla en su segunda parte.
+La doctrina moral y espiritual ha sistematizado la caridad como virtud teologal: el Catecismo la ubica entre las virtudes (CEC 1822-1829), la extiende a la caridad fraterna (CEC 1931-1937) y la vincula con las obras de misericordia (CEC 2447). La *Summa Theologiae* la desarrolla en el «orden de la caridad» (II-II, q. 25-27), y Royo Marín muestra que es imposible amar de verdad al prójimo sin la práctica del apostolado (TPCr, III, lib. II, cap. IV-V).
 
 ## Perspectivas por fuente
 
 ### Según la Sagrada Escritura
 
-- **Mt 25,40**: «El que tiene estos hermanos que son menores que él, y no le da de su pan, ¿cómo puede llamarlo hijo de Dios?».
-- **Mt 25,31-46; Jn 13,34-35; 1 Jn 3,16-18; 1 Jn 4,20-21**: la caridad al prójimo como condición de la ciudad bienaventurada.
-- **2 Cor 13,13; Gal 2,42-47; 1 Cor 12,27-31**: la entrega apostólica y los sacrificios de amor.
+- **Mt 25,31-46**: «cuanto hicisteis a uno de estos hermanos míos más pequeños, a mí me lo hicisteis» (v. 40); el servicio a los necesitados es servicio a Cristo.
+- **Jn 13,34-35; 1 Jn 3,16-18; 1 Jn 4,20-21**: el mandamiento nuevo, la Caridad que da la vida y el amor a Dios que se verifica en el hermano.
+- **Hch 2,42-47**: la comunidad primitiva persevera en la enseñanza de los apóstoles y pone los bienes en común.
+- **2 Cor 4,5; 1 Cor 12,27-31**: Pablo anuncia a Cristo Señor y se presenta como siervo; los dones se ordenan al bien común y al amor.
 
 ### Según el Catecismo
 
-- **CEC §1822-1829**: la caridad como virtud teologal.
-- **CEC §1931-1937**: la caridad fraterna.
-- **CEC §2447**: el mandamiento de caridad.
+- **CEC 1822-1829**: la caridad como virtud teologal.
+- **CEC 1931-1937**: la caridad fraterna; «cuanto hicisteis a uno de estos hermanos míos más pequeños, a mí me lo hicisteis» (CEC 1932).
+- **CEC 2447**: las obras de misericordia como acciones caritativas.
+
+### Según el Concilio Vaticano II
+
+- ***Apostolicam Actuositatem*, n. 3**: «la caridad, que es como el alma de todo apostolado, se comunica y mantiene con los Sacramentos, sobre todo de la Eucaristía»; nn. 3 y 8: el apostolado se ejerce en fe, esperanza y caridad, y «la caridad de Cristo nos urge» (2 Cor 5,14; 1 Cor 9,16).
 
 ### Según la Summa Theologiae
 
-- **SmTh II-II q.25-27, q.26**: el «ordo caritatis», la jerarquía de los fines y la caridad como amor a Dios sobre todo.
+- **SmTh II-II, q. 25-27**: objeto de la caridad, orden de la caridad y amor como acto principal de la caridad.
 
 ### Según la Teología de la Perfección Cristiana
 
-- **TPCr, segunda parte**: la caridad en su desarrollo ascético.
+- **TPCr, III, lib. II, caps. IV-V**: el apostolado como efecto del amor y la imposibilidad de amar al prójimo sin practicarlo.
 
 ## Distinciones importantes
 
@@ -61,7 +69,8 @@ La doctrina moral y espiritual ha sistematizado la caridad como virtud teologal:
 
 ## Referencias
 
-- Mt 25,40; Mt 25,31-46; Jn 13,34-35; 1 Jn 3,16-18; 1 Jn 4,20-21; 2 Cor 13,13; Gal 2,42-47; 1 Cor 12,27-31
-- CEC §1822-1829, §1931-1937, §2447
-- SmTh II-II q.25-27, q.26
-- TPCr, segunda parte
+- Mt 25,31-46; Jn 13,34-35; 1 Jn 3,16-18; 1 Jn 4,20-21; Hch 2,42-47; 2 Cor 4,5; 1 Cor 12,27-31
+- CEC 1822-1829, 1931-1937, 2447
+- Conc. Ecum. Vat. II, *Apostolicam Actuositatem*, nn. 3, 8
+- Santo Tomás de Aquino, *Summa Theologiae*, II-II, q. 25-27
+- Royo Marín, *Teología de la Perfección Cristiana*, III, lib. II, caps. IV-V

@@ -61,7 +61,7 @@ La meditación de Belén (STC, 07) desarrolla el testimonio como **continuación
 
 Referencia: `wiki/Resúmenes/Sulle_tracce_di_Cristo_capitulos/08_samaria_betlem.md`.
 
-### Giussani — *Una presenza che cambia* (UPC)
+### Según *Una presenza che cambia* (UPC)
 
 Giussani relaciona el testimonio con el Bautismo: para los primeros cristianos el fundamento del testimonio era el Bautismo —el bautizado podía ser obispo o no, sacerdote o no—, porque era el gesto que cambiaba el ser. El testimonio aparece entonces como la manifestación pública de una identidad recibida en el Sacramento y vivida en la comunidad: lo que vive entre nosotros aparece al mundo y se llama testimonio.
 

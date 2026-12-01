@@ -13,24 +13,24 @@ timestamp: 2026-12-01
 
 ## Definición
 
-La **expulsión de los tratantes del templo** es la acción de echar del recinto sagrado a quienes se dedicaban al comercio de sacrificios y al cambio de moneda, ejemplificada en la limpieza que Jesús realizó sobre el Templo de Jerusalén al inicio de su ministerio.
+La **expulsión de los tratantes del templo** es la acción de echar del recinto sagrado a quienes comerciaban con sacrificios y cambiaban moneda, realizada por Jesús en el Templo de Jerusalén como acto de autoridad mesiánica y defensa de la casa de oración (Jn 2,13-22; Mt 21,12-13; Mc 11,15-17; Lc 19,45-46).
 
 ## Desarrollo doctrinal
 
-Jesús, al iniciar su ministerio, se dirige al Templo y purifica sus recintos, expulsando a los que comerciaban sacrificios y a los que cambiaban moneda. Su acción denuncia el abuso del culto y reordena la adoración hacia el propósito sagrado del Templo. En los evangelios se presenta como el inicio de su obra pública: el Templo, centro de la vida religiosa, queda restablecido como casa de oración.
+Jesús entra en el Templo y expulsa a los que vendían y compraban, derriba las mesas de los cambistas y dice: «no hagáis de la casa de mi Padre una casa de mercado». Sus discípulos recuerdan entonces: «el celo de tu casa me consumirá» (Jn 2,17; Sal 69,10). Juan sitúa la escena al comienzo del ministerio público; los sinópticos, en la última semana de la Pasión. La *Cristo y los Fariseos* de Castellani llama la atención sobre que la escena joánica «no se repite sino al fin de la campaña de Cristo, si es que la demostración que narran los Sinópticos al final no es la misma que Juan, más cuidadoso de la cronología, narra al principio»; en todo caso, «el alboroto en el Templo con que la inicia es una afirmación de hecho de su misión mesiánica». La acción denuncia el abuso mercantil del culto y reordena la adoración hacia el destino sagrado del Templo: «casa de oración para todos los pueblos» (Is 56,7), convertida por los mercaderes en «cueva de ladrones» (Jr 7,11, citada por los evangelistas).
 
 ## Perspectivas por fuente
 
 ### Según la Sagrada Escritura
 
-- **Jn 2,13-16**: la limpieza y expulsión de los comerciantes; Jesús cita Is 56,7, Ez 37,28 y Dn 9,25; prohíbe caminar «detrás de Él».
-- **Mt 21,12-13; Mc 11,15-17; Lc 19,45-46**: las versiones sinópticas narran la expulsión al inicio del ministerio.
-- **Is 56,7; Ez 37,28; Dn 9,25**: las bases proféticas del Templo nuevo y la purificación del culto.
-- **Ex 20,24 y Lv 19,19**: la prohibición del comercio en el altar sagrado.
+- **Jn 2,13-22**: expulsión de los mercaderes y cambistas; Jesús cita **Is 56,7** («casa de oración para todos los pueblos») y **Jr 7,11** («cueva de ladrones»); la resurrección es el signo que justifica su autoridad (v. 19).
+- **Mt 21,12-13; Mc 11,15-17; Lc 19,45-46**: los sinópticos sitúan la expulsión en la última semana, después de la entrada mesiánica en Jerusalén, no al inicio del ministerio.
+- **Is 56,7; Jr 7,11**: las dos bases proféticas citadas por Jesús: la casa de oración y la denuncia del culto corrupto.
 
-### Según la Tradición y el magisterio
+### Según el magisterio y la tradición
 
-La doctrina tradicional considera el Templo como «casa de oración para todas las naciones» (Is 56,7) y su purificación como anticipación del «Templo nuevo». El magisterio ecuménico ha señalado la incompatibilidad entre el uso mercantil del culto y su finalidad sagrada.
+- ***Cristo y los Fariseos*, cap. VI**: la expulsión es «un acto de autoridad que tiene el fragor indisimulable de una bomba», afirmación mesiánica frente a la «teoría de Renan» del moralista galileo.
+- ***Cristo y los Fariseos*, cap. VI**: la escena joánica es una de las «dos afirmaciones mesiánicas tan netas que destruyen de raíz» la reducción de Cristo a un moralista galileo; el alboroto en el Templo es una afirmación de hecho de su misión ya combatida.
 
 ## Distinciones importantes
 
@@ -55,4 +55,5 @@ La doctrina tradicional considera el Templo como «casa de oración para todas l
 
 ## Referencias
 
-- Jn 2,13-16; Mt 21,12-13; Mc 11,15-17; Lc 19,45-46; Is 56,7; Ez 37,28; Dn 9,25; Ex 20,24; Lv 19,19
+- Jn 2,13-22; Mt 21,12-13; Mc 11,15-17; Lc 19,45-46; Is 56,7; Jr 7,11
+- Castellani, *Cristo y los Fariseos*, cap. VI «La defensa»

@@ -69,5 +69,5 @@ La opresión no es sólo un problema económico: es una **idolatría**, porque p
 
 ## Referencias
 
-- CEC 1928-1933, 1938, 2401-2402
+- CEC 1928-1933, 1938, 2266-2267, 2401-2402
 - Ex 3,7-9; Is 1,17; Am 5,21-24; Lc 4,18; Mt 25,35-40; Lc 19,8; Rm 7

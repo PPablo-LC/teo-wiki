@@ -45,7 +45,7 @@ En la Tischrede 102 (AED, 22, 29-45), Giussani presenta la ofrenda como «la par
 Por eso la ofrenda es «già l'esperienza di un possesso completo» (AED, 22, 43): lo que se devuelve a Dios no se pierde, porque está hecho de Él. «L'offerta non è qualcosa che fai: è qualcosa che riconosci, che adori» (AED, 22, 107), un «struggimento di rivelazione» que se cumple también en los gestos cotidianos.
 
 
-### Giussani — *Una presenza che cambia* (UPC)
+### Según *Una presenza che cambia* (UPC)
 
 - **La ofrenda injerta lo cotidiano en la presencia.** «La palabra que injerta todo lo que se hace en el tronco de esta presencia es la ofrenda: reconocer que lo que estoy haciendo es “parte de”» (cap. 12). Sin ella, las palabras que adornan el gesto son «flores sobre un tronco».
 - **Ofrecerlo todo, incluso la resistencia a Dios.** El texto de referencia afirma que «el mal, el dolor, la fatiga de vivir y hasta la resistencia a Dios» pueden ser transformados. Lo ilustra el Innominado —«Dios, si existes, revélate a mí»—, que hace «una oferta de sí, la única de la que era capaz en su estado de ánimo», y la réplica de Miguel Mañara: «Todo esto no ha sido nunca; Él solo es» (cap. 18).

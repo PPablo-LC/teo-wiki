@@ -88,7 +88,7 @@ En la nota editorial se destaca que la transmisión del pensamiento de Giussani 
 - La memoria como fruto y ayuda de la **[[compañía]]** (Tischreden 46, 15).
 - La **casa** como lugar de la memoria (Tischreden 110, 13).
 
-### Giussani — *Una presenza che cambia* (UPC)
+### Según *Una presenza che cambia* (UPC)
 
 - **La memoria hace presente lo acontecido.** «Darse cuenta de una cosa acontecida» es idéntico a «esa cosa acontecida es un presente» (cap. 15). Por eso la vida puede transcurrir entera «en darse cuenta de lo que ha acontecido»: no se recuerda un pasado ausente, se reconoce un presente que actúa.
 - **Frente a la fantasía.** La fantasía crea un fantasma único y sin cortes; la memoria, en cambio, «reanuda y multiplica los detalles», como las hojas de un cuaderno de notas —y los versículos de Jn 1,35ss son el ejemplo de esos apuntes, incluso en su aparente desorden (cap. 19).

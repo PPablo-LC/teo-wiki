@@ -24,7 +24,7 @@ La **verificación** (en el sentido de Giussani) es el empeño personal con la p
 ### Giussani — Il rischio educativo (IRE)
 Giussani insiste en que «occorre suscitare nell'adolescente *personale impegno con la propria origine*» (I, 112). La verificación supone entrar en conexión existencial con lo propuesto: «la convinzione deriva dal fatto che l'idea abbracciata o ricevuta viene scoperta in connessione vitale con le proprie situazioni» (I, 114). Recurre a santo Tomás (*De Veritate*, q. 10, a. 8) para subrayar que no se entiende la realidad si no «ci si sta»: *in hoc aliquis percipit se animam habere et vivere et esse, quod percipit se sentire et intelligere* (I, 118-120). La verificación es también instrumento del diálogo con la tradición (II, 49-55) y constituye una dimensión estructural de la experiencia cristiana (III, 63-69).
 
-### Giussani — *Una presenza che cambia* (UPC)
+### Según *Una presenza che cambia* (UPC)
 
 - **El método: «es, si obra».** «Por los frutos se conoce el árbol» (Mt 12,33) no es una sentencia moral sino el método apologético del cristianismo: para demostrar que el árbol está vivo no hace falta un razonamiento, basta mirar los frutos (cap. 17).
 - **La verificación como apologética.** Es la parte del dogma que trata la relación entre lo visible —lo que ocurre en la Iglesia— y la verdad de Dios. Traducida, la fórmula metafísica «es, si actúa» se vuelve «es verdad, si cambia, si opera un cambio a mejor» (cap. 17).

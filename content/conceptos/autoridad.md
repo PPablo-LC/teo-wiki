@@ -126,7 +126,7 @@ Elementos centrales en REG:
 
 **Una autoridad que tiende a retirarse.** ECP comparte con De Lubac la convicción de que la autoridad es pedagógica y tiende a atenuarse: cuando el chico ya camina solo, «es mejor que te retires y actúe él solo» (10:95).
 
-### Giussani — *Una presenza che cambia* (UPC)
+### Según *Una presenza che cambia* (UPC)
 
 - **Dos autoridades.** La **dada** o institucional —«un párroco puede ser un cretino, pero lo han puesto de párroco y está *fijado* como tal»— y la **que se es**, que nace de la densidad de experiencia vivida: «un sacerdote de la misma parroquia que no es párroco puede tener ciento dos veces más autoridad» (cap. 19).
 - **La autoridad viene de la experiencia.** En el Grupo Adulto la autoridad no es quien tiene un papel fijado, sino quien vive más su experiencia vocacional y por eso «es ayuda natural y espontánea a la experiencia de los demás» (cap. 19).

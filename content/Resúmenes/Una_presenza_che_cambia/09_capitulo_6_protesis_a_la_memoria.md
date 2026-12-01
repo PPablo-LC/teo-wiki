@@ -1,14 +1,14 @@
 ---
 type: ResumenFuente
-title: "09. Capítulo 5 — Protesi alla memoria"
+title: "09. Capítulo 6 — Protesi alla memoria"
 fuente: Una_presenza_che_cambia
-capítulo: 5
+capítulo: 6
 timestamp: 2026-12-01
 description: "Tischrede 118: la memoria como conciencia de la presencia de Cristo; el dolor ofrecido y el silencio como forma de la memoria."
 tags: ["resumen", "memoria", "dolor", "silencio", "fe"]
 ---
 
-# 09. Capítulo 5 — Protesi alla memoria
+# 09. Capítulo 6 — Protesi alla memoria
 
 ## Conceptos básicos referenciados
 

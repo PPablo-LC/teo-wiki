@@ -65,7 +65,7 @@ de los cielos» (03, 233).
 
 Noriega defiende el valor del afecto frente a su reducción romántica: el sentimiento es intencional —responde a un bien y pone en juego la libertad—, de modo que hay «sentimientos verdaderos y falsos» según permitan o impidan la plenitud que prometen (cap. 21). La afectividad se educa: pasa por la familia, el grupo de iguales y el aprendizaje del autocontrol, y culmina en la capacidad de amar según el propio estado de vida (cap. 21). Di Pietro describe su dinamismo como «sístole y diástole» —unión con el objeto amado y salida de sí— y sitúa la formación afectiva junto a la de los sentimientos morales y la solidaridad (cap. 26).
 
-### Giussani — *Una presenza che cambia* (UPC)
+### Según *Una presenza che cambia* (UPC)
 
 Giussani trata la afectividad en la Tischrede 128: la comunionalidad es la condición afectiva de la libertad; la afectividad es «el calor que saca al yo del sueño». La verdad se comunica por inmersión en la comunidad, como por ósmosis, y la comunicación de la realidad divina es una experiencia afectiva («il comunicarsi della realtà divina stessa, alla partecipazione dell'umano alla vita di Dio»).
 

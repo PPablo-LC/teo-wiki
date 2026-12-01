@@ -46,14 +46,14 @@ Las cuatro partes del volumen siguen ese itinerario: «Método o utopía?» (cap
 | 2 | `05_una_realt_di_salvezza.md` | Parte I, 2 — Una realidad de salvación | [[06_capitulo_2_realidad_de_salvacion\|Realidad de salvación]] |
 | 3 | `06_l_opera_della_resurrezione.md` | Parte I, 3 — La obra de la resurrección | [[07_capitulo_3_la_obra_de_la_resurreccion\|La obra de la resurrección]] |
 | 4 | `07_attraverso_una_realt_carnale.md` | Parte I, 4 — A través de una realidad carnal | [[08_capitulo_4_a_traves_de_una_realidad_carnal\|A través de una realidad carnal]] |
-| 5 | `08_educare_non_scaltrire.md` | Parte I, 5 — Educar, no hacer astuto | [[09_capitulo_5_memoria_y_dolor_ofrecido\|Memoria y dolor ofrecido]] |
-| 6 | `09_protesi_alla_memoria.md` | Parte II, 6 — Protesis a la memoria | [[10_capitulo_6_por_presion_osmotica\|Por presión osmótica]] |
+| 5 | `08_educare_non_scaltrire.md` | Parte I, 5 — Educar, no hacer astuto | [[09_capitulo_5_educare_non_scaltrire\|Educar, no hacer astuto]] |
+| 6 | `09_protesi_alla_memoria.md` | Parte II, 6 — Protesis a la memoria | [[09_capitulo_6_protesis_a_la_memoria\|Protesis a la memoria]] |
 | 7 | `10_per_pressione_osmotica.md` | Parte II, 6 — Por presión osmótica | [[10_capitulo_6_por_presion_osmotica\|Por presión osmótica]] |
 | 8 | `11_la_drammaticit_della_libert.md` | Parte II, 7 — La dramaticidad de la libertad | [[11_capitulo_7_la_dramaticidad_de_la_libertad\|La dramaticidad de la libertad]] |
 | 9 | `12_perch_sia_festa.md` | Parte II, 8 — Para que sea fiesta | [[12_capitulo_8_para_que_sea_fiesta\|Para que sea fiesta]] |
 | 10 | `13_i_sacramenti_e_l_umano.md` | Parte III, 9 — Los sacramentos y lo humano | [[13_capitulo_9_los_sacramentos_y_lo_humano\|Los sacramentos y lo humano]] |
 | 11 | `14_qualcosa_che_si_vede_si_tocca_si_sente.md` | Parte III, 10 — Algo que se ve, se toca, se siente | [[14_capitulo_10_algo_que_se_ve_se_toca_se_siente\|Algo que se ve, se toca, se siente]] |
-| 12 | `15_comunionalit_il_destarsi_dell_io.md` | Parte III, 11 — Comunionalidad: el despertar del yo | [[15_capitulo_11_comunionalidad_el_despertar_del_yo|Comunionalidad]] |
+| 12 | `15_comunionalit_il_destarsi_dell_io.md` | Parte III, 11 — Comunionalidad: el despertar del yo | [[15_capitulo_11_comunionalidad_el_despertar_del_yo\|Comunionalidad]] |
 | 13 | `16_presenti_a_una_presenza.md` | Parte III, 12 — Presentes a una presencia | [[16_capitulo_12_presentes_a_una_presencia\|Presentes a una presencia]] |
 | 14 | `17_battesimo_e_apparteneza.md` | Parte III, 13 — Bautismo y pertenencia | [[17_capitulo_13_bautismo_y_pertenencia\|Bautismo y pertenencia]] |
 | 15 | `18_ges_non_un_hegeliano.md` | Parte IV, 14 — Jesús no es un hegeliano | [[18_capitulo_14_jesus_no_es_un_hegeliano\|Jesús no es un hegeliano]] |
@@ -64,7 +64,7 @@ Las cuatro partes del volumen siguen ese itinerario: «Método o utopía?» (cap
 | 20 | `23_una_compagnia_destinata_alla_fecondit.md` | Parte IV, 19 — Una compañía destinada a la fecundidad | [[23_capitulo_19_una_compania_destinada_a_la_fecundidad\|Compañía fecunda]] |
 | 21 | `24_legenda.md` | Glosario de términos de los *Memores Domini* y de CL | [[25_legenda_de_terminos\|Legenda]] |
 
-> Nota: los resúmenes 05-09 corresponden a los capítulos 1-5, y 13-24 del raw a los capítulos 9-19; la numeración de los resúmenes sigue el orden de lectura y no siempre coincide con el número de capítulo.
+> Nota: los dos resúmenes numerados 09 son el capítulo 5 (*Educare, non scaltrire*) y el 6 (*Protesi alla memoria*, archivo heredado con esa numeración). Del resumen 10 en adelante el ordinal sigue el orden de lectura y coincide con el número de capítulo del raw.
 
 ## Conceptos tratados
 
