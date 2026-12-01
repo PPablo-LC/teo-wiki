@@ -17,7 +17,7 @@ tags: ["resumen", "robert_barron", "vida_moral", "virtud", "hauerwas", "santidad
 - [[vida_moral_cristiana]] · [[virtud]] — el marco de la ética de la virtud
 - [[conciencia]] · [[opción_fundamental]] — la crítica al «yo» trascendental
 - [[proporcionalismo]] · [[consecuencialismo]] — la crítica a la ética de los setenta
-- [[ley_natural]] · [[intrínsecamente_malo]] — los actos y su especie moral
+- [[ley_natural]] · [[intrinsece_malum]] — los actos y su especie moral
 - [[gracia]] · [[virtudes_infusas]] — fe, esperanza y caridad
 - [[santidad]] — los santos como «iconos» de la vida moral
 - [[no_violencia]] · [[paz]] — Day, Merton y el sermón de la montaña

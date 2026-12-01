@@ -68,6 +68,10 @@ La homilía sobre 1 Cor 13 sostiene que el amor es la mayor de las virtudes teol
 
 Barron recorre después las notas paulinas: la paciencia como señal de que no se calcula según la justicia estricta; la ausencia de envidia, ilustrada con la confesión de Gore Vidal («cuando un amigo mío triunfa, algo en mí muere») y con la perversa proporcionalidad del celo, que crece con la cercanía; la ausencia de engreimiento en una sociedad de suma cero que nos educa en lo contrario; la mansedumbre ante la ira, con los iracundos de Dante ahogados en humo porque la ira nubla la visión y estrangula la palabra; y la alegría en la verdad frente a la *Schadenfreude*, ese gozo por el mal ajeno que se convierte en evangelio de murmuración. La conclusión es escatológica: no llevaremos al cielo títulos ni logros religiosos, pero sí la calidad de nuestro amor.
 
+### Según *The Way of Love* (TWL)
+
+El comentario del Instituto Juan Pablo II lee la encíclica como una rehabilitación del amor en su unidad —«el amor es una sola realidad, aunque con muchas y variadas manifestaciones»— y subraya que esa unidad es dinámica, no una armonía de ideas (cap. 20). Noriega muestra que el sentimiento es «una chispa inicial maravillosa» que sólo madura cuando el amor se convierte en «preocupación y cuidado por el otro» y busca su verdadero bien (DCE 6 y 17; cap. 21). Orsuto desarrolla la definición clásica de amistad —«*idem velle atque idem nolle*» (Salustio, *De coniuratione Catilinae* 20, 4)— hasta la comunión de voluntades con Cristo (Jn 15,14-15; cap. 20). Pérez-Soba precisa que todo amor humano es, en su origen, respuesta a un amor ofrecido: «como él nos ha amado primero, también el amor puede brotar como respuesta en nosotros» (DCE 1 y 17; cap. 22). La síntesis del volumen: el amor no se define por la intensidad del afecto sino por su capacidad de buscar el bien del amado y de comprometer al hombre entero (caps. 21-22).
+
 ## Relaciones doctrinales
 
 [[caridad]], [[virtudes_teologales]], [[virtud_de_la_caridad]], [[amor_conyugal]], [[amor_propio]], [[unión_transformante]]

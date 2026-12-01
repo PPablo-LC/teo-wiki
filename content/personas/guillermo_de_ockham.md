@@ -3,14 +3,14 @@ type: Persona
 title: Guillermo de Ockham
 description: "Franciscano inglés (c. 1287-1347), iniciador del nominalismo y padre de la libertad de indiferencia; su concepción de la libertad, la ley y la obligación transformó radicalmente la teología moral."
 tags: ["historia_de_la_teología", "nominalismo", "moral_fundamental"]
-timestamp: 2026-06-29
+timestamp: 2026-11-30
 aliases: ["ockham", "guillermo de occam", "occam", "venerabilis inceptor"]
 ---
 
 # Guillermo de Ockham
 
 > Área: Historia de la Teología / Moral Fundamental
-> Última actualización: 2026-06-29
+> Última actualización: 2026-11-30
 
 ## Definición
 
@@ -68,6 +68,20 @@ Pinckaers dedica los capítulos X y XIV de *Las Fuentes de la Moral Cristiana* a
 
 **Influencia duradera.** Pinckaers subraya que las categorías nominalistas han penetrado tanto en los espíritus que ya no imaginamos que la moral pudiera ser de otro modo. «Con el nominalismo se abrió un profundo foso entre los moralistas modernos y la tradición patrística». Incluso los adversarios del nominalismo terminan por aceptar sus nociones y su planteamiento de los problemas, leyendo a santo Tomás y a los Padres «con las gafas forjadas por el nominalismo».
 
+### Según *The Priority of Christ* (TPC)
+
+Barron inserta a Occam en la genealogía de la moral moderna: existe «a clear link between Occam's nominalism and Kant's deontologism, between the collapse of a participation metaphysics and the emergence of the threatened and assertive self» (TPC, cap. 15). El eslabón no es una tesis moral aislada, sino la reconfiguración radical de la idea de libertad.
+
+**El colapso de la metafísica de la participación.** En la tradición clásica, patrística y medieval la libertad estaba correlacionada con fines definidos y, en último término, con la búsqueda de la felicidad por la unión con el bien supremo; además, se hallaba en relación necesaria y saludable con la habituación en la virtud y con las disciplinas de una comunidad que comparte valores. No se reducía a autonomía: era ingrediente de un entramado de fines, condiciones, bienes y actividades centrado en el deseo de Dios, lo que Pinckaers llama *liberté de qualité* o libertad para la excelencia. Cuando, con los supuestos nominalistas, se deshacen las conexiones entre Dios y las criaturas que suponía la metafísica de la participación de Tomás, la única relación posible entre Dios y el mundo pasa a ser la de voluntad; y esa misma voluntad, en el hombre, queda aislada de todo fin (TPC, cap. 15).
+
+**La libertad de indiferencia.** «In accord with his nominalist metaphysical assumptions, Occam maintained that freedom is a self-contained absolute, a capacity to say yes or no to any end, even the supreme end of God's goodness» (TPC, cap. 15). En la lectura clásica la libertad está ligada a la mente en la medida en que el intelecto propone los fines que atraen a la voluntad; en la lectura occamista la libertad es previa a la mente, porque permanece soberana respecto de cualquier fin que ésta proponga: «Because the free power is capable of contrary acts, it can determine itself in any one direction or another. The will, as a free power, can will or not will any object whatsoever. If, therefore, it is capable of choosing God, by the same token, it can reject God» (citado por Barron de Pinckaers, *The Sources of Christian Ethics*).
+
+Barron subraya que algunos de los argumentos de Occam para aislar la libertad suenan decididamente contemporáneos: que haya suicidas, incluso creyentes, prueba que quien conoce plenamente el bien último de Dios puede elegir contra él; lo mismo se sigue de que quienes están convencidos de que el pecado mortal lleva a la pérdida de Dios pequen a veces mortalmente. Por eso, para que el cielo sea lugar de impecabilidad, los bienaventurados deben ser forzados por la gracia a elegir al Dios que tienen plenamente ante la vista, pues incluso en ese estado podrían, en libertad, elegir contra el bien último: «the saints in heaven are less free than the denizens of earth». En la perversidad misma de la voluntad se discierne la independencia de la libertad (TPC, cap. 15).
+
+**La mónada del acto libre y la pérdida del carácter.** De la autonomía de la voluntad se sigue la cualidad monádica de cada acto: como la voluntad no está determinada por ningún bien propuesto ni por hábitos o prescripciones extrínsecas, cada uno de sus movimientos es absoluto y autocontenido; como una entidad actual de Whitehead, el acto libre occamista surge y se desvanece antes de que otro pueda aparecer. Queda así de lado toda formación del carácter por la virtud, y se ponen entre paréntesis las inclinaciones naturales a la felicidad, la verdad y el bien en favor de la pureza de la libertad de la voluntad (TPC, cap. 15).
+
+**El espejo divino y el desenlace kantiano.** Barron señala un curioso reflejo entre esta libertad humana autónoma y la libertad divina autónoma que defienden Occam y los demás nominalistas: la primacía y autonomía de la voluntad, la separación absoluta entre la bondad de la voluntad y la inclinación y la marginación efectiva de Dios alcanzan su plenitud en la ética kantiana. «The freedom of indifference, introduced by Occam, became the structuring element in Kant's characteristically modern construal of the moral life» (TPC, cap. 15). De ahí que la metanarrativa de la modernidad occidental sea la historia del progreso entendido como aumento de la libertad kantiana, con el Dios nominalista y las iglesias como enemigos declarados; y que una moral cristiana auténtica, edificada sobre la *liberté de qualité*, no pueda florecer en esos límites, porque presupone en cada etapa que la libertad humana se desarrolla en correlación —y no en abstracción— con la religión, la tradición, la inclinación y la habituación virtuosa, y afirma que el Dios verdadero, no competitivo, está siempre presente en el ejercicio de la libertad real (TPC, cap. 15).
+
 ## Obras principales
 
 - *Commentarium in Sententias* (Comentario a las Sentencias de Pedro Lombardo)
@@ -85,11 +99,14 @@ Pinckaers dedica los capítulos X y XIV de *Las Fuentes de la Moral Cristiana* a
 
 Se relaciona con [[nominalismo]], [[libertad_de_indiferencia]], [[moral_de_la_obligación]], [[voluntarismo]], [[ley_natural]], [[santo_tomás_de_aquino]], [[duns_escoto]], [[san_buenaventura]], [[casuística]], [[obligación_moral]]
 
+En la lectura de Barron, el nominalismo occamista es el antecedente inmediato del [[deontologismo]]: el colapso de la [[participación]] como clave metafísica deja a Dios y al hombre frente a frente como dos voluntades, y la libertad de indiferencia se convierte en el elemento estructurante de la moral moderna. El contraste es la [[libertad_de_calidad]] y el Dios [[trascendencia_no_competitiva|no competitivo]], ingrediente de todo ejercicio real de la libertad (TPC, cap. 15).
+
 ## Ver también
 
 [[nominalismo]], [[libertad_de_indiferencia]], [[libertad_de_calidad]], [[moral_de_la_obligación]], [[voluntarismo]], [[ley_natural]]
 
 ## Referencias
 
+- *The Priority of Christ* (TPC), cap. 15 (*Deontologism and Proportionalism*), con las citas de Pinckaers, *The Sources of Christian Ethics*, y el contraste con Kant
 - [Pinckaers, FMC, caps. X y XIV]
 - [Ockham, *Quodl*. 1, q. 16; II *Sent*. q. 19 P; IV *Sent*. q. 14]

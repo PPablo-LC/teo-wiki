@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Resurrección
 tags: ["escatología", "cristología"]
 
-timestamp: 2026-11-21
+timestamp: 2026-11-30
 description: "El misterio central de la fe cristiana: la vuelta a la vida de Jesucristo, verdadero Dios y verdadero hombre, al tercer día después de su muerte en cruz, con su mismo cuerpo glorificado."
 ---
 # Resurrección
 
 > Área: Escatología / Cristología
-> Última actualización: 2026-11-21
+> Última actualización: 2026-11-30
 
 ## Definición
 
@@ -115,6 +115,10 @@ Levering señala el rendimiento teológico de esa insistencia: la resurrección 
 
 [[pasión_de_cristo]], [[ascensión]], [[redención]], [[resurrección_de_la_carne]], [[cristo]]
 
+## Ver también
+
+[[pasión_de_cristo]], [[ascensión]], [[redención]], [[resurrección_de_la_carne]], [[cristo]], [[sepulcro_vacio]], [[resurrección_de_cristo]]
+
 ## Analizado para
 
 - [[ali_ghaffari_courage]]
@@ -127,3 +131,4 @@ Levering señala el rendimiento teológico de esa insistencia: la resurrección 
 - CEC §988-1004
 - LGR21, *Lenten Gospel Reflections 2021*, reflexiones 47–48 y estación XIV (`wiki/Resúmenes/Lenten Gospel Reflections/`)
 - LCh (Fulton J. Sheen, *Life of Christ*), caps. 54-57 (el sepulcro vacío, Magdalena, Emaús, las puertas cerradas y Tomás)
+- TBRB, *The Theology of Robert Barron* (Matthew Levering, 2023), cap. 3

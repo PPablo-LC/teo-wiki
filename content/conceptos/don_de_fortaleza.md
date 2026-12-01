@@ -117,7 +117,7 @@ El don de fortaleza es uno de los siete dones a través de los cuales el Espíri
 - [[gracia_santificante]]
 - [[martirio]]
 - [[perseverancia]]
-- [[virtud_de_la_esperanza]]
+- [[esperanza]]
 - [[virtud_de_la_caridad]]
 
 ## Referencias

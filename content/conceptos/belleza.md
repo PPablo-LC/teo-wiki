@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Belleza
 tags: ["dogmática_(dios)", "teología_de_la_cultura"]
 
-timestamp: 2026-10-02
+timestamp: 2026-11-30
 description: "La belleza es un atributo divino y, por participación, una propiedad del ser creado."
 ---
 # Belleza
 
 > Área: Dogmática (Dios) / Teología de la Cultura
-> Última actualización: 2026-10-02
+> Última actualización: 2026-11-30
 
 ## Definición
 
@@ -114,6 +114,13 @@ El teólogo hace algo semejante al artista: cuenta historias e interpreta las de
 
 *Heaven in Stone and Glass* (2000) desarrolla la lección de las catedrales góticas: son «embodiments and expressions of Christ», catequesis visual donde la luz, el rosetón, la cruz y la verticalidad enseñan la fe. Barron deplora que las iglesias recientes se hayan vuelto «largely empty spaces, void of imagery and color, places where people gather but not places that, themselves, tell a story» (cap. 4). La belleza que le interesa no es esteticismo vago: es la que brilla en la tradición católica en cuanto transmite el Evangelio, como muestra la conversión de Claudel ante el rosetón norte de Notre-Dame (cap. 4).
 
+## Distinciones importantes
+
+- **Belleza ≠ adorno**: no es un ornamento añadido al cristianismo, sino una de sus ideas rectoras; «God is a maker of beautiful things» (cap. 1).
+- **Belleza teológica ≠ esteticismo**: la que interesa a Barron es la que transmite el Evangelio y despierta el deseo de imitarlo, no el goce desinteresado de la forma (cap. 4).
+- **Belleza que atrae ≠ belleza que se impone**: la belleza «viene primero» en la evangelización porque atrae y abre al bien y a la verdad; su fuerza es persuasiva, no coercitiva (cap. 1).
+- **Arte sacro ≠ decoración de interiores**: las catedrales son «embodiments and expressions of Christ», catequesis visual; su pérdida en las iglesias recientes deja espacios «where people gather but not places that, themselves, tell a story» (cap. 4).
+
 ## Relaciones doctrinales
 
 La belleza se relaciona con el [[arte_sacro]], con [[dios]] como fuente de toda belleza, con la [[gloria]] divina, y con la [[cultura]] como expresión de la creatividad humana elevada por la gracia.
@@ -131,3 +138,4 @@ La belleza se relaciona con el [[arte_sacro]], con [[dios]] como fuente de toda 
 - CEC §41, §2500-2501, §2513
 - [EAC-1, Issue 1 «Creativity»: archivos 01, 04, 22]
 - EAC-17, *Evangelization & Culture, Issue 17 — Education* (Autumn 2023), Word on Fire Institute (Flanders, 12_architecture.md)
+- TBRB, *The Theology of Robert Barron* (Matthew Levering, 2023), caps. 1 y 4

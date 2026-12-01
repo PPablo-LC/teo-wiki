@@ -55,6 +55,10 @@ La subsidiariedad exige equilibrarse con la [[solidaridad]]: «La solidaridad si
 El documento aplica la subsidiariedad a la educación en el amor: los padres «comparten su misión educativa con otras personas e instituciones, como la Iglesia y el Estado; pero aplicando correctamente el *principio de subsidiaridad*. De ahí la legitimidad e incluso el deber de ayudar a los padres, pero a la vez el límite intrínseco y no rebasable del derecho prevalente... cualquier otro colaborador en el proceso educativo debe actuar *en nombre de los padres, con su consenso* y, en cierta medida, incluso *por encargo suyo*» (SHVS 23). La Iglesia «reafirma la ley de la subsidiariedad, que la escuela tiene que observar cuando coopera en la educación sexual, situándose en el espíritu mismo que anima a los padres» (SHVS 43). En la conclusión: el papel de quienes ayudan a los padres es siempre «a) *subsidiario*, puesto que la misión formativa de la comunidad familiar es siempre preferible, y b) *subordinado*, es decir, sujeto a la guía atenta y al control de los padres»; la ayuda debe proporcionarse «principalmente a los padres y no a los hijos» (SHVS 145).
 
 
+### Según *The Way of Love* (TWL)
+
+Gattamorta presenta la subsidiariedad como el «fulcro» de la relación entre el Estado y las fuerzas sociales, con la advertencia de *Centesimus annus* 48 sobre el paso del Estado de bienestar al «Estado asistencial», que «priva a la sociedad de su responsabilidad» y produce «una pérdida de energías humanas» (cap. 24). Belardinelli añade el argumento de Böckenförde —el Estado liberal vive de presupuestos que no puede garantizar— y la tesis de DCE 28b: no hace falta un Estado que todo lo regule, sino uno que reconozca y sostenga las iniciativas de la sociedad civil, entre ellas la caridad eclesial (cap. 23).
+
 ## Distinciones importantes
 
 - Se distingue del colectivismo, que absorbe las iniciativas particulares

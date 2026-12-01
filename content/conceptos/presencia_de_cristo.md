@@ -85,6 +85,19 @@ El libro entero está construido sobre la convicción de que Cristo es una **pre
 
 Referencia: `wiki/Resúmenes/Sulle_tracce_di_Cristo_capitulos/09_jerusalen.md`.
 
+### Giussani — *Una presenza che cambia* (UPC)
+
+El título del volumen es la tesis: la presencia **cambia**. No se trata de un recuerdo piadoso sino de una presencia viviente que se puede percibir: «Cristo no es un nombre, ni siquiera una idea, ni un ideal: es una presencia viviente, que se ve, se toca, se siente» (cap. 16).
+
+- **Dónde está.** Allí donde hay una realidad de hombres reunidos porque está Él, en su nombre: «nosotros, que somos muchos, somos una sola cosa porque comemos del mismo pan» (1 Cor 10,17); los bautizados «se han identificado con Cristo» (Gal 3,26-28). El sacramento de la Eucaristía es signo de esa compañía (cap. 16).
+- **Se reconoce en lo visible.** Dios se revela «a través de los aspectos más frágiles y efímeros», los que se ven, se tocan y se sienten; negarlo es el gesto del hombre que juzga «indigno de Dios revelarse como hombre» (cap. 10, con Ct 4,9 y 1 Jn 1,1).
+- **El «dentro» de lo visible.** La presencia no se ve directamente: lo visible tiene un dentro invisible en el que se cumple su consistencia; confundir la compañía con la presencia misma es idolatría (cap. 10).
+- **Verificación de la presencia.** «Es, si cambia»: la presencia se demuestra por los frutos, no por el razonamiento. «Para mostrar que está presente, te cambia, es decir, te construye» (cap. 18).
+- **Presencia y libertad.** La presencia se recibe: el sacramento es «presentarse a una Presencia» más que decir algo, y la Comunión es una pregunta dirigida a Cristo presente, no un mecanismo (caps. 12, 16).
+- **Presencia y misión.** La compañía donde Cristo está presente está destinada a dilatarse y a ser fecunda: «un pueblo que percibe, concibe, juzga, quiere bien, decide y realiza de modo distinto» (cap. 19).
+
+Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/14_capitulo_10_algo_que_se_ve_se_toca_se_siente.md`, `20_capitulo_16_donde_esta.md`.
+
 ## Distinciones importantes
 
 - **Presencia vs. idea**: La presencia de Cristo no es un concepto ni un recuerdo nocional; es un acontecimiento actual que se percibe en el signo y en la carne.

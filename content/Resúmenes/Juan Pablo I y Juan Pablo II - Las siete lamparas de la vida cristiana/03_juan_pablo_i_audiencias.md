@@ -14,7 +14,7 @@ tags: ["resumen", "las siete lámparas de la vida cristiana"]
 
 - [[fe]] — rendirse a Dios transformando la propia vida; creerle a Él, no sólo las cosas reveladas
 - [[iglesia|Mater et Magistra]] — inseparable de Cristo (*Corpus Christi quod est Ecclesia*); madre incluso defectuosa, jamás menos amada
-- [[virtud_de_la_esperanza|esperanza]] — obligatoria pero no fea; confianza fundada en tres verdades sobre Dios
+- [[esperanza|esperanza]] — obligatoria pero no fea; confianza fundada en tres verdades sobre Dios
 - [[caridad]] — viajar con el corazón hacia Dios; dos amores gemelos e inseparables hacia Dios y el prójimo
 - [[justicia_social|justicia junto a la caridad]] — la propiedad privada no es derecho incondicional absoluto (*Populorum progressio*)
 

@@ -88,6 +88,10 @@ La moralidad no es análisis de comportamientos ni cálculo de coherencias: «No
 
 En los Ejercicios de 1996, [[josé_miguel_garcía|don José Miguel García]] presenta la amistad como «sorgente della vera moralità», y sitúa el inicio de la moral en el «domandare»: «Tra il dire e il fare c'è di mezzo il mare» → «il domandare»; «L'uomo che domanda, fosse anche distrutto dal suo male, è vermente figlio di Dio» (§101-103).
 
+### Giussani — *Una presenza che cambia* (UPC)
+
+Giussani distingue moralismo de moralidad verdadera: la redención dice «¡ánimo, el ideal se te impone siempre, corrígete!»; la moral verdadera implica una corrección que juzga lo hecho en relación con el ideal. Una justicia que no implicara un factor de corrección sería una justicia enemiga, cuyo ideal es poner al otro en la picota.
+
 ## Distinciones importantes
 
 - **Moralidad objetiva vs. subjetiva**: la moralidad objetiva depende del acto mismo; la subjetiva de la intención y el conocimiento del agente

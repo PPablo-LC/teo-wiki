@@ -422,6 +422,10 @@ self-mutilation», y el obstáculo más común no es la maldad sino el
 miedo: «fearful lest having Him, we should have naught else beside… Could we
 but see that when we have the sun, we need not the candle».
 
+### Según *The Way of Love* (TWL)
+
+El comentario del Instituto Juan Pablo II dedica su segunda parte a precisar la caridad frente a sus sucedáneos. Reali sostiene que la caridad no suple un déficit de concreción del culto, sino que brota del «exceso» del don eucarístico: «fe, culto y *ethos* están entrelazados como una sola realidad que se configura en el encuentro con el ágape de Dios» (DCE 14; cap. 17). Pérez-Soba muestra la unidad de la virtud con dos objetos —Dios y el prójimo— amados «con el mismo amor, aunque de modo distinto» (STh II-II, 23, 5 y 25, 1), y su dinamismo: el amor al prójimo verifica la respuesta al amor divino (cap. 22). Belardinelli enumera los cuatro elementos de la caridad eclesial —respuesta a la necesidad concreta, competencia profesional, formación del corazón, independencia de ideologías y ausencia de proselitismo— y advierte que «no debe convertirse en otra forma de asistencia social» (DCE 31; cap. 23). Gattamorta y Anderson cierran el círculo: la caridad no se reduce al bien común ni a la justicia, pero los genera y los completa (caps. 24-25). Di Pietro describe su forma madura: un «corazón que ve» que reconoce su propia historia y al otro (DCE 31; cap. 26).
+
 ## Analizado para
 
 [[pascasio_quesnel]], [[unigenitus]]

@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Tradición
 tags: ["dogmática", "teología_fundamental"]
 
-timestamp: 2026-09-12
+timestamp: 2026-11-30
 description: "La Tradición (con mayúscula) es la transmisión viva del Evangelio realizada por la Iglesia bajo la asistencia del [[espíritu_santo]]; hipótesis razonable a verificar según Giussani."
 ---
 
 # Tradición
 
 > Área: Dogmática / Teología Fundamental
-> Última actualización: 2026-09-12
+> Última actualización: 2026-11-30
 
 ## Definición
 
@@ -75,15 +75,23 @@ La tradición se sostiene en las dos narraciones de Israel y de Jesucristo, y se
 
 Esa recuperación no es nostalgia. Barron sabe que la cultura católica ha albergado elementos humanos caídos —piensa, por ejemplo, en el antijudaísmo grabado en las catedrales medievales— y que su recuperación incluye penitencia y purificación, no glorificación acrítica (cap. 4). La tradición viva es la que transmite el Evangelio y configura la recepción existencial de la doctrina.
 
+## Distinciones importantes
+
+- **Tradición ≠ depósito de fórmulas**: la tradición es una cultura vivida —relatos, prácticas, imágenes, doctrina— que se aprende desde dentro; reducirla a enunciados la vacía de su capacidad de configurar la existencia (cap. 4).
+- **Tradición ≠ fundamento experiencial universal**: la tradición cristiana no se legitima remitiéndola a una experiencia religiosa previa de la que sería expresión; es Cristo quien inaugura la tradición y en ella se aprende el sentido (cap. 4).
+- **Recuperación ≠ nostalgia**: la cultura católica ha albergado elementos caídos —el antijudaísmo de las catedrales medievales—, de modo que su reasunción exige penitencia y purificación, no glorificación acrítica (cap. 4).
+- **Tradición viva ≠ tradicionalismo**: el criterio no es la antigüedad por sí misma, sino la transmisión del Evangelio que configura la recepción existencial de la doctrina.
+
 ## Relaciones doctrinales
 
 Se relaciona con la [[tradición_apostólica]], la [[sagrada_escritura]], el [[magisterio_de_la_iglesia]], el [[depósito_de_la_fe]], la [[revelación_divina]], la [[sucesión_apostólica]] y la [[patrística]].
-
-- DV 7-10
-- CEC §74-100, §113
 
 ## Ver también
 
 [[tradición_apostólica]], [[sagrada_escritura]], [[magisterio_de_la_iglesia]], [[depósito_de_la_fe]], [[revelación_divina]], [[dei_verbum]]
 
 ## Referencias
+
+- DV 7-10
+- CEC §74-100, §113
+- TBRB, *The Theology of Robert Barron* (Matthew Levering, 2023), cap. 4

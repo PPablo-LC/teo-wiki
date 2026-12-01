@@ -282,6 +282,10 @@ Su aportación más original es la tipología de los **tres «bautismos» del An
 - Las aguas unen a Cristo con los hombres, el Espíritu lo corona y dedica al sacrificio, la Voz atestigua que será agradable al Padre.
 - La voz «This is My Beloved Son» no declara una filiación nueva, sino la eterna, ahora manifestada públicamente como Mediador.
 
+### Giussani — *Una presenza che cambia* (UPC)
+
+Giussani dedica a este tema la Tischrede 126 (sobre *Perché la Chiesa*, pp. 242-249) y lo desarrolla en el capítulo 9 de las Tischreden. El Bautismo es «un nuevo ser», un nuevo yo, un nuevo protagonista de la historia: el no bautizado es ontológicamente diverso del bautizado, como un animal es diverso del hombre. La Iglesia es el «gran sacramento», y el sacramento es un gesto de la Iglesia, no una receta privada. Por eso el Bautismo cambia el yo y con él cambia cada vínculo: el bautizado se identifica con Cristo («todos os habéis identificado con Cristo», Gl 3,26-28).
+
 ## Distinciones importantes
 
 - **Bautismo de agua vs. bautismo de deseo vs. bautismo de sangre**

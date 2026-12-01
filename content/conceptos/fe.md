@@ -59,7 +59,7 @@ La fe se presupone a los preceptos de la ley, pues la primera sumisión del homb
 
 Cristo no tuvo la [[virtud_de_la_fe]] porque desde el primer instante de su concepción vio la esencia divina en [[visión_beatífica]]. El objeto de la fe es lo no visto (Heb 11,1), y Cristo, como bienaventurado, veía a Dios cara a cara. Las virtudes morales se dieron en Cristo de modo perfectísimo, pero la fe no pudo darse en Él porque incluye esencialmente el defecto de no ver lo que se cree. Sin embargo, Cristo tuvo obediencia plenísima al Padre, más excelente que el mérito de la fe, pues su mérito fue el de su propia vida y pasión. La fe es propia de los viadores; Cristo fue simultáneamente viador y bienaventurado, pero en cuanto a la parte intelectiva superior gozaba de la visión beatífica, que excluye la fe.
 
-### Según Robert Barron, *Arguing Religión* (ARGREL)
+### Según Robert Barron, *Arguing Religion* (ARGREL)
 Para Barron, la fe auténtica no es fideísta (aceptar verdades sin razón), sino **suprarracional**: va más allá de la razón, pero nunca contra ella. Es ante todo **confianza** (*pistis*), análoga al modo en que conocemos el corazón de otra persona: tras investigar racionalmente, confiamos cuando alguien se revela. Fe y razón son mutuamente implicativas. La razón provee los *preambula fidei* («preámbulos de la fe») que preparan el camino, pero Dios se ha revelado personalmente (*Deus dixit*). El acto de fe es confiar en quien habla; una vez aceptado, la razón lo comprende más profundamente (*fides quaerens intellectum*). El fideísmo es un error tanto para creyentes como para no creyentes.
 
 ### Según la Dives in Misericordia (DM)

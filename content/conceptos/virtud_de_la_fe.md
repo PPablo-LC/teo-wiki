@@ -124,7 +124,7 @@ La fe, en suma, es para Juan Pablo I un sí generoso e inmediato al Señor, que 
 - [[gracia_santificante]]
 - [[don_de_entendimiento]]
 - [[don_de_ciencia]]
-- [[virtud_de_la_esperanza]]
+- [[esperanza]]
 - [[virtud_de_la_caridad]]
 
 ## Referencias

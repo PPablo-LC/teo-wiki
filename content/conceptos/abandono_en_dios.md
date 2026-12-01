@@ -43,7 +43,7 @@ Royo Marín trata el abandono en Dios dentro de la vía unitiva (Parte 3), como 
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[noche_oscura]], la [[unión_transformante]], la [[virtud_de_la_esperanza]], la [[perfección_cristiana]] y la [[conformidad_con_la_voluntad_divina]].
+Se relaciona con la [[noche_oscura]], la [[unión_transformante]], la [[esperanza]], la [[perfección_cristiana]] y la [[conformidad_con_la_voluntad_divina]].
 
 ## Ver también
 

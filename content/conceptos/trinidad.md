@@ -111,6 +111,10 @@ La consecuencia metafísica que más subraya es que **el ser es relacional**: fr
 
 La guía presenta la Trinidad como culminación del conocimiento de Dios: tras exponer la divinidad de Cristo, conduce al dogma de un solo Dios en tres Personas distintas. Define persona como «quién» y naturaleza como «lo que»; rechaza tanto el [[modalismo]], que confunde las Personas, como el [[arrianismo]], que divide la naturaleza divina. Expone la divinidad del [[espíritu_santo]], la consustancialidad del Hijo y la insuficiencia de analogías como el trébol. Recurre a la analogía agustiniana de la mente (memoria, inteligencia, amor), a la explicación tomista de las procesiones divinas dentro de la simplicidad, y a la lectura de Ratzinger sobre la relación como constitutiva de las Personas divinas. La Trinidad aparece así no como especulación abstracta, sino como revelación del Dios que es comunión eterna de amor [TMO, 05, lín. 3-122; 06, lín. 3-120].
 
+### Según *The Way of Love* (TWL)
+
+Noriega comenta la sentencia agustiniana que da título a su apartado —«si vides caritatem, Trinitatem vides»—: «lo que vemos cuando amamos no es sólo una imagen, sino la realidad misma de la caridad, dentro de la cual está encerrado el misterio divino» (cap. 21, con Granados y *De Trinitate*). En el amor humano vivido en su plenitud «se encuentra el amor divino, el Espíritu Santo», y por eso el amor puede ser camino de conocimiento de Dios. Pérez-Soba precisa el primado: el Amor trinitario «precede a todo amor humano, lo sostiene y abre un horizonte inesperado a toda forma de comunión humana»; es un primado estructural, no directamente discernido (cap. 22). Di Pietro recuerda, con santo Tomás (*De caritate* a. 1), que el Espíritu Santo, caridad increada, es quien mueve el alma en el acto de amor creado (cap. 26).
+
 ## Distinciones importantes
 - Trinidad económica (revelada en las misiones divinas) ≠ Trinidad inmanente (Dios en sí mismo)
 - Unidad de esencia ≠ distinción de Personas

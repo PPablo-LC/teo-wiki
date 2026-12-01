@@ -17,7 +17,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[don]] — el don y el donarse de la persona, núcleo del amor
 - [[verdad]] — la verdad del amor, inseparable del lenguaje del cuerpo
 - [[persona_humana]] — la persona, alguien que supera toda medida de apropiación y posesión
-- [[caridad]] — el amor que «jamás decae» (1 Cor 13,4-8), el [[agapē]] que lleva a plenitud al eros purificándolo
+- [[caridad]] — el amor que «jamás decae» (1 Cor 13,4-8), el [[ágape]] que lleva a plenitud al eros purificándolo
 - [[belleza]] — la búsqueda de la belleza integral, síntesis de la belleza del alma y del cuerpo
 - [[matrimonio]] — el signo sacramental que el hombre y la mujer deben constituir en común
 - [[comunión_de_personas]] — la iniciación en el misterio de la persona sin violación
@@ -46,6 +46,6 @@ En esta necesidad interior, en esta dinámica de amor, se descubre indirectament
 
 Siguiendo los senderos trazados por las estrofas del Cantar, se parece llegar a la dimensión en la que el eros trata de integrarse también mediante la otra verdad del amor. Siglos después —a la luz de la muerte y resurrección de Cristo— esta verdad la proclamará Pablo de Tarso: «La [[caridad]] es longánime, es benigna, no es envidiosa; no es jactanciosa, no se hincha; no es descortés, no busca lo suyo, no se irrita, no piensa mal; no se alegra de la injusticia, se complace en la verdad; todo lo excusa, todo lo cree, todo lo espera, todo lo tolera. La caridad jamás decae» (1 Cor 13,4-8).
 
-¿La verdad sobre el amor expresada en el Cantar queda confirmada a la luz de estas palabras paulinas? En el Cantar se lee que sus «celos» son «crueles como el abismo» (Cant 8,6), y en la Carta paulina que «la caridad no es envidiosa». ¿En qué relación se hallan ambas expresiones? ¿El amor que «es fuerte como la muerte» y el amor que «jamás decae»? El amor se abre aquí ante nosotros en dos perspectivas: como si aquello en que el eros humano cierra el propio horizonte se abriese todavía, a través de las palabras paulinas, a otro horizonte de amor que habla otro lenguaje; el amor que parece brotar de otra dimensión de la persona y llama, invita a otra comunión. Este amor ha sido llamado con el nombre de «[[agapē]]», y **el ágape lleva a plenitud al eros, purificándolo**.
+¿La verdad sobre el amor expresada en el Cantar queda confirmada a la luz de estas palabras paulinas? En el Cantar se lee que sus «celos» son «crueles como el abismo» (Cant 8,6), y en la Carta paulina que «la caridad no es envidiosa». ¿En qué relación se hallan ambas expresiones? ¿El amor que «es fuerte como la muerte» y el amor que «jamás decae»? El amor se abre aquí ante nosotros en dos perspectivas: como si aquello en que el eros humano cierra el propio horizonte se abriese todavía, a través de las palabras paulinas, a otro horizonte de amor que habla otro lenguaje; el amor que parece brotar de otra dimensión de la persona y llama, invita a otra comunión. Este amor ha sido llamado con el nombre de «[[ágape]]», y **el ágape lleva a plenitud al eros, purificándolo**.
 
 Concluyen así estas breves meditaciones sobre el Cantar de los Cantares, destinadas a profundizar ulteriormente el tema del «lenguaje del cuerpo». En este ámbito, el Cantar de los Cantares tiene un significado totalmente singular.

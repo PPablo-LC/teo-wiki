@@ -13,7 +13,7 @@ description: "La desesperación es el pecado contra la virtud de la esperanza po
 
 ## Definición
 
-La desesperación es el pecado contra la [[virtud_de_la_esperanza]] por el cual el hombre deja de esperar de Dios su salvación personal, el auxilio para llegar a ella o el perdón de sus pecados, considerándolos imposibles de obtener.
+La desesperación es el pecado contra la [[esperanza]] por el cual el hombre deja de esperar de Dios su salvación personal, el auxilio para llegar a ella o el perdón de sus pecados, considerándolos imposibles de obtener.
 
 ## Desarrollo doctrinal
 
@@ -39,7 +39,7 @@ La desesperación no mira al mal bajo razón de mal, sino que mira al bien que s
 
 **a.5-6 — Causas que afectan a la desesperación:** La experiencia, que es causa de esperanza cuando confirma la posibilidad, puede ser causa de desesperación cuando persuade de la imposibilidad. Los viejos son «difíciles para la esperanza» por la experiencia de las dificultades. La juventud y la inexperiencia son causas de esperanza, y por su ausencia puede darse la desesperación.
 
-**Distinción importante:** La desesperación como pasión del irascible (apetito sensitivo) debe distinguirse del pecado de desesperación contra la [[virtud_de_la_esperanza]]. La desesperación-pasión es un movimiento espontáneo del apetito sensitivo que puede darse incluso sin pecado. La desesperación como pecado es un acto deliberado de la voluntad que rechaza la salvación divina, oponiéndose directamente a la virtud teologal de la esperanza.
+**Distinción importante:** La desesperación como pasión del irascible (apetito sensitivo) debe distinguirse del pecado de desesperación contra la [[esperanza]]. La desesperación-pasión es un movimiento espontáneo del apetito sensitivo que puede darse incluso sin pecado. La desesperación como pecado es un acto deliberado de la voluntad que rechaza la salvación divina, oponiéndose directamente a la virtud teologal de la esperanza.
 
 **IIª-IIae q.20 — La desesperación:**
 
@@ -83,14 +83,14 @@ Los remedios contra la desesperación: «la misericordia de Dios es incansable e
 
 ## Relaciones doctrinales
 
-- Pecado contra la [[virtud_de_la_esperanza]]
+- Pecado contra la [[esperanza]]
 - Se opone a la [[confianza_en_dios]]
 - Puede ser tentación en la [[vía_purgativa]] y [[purificaciones_pasivas]]
 - Vicio derivado de la acidia (pereza espiritual)
 
 ## Ver también
 
-[[virtud_de_la_esperanza]], [[confianza_en_dios]], [[presunción]], [[acedia]], [[purificaciones_pasivas]], [[desaliento]], [[tentación]], [[amor_puro]]
+[[esperanza]], [[confianza_en_dios]], [[presunción]], [[acedia]], [[purificaciones_pasivas]], [[desaliento]], [[tentación]], [[amor_puro]]
 
 ## Referencias
 

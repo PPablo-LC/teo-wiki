@@ -34,6 +34,16 @@ Giussani trata el carisma en el contexto del Movimiento de Comunione e Liberazio
 
 Giussani describe el carisma como «l'avvenimento del carisma»: la modalidad extrema con que Cristo permanece en la historia, cuando «lo Spirito Santo… ci fa incontrare qualcuno seguendo il quale la fede diventa più fácilmente chiara e l'affezione alla fede più fácilmente intensa». El carisma «parte da una persona colpita dal dono… secondo le circostanze del carattere, del temperamento, dell'ámbito e del momento storico»; a su contacto muchos «restano commosse, toccate, e dicono: "Anche noi vogliamo seguire questo"», y así nacen en la Iglesia «gli ordini, le congregazioni, le associazioni cristiane». De ahí una «questione di método»: todos los juicios y decisiones deben «attingere i criteri da questo pozzo profondo e limpido che è dato dal carisma di cui tu fai parte», obedeciendo a quien guía la compañía; quien juzga según su propio análisis «sei fuori, giochi fuori». Todo grupo del pueblo nuevo «essendo nato da una grazia particolare dello Spirito… che si chiama "carisma"»; por eso la Fraternidad «non è una federazione di realtà autonome», sino el terminal de un mismo influjo educativo.
 
+### Giussani — *Una presenza che cambia* (UPC)
+
+- **El carisma como modalidad concreta del encuentro.** Para imitar a Cristo hay que seguir un presente, y ese presente es la Iglesia «en la *fattispecie*, en la modalidad con que el Espíritu te ha hecho encontrarla, conocerla y amarla: el carisma» (cap. 18).
+- **Sin carisma la fe deja de ser obediencia de corazón.** Quien habla de Jesús sin obedecer al carisma, para él la fe ya no es «obediencia de corazón a aquella forma de enseñanza a la que hemos sido entregados» (Ratzinger, citado en el cap. 16).
+- **Parangón con el carisma.** La conciencia cristiana consiste en parangonar cada acción con el carisma en que se participa: «venga tu reino» quiere decir que ese parangón cambie la acción (cap. 14).
+- **El carisma como criterio de verificación.** El reconocimiento eclesial del carisma es lo que permite tener «la confirmación y verificación de la santa Iglesia»: la compañía puede equivocarse, la compañía de la Iglesia no (cap. 13).
+- **Carisma y unidad.** La unidad de la compañía no se funda en la simpatía sino en aquello de lo que es memoria; sin ese fundamento se cae en la «compañía al café» o en la homologación (caps. 15, 16).
+
+Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/22_capitulo_18_la_santidad_la_cosa_mas_simple.md`, `16_capitulo_12_presentes_a_una_presencia.md`.
+
 ## Relaciones
 
 [[espíritu_santo]], [[dones_del_espíritu_santo]], [[carismas]], [[ministerios]], [[cuerpo_místico]], [[edificación_de_la_iglesia]], [[discernimiento]]

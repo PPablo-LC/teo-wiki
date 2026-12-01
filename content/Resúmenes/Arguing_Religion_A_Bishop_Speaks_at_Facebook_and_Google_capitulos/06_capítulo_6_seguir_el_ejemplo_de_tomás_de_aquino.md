@@ -10,7 +10,7 @@ tags: ["resumen", apologética, santo_tomás_de_aquino, quaestio_disputata]
 
 # Capítulo 6 — Seguir el ejemplo de Tomás de Aquino
 
-> 📄 **Fuente original:** `06_chapter_six.md` — *Arguing Religión: A Bishop Speaks at Facebook and Google* (Robert Barron), capítulo 6: «Follow the Example of Thomas Aquinas», con el inicio de la Sección Segunda: «Religión and the Opening up of the Mind».
+> 📄 **Fuente original:** `06_chapter_six.md` — *Arguing Religion: A Bishop Speaks at Facebook and Google* (Robert Barron), capítulo 6: «Follow the Example of Thomas Aquinas», con el inicio de la Sección Segunda: «Religión and the Opening up of the Mind».
 
 ## Conceptos básicos referenciados en este capítulo
 

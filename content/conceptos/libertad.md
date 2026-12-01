@@ -252,6 +252,18 @@ La argumentación del capítulo 24 tiene dos apoyos. El primero es la moneda: la
 
 Queda el precio. El episodio del tributo del templo (Mt 17,23-25) muestra que la inmunidad no hace libre al hombre: «Exemptions from these duties do not necessarily make men free. The first freedom, which is immunity from evil, will be purchased by One Who made Himself a slave». La libertad cristiana no es, por tanto, un estatus que se posee, sino un rescate que se recibe; y su modelo es el que renuncia a su derecho para no escandalizar: «It is not a mark of greatness always to affirm one's right, but often to suffer an indignity».
 
+### Giussani — *Una presenza che cambia* (UPC)
+
+- **Libertad y comunionalidad.** La libertad no es un *cric-crac* ni un automatismo: es «una propuesta sugestiva que se acepta o se rechaza». Su condición afectiva es la **comunionalidad**: el calor de las presencias que rodean al yo lo despierta del sueño —o lo encuentra con «el codo delante del hocico» y se rebela— (cap. 11).
+- **Un hombre solo es un hombre muerto.** «No puede hacer nada, nada lo solicita, no tiene ninguna propuesta, no sabe dónde poner el pie»: por eso la Escritura dice que «no es bueno que el hombre esté solo» (Gn 2,18) (cap. 11).
+- **El aspecto más grande de la libertad es recibir.** «Si recibe, puede construir; si no recibe, está bloqueada; si reconoce, puede caminar junto a otros» (cap. 10).
+- **Aceptar o pretender.** La libertad se juega en la aceptación; la aceptación se enciende de petición, pero «si no queda aceptación se vuelve pretensión». La forma más simple de aceptar el sacramento es pedirlo (caps. 9, 14).
+- **Sin posibilidad de rechazo no hay felicidad.** Una felicidad que no sea querida no es felicidad: sin infierno no se podría concebir la libertad (Péguy, cap. 11).
+- **Adherir permaneciendo libres.** La participación en los gestos de la comunidad «debe ser libre a toda costa»; se puede adherir ofreciendo un sacrificio o diciendo un Ave María, sin que nadie sea forzado a adherir «como quieren ellos» (cap. 16).
+- **Gracia y libertad.** Es falso oponerlas, pero queda la dialéctica: la libertad puede ser tan maligna que no acepte la gracia; el fruto del sacramento no es automático ni mágico (cap. 9).
+
+Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/15_capitulo_11_comunionalidad_el_despertar_del_yo.md`, `19_capitulo_15_darse_cuenta.md`.
+
 ## Relaciones doctrinales
 
 La libertad se relaciona con el [[libre_albedrío]] (su fundamento ontológico), con el [[acto_humano]] (su ejercicio), con la [[gracia]] (su elevación), con la [[libertad_humana]] (su dimensión natural) y con la [[conciencia_moral]] (su regla próxima). Las reglas y la ley, lejos de coartarla, protegen y perfeccionan la [[libertad_cristiana]], en la línea de la [[ley_nueva_como_ley_de_libertad]].

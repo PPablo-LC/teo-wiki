@@ -13,7 +13,7 @@ description: "El don de temor de Dios es uno de los [[siete_dones_del_espíritu_
 
 ## Definición
 
-El don de temor de Dios es uno de los [[siete_dones_del_espíritu_santo]], un hábito sobrenatural por el cual el justo, bajo el instinto del Espíritu Santo, adquiere una especial docilidad para someterse totalmente a la divina voluntad por reverencia a la excelencia y majestad de Dios. Perfecciona primariamente la [[virtud_de_la_esperanza]] y secundariamente la [[virtud_de_la_templanza]].
+El don de temor de Dios es uno de los [[siete_dones_del_espíritu_santo]], un hábito sobrenatural por el cual el justo, bajo el instinto del Espíritu Santo, adquiere una especial docilidad para someterse totalmente a la divina voluntad por reverencia a la excelencia y majestad de Dios. Perfecciona primariamente la [[esperanza]] y secundariamente la [[virtud_de_la_templanza]].
 
 ## Desarrollo doctrinal
 
@@ -53,7 +53,7 @@ El don de temor de Dios es uno de los siete dones a través de los cuales el Esp
 
 ## Relaciones doctrinales
 
-El don de temor de Dios es el último y más imperfecto de los [[siete_dones_del_espíritu_santo]], pero indispensable para la [[perfección_cristiana]]. Perfecciona la [[virtud_de_la_esperanza]] y la [[virtud_de_la_templanza]]. Se opone principalmente a la [[soberbia]] y a la [[presunción]]. Se relaciona con la [[humildad]], la [[castidad]] y la [[mansedumbre]].
+El don de temor de Dios es el último y más imperfecto de los [[siete_dones_del_espíritu_santo]], pero indispensable para la [[perfección_cristiana]]. Perfecciona la [[esperanza]] y la [[virtud_de_la_templanza]]. Se opone principalmente a la [[soberbia]] y a la [[presunción]]. Se relaciona con la [[humildad]], la [[castidad]] y la [[mansedumbre]].
 
 
 ## Analizado para
@@ -64,7 +64,7 @@ El don de temor de Dios es el último y más imperfecto de los [[siete_dones_del
 - [[tim_barry_the_strength_of_meekness]]
 
 ## Ver también
-[[siete_dones_del_espíritu_santo]], [[dones_del_espíritu_santo]], [[virtud_de_la_esperanza]], [[virtud_de_la_templanza]], [[humildad]], [[don_de_temor]]
+[[siete_dones_del_espíritu_santo]], [[dones_del_espíritu_santo]], [[esperanza]], [[virtud_de_la_templanza]], [[humildad]], [[don_de_temor]]
 
 ## Referencias
 

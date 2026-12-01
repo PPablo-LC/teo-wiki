@@ -90,6 +90,10 @@ Aplicado al matrimonio, Tóth subordina los intereses individuales al **bien com
 
 Giussani afronta el bien común en clave sociopolítica. Se apoya en el filósofo Alasdair MacIntyre —convertido al catolicismo precisamente en torno a estas ideas— para describir el punto de inflexión histórico: cuando hombres y mujeres de buena voluntad dejaron de identificar la continuidad de la civilización y de la comunidad moral con sostener un imperio, su tarea decisiva pasó a ser «la costruzione di nuove forme di comunità entro cui la vita morale potesse essere sostenuta», de modo que tanto la civilización como la moral pudieran sobrevivir a una época incipiente «di barbarie e di oscurità». Giussani reconoce en esta concepción una parentela instintiva con la experiencia de Comunión y Liberación, cuyo principio expresa con la fórmula «Più società, meno Stato»: no es que un miembro de CL no pueda pensar «Más Estado, menos sociedad», pero entonces «capisce poco Comunione e Liberazione».
 
+### Según *The Way of Love* (TWL)
+
+Gattamorta articula caridad, bien común y subsidiariedad: la caridad comparte un bien —la naturaleza divina, que es amor— y por eso no se reduce al bien común aunque lo genere indirectamente (cap. 24). Recoge las definiciones magisteriales (CEC 1905-1912; *Mater et magistra* 65; *Pacem in terris* 104; *Gaudium et spes* 26) y su fundamento personalista: la persona es «el bien de los bienes» (Donati) y el bien común une a las personas «desde dentro» (Wojtyła) (cap. 24). La consecuencia política es la de DCE 28a: la sociedad más justa «debe ser obra de la política, no de la Iglesia», y la Iglesia contribuye a ella sobre todo cumpliendo su misión (cap. 24).
+
 ## Analizado para
 
 - [[closing_keynote_virtuous_leader]]

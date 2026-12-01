@@ -114,6 +114,10 @@ La persona humana es una [[totalidad_unificada_de_cuerpo_y_espíritu|totalidad u
 
 En el caso de la persona humana, la condición natural es al mismo tiempo corpórea y espiritual, pues el espíritu humano, además de ser finito, es esencialmente forma de un cuerpo. La contraposición naturaleza-persona depende de interpretar la apertura intencional del espíritu como una especie de infinitud entitativa que estaría limitada por el cuerpo, como si la finitud fuese una condición extrínseca y el cuerpo la cárcel del alma (Ele_Xto_Stos, Cap. V, §1).
 
+### Según *The Way of Love* (TWL)
+
+La encíclica funda el valor humano de la corporalidad en la unidad de cuerpo y alma (DCE 5). Noriega desarrolla el argumento: porque el hombre es «una criatura unificada», «el cuerpo es capaz de expresar la persona, inaugurando un lenguaje enormemente significativo: el lenguaje del cuerpo», y los sentimientos mismos están «impregnados de inteligencia» (cap. 21, con Juan Pablo II y Nussbaum). Marengo y Crawford completan la lectura: Gn 2,23-24 y Ef 5,25 hacen del cuerpo el lugar de la alianza, de modo que la donación corporal es significante del amor conyugal y no un dato previo a él (DCE 11; caps. 16 y 19). Di Pietro extrae la consecuencia educativa: la formación afectiva pasa por el cuerpo, por la familia y por el aprendizaje del autocontrol (cap. 26).
+
 ## Distinciones importantes
 
 - **Cuerpo natural**: sujeto a las condiciones de la vida presente

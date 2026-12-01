@@ -343,6 +343,10 @@ De ahí su lectura del #MeToo: lo que encendió la indignación legítima de las
 
 Levering subraya que esta ética nupcial es cristocéntrica y no meramente natural: el amor conyugal se entiende desde el amor de Cristo a la Iglesia y se ordena a la alabanza de Dios, de modo que la familia sana en la medida en que su amor se deja ampliar por el de Dios (cap. 5).
 
+### Según *The Way of Love* (TWL)
+
+Marengo lee el n. 11 de la encíclica como el lugar donde el amor varón-mujer aparece como «epítome» del amor (DCE 2 y 11): exclusividad, definitividad y monogamia no son añadidos morales sino la forma del amor esponsal, que tiene en Gn 2,23-24 y Ef 5,25 su gramática (cap. 19). Crawford desarrolla ese carácter de alianza (cap. 16). Marengo subraya además que la encíclica afirma una conexión entre *éros* y matrimonio «sin equivalente extrabíblico», frente a la tesis de Rougemont del «matrimonio, tumba del amor», y que la fidelidad se funda en el don recibido: «el amor puede ser mandado porque primero ha sido dado» (DCE 6 y 14; cap. 19).
+
 ## Distinciones importantes
 
 - **Matrimonio como contrato natural vs. como sacramento**: entre bautizados, el contrato válido es ipso facto sacramento

@@ -105,7 +105,7 @@ Este don produce la humildad:
 ## Relaciones doctrinales
 
 - Último de los [[siete_dones_del_espíritu_santo]] en la enumeración de Isaías
-- Perfecciona la [[virtud_de_la_esperanza]]
+- Perfecciona la [[esperanza]]
 - Fundamento de la [[humildad]] y de la [[sabiduría]]
 - Se relaciona con la [[prudencia]] y la [[perseverancia]]
 - Protege contra la [[presunción]] y la [[soberbia]]
@@ -113,7 +113,7 @@ Este don produce la humildad:
 ## Ver también
 
 - [[siete_dones_del_espíritu_santo]]
-- [[virtud_de_la_esperanza]]
+- [[esperanza]]
 - [[humildad]]
 - [[don_de_sabiduría]]
 - [[gracia_santificante]]

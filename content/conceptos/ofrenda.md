@@ -45,6 +45,16 @@ En la Tischrede 102 (AED, 22, 29-45), Giussani presenta la ofrenda como «la par
 Por eso la ofrenda es «già l'esperienza di un possesso completo» (AED, 22, 43): lo que se devuelve a Dios no se pierde, porque está hecho de Él. «L'offerta non è qualcosa che fai: è qualcosa che riconosci, che adori» (AED, 22, 107), un «struggimento di rivelazione» que se cumple también en los gestos cotidianos.
 
 
+### Giussani — *Una presenza che cambia* (UPC)
+
+- **La ofrenda injerta lo cotidiano en la presencia.** «La palabra que injerta todo lo que se hace en el tronco de esta presencia es la ofrenda: reconocer que lo que estoy haciendo es “parte de”» (cap. 12). Sin ella, las palabras que adornan el gesto son «flores sobre un tronco».
+- **Ofrecerlo todo, incluso la resistencia a Dios.** El texto de referencia afirma que «el mal, el dolor, la fatiga de vivir y hasta la resistencia a Dios» pueden ser transformados. Lo ilustra el Innominado —«Dios, si existes, revélate a mí»—, que hace «una oferta de sí, la única de la que era capaz en su estado de ánimo», y la réplica de Miguel Mañara: «Todo esto no ha sido nunca; Él solo es» (cap. 18).
+- **El sacrificio cristiano es no quitar nada.** Frente a la idea de sacrificio como sustracción: «el sacrificio cristiano no es “quitar algo”, es no quitar nada»; se ofrece valorando un aspecto «para hacer más luminosa la conciencia de la persona presente» (cap. 15).
+- **La ofrenda como reconocimiento, no como técnica.** Ofrecer la jornada vuelve variadas las jornadas; pero «sin ofrecer el cansancio no se ofrece nada», y lo más difícil de ofrecer es la alegría, porque en el momento de la alegría uno está tomado por ella (cap. 18).
+- **Ofrenda y petición.** La ofrenda es la forma más aguda de la petición: pedir es reconocer que se puede ser «cien veces peor» y aun así decir «ámame, porque yo te amo» (cap. 9).
+
+Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/16_capitulo_12_presentes_a_una_presencia.md`, `22_capitulo_18_la_santidad_la_cosa_mas_simple.md`.
+
 ## Distinciones importantes
 
 - **Ofrenda material vs. ofrenda espiritual**: la primera son dones sensibles (pan, vino, dinero); la segunda es la entrega de la propia vida a Dios

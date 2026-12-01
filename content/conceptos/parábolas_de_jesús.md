@@ -55,7 +55,7 @@ La petición de signos del rico («Manda a Lázaro a mis hermanos») recuerda la
 - [[hijo_pródigo]] (redirect a parábola_del_hijo_pródigo)
 - [[compasión]]
 - [[justo_que_sufre]]
-- [[agapē]]
+- [[ágape]]
 - [[cristología_joánica]]
 
 ## Ver también

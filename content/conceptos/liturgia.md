@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Liturgia
 tags: ["dogmática", "sacramental"]
 
-timestamp: 2026-09-13
+timestamp: 2026-11-30
 description: "La liturgia es la obra de la Santísima Trinidad en favor de la Iglesia: el Padre es reconocido y adorado como la fuente de todas las bendiciones."
 ---
 # Liturgia
 
 > Área: Dogmática / Sacramental
-> Última actualización: 2026-09-13
+> Última actualización: 2026-11-30
 
 ## Definición
 
@@ -127,6 +127,22 @@ En *Heaven in Stone and Glass* el simbolismo de la catedral se cumple en la litu
 
 Barron denuncia como «catolicismo beige» la pérdida de riqueza litúrgica y devocional del postconcilio —estatuas, vidrieras, incienso, gregoriano, procesiones—, recordando que nada de eso lo ordenó el Concilio (cap. 1). Su recuperación de la belleza litúrgica no es nostalgia, sino condición para que la fe tenga cuerpo y no se vuelva un conjunto de abstracciones desechables.
 
+## Distinciones importantes
+
+- **Lex orandi, lex vivendi ≠ apéndice ceremonial**: la liturgia es la matriz primera de la fe y la fuente de la vida moral; la doctrina se formula después de la alabanza, no antes (cap. 4).
+- **Belleza litúrgica ≠ esteticismo o nostalgia**: recuperar estatuas, vidrieras, incienso y gregoriano no es arqueología, sino condición para que la fe tenga cuerpo; la liturgia no se reduce a pieza de museo (cap. 1).
+- **«Catolicismo beige» ≠ fidelidad al Concilio**: la pérdida de riqueza litúrgica y devocional no la ordenó el Concilio, y confundirla con la reforma conciliar deforma la recepción de este (cap. 1).
+- **Liturgia de la Palabra ≠ información**: la proclamación del Evangelio revela «a properly biblical world of experience» e invita a conformar el alma a ese mundo, no a añadir un dato a la cultura previa (cap. 4).
+
+## Relaciones doctrinales
+
+- [[sacrosanctum_concilium]] — la liturgia como fuente y cumbre de la vida cristiana.
+- [[catequesis]] — la catedral como catequesis visual que la liturgia cumple.
+- [[arte_sacro]] — la belleza litúrgica como condición encarnada de la fe.
+- [[cultura]] — el «catolicismo beige» como pérdida de una cultura litúrgica propia.
+- [[eucaristía]] — la actualización de la Pascua en el centro del rito.
+- [[sacramentos]] — la liturgia como matriz sacramental de la vida cristiana.
+
 ## Ver también
 
 [[sacramentos]], [[eucaristía]], [[oración_litúrgica]], [[iglesia_cuerpo_místico]], [[sacramentales]]
@@ -142,3 +158,4 @@ Barron denuncia como «catolicismo beige» la pérdida de riqueza litúrgica y d
 - AED — Giussani, *Affezione e dimora* (*Afección y morada*), BUR Rizzoli, 2007.
 - AED, 28, 167-175 — Tischrede 178: *Il legame più forte* — el Misterio coincide con el signo; la liturgia, símbolo del trabajo.
 - AED, 28, 183 — Tischrede 178: *Il legame più forte* — la fe anuncia que el Misterio se ha hecho hombre.
+- TBRB, *The Theology of Robert Barron* (Matthew Levering, 2023), caps. 1 y 4

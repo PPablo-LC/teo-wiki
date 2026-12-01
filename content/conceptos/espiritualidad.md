@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Espiritualidad
 tags: ["ascética", "mística"]
 
-timestamp: 2026-05-26
+timestamp: 2026-11-30
 description: "La espiritualidad cristiana es la vida en el Espíritu Santo, que configura al creyente con Cristo mediante la oración, la práctica de las virtudes y la docilidad a la acción divina."
 ---
 # Espiritualidad
 
 > Área: Ascética / Mística
-> Última actualización: 2026-05-26
+> Última actualización: 2026-11-30
 
 ## Definición
 
@@ -39,11 +39,23 @@ El segundo paso solo es posible desde el centro: mientras estamos atrapados en e
 
 El tercer paso es el theo-drama: la vida cristiana no es un proyecto autónomo del yo, sino una misión recibida dentro del drama trinitario. Barron quiere presentar «the way of Jesus Christ as unsettling, unnerving, and unfamiliar» frente a un cristianismo «toothless» y «harmless» (caps. 4 y 6).
 
+## Distinciones importantes
+
+- **Espiritualidad cristiana ≠ espiritualidad genérica**: la de Barron es cristocéntrica y encarnada; frente a un cristianismo «toothless» y «harmless», presenta «the way of Jesus Christ as unsettling, unnerving, and unfamiliar» (cap. 6).
+- **Encontrar el centro ≠ introspección psicológica**: el centro es Cristo, y se busca con prácticas corporales —oración, peregrinaciones, procesiones, medallas, ayuno con limosna—, no con autoconocimiento aislado (cap. 6).
+- **Los tres pasos ≠ las tres vías**: la secuencia de *The Strangest Way* —centro, pecador, vida no centrada en uno mismo— es una ordenación pedagógica de la existencia cristiana, no sustituye la doctrina clásica de las vías purgativa, iluminativa y unitiva.
+- **Saberse pecador ≠ culpa paralizante**: el reconocimiento del pecado solo es posible desde el centro, es decir, desde el amor de Dios previamente conocido (cap. 6).
+
 ## Relaciones doctrinales
 
 [[vida_espiritual]], [[oración]], [[dones_del_espíritu_santo]], [[virtudes_infusas]], [[unión_transformante]], [[vía_purgativa]], [[vía_iluminativa]], [[vía_unitiva]], [[ascética]], [[mística]]
+
+## Ver también
+
+[[vida_espiritual]], [[theo_drama]], [[conversión]], [[oración]], [[ascética]], [[mística]], [[richard_rohr]]
 
 ## Referencias
 
 - CEC §2683-2700
 - TPCr, Segunda Parte; Tercera Parte, Libros I-IV
+- TBRB, *The Theology of Robert Barron* (Matthew Levering, 2023), cap. 6

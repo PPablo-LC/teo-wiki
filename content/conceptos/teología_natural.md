@@ -28,7 +28,7 @@ El CEC dedica el Capítulo Primero de la Primera Parte a "El hombre es capaz de 
 ### Según Royo Marín (TPCr)
 
 Royo Marín afirma que la razón humana, "abandonada a sí misma", puede descubrir al "Dios uno, Creador de todo cuanto existe, y precisar algunos de sus atributos más sublimes: su inmensidad, eternidad, simplicidad e infinita perfección" (TPCr, Primera Parte, Cap. II, art. 1, n. 38). Sin embargo, "jamás acertará a sospechar, ni menos a descubrir, el menor vestigio de la vida íntima de Dios" —el misterio trinitario—, que solo es accesible por la revelación divina. Royo Marín usa la analogía del ser: "Remontándose por la escala analógica del ser a través de las criaturas puede el entendimiento del hombre descubrir al Dios uno" (TPCr, Primera Parte, Cap. II, art. 1, n. 38). La teología natural se complementa con la revelación, que introduce al hombre en el misterio de la vida trinitaria.
-### Según Robert Barron, *Arguing Religión* (ARGREL)
+### Según Robert Barron, *Arguing Religion* (ARGREL)
 Barron presenta la teología natural como la disciplina que usa la razón para demostrar la existencia de Dios y algunos de sus atributos. Estos argumentos son los *preambula fidei* (preámbulos de la fe) que actúan como *manuductio* (conducción de la mano), preparando el ánimo para recibir la revelación. El modelo tomista (*quaestio disputata*) consiste en presentar las objeciones en su forma más fuerte y responderlas, mostrando que la fe y la razón no son opuestas. Barron insiste en que, aunque la razón puede llegar hasta Dios, solo la revelación personal (*Deus dixit*) nos da a conocer el corazón de Dios y exige fe como confianza.
 
 

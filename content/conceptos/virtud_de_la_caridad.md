@@ -125,7 +125,7 @@ El amor a Dios y el amor al prójimo son «hermanos gemelos» e inseparables. So
 - [[virtudes_infusas]]
 - [[gracia_santificante]]
 - [[virtud_de_la_fe]]
-- [[virtud_de_la_esperanza]]
+- [[esperanza]]
 - [[don_de_sabiduría]]
 - [[unión_transformante]]
 - [[vía_unitiva]]

@@ -83,7 +83,7 @@ Esta fuente aporta una reflexión teológica, espiritual y pastoral sobre la ora
 - [[comunión_de_los_santos]] e [[intercesión_de_los_santos]] — la oración en la comunidad de los santos
 - [[liturgia]], [[liturgia_de_las_horas]], [[eucaristía]] y [[adoración_eucarística]] — la oración litúrgica y eucarística
 - [[transfiguración]] y [[getsemaní]] — los misterios de la oración de Jesús
-- [[virtud_de_la_fe]], [[virtud_de_la_esperanza]] y [[virtud_de_la_caridad]] — la oración como acto de las virtudes teologales
+- [[virtud_de_la_fe]], [[esperanza]] y [[virtud_de_la_caridad]] — la oración como acto de las virtudes teologales
 - [[pureza_de_corazón]] y [[desiertos]] — la purificación interior
 - [[providencia_divina]] y [[abandono_en_la_providencia_divina]] — la oración del que se entrega
 - [[milagro]], [[fe_y_razón]] y [[ciencia]] — la oración y la evidencia empírica
@@ -98,7 +98,7 @@ Esta fuente aporta una reflexión teológica, espiritual y pastoral sobre la ora
 - [[evangelization_and_culture_issue_20_sport]] — Issue 20 (Deporte)
 - [[evangelization_and_culture_issue_21_democracy]] — Issue 21 (Democracia)
 - [[evangelization_and_culture_issue_22_courage]] — Issue 22 (Coraje)
-- [[oración]], [[contemplación]], [[silencio]], [[padres_del_desierto]], [[comunión_de_los_santos]], [[transfiguración]], [[mística_cristiana]], [[pureza_de_corazón]], [[virtud_de_la_esperanza]], [[lectio_divina]], [[eucaristía]], [[adoración_eucarística]], [[liturgia_de_las_horas]], [[providencia_divina]]
+- [[oración]], [[contemplación]], [[silencio]], [[padres_del_desierto]], [[comunión_de_los_santos]], [[transfiguración]], [[mística_cristiana]], [[pureza_de_corazón]], [[esperanza]], [[lectio_divina]], [[eucaristía]], [[adoración_eucarística]], [[liturgia_de_las_horas]], [[providencia_divina]]
 
 ## Resúmenes
 

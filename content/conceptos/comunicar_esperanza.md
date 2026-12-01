@@ -40,7 +40,7 @@ La Iglesia está llamada a proclamar sin complejos que la Benevolencia transform
 
 ## Relaciones doctrinales
 
-Se relaciona con [[esperanza]], [[virtud_de_la_esperanza]], [[cruz]], [[pasión_de_cristo]], [[sufrimiento]], [[vulnerabilidad]], [[resurrección_de_cristo]], [[evangelización]], [[juventud]]
+Se relaciona con [[esperanza]], [[esperanza]], [[cruz]], [[pasión_de_cristo]], [[sufrimiento]], [[vulnerabilidad]], [[resurrección_de_cristo]], [[evangelización]], [[juventud]]
 
 ## Ver también
 

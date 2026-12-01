@@ -17,7 +17,7 @@ La confianza en Dios es la disposición del alma que, fundada en la fe en la [[p
 
 ## Desarrollo doctrinal
 
-La confianza en Dios es una expresión concreta de la [[virtud_de_la_esperanza]]. Se fundamenta en la bondad infinita de Dios, en su omnipotencia y en su amor paternal. Dios cuida de las más pequeñas necesidades de sus hijos, y «todo coopera al bien de los que aman a Dios».
+La confianza en Dios es una expresión concreta de la [[esperanza]]. Se fundamenta en la bondad infinita de Dios, en su omnipotencia y en su amor paternal. Dios cuida de las más pequeñas necesidades de sus hijos, y «todo coopera al bien de los que aman a Dios».
 
 La confianza filial se manifiesta especialmente en la oración, donde el cristiano expresa su abandono en la voluntad divina, pidiendo con certeza de ser escuchado por el Padre celestial que conoce nuestras necesidades antes de que se las pidamos.
 
@@ -43,7 +43,7 @@ La confianza en Dios se opone a la [[desesperación]] y a la presunción. «Cont
 
 ### Según Las siete lámparas de la vida cristiana (7_Lamps)
 
-Juan Pablo I describe la [[virtud_de_la_esperanza]] como un «clima de confianza y abandono» en que el cristiano viaja, pudiendo decir con el salmista: «Señor, tú eres mi roca, mi escudo, mi fortaleza, mi refugio». Esta confianza se funda en tres certezas: «Dios es omnipotente, Dios me ama inmensamente, Dios es fiel a las promesas». Es el Dios de la misericordia quien personalmente enciende la confianza en el alma [7_Lamps, JPI La esperanza — Audiencia general, 20-IX-1978].
+Juan Pablo I describe la [[esperanza]] como un «clima de confianza y abandono» en que el cristiano viaja, pudiendo decir con el salmista: «Señor, tú eres mi roca, mi escudo, mi fortaleza, mi refugio». Esta confianza se funda en tres certezas: «Dios es omnipotente, Dios me ama inmensamente, Dios es fiel a las promesas». Es el Dios de la misericordia quien personalmente enciende la confianza en el alma [7_Lamps, JPI La esperanza — Audiencia general, 20-IX-1978].
 
 El modelo de esta confianza es [[Abraham]], «que creyó esperando contra toda esperanza» (Rom 4,18). Aun en la adversidad —cuando el justo puede sentirse tentado a preguntar «¿Por qué duermes, Señor?»— la confianza permanece, porque Dios no abandona a quien espera en Él [7_Lamps].
 
@@ -86,14 +86,14 @@ El diario de [[papa_francisco]] muestra la confianza como fruto de una vida prob
 
 ## Relaciones doctrinales
 
-- Acto de la [[virtud_de_la_esperanza]]
+- Acto de la [[esperanza]]
 - Supone la [[filiación_divina]]
 - Se apoya en la [[providencia_divina]]
 - Se expresa en la [[oración]] de petición
 
 ## Ver también
 
-[[abandono_en_dios]], [[filiación_divina]], [[providencia_divina]], [[virtud_de_la_esperanza]], [[oración]], [[dificultades]], [[desesperación]]
+[[abandono_en_dios]], [[filiación_divina]], [[providencia_divina]], [[esperanza]], [[oración]], [[dificultades]], [[desesperación]]
 
 ## Referencias
 

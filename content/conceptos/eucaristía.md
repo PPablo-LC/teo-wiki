@@ -573,6 +573,10 @@ El sacrificio eucarístico recapitula toda la historia sacrificial de Israel —
 
 El criterio hermenéutico de Levering es que el libro de Barron sobre la eucaristía es un libro sobre Jesús, cumplimiento de las alianzas y anticipo del banquete mesiánico en que Dios será todo en todos (cap. 3).
 
+### Según *The Way of Love* (TWL)
+
+Reali muestra, con los discípulos de Emaús, que la Eucaristía es el punto donde se unifican culto, fe y caridad: los hechos de la Pasión, con ser públicos y concretos, resultan ilegibles sin la autohermenéutica del Logos, y sólo se entienden cuando la Escritura se cumple en la fracción del pan (Lc 24,13-35; cap. 17). De ahí su tesis: la caridad no compensa una falta de concreción del culto, sino que nace de su exceso, pues «una Eucaristía que no se traduce en la práctica concreta del amor está intrínsecamente fragmentada» (DCE 14). El volumen añade que la Eucaristía es el lugar donde se cruzan la formación vertical y horizontal del corazón (cap. 26) y el anticipo de la «comunión de los santos» que hace de la Iglesia un «nosotros» (DCE 18; cap. 22).
+
 ## Distinciones importantes
 
 - **Transubstanciación**: cambio de sustancia, permaneciendo los accidentes

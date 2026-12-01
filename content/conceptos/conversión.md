@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Conversión
 tags: ["moral", "ascética"]
 
-timestamp: 2026-10-13
+timestamp: 2026-11-30
 description: "Movimiento del alma que, movida por la gracia, se vuelve a Dios apartándose del pecado."
 ---
 # Conversión
 
 > Área: Moral / Ascética
-> Última actualización: 2026-10-13
+> Última actualización: 2026-11-30
 
 ## Definición
 
@@ -269,6 +269,10 @@ La conversión exige verdad sobre uno mismo. Como en el cuento «Revelation» de
 
 [[penitencia]], [[justificación]], [[arrepentimiento]], [[bautismo]], [[sacramento_de_la_reconciliación]], [[gracia]], [[purificación_de_la_iglesia]], [[protección_de_menores_en_la_iglesia]], [[abuso_sexual_de_menores]], [[clericalismo]], [[acompañamiento_de_víctimas]]
 
+## Ver también
+
+[[conversión_continua]], [[penitencia]], [[arrepentimiento]], [[sacramento_de_la_reconciliación]], [[gracia]], [[theo_drama]], [[vida_espiritual]]
+
 ## Analizado en contexto cultural
 
 - [[pinocho]] — convergencia en el itinerario de conversión (caída-arrepentimiento-restauración); tensión por la ausencia de dimensión sobrenatural y sacramental
@@ -298,3 +302,4 @@ La conversión exige verdad sobre uno mismo. Como en el cuento «Revelation» de
 - [PyH, Cap. 5]
 - [PyH, Cap. 6]
 - [PyH, Cap. 7]
+- TBRB, *The Theology of Robert Barron* (Matthew Levering, 2023), cap. 6

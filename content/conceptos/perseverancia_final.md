@@ -45,7 +45,7 @@ La perseverancia final es un efecto infalible de la predestinación a la gloria,
 
 ## Relaciones doctrinales
 
-[[predestinación]], [[oración]], [[virtud_de_la_esperanza]], [[gracia_santificante]], [[muerte]]
+[[predestinación]], [[oración]], [[esperanza]], [[gracia_santificante]], [[muerte]]
 
 ## Referencias
 

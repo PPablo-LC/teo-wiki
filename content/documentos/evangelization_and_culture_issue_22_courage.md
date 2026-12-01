@@ -88,7 +88,7 @@ Esta fuente aporta una reflexión teológica, filosófica e histórica sobre el 
 - [[eucaristía]], [[presencia_real]] y [[cristificación]] — el cuerpo dado y la sangre derramada
 - [[confianza_en_dios]], [[abandono_en_dios]] y [[providencia_divina]] — la raíz del coraje
 - [[humildad]] y [[santidad]] — el coraje de la vida ordinaria
-- [[esperanza]] y [[virtud_de_la_esperanza]] — las dos hijas de la esperanza
+- [[esperanza]] y [[esperanza]] — las dos hijas de la esperanza
 - [[beata_edith_stein]], [[san_maximiliano_kolbe]], [[santa_juana_de_arco]] — los santos del número
 
 ## Ver también

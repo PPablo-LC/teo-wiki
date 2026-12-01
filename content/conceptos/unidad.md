@@ -36,6 +36,9 @@ En el NT, Jesús ora por la unidad de los discípulos (Jn 17,20-23): «Que todos
 
 La unidad de la Iglesia se expresa en un solo cuerpo, un solo Espíritu, una sola fe, un solo bautismo (Ef 4,4-5). La diversidad de carismas no rompe la unidad del cuerpo (1 Cor 12,12-27). La Eucaristía es el sacramento de la unidad: «Por ser un solo pan, nosotros, siendo muchos, somos un solo cuerpo» (1 Cor 10,17).
 
+### Giussani — *Una presencia che cambia* (UPC)
+
+Giussani aborda la unidad en el capítulo 2 (*Realidad de salvación*) y en la introducción a La Thuile (cap. 4): la unidad es la condición primera del abandono en la compañía, la unidad en la que se afirma la autoridad —el poder nuevo que ha entrado con Cristo y por eso con su Madre—, y la unidad hace del lugar un milagro. La unidad se despierta y se realiza por el Espíritu desde lo alto, y la unidad implica la libertad, que debe abrazarse y aceptarse.
 
 ## Relaciones doctrinales
 

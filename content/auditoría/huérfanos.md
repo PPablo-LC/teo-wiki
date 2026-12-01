@@ -6,6 +6,14 @@ description: "Registro acumulativo de wikilinks sin artículo propio: secciones 
 ---
 # Auditoría de wikilinks huérfanos
 
+> **Actualización 2026-12-01 (lote 4 de huérfanos, continuación del relevo):** cerrados con artículo propio los cinco candidatos del lote: `[[expulsion_de_los_tratantes_del_templo]]` (`wiki/conceptos/expulsion_de_los_tratantes_del_templo.md`), `[[asentimiento_religioso]]` (`wiki/conceptos/asentimiento_religioso.md`), `[[caridad_apostolica]]` (`wiki/conceptos/caridad_apostolica.md`), `[[voluntad_propia]]` (`wiki/conceptos/voluntad_propia.md`) y `[[muerte_a_si_mismo]]` (`wiki/conceptos/muerte_a_si_mismo.md`). Antes de crear, se comprobó que las variantes señaladas no colisionan con artículos existentes: `mortificación` (→ `mortificación`, ascética, 2026-11-01), `celo_apostólico` (→ `celos`, cerrado en el lote 15) y `asentimiento_real_y_notional` (→ `asentimiento_real_y_notional`, Newman, 2026-11-30); las cinco fichas nuevas se crearon con frontmatter válido, estructura de siete secciones H2 (Definición, Desarrollo doctrinal, Perspectivas por fuente, Distinciones importantes, Relaciones doctrinales, Ver también, Referencias) y `## Referencias` última. **Siguiente lote preparado:** `cultura_de_la_autoinvencion`, `nones`, `reglas_para_sentir_con_la_iglesia`, `enfermedad_mental`, `ahitofel` (4 cada uno).
+
+> **Actualización 2026-12-01 (auditoría de lagunas de UPC):** el usuario pidió auditar si los wikilinks que la ficha y los resúmenes de UPC declaran como referenciados —[[pueblo]], [[memoria_del_señor]] y [[comunionalidad]]— necesitan artículo propio. **Resultado:** (1) [[pueblo]]: NO necesita artículo nuevo — ya existe `wiki/conceptos/pueblo.md` (2026-06-28) y el detector ya no lo lista como huérfano. (2) [[memoria_del_señor]]: NO necesita artículo propio — se integra en [[memoria]] (con *Memores Domini*); se retargetea el enlace del resumen 20 (cap. 16, «Dónde está») a [[memoria]]. (3) [[comunionalidad]]: NO necesita artículo propio — se integra en la familia `[[comunión]]` (y en [[caridad]], «comunionalidad de Dios mismo», 1 Jn 4,16); se retargetea el enlace del resumen 15 (cap. 11, «Comunionalità») a [[comunión]]. **Decisión final:** no se crean artículos para los tres en este tramo; los retargets cierran los dos huérfanos sin sembrar ningún enlace nuevo. Continúan abiertos los candidatos del lote preparado: `cultura_de_la_autoinvencion`, `expulsion_de_los_tratantes_del_templo`, `asentimiento_religioso`, `caridad_apostolica`, `voluntad_propia`, `nones`, `reglas_para_sentir_con_la_iglesia`, `muerte_a_si_mismo`, `enfermedad_mental`, `ahitofel` (4 cada uno).
+
+> **Actualización 2026-12-01 (lote de huérfanos más repetidos, 15 artículos):** cerrados los quince conceptos huérfanos con más referencias del detector: [[anglicanismo]] (8), [[abandono]] (11), [[john_acton]] (8), [[juicio_temerario]] (7), [[hora_de_cristo]] (7), [[preferencia]] (6), [[jesus_historico]] (5), [[inocencia_original]] (5), [[mesianismo_politico]] (4), [[rescate]] (4), [[compunción]] (4), [[celos]] (4), [[opresión]] (4), [[buenas_obras]] (4) e [[infidelidad]] (4). Catorce en `wiki/conceptos/` y uno en `wiki/personas/` (`john_acton`, ficha de persona). Todos con frontmatter válido, siete secciones H2 (Definición, Desarrollo, Perspectivas por fuente, Distinciones, Relaciones, Ver también, Referencias) y citas verificadas en CEC, Escritura y las fuentes del vault (NDC, LCh, CJC, UPC, CyF, DV 19). Ninguno de los quince vuelve a aparecer en el detector; no se sembraron huérfanos nuevos: sus enlaces salientes apuntan a canónicos existentes o a huérfanos ya registrados. **Siguiente lote preparado:** `cultura_de_la_autoinvencion`, `expulsion_de_los_tratantes_del_templo`, `asentimiento_religioso`, `caridad_apostolica`, `voluntad_propia`, `nones`, `reglas_para_sentir_con_la_iglesia`, `muerte_a_si_mismo`, `enfermedad_mental`, `ahitofel` (4 cada uno).
+
+> **Actualización 2026-11-30 (TPC cap. 15 — `guillermo_de_occam`, cerrado como variante ortográfica):** el registro daba `[[guillermo_de_occam]]` por huérfano, pero **la ficha ya existía** en `wiki/personas/guillermo_de_ockham.md` desde el 29-jun, con `occam` y `guillermo de occam` entre sus `aliases`: no era un artículo ausente sino una grafía distinta de la canónica, y crearlo habría duplicado la persona. Se aplicó por tanto el criterio de los retargets (`bernard_longergan`→[[bernard_lonergan]], `n.t._wright`→[[n_t_wright]]): el enlace del resumen de TPC cap. 15 (`20_capitulo_15_deontologismo_y_proporcionalismo.md`) apunta ya a [[guillermo_de_ockham]]. Aprovechando el cierre se **enriqueció** la ficha con la sección `### Según *The Priority of Christ* (TPC)` —el vínculo que Barron traza entre nominalismo y deontologismo, el colapso de la metafísica de la participación, la libertad de indiferencia con sus argumentos (suicidas, pecado mortal, bienaventurados forzados por la gracia: «the saints in heaven are less free than the denizens of earth»), la mónada del acto libre y el desenlace kantiano— y se añadieron enlaces entrantes desde [[deontologismo]] (raíz nominalista, Relaciones doctrinales y Ver también). Queda **un pendiente menos** de ese lote.
+
 > **Actualización 2026-11-30 (cierre de los cuatro enlaces rotos de los lotes TBRB/LTL):** `[[stanley_hauerwas]]` se retargeteó a [[hauerwas]] en el documento de TBRB y en sus dos resúmenes (caps. 5 y 11); `[[teleologismo_moral]]` deja de enlazarse en [[proporcionalismo]] y en [[absolutos_morales]] y queda como texto plano, porque no tiene artículo ni lo tendrá a corto plazo; y se crean [[deborah_savage]] (`wiki/personas/`: LTL cap. 7 y apartado de contribuidores) y [[amoris_laetitia]] (`wiki/documentos/`: TBRB cap. 5, PWL caps. 4-5 y Ele_Xto_Stos caps. I y VII). Los tres artículos citados quedan sin enlaces roto salientes.
 
 > **Actualización 2026-11-30 (TPC/TBRB, cierre de cuatro huérfanos con dos fuentes):** creados los artículos de [[deontologismo]] (`wiki/conceptos/`: TPC cap. 15 y TBRB cap. 5), [[jean_luc_marion]] (TPC caps. 3 y 13; TBRB caps. 2 y 3) y [[bruce_marshall]] (TPC cap. 7; TBRB cap. 3), y ampliada [[bernard_lonergan]] con la sección de TPC cap. 10 (antes solo tenía la de TBRB cap. 6). El sembrado de TPC había registrado la variante errónea `[[bernard_longergan]]`, que se retargeteó a [[bernard_lonergan]] en los tres resúmenes de TPC donde aparecía (caps. 6, 10 y bibliografía); el detector la seguía contando porque solo coteja nombres de archivo, no alias ni erratas. Todos los enlaces de los tres artículos nuevos apuntan a canónicos existentes: no se siembra ningún huérfano nuevo.
@@ -8152,7 +8160,7 @@ sin artículo**, sembrados desde los resúmenes, el índice y el documento:
 | [[edmund_husserl]] | cap. 17 y bibliografía — fenomenología y Edith Stein |
 | [[emmanuel_levinas]] | caps. 16-17 y bibliografía — el rostro y la alteridad |
 | [[fundacionalismo]] | documento — criterio epistémico moderno |
-| [[guillermo_de_occam]] | cap. 15 — origen del deontologismo |
+| [[guillermo_de_occam]] ✅ retargeteado a [[guillermo_de_ockham]] (2026-11-30) | cap. 15 — origen del deontologismo |
 | [[jean_luc_marion]] ✅ resuelto 2026-11-30 | cap. 3, índice y bibliografía — *God without Being* |
 | [[jürgen_habermas]] | cap. 10 y bibliografía — *The Theory of Communicative Action* |
 | [[pequeño_camino]] | cap. 18 — espiritualidad de Teresa de Lisieux |
@@ -8290,3 +8298,31 @@ Fuente procesada por completo (19/19 archivos, índice `archivo → temas` verif
 Los enlaces `[[abel]]` (resumen 03), `[[oveja_perdida]]` (resumen 08) y `[[resurrección_de_los_muertos]]` corresponden a huérfanos ya registrados o a artículos existentes, y solo suman referencias.
 
 **Medición tras el lote: 3.816 huérfanos únicos** (3.793 antes de PINO; el aumento corresponde al recuento global del detector).
+
+## Sembrados por TBRB — *The Theology of Robert Barron* (Matthew Levering, 2026-11-30)
+
+Fuente procesada por completo (11/11 archivos, índice `archivo → temas` verificado, 11/11 resúmenes validados, documento descriptivo `wiki/documentos/the_theology_of_robert_barron.md`). El registro anterior daba el lote por cerrado sin huérfanos nuevos; la auditoría de enlaces encontró once wikilinks sin artículo, seis de ellos **variantes ortográficas de páginas existentes** (no debían ser huérfanos) y tres **huérfanos reales sin registrar**.
+
+**Retargets aplicados** en los resúmenes correspondientes:
+
+| Enlace roto | Resumen | Canónico |
+|---|---|---|
+| `[[michel_corbin]]` | 05 y 11 | `michel_corbin_sj` |
+| `[[tomás_de_aquino]]` | 05 | `santo_tomás_de_aquino` |
+| `[[anselmo_de_canterbury]]` | 05 | `san_anselmo` |
+| `[[causa_no_competitiva]]` | 05 | `trascendencia_no_competitiva` |
+| `[[2_samuel]]` | 06 | `segundo_libro_de_samuel_barron` |
+| `[[joseph_ratzinger]]` | 11 | `benedicto_xvi` |
+| `[[intrínsecamente_malo]]` | 08 | `intrinsece_malum` |
+
+**Huérfanos reales sembrados** (material suficiente para artículo propio):
+
+| Huérfano | Dónde aparece | Contenido disponible |
+|---|---|---|
+| `andrew_greeley` | resumen 04 (cap. 1), `índice.md` L3-121 | Interlocutor central de «Evangelización»: los veranos en su casa desde 1988; *The Great Mysteries*, *The Catholic Imagination*, *God in Popular Culture*, *The Catholic Revolution*; «religion is grounded in human experience» frente a la irrupción divina; el «Dios loco» y Zaqueo; la crítica a los obispos por *The Thorn Birds*; balance de lo recibido (narración, cultura popular, centralidad de la cruz) y lo no seguido (fundamentar en la experiencia, hostilidad al magisterio) (cap. 1) |
+| `luke_timothy_johnson` | resumen 11 (bibliografía), `índice.md` L133-139 | Exégeta de la «exégesis alternativa»: «return from the academic captivity of the church», citado por Barron en el cambio de paradigma junto a N. T. Wright (cap. 2) |
+| `jesús_histórico` | resumen 06 (cap. 3), `índice.md` L1-5, L53-55, L103-125, L243-251, L281-287 | El «historical Jesus» como construcción académica frente a los Evangelios como proclamación; los cinco criterios de historicidad; el «Jesús marginal»; «eludes all our neat theological programs»; la crítica de Küng y de Meier (cap. 3) |
+
+`[[shekinah]]` ya estaba registrado de un lote anterior y solo suma una referencia desde el resumen 06.
+
+**Medición tras el lote: 3.810 huérfanos únicos** (3.816 antes de esta revisión; bajan porque los siete retargets eliminaron variantes y solo se añadieron los tres sembrados y contadas referencias nuevas).

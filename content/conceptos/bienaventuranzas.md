@@ -160,7 +160,7 @@ Su lectura tiene dos aportaciones propias. La primera es el **inventario de las 
 - [[tim_barry_the_strength_of_meekness]]
 
 ## Ver también
-[[ley_evangélica]], [[decálogo]], [[virtud_de_la_esperanza]], [[perfección_cristiana]], [[reino_de_dios]]
+[[ley_evangélica]], [[decálogo]], [[esperanza]], [[perfección_cristiana]], [[reino_de_dios]]
 
 ## Referencias
 

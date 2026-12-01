@@ -15,8 +15,8 @@ tags: ["resumen", "robert_barron", "bibliografía", "teología_posliberal", "ex�
 - [[robert_barron]] — el corpus completo, ordenado por obras y ensayos
 - [[alasdair_macintyre]] · [[george_lindbeck]] · [[hauerwas]] — los postliberales
 - [[richard_rohr]] — el interlocutor de la espiritualidad
-- [[hans_urs_von_balthasar]] · [[michel_corbin]] — la *ressourcement* y el giro estético
-- [[henri_de_lubac]] · [[joseph_ratzinger]] · [[jacques_maritain]] — los críticos de la crisis postconciliar
+- [[hans_urs_von_balthasar]] · [[michel_corbin_sj]] — la *ressourcement* y el giro estético
+- [[henri_de_lubac]] · [[benedicto_xvi]] · [[jacques_maritain]] — los críticos de la crisis postconciliar
 - [[raymond_brown]] · [[john_p_meier]] · [[edward_schillebeeckx]] — la exégesis histórico-crítica
 - [[n_t_wright]] · [[luke_timothy_johnson]] — la exégesis alternativa
 - [[eucaristía]] · [[arte_sacro]] · [[liturgia]] — las fuentes de la trilogía «estética»

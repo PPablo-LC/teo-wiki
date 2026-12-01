@@ -155,6 +155,10 @@ El capítulo satírico describe los **tres principios de la educación regresiva
 
 (LIWL, 42_education 43_regressive_education)
 
+### Giussani — *Una presenza che cambia* (UPC)
+
+Giussani desarrolla la educación en el capítulo 8 de las Tischreden: el desarrollo educativo consiste en que el individuo sienta indicado cada vez más claramente el destino, el fin, de modo que lo desée cada vez más, y en que sienta habitual la indicación del modo de caminar hacia él. La fiesta viene de la realidad: la realidad es la participación que el misterio del Ser hace de sí; si las palabras no llegan al corazón y el corazón no se abre, no hay fiesta.
+
 ## Relaciones doctrinales
 
 Se relaciona con [[educación_católica]], [[cultura]], [[familia]], [[escuela_católica]], [[formación]], [[verdad]]

@@ -16,7 +16,7 @@ tags: ["resumen", "teología", "moral", "kant", "proporcionalismo", "libertad"]
 - [[deontologismo]] — (*huérfano sembrado*) moralidad de la voluntad autónoma y el deber
 - [[proporcionalismo]] — (*huérfano sembrado*) cálculo de bienes y males premorales
 - [[libertad]] — *liberté de qualité* frente a la libertad de indiferencia
-- [[guillermo_de_occam]] — (*huérfano sembrado*) nominalismo y autonomía radical de la voluntad
+- [[guillermo_de_ockham]] — nominalismo, libertad de indiferencia y colapso de la metafísica de la participación
 - [[santo_tomás_de_aquino]] — *Secunda pars* y unión de ética, doctrina y sacramentos
 - [[san_juan_pablo_ii]] — *persona y acto*, «el hombre en acto»
 - [[pecado_mortal]] — opción fundamental frente a la gravedad de la materia

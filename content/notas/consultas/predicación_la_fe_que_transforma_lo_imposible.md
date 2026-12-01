@@ -172,7 +172,7 @@ que toda clase de mal, en que el hombre, la humanidad, el mundo están metidos»
 **Para la predicación:** la confianza radical no nace de optimismo, sino de
 quién es Dios. Por eso puede coexistir con la duda («ayuda a mi incredulidad»)
 y con el dolor: se apoya en su fidelidad, no en nuestros estados de ánimo
-(cfr. [[confianza_en_dios]], [[virtud_de_la_esperanza]]).
+(cfr. [[confianza_en_dios]], [[esperanza]]).
 
 ### 6. La dimensión eclesial y sacramental del «tu hijo vive»
 
@@ -243,7 +243,7 @@ Dos aplicaciones pastorales directas desde la wiki:
 · [[confianza]] · [[confianza_en_dios]] · [[omnipotencia_divina]] ·
 [[debilidad]] · [[milagros_de_cristo]] · [[milagro_y_fe]] ·
 [[oración_de_petición]] · [[oracion_perseverante]] · [[palabra_de_dios]] ·
-[[virtud_de_la_esperanza]] · [[esperanza_cristiana]] · [[humildad]] ·
+[[esperanza]] · [[esperanza_cristiana]] · [[humildad]] ·
 [[desesperanza]] · [[gracia_actual]] · [[fortaleza]] · [[piedad_filial]]
 
 ## Ver también

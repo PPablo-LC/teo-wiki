@@ -126,6 +126,17 @@ Elementos centrales en REG:
 
 **Una autoridad que tiende a retirarse.** ECP comparte con De Lubac la convicción de que la autoridad es pedagógica y tiende a atenuarse: cuando el chico ya camina solo, «es mejor que te retires y actúe él solo» (10:95).
 
+### Giussani — *Una presenza che cambia* (UPC)
+
+- **Dos autoridades.** La **dada** o institucional —«un párroco puede ser un cretino, pero lo han puesto de párroco y está *fijado* como tal»— y la **que se es**, que nace de la densidad de experiencia vivida: «un sacerdote de la misma parroquia que no es párroco puede tener ciento dos veces más autoridad» (cap. 19).
+- **La autoridad viene de la experiencia.** En el Grupo Adulto la autoridad no es quien tiene un papel fijado, sino quien vive más su experiencia vocacional y por eso «es ayuda natural y espontánea a la experiencia de los demás» (cap. 19).
+- **La autoridad que conmueve.** «La autoridad verdadera es la que conmueve y por eso mueve; no se puede pretender: se adquiere viviendo el Grupo Adulto para sí mismo». Lo que se ha recibido de mandar «no lo manda ni lo pretende: lo obtiene», y se vuelve don a la fidelidad (cap. 19).
+- **Sin experiencia, exterioridad.** La autoridad institucional sin ese fundamento «sería el punto de referencia de una orilla sin agua»: así las parroquias que deben imponer su autoridad como exterioridad y por eso «no la obtienen nunca, sino de quien tiene interés en fingir que la respeta» (cap. 19).
+- **La autoridad como peso dulce.** La unidad con quien guía es «el poder nuevo que ha entrado en el mundo con Cristo»: un *dulce pondus*, un peso dulce nunca imaginado antes; su descuido es «la osteoporosis» de la vida de la casa (Introducción, La Thuile 2003).
+- **Su límite es la libertad.** «La preocupación suprema de los responsables de la comunidad debe ser la libertad»: cuando todo el esfuerzo está en que todos adhieran como ellos quieren, no es educativo (cap. 16).
+
+Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/23_capitulo_19_una_compania_destinada_a_la_fecundidad.md`.
+
 ## Relaciones doctrinales
 
 Se relaciona con [[estado]], [[bien_común]], [[ley_justa]], [[comunidad_política]], [[democracia]], [[participación]]

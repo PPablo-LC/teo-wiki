@@ -17,7 +17,7 @@ tags: ["resumen", "robert_barron", "cristología", "jesús_histórico", "eucaris
 - [[cristología]] · [[encarnación]] — el centro de la teología de Barron
 - [[eucaristía]] · [[presencia_real]] — cumplimiento del culto de Israel
 - [[resurrección]] — el quicio de la fe
-- [[2_samuel]] — Cristo como nuevo David
+- [[segundo_libro_de_samuel_barron]] — Cristo como nuevo David
 - [[reino_de_dios]] — la predicación de Jesús
 - [[hermenéutica]] · [[exégesis]] — método y límites
 - [[sacrificio]] · [[cordero_de_dios]] — la clave cultual

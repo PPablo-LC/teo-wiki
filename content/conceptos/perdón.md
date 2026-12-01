@@ -168,6 +168,10 @@ De ahí que perdonar exija reconocer que ignoramos al otro: «Because we are ign
 
 El ejemplo extremo es el perdón de los enemigos en la hora de la muerte: Esteban (Hch 7,59), el P. Pro y el sacerdote español que bendijo con los muñones. Y la advertencia que lo cierra: negarse a perdonar delata «que nunca hemos ajustado cuentas con Dios» (cap. 3).
 
+### Según *The Way of Love* (TWL)
+
+Pérez-Soba muestra que el perdón es la forma concreta de la universalidad del amor divino: el amor «electivo» de Dios (DCE 9) alcanza también a los enemigos, «que no están separados de la providencia divina sino que son más bien destinatarios de una oferta de perdón capaz de convertirlos en amigos» (cap. 22). Anderson, comentando DCE 26-29, recuerda que la misericordia «completa el sentido de la justicia impidiéndole encerrarse en el círculo de la venganza» (*Libertatis conscientia* 57; cap. 25). Belardinelli advierte del riesgo inverso: una filantropía ideologizada que, en nombre de la justicia universal, renuncia al bien posible y se vuelve destructiva (cap. 23).
+
 ## Distinciones importantes
 
 - Perdón de la culpa vs. remisión de la pena temporal

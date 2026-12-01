@@ -13,10 +13,10 @@ tags: ["resumen", "robert_barron", "michel_corbin", "tomás_de_aquino", "causa_n
 ## Conceptos básicos referenciados
 
 - [[robert_barron]] — autor del *De potentia* leído cristológicamente
-- [[michel_corbin]] — interlocutor y director de tesis
-- [[tomás_de_aquino]] — el «Doctor Común» en disputa
-- [[anselmo_de_canterbury]] — maestro de Corbin
-- [[causa_no_competitiva]] — el corazón del debate
+- [[michel_corbin_sj]] — interlocutor y director de tesis
+- [[santo_tomás_de_aquino]] — el «Doctor Común» en disputa
+- [[san_anselmo]] — maestro de Corbin
+- [[trascendencia_no_competitiva]] — el corazón del debate
 - [[existencia_de_dios]] · [[analogía]] — el estatuto del lenguaje sobre Dios
 - [[trinidad]] — el Dios que es relación y *kénosis*
 - [[creación]] — creación como pura relación de dependencia

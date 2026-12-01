@@ -44,7 +44,7 @@ Santo Tomás desarrolla la relación entre razón y voluntad. La razón (*intell
 
 La razón es participante de la ley eterna en cuanto puede ordenar los actos hacia su fin. Los primeros principios de la razón práctica son evidentes por sí mismos y se reducen al amor de Dios y del prójimo.
 
-### Según Robert Barron, *Arguing Religión* (ARGREL)
+### Según Robert Barron, *Arguing Religion* (ARGREL)
 Barron sostiene que fe y razón son mutuamente implicativas. La razón puede argumentar a favor de la existencia de Dios y de sus atributos (*teología natural*), proporcionando los *preambula fidei* que preparan la fe (*manuductio*). Sin embargo, muchas verdades reveladas trascienden la razón y exigen confianza en quien se revela (*Deus dixit*). El conocimiento de Dios por fe es como el conocimiento interpersonal: tras la investigación, se requiere confianza para conocer el corazón. Barron critica el cientificismo (reducción de todo conocimiento al científico) y el fideísmo (fe sin razón). Propone el modelo tomista de la *quaestio disputata* como paradigma para el diálogo público.
 
 ### Según Fides et Ratio (Juan Pablo II)

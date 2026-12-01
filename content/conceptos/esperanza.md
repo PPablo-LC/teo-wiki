@@ -27,6 +27,7 @@ La certeza que produce no es la del cálculo ni la del sentimiento, sino una cer
 El crecimiento de la virtud sigue una gramática que las fuentes describen con constancia: memoria de lo ya recibido, petición confiada, paciencia en la tribulación y entrega a los demás. La esperanza no se desarrolla por introspección sino por ejercicio; quien la vive aprende a leer su propia historia como el lugar donde Dios sigue actuando y deja de exigir señales. Su prueba es doble: la cruz, que la purifica de toda expectativa inmediata, y la caridad, que es a la vez su fruto y su criterio, porque la esperanza auténtica dilata el corazón y desemboca en el amor (CEC §1818). Por eso la falsa esperanza se reconoce por lo que produce: hastío o violencia, nunca caridad.
 
 Finalmente, la esperanza no es una virtud solitaria. Puede esperarse para otro en virtud de la unión de amor (SmTh IIª-IIae q.17 a.3), y de ahí su forma intercesora y su lugar en la oración por los difuntos y en el acompañamiento de los que sufren. Es virtud eclesial: la liturgia la alimenta y la expresa, y su grito último es el del Apocalipsis, «¡Ven, Señor Jesús!». Su horizonte es la resurrección de Cristo, sin la cual el conjunto de la vida cristiana perdería su razón de ser (TBRB, cap. 3); y su consumación coincide con el fin de su propio acto, cuando lo esperado se ve.
+En términos escolares, su objeto formal es Dios mismo como bien sobrenatural, futuro y arduo, junto con el auxilio divino por el que se alcanza; el objeto material comprende la bienaventuranza y los medios que a ella conducen —la gracia, los sacramentos, la oración y las buenas obras—. De ahí su necesidad para la salvación, real pero menor que la de la fe y la caridad, porque la esperanza pertenece al camino y no al término. La tradición enumera cuatro actos suyos —deseo de la bienaventuranza, confianza en la misericordia, abandono en las promesas y piedad filial hacia Dios como Padre— y dos vicios contrarios: la desesperación, que peca por defecto, y la presunción, que peca por exceso confiando en las propias fuerzas o en una misericordia sin conversión; entre ambos, la virtud guarda el justo medio.
 
 ## Perspectivas por fuente
 
@@ -64,7 +65,7 @@ La esperanza expresa el lugar del porvenir en la vida religiosa del pueblo de Di
 
 **a.6 — Juventud y embriaguez:** Los jóvenes tienen buena esperanza por tres razones: tienen mucho futuro y poco pasado; el calor natural les ensancha el corazón; la inexperiencia les hace juzgar posible lo que no han intentado.
 
-**Distinción importante:** Esta esperanza como pasión del irascible (apetito sensitivo) es realmente distinta de la [[virtud_de_la_esperanza]] como virtud teologal, que reside en la voluntad (apetito intelectivo) y tiene por objeto la bienaventuranza eterna confiando en el auxilio divino. La esperanza-pasión es común a hombres y animales; la esperanza-virtud es exclusivamente sobrenatural.
+**Distinción importante:** Esta esperanza como pasión del irascible (apetito sensitivo) es realmente distinta de la esperanza como virtud teologal, que reside en la voluntad (apetito intelectivo) y tiene por objeto la bienaventuranza eterna confiando en el auxilio divino. La esperanza-pasión es común a hombres y animales; la esperanza-virtud es exclusivamente sobrenatural.
 
 **IIª-IIae q.17 — La esperanza en sí misma:**
 
@@ -102,7 +103,17 @@ La esperanza expresa el lugar del porvenir en la vida religiosa del pueblo de Di
 
 **Cristo no tuvo esperanza como virtud teologal (IIIª q.7 a.4):**
 
-Cristo desde el primer instante de su concepción gozó de la fruición plena de la divinidad en [[visión_beatífica]]. Por tanto, no tuvo la [[virtud_de_la_esperanza]] como virtud teologal, pues el objeto de la esperanza es un bien futuro y arduo que aún no se posee. Sin embargo, Cristo sí tuvo esperanza respecto de aquellas cosas que aún no había alcanzado, como la inmortalidad y la gloria del cuerpo (la resurrección y la ascensión a los cielos). La gloria del cuerpo no pertenece a la bienaventuranza principal, que consiste en la visión de Dios, y por eso podía esperarla incluso mientras gozaba de la visión beatífica.
+Cristo desde el primer instante de su concepción gozó de la fruición plena de la divinidad en [[visión_beatífica]]. Por tanto, no tuvo la esperanza como virtud teologal, pues el objeto de la esperanza es un bien futuro y arduo que aún no se posee. Sin embargo, Cristo sí tuvo esperanza respecto de aquellas cosas que aún no había alcanzado, como la inmortalidad y la gloria del cuerpo (la resurrección y la ascensión a los cielos). La gloria del cuerpo no pertenece a la bienaventuranza principal, que consiste en la visión de Dios, y por eso podía esperarla incluso mientras gozaba de la visión beatífica.
+
+### Según Royo Marín (TPCr)
+
+La esperanza es el motor de la vida cristiana:
+
+«La fe nos ilumina el camino, la esperanza nos impulsa a caminar por él, y la caridad nos une al término. Sin esperanza, el camino sería demasiado largo y difícil, y nos cansaríamos pronto. La esperanza nos da fuerza para perseverar hasta el fin.»
+
+Y se apoya en la misericordia de Dios:
+
+«La esperanza cristiana no se apoya en nuestras propias fuerzas, sino en la misericordia infinita de Dios y en sus promesas. Es una confianza filial en un Padre bueno que no nos abandonará. Santo Tomás dice que el acto propio de la esperanza es la confianza, no el miedo. Tememos a Dios como Señor justo, pero esperamos en Él como Padre misericordioso.»
 
 ### Según la Dives in Misericordia (DM)
 
@@ -193,6 +204,34 @@ El número 6 de *Evangelization & Culture* está enteramente dedicado a la esper
 **La fe como ancla de esperanza de Mike Piazza (20_special_feature_piazza.md):** Tod Worner narra cómo la Misa diaria y el Rosario fueron la «ancla de esperanza» de Piazza durante lesiones, slumps y dudas. La esperanza no era optimismo deportivo («vamos a ganar»), sino confianza teologal: «la fe me dio la fuerza para seguir cuando el cuerpo quería rendirse». La carrera de Piazza —draft en la ronda 62, convertido en leyenda— es parábola de la esperanza cristiana: Dios escribe recto con líneas torcidas.
 
 **La esperanza como entrega vocacional (21_spotlight_masters.md):** Fr. Burke Masters describe su transición de aspirante a ejecutivo de Grandes Ligas a sacerdote como un acto de esperanza: «la batalla continúa». La Adoración eucarística fue el espacio donde la esperanza se hizo concreta: no saber el futuro, pero confiar en quien lo tiene. El deporte enseña que «no ha terminado hasta que termina» (Yogi Berra), y la esperanza cristiana lleva esa verdad a la eternidad.
+
+### Según Las siete lámparas de la vida cristiana (7_Lamps)
+
+Juan Pablo I presenta la esperanza como la segunda de las «siete lámparas de la santificación». La virtud es obligatoria para todo cristiano, pero no por ello dura o fea: quien la vive viaja en un «clima de confianza y abandono», pudiendo decir con el salmista: «Señor, tú eres mi roca, mi escudo, mi fortaleza, mi refugio» [7_Lamps, JPI La esperanza — Audiencia general, 20-IX-1978].
+
+El modelo de esta esperanza es [[abraham]], de quien San Pablo dice: «Creyó esperando contra toda esperanza» (Rom 4,18). El cristiano espera firmemente porque se agarra a tres verdades: «Dios es omnipotente, Dios me ama inmensamente, Dios es fiel a las promesas». Es el Dios de la misericordia quien enciende la confianza; el cristiano no se siente solo ni abandonado, sino «comprometido en un destino de salvación, que desembocará un día en el [[paraíso]]» [7_Lamps].
+
+Frente a quienes —como [[friedrich_nietzsche]]— tildan la esperanza de «virtud de los débiles» o de «alienación», el Papa cita *Gaudium et spes* 34: «El mensaje cristiano, lejos de apartar a los hombres de la tarea de edificar el mundo…, les compromete más bien a ello con una obligación más exigente». La esperanza cristiana no se identifica con la mera [[promoción_humana]]; «es un error afirmar que la liberación política, económica y social coincide con la [[salvación]] en Jesucristo; que el *Regnum Dei* se identifica con el *Regnum hominis*; que *Ubi Lenin, ibi Jerusalem*». La esperanza cristiana se abre a la [[eternidad]] [7_Lamps].
+
+El Papa evoca el episodio de una mujer pecadora arrepentida a quien aconsejó, citando a [[san_francisco_de_sales]], que considerara sus faltas como «nuestras queridas imperfecciones»: «Dios detesta las faltas, porque son faltas. Pero, por otra parte, ama, en cierto sentido, las faltas en cuanto le dan ocasión a Él de mostrar su misericordia y a nosotros de permanecer humildes» [7_Lamps].
+
+### Evangelization & Culture n.º 23 «Prayer» (EAC-23)
+
+Fr. Jacques Philippe, en su artículo especial «Prayer as an Act of Hope» [EAC-23, 18_special_feature_philippe.md], presenta la oración como un acto fundamental de las virtudes teologales —fe, esperanza y amor— y vincula la perseverancia en la oración con la virtud de la esperanza, tema del Año Jubilar 2025 («Peregrinos de Esperanza»).
+
+**Oración y esperanza como vínculo inseparable:** Philippe enseña que toda oración es esencialmente un acto de esperanza: «nos apoyamos en Dios y esperamos con confianza algo de él: la felicidad eterna en el Reino, pero también el sostén que necesitamos en esta vida». La práctica de la esperanza es necesaria porque «en toda vida de oración hay cierta experiencia de pobreza», y todos los santos la han vivido.
+
+**La oración no es técnica:** a diferencia de las técnicas mundanas, en la oración no hay método que garantice el éxito: «No se puede manipular a Dios, no se puede obligar a que se manifieste». Permanecemos dependientes de su libertad: a veces se hace presente, a veces calla. Esta dependencia es precisamente lo que la oración de esperanza abraza.
+
+**La luz divina revela la pobreza espiritual:** cuanto más entramos en la luz de Dios, más vemos nuestra miseria. Philippe usa la imagen de una casa bajo un sol brillante con un pequeño orificio: la luz intensa revela el polvo que normalmente no vemos. «A veces sentimos que retrocedemos, pero no es que vayamos hacia atrás; es que vemos más claramente en la luz de Dios lo que realmente somos».
+
+**La oración del pobre:** Philippe cita el Salmo 34,6: «Este pobre clamó, y el Señor lo escuchó». La oración de los pobres, hecha de humildad y esperanza, «atraviesa los cielos y toca el corazón de Dios». Invita a orar como Bernadette de Lourdes: «Tú querrías orar como un santo, pero yo te invito a orar como un pobre».
+
+**La parábola del publicano y el fariseo (Lc 18,9-14):** el fariseo se presenta ante Dios con autoconfianza; el publicano, de lejos, golpeándose el pecho, dice: «Dios mío, ten piedad de este pecador». Jesús enseña que fue el último quien fue escuchado. Philippe comenta: «Jesús nos invita a hacer de nuestra oración verdaderamente la oración de los pobres, los que no confían en sus propios méritos sino que ponen toda su esperanza en la misericordia de Dios».
+
+**Santa Teresa de Lisieux y la sequedad:** desde su ingreso en el Carmelo, la oración de Teresa estuvo marcada por gran sequedad, que aceptó con fe. Cada día se dormía durante la oración mental y las gracias después de la Comunión —no por pereza, sino por las noches cortas del Carmelo—. Teresa escribió: «Debería estar desolada por haber dormido durante mis horas de oración; bien, no estoy desolada. Recuerdo que los niños pequeños son tan agradables para sus padres cuando están dormidos como cuando están despiertos». Philippe comenta: «Teresa no se centra en sí misma (preocupada por hacer una oración bonita que la satisfaga), sino que es receptiva a Dios. Orar es dejarse amar en nuestra pobreza, en la esperanza de que Dios convierta esa pobreza en riquezas».
+
+**Dios siempre responde:** «Los momentos de gran pobreza en la oración son momentos de gracia porque son momentos de verdad e invitaciones a poner toda nuestra esperanza en Dios. Él sabrá visitarnos, darnos su paz, su consuelo y su misericordia. ¡La esperanza no defrauda!» Philippe cita Hebreos 10,23: «Mantengámonos firmes en la confesión de nuestra esperanza sin vacilar, porque el que prometió es fiel».
 
 ### Según ¡El amor es más fuerte! (LC-2015)
 
@@ -317,7 +356,16 @@ Su horizonte es escatológico y cristológico: la resurrección de Cristo, pues 
 
 ## Relaciones doctrinales
 
-Ver artículo principal: [[virtud_de_la_esperanza]]
+La esperanza no se entiende aislada: cada uno de sus vínculos la sitúa en el organismo sobrenatural, y en cada uno cambia de rostro sin cambiar de objeto.
+
+- **Con la [[fe]]**: la fe es su fundamento y su medida. La esperanza no propone un objeto distinto del que la fe propone, sino que traslada al tiempo lo que la fe conoce: lo que la fe dice de Dios, la esperanza lo aguarda de Dios. De ahí que su certeza sea participada y que, privada de la fe, la esperanza se quede sin suelo o se degrade en pronóstico.
+- **Con la [[caridad]]**: la caridad es su fin, su forma y su criterio. Las teologales se ordenan entre sí, y la fe sin caridad no salva; la esperanza sin amor se reduce a interés por el premio. Donde es auténtica, dilata el corazón hacia el otro, y por eso el amor es a la vez su fruto y su prueba.
+- **Con el [[temor_de_dios]]**: no son contrarios, sino compañeros de camino. El temor filial —el del hijo que no quiere separarse del padre— custodia la esperanza de la [[presunción]]; el temor servil, cuando se queda solo, la ahoga y desemboca en [[desesperación]]. Madurar en esperanza es expulsar el miedo servil sin abolir la reverencia.
+- **Con el [[don_de_entendimiento]]**: los dones no añaden objetos nuevos, sino connaturalidad para juzgar los que ya hay. Con la [[sabiduría]] y el [[don_de_ciencia]], el entendimiento hace gustar las promesas y leer la historia como cumplimiento en curso; sin esa luz, la esperanza se agarra a la letra y se vuelve rígida.
+- **Con la [[gracia]]**: la esperanza es [[virtudes_infusas|virtud infusa]], no disposición adquirida por entrenamiento. Nace, crece y se pierde con la gracia: la aumentan los sacramentos y el [[mérito]] de las obras hechas en caridad, y la pierde el pecado que rompe la amistad con Dios; con la [[gracia_santificante]] sostiene la [[perseverancia]] hasta el final.
+- **Con la [[escatología]]**: es su horizonte propio y la razón de su carácter provisional. Las postrimerías —[[juicio_final]], [[resurrección]], [[vida_eterna]]— no son un apéndice piadoso, sino la gramática de la virtud: dan contenido a lo que se espera y marcan su límite. La oración por los difuntos es, en este punto, su ejercicio más desnudo.
+
+En todos estos vínculos vale una regla: la esperanza no compite con nada ni sustituye a nada; ordena. Por eso puede describirse con muchas imágenes sin multiplicar sus principios, y por eso ninguna de estas relaciones la explica del todo.
 
 ## Analizado para
 
@@ -325,7 +373,7 @@ Ver artículo principal: [[virtud_de_la_esperanza]]
 
 ## Ver también
 
-[[virtud_de_la_esperanza]], [[virtudes_teologales]], [[virtudes_infusas]], [[amor_puro]], [[francisco_fenelón]], [[san_judas_tadeo]], [[spe_salvi]], [[benedicto_xvi]], [[iglesia_doméstica]], [[perdón]], [[imanentización_del_escatón]], [[charles_péguy]], [[evangelization_and_culture_issue_11_four_last_things]]
+[[virtudes_teologales]], [[virtudes_infusas]], [[amor_puro]], [[francisco_fenelón]], [[san_judas_tadeo]], [[spe_salvi]], [[benedicto_xvi]], [[iglesia_doméstica]], [[perdón]], [[imanentización_del_escatón]], [[charles_péguy]], [[evangelization_and_culture_issue_11_four_last_things]]
 
 ## Referencias
 
@@ -333,6 +381,7 @@ Ver artículo principal: [[virtud_de_la_esperanza]]
 
 - CEC §1817-1821
 - TPCr, Tercera Parte, Libro I, Cap. III
+- TPCr, Tercera Parte, Libro I, Cap. IV
 - CEC §1817-1821, §2090-2092, §2657
 - [CompDS §578-§579]
 - SmTh Ia-IIae q.40 aa.1-6

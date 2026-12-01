@@ -85,7 +85,7 @@ Ver artículo principal: [[virtudes_infusas]]
 
 ## Ver también
 
-[[virtudes_infusas]], [[virtud_de_la_fe]], [[virtud_de_la_esperanza]], [[virtud_de_la_caridad]], [[jorge_loring]]
+[[virtudes_infusas]], [[virtud_de_la_fe]], [[esperanza]], [[virtud_de_la_caridad]], [[jorge_loring]]
 
 ## Referencias
 

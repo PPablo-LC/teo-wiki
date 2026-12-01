@@ -79,6 +79,10 @@ Elementos centrales en REG:
 - El **corazón de la experiencia** desborda la apariencia y desmiente toda reducción materialista (Tischreden 200, 16).
 - «La vita dell'uomo consiste nell'affetto che principalmente lo sostiene» (Tomás, *ST* II-II q.179 a.1) (Tischreden 119, 05; 110, 13).
 
+### Según *The Way of Love* (TWL)
+
+Di Pietro desarrolla el «corazón que ve» de DCE 31 como programa del cristiano: un corazón que reconoce su propia historia —que el amor nace de un Amor que nos precede— y que sabe ver al otro «no sólo con mis ojos y mis sentimientos, sino desde la perspectiva de Jesucristo» (DCE 18; cap. 26). Su formación tiene dos dimensiones inseparables: la vertical, que acoge el amor de Dios y se alimenta del testimonio de los santos y de la oración familiar, y la horizontal, que se ejercita en la compasión que «crea» al prójimo (cap. 26). Noriega añade la advertencia contraria: la «ceguera ética» (DCE 28) tiene su origen «en un problema del corazón», en quien da prevalencia a los intereses y al poder (cap. 21).
+
 ## Distinciones importantes
 
 - **Corazón bíblico vs. corazón romántico**: en la Escritura, el corazón designa el centro personal, no el mero sentimentalismo

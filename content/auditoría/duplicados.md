@@ -1,7 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Auditoría de artículos duplicados por variante de tilde/guion"
-timestamp: 2026-10-30
+timestamp: 2026-11-30
 description: "Registro de pares de artículos en wiki/ que son duplicados por variante de acento o guion, con conteo de enlaces entrantes para elegir canónico."
 tags: [auditoría, mantenimiento, duplicados]
 ---
@@ -26,6 +26,13 @@ _(Todos los pares de `conceptos/` han sido resueltos — ver «Ya resueltos».)_
 ## Pares pendientes (`personas/`)
 
 _(Todos los pares de `personas/` han sido resueltos en esta auditoría — ver «Ya resueltos».)_
+
+## Consolidaciones semánticas (mismo concepto, distinto nombre)
+
+Casos en que dos artículos exponen el mismo principio con nombres distintos, no una simple variante de tilde o guion. Criterio: se conserva como canónico el artículo con más enlaces entrantes y más fuentes, se traslada a él todo el material único del otro y este queda como página de remisión con `aliases`.
+
+- **`esperanza` / `virtud_de_la_esperanza` (2026-11-30):** mismo concepto —la segunda virtud teologal, infusa y sobrenatural—, con definiciones equivalentes; canónico `esperanza` (359 líneas, 511 enlaces, 25 fuentes) frente a `virtud_de_la_esperanza` (134 líneas, 40 enlaces). Se trasladaron al canónico la estructura doctrinal del objeto formal y material, la necesidad, los cuatro actos y los dos vicios opuestos, y las tres secciones por fuente que solo existían en la ficha menor —Royo Marín (TPCr), *Las siete lámparas de la vida cristiana* (7_Lamps) y *Evangelization & Culture* n.º 23 (EAC-23)—, en el orden jerárquico que les corresponde. `virtud_de_la_esperanza` queda como remisión; 51 enlaces repuntados en 30 archivos.
+- **`trascendencia_no_competitiva` / `dios_no_competitivo` / `causalidad_no_competitiva` (2026-11-30):** las tres voces exponían el mismo principio —Dios no es un ser supremo en competencia causal con las criaturas— con distinto grado de desarrollo; canónico `trascendencia_no_competitiva` (seis fuentes y 21 enlaces entrantes), frente a `dios_no_competitivo` (solo TBRB, cuatro enlaces) y `causalidad_no_competitiva` (solo TMO, diez). Se trasladó al canónico el material único de ambas: la lectura de Corbin, la fórmula «Not a being…», la creación como *puro rapport* y los ídolos de Freud, Marx y Feuerbach (de `dios_no_competitivo`), y la distinción causa prima/causa segunda con la lección 4 de *The Mystery of God* y sus consecuencias para la oración y la gracia (de `causalidad_no_competitiva`). Las dos voces menores quedan como remisiones con `aliases` y sus enlaces repuntados.
 
 ## Casos especiales (no fusión por tilde)
 

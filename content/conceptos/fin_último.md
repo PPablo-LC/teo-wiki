@@ -89,7 +89,7 @@ Se relaciona con la [[bienaventuranza]], la [[visión_beatífica]], la [[caridad
 
 ## Ver también
 
-[[gracia_santificante]], [[virtud_de_la_esperanza]], [[gloria]]
+[[gracia_santificante]], [[esperanza]], [[gloria]]
 
 ## Referencias
 

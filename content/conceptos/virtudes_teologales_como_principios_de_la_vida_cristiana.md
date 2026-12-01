@@ -38,11 +38,11 @@ La filiación divina puede ser conocida, deseada, poseída y traducida en una co
 
 ## Relaciones doctrinales
 
-Se relaciona con las [[virtudes_teologales]], la [[virtud_de_la_fe]], la [[virtud_de_la_esperanza]], la [[virtud_de_la_caridad]], las [[virtudes_morales_infusas]], la [[ley_nueva]], la [[gracia]], la [[filiación_divina]] y los [[dones_del_espíritu_santo]].
+Se relaciona con las [[virtudes_teologales]], la [[virtud_de_la_fe]], la [[esperanza]], la [[virtud_de_la_caridad]], las [[virtudes_morales_infusas]], la [[ley_nueva]], la [[gracia]], la [[filiación_divina]] y los [[dones_del_espíritu_santo]].
 
 ## Ver también
 
-[[virtudes_teologales]], [[virtud_de_la_fe]], [[virtud_de_la_esperanza]], [[virtud_de_la_caridad]], [[gracia]], [[filiación_divina]]
+[[virtudes_teologales]], [[virtud_de_la_fe]], [[esperanza]], [[virtud_de_la_caridad]], [[gracia]], [[filiación_divina]]
 
 ## Referencias
 

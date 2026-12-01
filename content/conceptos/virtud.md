@@ -91,6 +91,10 @@ Frente a Kant y a los moralistas de la opción fundamental, Barron insiste en qu
 
 Con MacIntyre, subraya que las comunidades cultivan ciertos tipos de virtudes y que estas son constituidas por la tradición. Las catedrales lo enseñaban visualmente: en la fachada de Notre-Dame, la valentía triunfa sobre la cobardía; en Amiens, la caridad se alza sobre la avaricia. Esas imágenes inculcaban las prácticas que hacen posible «jugar el juego del cristianismo» (cap. 4).
 
+### Según *The Way of Love* (TWL)
+
+El volumen presenta la virtud como el «orden del amor» que hace realizable la experiencia amorosa: lo que san Agustín llama virtud es lo que permite que el amor madure e integre todas las dimensiones de la persona (cap. 21, con DCE 6). Di Pietro precisa que la formación moral abarca los dos planos que se cruzan —las virtudes morales o cardinales (prudencia, justicia, fortaleza, templanza) y las infusas o teologales (fe, esperanza, caridad)—, porque el hombre, compuesto de cuerpo y alma, necesita hábitos que regulen también lo sensible y pasional (cap. 26, con Ravasi). El hábito virtuoso no es repetición pasiva sino capacidad de orientar la libertad hacia los valores verdaderos; sin él la persona no construye el «filtro» con que discernir qué aceptar y qué rechazar (cap. 26).
+
 ## Distinciones importantes
 - Virtud infusa (dada por Dios) ≠ virtud adquirida (por repetición de actos humanos)
 - Virtud teologal (tiene a Dios por objeto) ≠ virtud moral (ordena los medios al fin)
@@ -98,7 +102,7 @@ Con MacIntyre, subraya que las comunidades cultivan ciertos tipos de virtudes y 
 - La virtud consiste en el justo medio (excepto las teologales, que no admiten exceso)
 
 ## Relaciones doctrinales
-Se relaciona con [[virtudes_cardinales]], [[virtudes_morales]], [[virtudes_infusas]], [[virtud_de_la_fe]], [[virtud_de_la_esperanza]], [[caridad]], [[dones_del_espíritu_santo]], [[vicio]].
+Se relaciona con [[virtudes_cardinales]], [[virtudes_morales]], [[virtudes_infusas]], [[virtud_de_la_fe]], [[esperanza]], [[caridad]], [[dones_del_espíritu_santo]], [[vicio]].
 
 
 ## Analizado para

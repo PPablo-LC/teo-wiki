@@ -10,7 +10,7 @@ tags: ["resumen", apologética, voluntarismo, posmodernidad]
 
 # Capítulo 4 — Evitar el voluntarismo
 
-> 📄 **Fuente original:** `04_chapter_four.md` — *Arguing Religión: A Bishop Speaks at Facebook and Google* (Robert Barron), capítulo 4: «Avoid Voluntarism».
+> 📄 **Fuente original:** `04_chapter_four.md` — *Arguing Religion: A Bishop Speaks at Facebook and Google* (Robert Barron), capítulo 4: «Avoid Voluntarism».
 
 ## Conceptos básicos referenciados en este capítulo
 

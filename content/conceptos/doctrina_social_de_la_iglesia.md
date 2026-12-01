@@ -119,6 +119,10 @@ La homilía sobre Pedro Maurin y Mt 25 expone la «dinamita» de la doctrina soc
 
 Maurin, nacido en 1877 en el sur de Francia, uno de veintitrés hermanos y marcado por Francisco de Asís, vivió veinte años de franciscanismo radical en Norteamérica mientras elaboraba una filosofía social católica: el problema de la sociedad moderna es que la vida social se ha divorciado de los imperativos del Evangelio y, privatizada la religión, la economía se organiza en torno a la productividad y el beneficio en lugar del cultivo espiritual de la persona. Su diagnóstico es célebre: «la Iglesia ha tomado su propia dinamita, la ha puesto en recipientes herméticamente cerrados y se ha sentado sobre las tapas». Su programa —«una revolución personalista»— consiste en cambiar las estructuras desde dentro mediante la conversión de los cristianos a la visión de Mt 25 y la práctica de las obras de misericordia corporales y espirituales; quería pasar de «una sociedad de trepadores a una sociedad de dadores». Con Dorothy Day fundó el Catholic Worker, con su periódico y sus casas de acogida, y dejó la sentencia que resume su economía de la salvación: «lo que damos a los pobres por amor de Cristo es lo que llevamos con nosotros al morir».
 
+### Según *The Way of Love* (TWL)
+
+Gattamorta precisa el estatuto de la doctrina social: no es una ideología, no sirve a intereses particulares y no es una «tercera vía» entre socialismo y liberalismo (Schindler); es «una categoría propia» que interpreta las realidades sociales a la luz de la fe para orientar la conducta cristiana (*Sollicitudo rei socialis* 41) (cap. 24). Anderson muestra su génesis —de León XIII al *Compendio*— y su función ante la objeción de que la caridad estorba a la justicia: la fe «purifica la razón» sin sustituirla (DCE 28a; cap. 25). Belardinelli subraya el doble límite: la Iglesia no puede convertirse en agencia de solidaridad ni permanecer al margen de la lucha por la justicia (DCE 25a y 28b; cap. 23).
+
 ## Distinciones importantes
 
 - No es una ideología política ni un sistema económico alternativo

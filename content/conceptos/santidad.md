@@ -153,6 +153,22 @@ La santidad no es una perfección autónoma, sino una vida centrada. «Kierkegaa
 
 En *Catholicism* (2011), Barron recorre los santos desde la generación apostólica hasta Edith Stein, la Madre Teresa y Karol Wojtyła, y los presenta unidos a las prácticas y al arte de la tradición: las procesiones de Lourdes, los penitentes de Lough Derg, quienes entran de rodillas en la iglesia de Guadalupe (cap. 4). La santidad es la forma bella que toma la doctrina cuando se encarna.
 
+### Según *The Way of Love* (TWL)
+
+Di Pietro recoge la galería de santos con que la encíclica ilustra la caridad social —Francisco de Asís, Ignacio de Loyola, Juan de Dios, Camilo de Lelis, Vicente de Paúl, Luisa de Marillac, Cottolengo, Juan Bosco, Luis Orione, Teresa de Calcuta— y la tesis de DCE 40: «los santos son los verdaderos portadores de luz dentro de la historia, porque son hombres y mujeres de fe, esperanza y amor» (cap. 26). Su santidad no añade un devocional a la caridad: «renovaban constantemente su capacidad de amor al prójimo desde el encuentro con el Señor eucarístico y, a la inversa, ese encuentro adquiría realismo y profundidad en su servicio a los demás» (DCE 18). La formación del corazón propone ese testimonio como camino, pues a Dios no se le descubre sin un mensaje «apropiado, anunciado explícitamente y testimoniado» (cap. 26).
+
+### Según *Una presenza che cambia* (UPC)
+
+- **El santo es el que dice «yo».** «El santo es la persona que verdaderamente dice "yo", porque está presente a sí mismo, es dueño de sus acciones»; y el yo existe «en proporción del esfuerzo que se hace, de la tensión que se vive» hacia esa plenitud (cap. 18).
+- **La santidad coincide con la verdadera personalidad.** «Si uno se realiza a sí mismo, cumple la idea por la que fue creado»; la palabra santidad coincide en sentido total con la verdadera personalidad (cap. 18).
+- **La cosa más simple de la vida.** Es la cosa más fácil porque es el fin para el que el hombre fue creado: «la cosa más simple para Andrés y Juan fue reconocer a Jesús» (cap. 18).
+- **Sus dos enemigos.** La pretensión intelectualista —analizar por cuenta propia la dinámica del hombre hacia su destino— y la falta de afecto a la verdad, al «rostro bueno del Misterio» (cap. 18).
+- **El santo no es el que no se equivoca.** Con san Ambrosio: «el santo no es el que no se equivoca, sino el que se esfuerza continuamente por no equivocarse» (cap. 18).
+- **Santidad y humanidad.** «La santidad es la humanidad en su sencillez, porque no se olvida de sí, no se suspende, sino que prosigue a través de todo» (cap. 18, con la presentación de Martindale).
+- **Santidad y vocación laical.** La santidad «no es del clero»: es un concepto que pertenece al hombre; subrayar desproporcionadamente la santidad del clero es clericalismo (caps. 16, 18).
+
+Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/22_capitulo_18_la_santidad_la_cosa_mas_simple.md`.
+
 ## Distinciones importantes
 
 - **Santidad ontológica**: la gracia santificante en el alma (santidad de estado).

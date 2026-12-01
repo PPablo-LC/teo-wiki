@@ -26,7 +26,7 @@ tags: ["resumen", "juventud", "antropología_cristiana", "gracia", "esperanza"]
 - [[pecado]] / [[pecado_original]] / [[concupiscencia]] — el mal depende del cattivo uso de la libertad
 - [[gracia]] / [[redención]] — «*Gratia Dei per Jesum Christum*»
 - [[oración]] / [[prácticas_de_piedad]] / [[sacramentos]] / [[eucaristía]] / [[misa]] — condiciones del attaccamento a Cristo
-- [[esperanza]] / [[virtud_de_la_esperanza]] / [[paciencia]] / [[fe]] — la respuesta dialéctica
+- [[esperanza]] / [[esperanza]] / [[paciencia]] / [[fe]] — la respuesta dialéctica
 - [[reino_de_dios]] / [[apostolado]] / [[santidad]] / [[cruz]] — la solución ya presente
 
 ## I. VITA E PROBLEMI

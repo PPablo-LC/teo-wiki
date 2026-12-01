@@ -55,6 +55,10 @@ Juan Pablo II profundiza en la antropología cristiana desde la perspectiva del 
 
 El misterio del Verbo encarnado ayuda a comprender «el misterio del hombre también en su dimensión histórica. Porque Cristo es el "último Adán", como dice san Pablo» (1 Co 15,45) [MI, cap. 18]. «Al margen del Evangelio, el hombre se queda en un dramático interrogante sin respuesta. Porque la respuesta apropiada a la pregunta sobre el hombre es Cristo, el *Redemptor hominis*» [MI, cap. 18].
 
+### Según *The Way of Love* (TWL)
+
+El volumen insiste en el fundamento antropológico de la encíclica: «no es el espíritu solo ni el cuerpo solo quien ama: es el hombre, la persona, una criatura unificada de cuerpo y alma, quien ama» (DCE 5), y de esa unidad ontológica depende el valor humano de las pasiones y del lenguaje del cuerpo (cap. 21). Anderson muestra que sin la antropología de *Gaudium et spes* 22 —sólo en el misterio del Verbo encarnado se esclarece el misterio del hombre— la justicia se cierra sobre sí y la caridad degenera en filantropía: el hombre puede cumplir la ley del amor porque ha recibido «las primicias del Espíritu» (Rom 8,23) (cap. 25). Belardinelli diagnostica la antropología contraria, la de la política moderna, «materialista e individualista», incapaz de dar cuenta de la relacionalidad y la trascendencia del hombre, que «existe esencialmente en relaciones» con Dios, con el mundo y con los otros (cap. 23).
+
 ## Distinciones importantes
 
 - Antropología cristiana vs. antropología filosófica: la primera se funda en la Revelación y la fe; la segunda en la sola razón natural

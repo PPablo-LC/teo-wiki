@@ -28,7 +28,7 @@ Barron lo describe con una imagen precisa: el agente moral kantiano es un sujeto
 
 **El Dios marginal.** Kant sostiene que Dios, entendido como fuente heterónoma de obligación, no solo es innecesario para la vida moral sino repugnante a ella, porque la sanción externa socavaría la autonomía. Solo como postulado de la razón práctica —junto con la libertad y la inmortalidad— tiene función: garantizar el *summum bonum* en el que deber e inclinación podrían coincidir. Barron concluye: «God is by no means the privileged object of choice, the good primarily sought by the will, or the one to be loved above all and for his own sake» (TPC, cap. 15).
 
-**La raíz nominalista.** Barron no lee a Kant como una ruptura sin antecedentes, sino como la maduración de una reconfiguración medieval de la libertad. Occam, con supuestos nominalistas, mantiene que la libertad es un absoluto autocontenido, capaz de decir sí o no a cualquier fin, incluso al bien supremo: «The will, as a free power, can will or not will any object whatsoever. If, therefore, it is capable of choosing God, by the same token, it can reject God» (TPC, cap. 15, citando a [[servais_pinckaers]]). De ahí que los bienaventurados tengan que ser forzados por la gracia para elegir a Dios y que, estrictamente, «the saints in heaven are less free than the denizens of earth».
+**La raíz nominalista.** Barron no lee a Kant como una ruptura sin antecedentes, sino como la maduración de una reconfiguración medieval de la libertad. [[guillermo_de_ockham|Occam]], con supuestos nominalistas, mantiene que la libertad es un absoluto autocontenido, capaz de decir sí o no a cualquier fin, incluso al bien supremo: «The will, as a free power, can will or not will any object whatsoever. If, therefore, it is capable of choosing God, by the same token, it can reject God» (TPC, cap. 15, citando a [[servais_pinckaers]]). De ahí que los bienaventurados tengan que ser forzados por la gracia para elegir a Dios y que, estrictamente, «the saints in heaven are less free than the denizens of earth».
 
 **La pérdida del carácter.** Si la voluntad no está determinada por ningún bien propuesto ni por prescripción extrínseca, cada acto es absoluto y autónomo: «All sense of character formation through virtue is thus set aside, and all natural inclinations to happiness, truth, and goodness are bracketed» (TPC, cap. 15). Pinckaers llama a la concepción alternativa *liberté de qualité* o libertad para la excelencia, correlativa a fines, hábitos y disciplinas de una comunidad; el deontologismo vive de la libertad de indiferencia. «The freedom of indifference, introduced by Occam, became the structuring element in Kant's characteristically modern construal of the moral life» (TPC, cap. 15).
 
@@ -59,6 +59,7 @@ El contraste es la ética medieval y patrística: la moral se funda en la relaci
 
 - [[deber]]: la noción que el deontologismo absolutiza hasta separarla del fin y de la virtud.
 - [[nominalismo]]: la matriz medieval de la libertad de indiferencia que Barron considera su antecedente.
+- [[guillermo_de_ockham]]: el autor de esa reconfiguración, cuyo rechazo de la metafísica de la participación deja a Dios y al hombre como dos voluntades (TPC, cap. 15).
 - [[ley_natural]]: el orden teleológico que el deontologismo deja fuera del juicio moral.
 - [[virtud]]: lo que se pierde cuando cada acto se piensa como mónada sin historia de carácter.
 - [[libertad]]: el concepto en disputa entre autonomía y libertad para la excelencia.
@@ -70,7 +71,7 @@ El contraste es la ética medieval y patrística: la moral se funda en la relaci
 
 ## Ver también
 
-[[deber]], [[nominalismo]], [[ley_natural]], [[virtud]], [[libertad]], [[proporcionalismo]], [[consecuencialismo]], [[acto_moral]], [[objeto_moral]], [[mal_intrínseco]], [[moral_cristiana]], [[timothy_oconnell]]
+[[deber]], [[nominalismo]], [[guillermo_de_ockham]], [[ley_natural]], [[virtud]], [[libertad]], [[proporcionalismo]], [[consecuencialismo]], [[acto_moral]], [[objeto_moral]], [[mal_intrínseco]], [[moral_cristiana]], [[timothy_oconnell]]
 
 ## Referencias
 

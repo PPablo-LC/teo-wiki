@@ -27,7 +27,7 @@ La caridad es la reina de todas las virtudes, el vínculo de la perfección y la
 
 Tienen a Dios como objeto inmediato:
 - [[virtud_de_la_fe]]: creer en Dios y todo lo que revela
-- [[virtud_de_la_esperanza]]: confiar en la promesa de la vida eterna
+- [[esperanza]]: confiar en la promesa de la vida eterna
 - [[virtud_de_la_caridad]]: amar a Dios sobre todas las cosas y al prójimo por Dios
 
 ### Virtudes cardinales (morales principales)

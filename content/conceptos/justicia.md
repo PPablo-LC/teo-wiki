@@ -108,6 +108,10 @@ En la Sexta Palabra, Sheen presenta el crucifijo como revelación del orden mora
 
 La consumación «It is finished» (Jn 19,30) es también palabra de justicia: el mal ha agotado su poder, la deuda ha sido pagada y la redención queda cumplida (cap. 47). Esta justicia no es solo teoría: exige respuesta moral ante la Cruz y se hace presente sacramentalmente en la Misa, donde el Calvario se renueva y el creyente se une al sacrificio de Cristo (cap. 47).
 
+### Según *The Way of Love* (TWL)
+
+Anderson recorre DCE 26-29 y muestra que justicia y caridad son «esenciales e inseparables»: la justicia es «la voluntad firme de dar a Dios lo que se le debe y al prójimo lo que se le debe», y la misericordia completa su sentido «impidiéndole encerrarse en el círculo de la venganza» (*Libertatis conscientia* 57; cap. 25). La encíclica rechaza las dos reducciones —la neoescolástica que ama a Dios «en» el prójimo y la que hace del amor al prójimo un escalón hacia Dios (Rahner, «cristianos anónimos»)— y distingue un primado fenomenológico del prójimo de un primado dinámico de Dios (cap. 22). Belardinelli añade que ni la sociedad más justa elimina la necesidad del servicio de amor: «quien pretende eliminar el amor se prepara a eliminar al hombre como tal» (DCE 28b; cap. 23). Gattamorta precisa el límite: la sociedad más justa «debe ser obra de la política, no de la Iglesia» (DCE 28a; cap. 24).
+
 ## Relaciones doctrinales
 
 Ver artículo principal: [[virtud_de_la_justicia]]

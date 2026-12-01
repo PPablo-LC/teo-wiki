@@ -88,6 +88,17 @@ En la nota editorial se destaca que la transmisión del pensamiento de Giussani 
 - La memoria como fruto y ayuda de la **[[compañía]]** (Tischreden 46, 15).
 - La **casa** como lugar de la memoria (Tischreden 110, 13).
 
+### Giussani — *Una presenza che cambia* (UPC)
+
+- **La memoria hace presente lo acontecido.** «Darse cuenta de una cosa acontecida» es idéntico a «esa cosa acontecida es un presente» (cap. 15). Por eso la vida puede transcurrir entera «en darse cuenta de lo que ha acontecido»: no se recuerda un pasado ausente, se reconoce un presente que actúa.
+- **Frente a la fantasía.** La fantasía crea un fantasma único y sin cortes; la memoria, en cambio, «reanuda y multiplica los detalles», como las hojas de un cuaderno de notas —y los versículos de Jn 1,35ss son el ejemplo de esos apuntes, incluso en su aparente desorden (cap. 19).
+- **Los evangelios desbordan porque son memoria.** No se pueden tratar como matemática: la memoria de quien ha vivido el acontecimiento excede el «dique» de la frase. Los relatos de la resurrección están sujetos a esa «bella devastación» de la memoria (cap. 14).
+- **Memoria y moralidad.** La moral cristiana es memoria y deseo: sin memoria se cae en el *spleen*, en el hastío del vivir recubierto de falsas sonrisas, o en la «cadena de la costumbre», que apaga la memoria porque ya no exige esfuerzo ni iniciativa (cap. 16).
+- **La memoria domina la personalidad y la historia.** «Una personalidad es en virtud de su memoria, y una historia de pueblo es grande en virtud de la memoria de ese pueblo»; los tiempos en que un pueblo es esclavo no tienen memoria (cap. 19, con Solzhenitsyn).
+- **Sin el Espíritu no se mantiene.** Los apóstoles habrían olvidado; fue el Espíritu quien se lo hizo comprender (Jn 14-16), y por eso para «darse cuenta» hay que invocarlo, junto con la Virgen, a través de las circunstancias del carisma (cap. 15).
+
+Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/19_capitulo_15_darse_cuenta.md`, `20_capitulo_16_donde_esta.md`.
+
 ## Relaciones doctrinales
 
 [[entendimiento]], [[voluntad]], [[potencias_del_alma]], [[alma_espiritual]], [[noche_oscura]]
@@ -97,3 +108,4 @@ En la nota editorial se destaca que la transmisión del pensamiento de Giussani 
 - CEC §2688
 - TPCr, II Parte, Cap. 5
 - San Juan de la Cruz, Subida del Monte Carmelo, Libro III
+- [UPC, caps. 14-16 y 19] Mt 12,33; Lc 2,19; Jn 1,35-39; 1 Cor 10,31

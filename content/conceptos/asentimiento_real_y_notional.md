@@ -2,7 +2,7 @@
 type: Concepto Teológico
 title: Asentimiento real y notional
 description: "Distinción de John Henry Newman entre asentimiento intelectual (notional) y asentimiento personal (real), donde lo real es más profundo y auténtico."
-timestamp: 2026-08-20
+timestamp: 2026-11-30
 tags:
   - epistemologia
   - fe
@@ -13,7 +13,7 @@ tags:
 # Asentimiento real y notional
 
 > Área: Epistemología / Teología
-> Última actualización: 2026-08-20
+> Última actualización: 2026-11-30
 
 ## Definición
 
@@ -45,7 +45,7 @@ Wilson conecta esta distinción con la sensibilidad católica de Barron:
 
 > «El asentimiento real, según Newman, es el asentimiento a la existencia de algo, no a una idea de algo. "Siendo un acto de convicción personal, expresado en un juicio personal, que asiente no a una proposición, sino a la existencia de una cosa, el asentimiento real obviamente se distingue del asentimiento notional, que, como vimos, es el asentimiento a una idea" (Gram, p. 93)» (Wilson, p. 381).
 
-### Distinciones importantes
+## Distinciones importantes
 
 - **Asentimiento real vs. notional:** El asentimiento real es personal, existencial, concreto. El asentimiento notional es conceptual, abstracto, proposicional.
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: "María"
 description: "La Santísima Virgen María, Madre de Dios y de la Iglesia, figura central de la mariología católica: su misterio, sus dogmas y su papel en la economía de la salvación."
 tags: ["mariología", "maría"]
-timestamp: 2026-11-25
+timestamp: 2026-11-30
 ---
 
 # María
 
 > Área: Mariología
-> Última actualización: 2026-11-25
+> Última actualización: 2026-11-30
 
 ## Definición
 
@@ -94,12 +94,6 @@ Sheen dedica el libro «a María, que fue madre de Cristo —Sacerdote y Víctim
 
 **La compasión y la hora de la muerte.** En la Pasión María enseña la compasión: la Inmaculada está con los manchados, la sin pecado con el pecador, de pie junto a la Cruz mientras la Magdalena está postrada. Y está presente en la muerte del sacerdote como estuvo en Belén y en el Calvario: los dos amores de su vida fueron el amor a la vida de su Hijo y el amor a su muerte, y los mismos dos amores tiene a cada sacerdote. El sacerdote que siempre fue *sacerdote* llega a ser también *víctima*, y ella lo recibe como recibió a Cristo: «Este es mi cuerpo, mi víctima, mi hostia» (cap. 17).
 
-### Distinciones importantes
-
-- **Culto de hiperdulía ≠ culto de latría**: solo Dios recibe culto de latría; a María se le tributa el culto más alto de veneración que corresponde a una criatura.
-- **Mediación de María ≠ mediación de Cristo**: Cristo es el único Mediador (1 Tm 2,5); la mediación de María es participada, subordinada y dependiente de la de Cristo.
-- **Corredención ≠ obra salvadora independiente**: María cooperó a la redención de Cristo, pero toda su eficacia proviene de los méritos del Redentor.
-
 ### Según *The Theology of Robert Barron* (TBRB)
 
 En su lectura de las catedrales, Barron nota que muchas están dedicadas a la Virgen —Notre-Dame entre ellas— porque el seno de María fue templo del Señor; y como Jesús en la cruz (Jn 19) dio a María al discípulo amado, los creyentes son hijos adoptivos en el Hijo (Rm 8) y su madre es también madre nuestra (cap. 4).
@@ -107,6 +101,13 @@ En su lectura de las catedrales, Barron nota que muchas están dedicadas a la Vi
 La arquitectura gótica le sirve para expresar esa maternidad: su vastedad y oscuridad hacen sentir un templo materno y seguro, en el que «we gestate in the womb of the mother-cathedral [the Marian Church], taking in the nourishment of her stories, pictures, and doctrines», creciendo incómodos con este mundo y preparados para el que Dios prepara (cap. 4).
 
 Levering presenta así una mariología no devocionalista sino eclesial y arquitectónica: María es figura de la Iglesia que gesta a los hijos de Dios, y su maternidad se ejerce mediante la Escritura, las imágenes y la doctrina que la Iglesia transmite (cap. 4).
+
+## Distinciones importantes
+
+- **Culto de hiperdulía ≠ culto de latría**: solo Dios recibe culto de latría; a María se le tributa el culto más alto de veneración que corresponde a una criatura.
+- **Mediación de María ≠ mediación de Cristo**: Cristo es el único Mediador (1 Tm 2,5); la mediación de María es participada, subordinada y dependiente de la de Cristo.
+- **Corredención ≠ obra salvadora independiente**: María cooperó a la redención de Cristo, pero toda su eficacia proviene de los méritos del Redentor.
+- **Maternidad eclesial ≠ devocionalismo añadido**: en la lectura de Barron, María es madre porque la Iglesia —figurada en la catedral mariana— gesta a los hijos de Dios mediante la Escritura, las imágenes y la doctrina; su maternidad pertenece a la estructura sacramental de la fe, no a un apéndice piadoso (cap. 4).
 
 ## Relaciones doctrinales
 
@@ -131,3 +132,4 @@ Levering presenta así una mariología no devocionalista sino eclesial y arquite
 - [Redemptoris Mater, Juan Pablo II]
 - [TdC, Catequesis marianas]
 - PINO, *The Priest Is Not His Own* (Fulton J. Sheen, McGraw-Hill, 1963), caps. 0 y 17
+- TBRB, *The Theology of Robert Barron* (Matthew Levering, 2023), cap. 4

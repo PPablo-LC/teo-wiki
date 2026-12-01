@@ -65,6 +65,10 @@ Benedicto XVI subraya que el amor al prójimo tiene una dimensión universal que
 
 La infografía de la primera carta de san Juan del PdB resume su enseñanza en la afirmación «Dios es amor: amar al prójimo», junto a las exigencias de santidad de la vida cristiana. El PdB señala que, «en las dos primeras» cartas de Juan, «el autor recuerda el mandamiento del amor, que es la señal de los cristianos» [PdB, Cartas de san Juan]. En el Evangelio de Juan se destaca igualmente la llamada a amar al prójimo como característica del discípulo de Cristo.
 
+### Según *The Way of Love* (TWL)
+
+Pérez-Soba expone la «unidad dinámica» de los dos amores: el prójimo es el primer amado conscientemente percibido —primado fenomenológico—, pero el amor a Dios sostiene todo amor de caridad como don e instinto del Espíritu Santo —primado dinámico— (cap. 22). La parábola del buen samaritano define al prójimo no como el necesitado sino como «el que mostró misericordia» (Lc 10,37): la exigencia no es sólo socorrer, sino «ser prójimo» (Pinckaers), y la compasión «crea» al prójimo (cap. 26). El volumen precisa además el orden del amor: «en el amor a Dios no hay medida... pero para el amor al prójimo hay cierta medida: amarás a tu prójimo como a ti mismo» (Orígenes, citado en cap. 22).
+
 ## Distinciones importantes
 
 - **Amor al prójimo por Dios (caridad) vs. amor natural (filantropía)**: el cristiano ama al prójimo en Dios y por Dios
