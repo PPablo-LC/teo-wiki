@@ -83,6 +83,14 @@ Elementos centrales en REG:
 
 Di Pietro desarrolla el «corazón que ve» de DCE 31 como programa del cristiano: un corazón que reconoce su propia historia —que el amor nace de un Amor que nos precede— y que sabe ver al otro «no sólo con mis ojos y mis sentimientos, sino desde la perspectiva de Jesucristo» (DCE 18; cap. 26). Su formación tiene dos dimensiones inseparables: la vertical, que acoge el amor de Dios y se alimenta del testimonio de los santos y de la oración familiar, y la horizontal, que se ejercita en la compasión que «crea» al prójimo (cap. 26). Noriega añade la advertencia contraria: la «ceguera ética» (DCE 28) tiene su origen «en un problema del corazón», en quien da prevalencia a los intereses y al poder (cap. 21).
 
+### Según *Una presenza che cambia* (UPC)
+
+UPC hace del corazón el tribunal ante el que se dirime la verdad del cristianismo. La única pregunta interesante —si la Iglesia mantiene la promesa que hace— no se responde con argumentos previos: la Iglesia «chiama come tribunale il cuore», y no un corazón cualquiera sino el corazón «al massimo dei suoi livelli», pidiendo disponibilidad (cap. 15). «Al máximo de sus niveles» significa que el corazón, verificando la propuesta de la Iglesia, encuentra una correspondencia a sus exigencias que en ningún otro camino encontraría: la unidad que parecía imposible, la capacidad de afecto, la duración (cap. 15).
+
+**El corazón como razón del aprecio de la fe.** La fe es la única posición que toma en serio, en sentido literal, las exigencias del corazón, de la felicidad (cap. 19). De ahí que el corazón no sea un apéndice sentimental: es la medida por la que se reconoce o se rechaza lo real, y su promesa —que lo que desea ya existe— es lo que la unidad de la vida pone a prueba (cap. 17).
+
+**Corazón y sacrificio.** La consecuencia práctica es una redefinición del sacrificio: no se trata de buscarlo, sino de adherir a lo que corresponde al corazón, a lo que uno desea y quiere, incluso con fatiga; porque buscarlo por sí mismo va contra la naturaleza (cap. 10). El corazón es así el lugar donde se decide si la vida se vuelve «rattrappita» o se dilata hasta el centuplo (cap. 14).
+
 ## Distinciones importantes
 
 - **Corazón bíblico vs. corazón romántico**: en la Escritura, el corazón designa el centro personal, no el mero sentimentalismo

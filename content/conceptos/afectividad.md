@@ -69,6 +69,14 @@ Noriega defiende el valor del afecto frente a su reducción romántica: el senti
 
 Giussani trata la afectividad en la Tischrede 128: la comunionalidad es la condición afectiva de la libertad; la afectividad es «el calor que saca al yo del sueño». La verdad se comunica por inmersión en la comunidad, como por ósmosis, y la comunicación de la realidad divina es una experiencia afectiva («il comunicarsi della realtà divina stessa, alla partecipazione dell'umano alla vita di Dio»).
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+- **Cuatro términos que no se confunden.** La **afectividad** es la capacidad radical de ser afectado y de responder afectivamente; los **sentimientos** son sus estados; la **emoción** añade la conmoción orgánica; la **pasión** es la tendencia reforzada que se desarrolla con más eficacia que las demás (cap. V, «Definiciones y distinciones»).
+- **No es un estrato inferior.** La afectividad es dimensión de la persona entera, llamada a integrarse en su unidad, no un residuo animal que el espíritu deba sofocar (cap. V).
+- **El criterio del sentimiento.** No es la intensidad sino la relación con el bien y el mal del sujeto: el sentimiento es resonancia de la tendencia ante lo que la favorece o la daña (cap. V, «Clasificación general de los sentimientos»).
+- **La emoción muestra la unidad del compuesto.** Con su mecanismo —ocasión, valoración, respuesta— y sus efectos orgánicos, no hay estado afectivo puramente espiritual ni puramente corporal (cap. V, «La emoción»).
+- **Placer y dolor.** «El placer no es otra cosa que el descanso del apetito en el bien» (Tomás); su relatividad se formula en la **ley del contraste** (depende del estado previo) y la **ley de las circunstancias** (depende del contexto). El placer es un bien del viviente, pero no el criterio último de la acción: de ahí la necesidad de educar la afectividad (cap. V, «El placer y el dolor»).
+
 ## Distinciones importantes
 
 - **Afectividad vs. sentimentalismo**: la afectividad integra emociones y sentimientos en la verdad del ser; el sentimentalismo los absolutiza desconectándolos de la razón y la voluntad
@@ -78,6 +86,10 @@ Giussani trata la afectividad en la Tischrede 128: la comunionalidad es la condi
 ## Relaciones doctrinales
 
 Se relaciona con [[emociones_y_fe]], [[corazón]], [[pasiones]], [[emotivismo]], [[fe]], [[sentidos_externos]], [[sentidos_internos]], [[guardia_del_corazón]], [[sentimientos]], [[educación_moral_de_la_afectividad]]
+
+## Analizado para
+
+- [[el_hombre_espiritu_encarnado_analisis]] — compendio de filosofía del hombre sobre los sentimientos, las emociones y las pasiones, y su educación
 
 ## Ver también
 

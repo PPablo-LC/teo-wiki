@@ -47,6 +47,14 @@ San Pío X condenó en *Pascendi* (1907) el evolucionismo modernista: «La const
 Benedicto XVI enseñó que «no somos algún producto casual y sin sentido de la evolución». La evolución y la creación son «dos realidades complementarias —y no mutuamente excluyentes—». La naturaleza es creación: «La respuesta ante quien dice que la evolución prueba que no hay Dios no es disputar la evolución —eso sería sucumbir al propio scientismo— sino afirmar: "La naturaleza es creación"».
 
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+- **Hecho y teoría son cosas distintas.** Como **hecho**, la evolución se apoya en la paleontología, la anatomía comparada y la biogeografía; como **teoría**, se discute entre explicaciones a-finalistas (Darwin, De Vries, teoría sintética o neodarwinismo) y finalistas (Lamarck), con objeciones científicas y filosóficas a las primeras (cap. II).
+- **Definición precisa.** Evolución biológica es el origen de nuevas especies vivientes a partir de otras preexistentes por generación biológica: lo esencial es el **nexo genético** y la explicación por los antecedentes, lo que la distingue de la mera transformación (glosario).
+- **El par conceptual del capítulo.** **Ortogénesis** (regularidad de desarrollo en el mismo sentido), **finalidad y casualidad** —la casualidad es el encuentro no previsto de dos eventos que tienden a fines distintos, compatible con el orden y la finalidad materiales pero secundaria y dependiente de ellos—, **monofiletismo/polifiletismo** y **monogenismo/poligenismo** (glosario; cap. II).
+- **La tesis central.** «La evolución no se contrapone a la creación»: la causalidad divina no compite con las causas segundas ni las suple, y la **hominización** —formación del organismo biológico humano a partir de organismos inferiores— no plantea dificultad a una antropología creacionista (cap. II, «El evolucionismo y el hombre»).
+- **Lo que la evolución no explica.** El **alma espiritual**, intrínsecamente independiente de la materia, no puede ser producida por generación: sólo por creación. De ahí el envío al capítulo XI, donde se desarrolla la creación inmediata del espíritu y el estatuto ontológico del embrión desde la concepción (cap. II; cap. XI).
+
 ## Distinciones importantes
 
 - **Evolución científica ≠ evolucionismo filosófico**: la primera es una teoría sobre mecanismos naturales; la segunda es una ideología que reduce al hombre a materia.
@@ -62,6 +70,10 @@ Benedicto XVI enseñó que «no somos algún producto casual y sin sentido de la
 - [[scientismo]] — el uso ideologizado de la ciencia contra la fe.
 - [[pecado_original]] — el pecado, no la evolución, es la causa del drama humano.
 - [[naturaleza_y_gracia]] — la evolución pertenece al orden de la naturaleza; la gracia lo eleva.
+
+## Analizado para
+
+- [[el_hombre_espiritu_encarnado_analisis]] — evolución del organismo y creación del espíritu como planos distintos
 
 ## Ver también
 

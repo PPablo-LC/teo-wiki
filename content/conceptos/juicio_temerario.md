@@ -52,6 +52,7 @@ Sheen lo trata al hilo de la primera palabra («Padre, perdónalos»), y su punt
 
 ## Ver también
 
+- [[juicio_doctrinal]]
 - [[detracción]]
 - [[calumnia]]
 - [[murmuración]]

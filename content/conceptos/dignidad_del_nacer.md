@@ -51,7 +51,7 @@ Este concepto se vincula con [[vida_humana]], [[creación]], [[alma_espiritual]]
 
 ## Ver también
 
-[[vida_humana]], [[creación]], [[alma_espiritual]], [[dignidad_humana]], [[encarnación]], [[aborto]], [[persona_humana]], [[procreación]]
+[[vida_humana]], [[creación]], [[alma_espiritual]], [[dignidad_humana]], [[encarnación]], [[aborto]], [[persona_humana]], [[procreación]], [[embrión]]
 
 ## Referencias
 

@@ -41,6 +41,15 @@ La inmortalidad del alma es presupuesta en toda la enseñanza sobre la vida espi
 
 Pío V condenó el error de Bayo sobre la inmortalidad del primer hombre (D‑1078): «La inmortalidad del primer hombre no era beneficio de la gracia, sino condición natural».
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+- **Definición y clases.** La inmortalidad es la inmunidad de un ser respecto de la corrupción: es inmortal aquel cuya existencia personal y consciente continúa más allá de los límites espacio-temporales marcados por la muerte. La **real y personal** es **esencial o absoluta** en Dios —«*solus habet immortalitatem*» (1 Tim 6,16)— y **natural** en el espíritu humano, al que compete vivir siempre porque no tiene en sí principio intrínseco de corrupción; se distingue de la **panteísta** (supervivencia impersonal: lo inmortal es el Todo), la **reencarnacionista** y la **metafórica** (la gloria póstuma de Horacio, «*Non omnis moriar*») (cap. XIII, «Definición»).
+- **Las cuatro pruebas tradicionales.** Fenomenológica (consenso universal: honores a las sepulturas, religión en todos los pueblos, los filósofos, el principio ciceroniano «*consensio omnium gentium lex naturae putanda est*»), metafísica (el espíritu es simple y subsistente; sólo lo compuesto se corrompe), psicológica (el deseo natural de felicidad perfecta implica el de inmortalidad: «*naturale desiderium non potest esse inane*») y moral (si el ser moral terminara en la nada, el bien y el mal serían equivalentes) (cap. XIII, «Las pruebas tradicionales»).
+- **Las dificultades contemporáneas.** El «alma separada» parece un resto de dualismo, y el hombre es esencialmente ser-en-el-mundo: «cualquier cosa que yo pueda ser después de la muerte, será todo menos hombre» (Luijpen). A ello se añade el problema del **lenguaje** y el peligro del objetivismo, que traslada sin analogía las categorías espacio-temporales al más allá (cap. XIII, «Dificultades»).
+- **La respuesta: dualidad sin dualismo.** La unión del espíritu con el cuerpo es natural y la separación es «contra la naturaleza» (Tomás, *Contra Gent.* IV, 79), de modo que el estado del espíritu separado es «violento» y su aspiración es reunirse con su cuerpo; de ahí la pregunta por la resurrección natural y la hipótesis rahneriana de una relación «cósmico-universal» del espíritu con el mundo (cap. XIII, «Anotaciones»).
+- **Inmortalidad como amor.** Es, en último término, el problema de la relación interpersonal con Dios y con los demás: «querer a alguien como persona es quererlo para siempre», y ese amor creador no es tocado por la muerte. Pensar así la inmortalidad es pensarla en continuidad con lo que ya somos —no una continuidad espacio-temporal—: el *desiderium naturale vivendi Deum* (cap. XIII).
+- **Eternidad participada y resurrección.** El que muere entra en un nuevo modo de duración que no es la eternidad divina sino la **eternidad participada** (Boecio); y el futuro del hombre será el de un espíritu encarnado, por lo que la fe en la resurrección no espera la supervivencia de una parte ni la restitución de los cuerpos a las almas, sino «la restitución de la vida al hombre completo» (Ratzinger). Remite a la carta de la CDF de 1979 y al documento de la CTI de 1992 (cap. XIII, «Anotaciones sobre el lenguaje»).
+
 ## Distinciones importantes
 
 - Inmortalidad natural del alma: por su espiritualidad, el alma no puede corromperse
@@ -50,6 +59,10 @@ Pío V condenó el error de Bayo sobre la inmortalidad del primer hombre (D‑10
 ## Relaciones doctrinales
 
 Se relaciona con el [[alma_espiritual]], la [[resurrección_de_la_carne]], la [[muerte]], la [[incorrupción]], la [[vida_eterna]], y la [[visión_beatífica]].
+
+## Analizado para
+
+- [[el_hombre_espiritu_encarnado_analisis]] — pruebas de la inmortalidad del alma y eternidad participada
 
 ## Ver también
 

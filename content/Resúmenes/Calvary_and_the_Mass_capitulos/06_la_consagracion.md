@@ -18,7 +18,7 @@ tags: ["resumen", "liturgia", "eucaristía", "sacrificio", "expiación", "fulton
 - [[misa]] · [[sacrificio_de_la_misa]] — Acto divino, único sacrificio multiplicado
 - [[cuerpo_místico_de_cristo]] — donde Cristo puede seguir sufriendo
 - [[transubstanciación]] · [[eucaristía]] · [[cruz]] · [[mortificación]]
-- [[deicidio]] · [[noche_oscura_del_alma]]
+- [[deicidio]] · [[noche_oscura|noche oscura del alma]]
 
 ## El grito de abandono (Mt 27,46; Mc 15,34)
 

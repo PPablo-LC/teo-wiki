@@ -123,6 +123,15 @@ La voluntad es la causa del mal: nadie elige el mal como tal, sino un bien desor
 
 Para Tóth, la fortaleza de la voluntad es la llave para conservar la pureza en los años de juventud. Llama a la lucha contra la tentación «un combate de vida o muerte» y anima a ejercitar la voluntad desde lo pequeño, pidiendo a Dios auxilio. «Luchar contra nosotros mismos es el más difícil combate; mas vencernos a nosotros mismos es también la victoria más gloriosa» [PyH, cap. 5]. En el capítulo sexto insiste en que el dominio de los pensamientos y el rechazo inmediato de los malos deseos depende de una voluntad firme y tranquila: «¡Prefiere ser más tímida de lo necesario, que no más osada de lo debido!» [PyH, cap. 6]. Por eso recomienda acudir a la oración diaria para pedir una «santa voluntad», y recuerda que «tú eres ahora el sagrario de la futura generación, y mañana serás el alma o la sepultura de tu patria» [PyH, cap. 5]. La voluntad educada es la que hace posible llegar a la «libertad del alma pura» y al triunfo sobre uno mismo [PyH, cap. 7].
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+- **Tendencia y apetito.** El apetito (*appetere*, dirigirse hacia algo) puede surgir inmediatamente de la naturaleza —tendencias no psíquicas— o mediatamente, a través de un acto de conocimiento: son las tendencias psíquicas, sensibles o intelectuales. La **voluntad** es el apetito intelectual (cap. IV, «El concepto de tendencia»).
+- **Instinto y hábito.** El **instinto** es tendencia innata específica y compleja que empuja sin el concurso de la inteligencia y la voluntad; el **hábito** es tendencia adquirida, cualidad estable intermedia entre la facultad y el acto, que facilita el paso al acto y es fruto de la libertad (cap. IV, «Tendencias sensibles»; glosario).
+- **Las dos pruebas de su existencia.** La irreductibilidad de la **volición al conocimiento** (conocer un bien no es quererlo) y la irreductibilidad de la **voluntad a las tendencias sensibles** (el hombre puede querer bienes que no apetecen los sentidos) (cap. IV, «Existencia de la voluntad»).
+- **Proceso y objeto.** Distingue la volición **no deliberada** y la **deliberada**; el objeto de la voluntad es el bien presentado por la inteligencia, y su **espiritualidad** se sigue de la del conocimiento (cap. IV, «Naturaleza y proceso de la volición»).
+- **El amor como acto primero.** «Amar quiere decir querer que el otro sea»: el amor tiende a la unión con el amado y es el acto que realiza de modo más completo la existencia de la persona (cap. IV; glosario, «Amor»).
+- **Acto humano y acto del hombre.** Sólo es *acto humano* el que nace de la voluntad libre, con conciencia y libertad; el *acto del hombre* pertenece a la vida vegetativa, instintiva o a una voluntad no libre. Sus divisiones —elícito, imperado, voluntario directo e indirecto, en sí y en causa, actual, virtual y habitual— provienen de esta raíz (glosario, «Acto humano»).
+
 ## Distinciones importantes
 
 - **Voluntad (facultad)** vs. **libre albedrío**: la voluntad es la facultad; el libre albedrío es su propiedad de elegir entre medios
@@ -133,6 +142,10 @@ Para Tóth, la fortaleza de la voluntad es la llave para conservar la pureza en 
 ## Relaciones doctrinales
 
 La voluntad es la facultad donde residen la [[caridad]] y la [[justicia]]. Se relaciona con el [[entendimiento]] como dos facultades espirituales del alma. Su perfección es la [[conformidad_con_la_voluntad_de_dios]]. La [[obediencia]] y los [[consejos_evangélicos]] ordenan la voluntad a Dios.
+
+## Analizado para
+
+- [[el_hombre_espiritu_encarnado_analisis]] — tendencia, apetito, instinto y voluntad; libertad y opción fundamental
 
 ## Ver también
 

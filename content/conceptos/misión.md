@@ -89,6 +89,14 @@ La misión tiene forma cruciforme. Encontrarse a sí mismo coincide con amar com
 
 En la Iglesia, esa misión se despliega como evangelización: mostrar la belleza de Cristo desde dentro de la tradición, con la narración, el arte y las obras de misericordia como caminos concretos (caps. 1 y 4).
 
+### Según *Una presenza che cambia* (UPC)
+
+UPC entiende la misión como la dilatación inevitable de una compañía en la que Cristo está presente. La llamada de Jesús —«llamó a quien quiso» (Mc 3,13)— es «a un impeto missionario, a una passione per il mondo, per gli uomini di tutto il mondo»; de ahí que no se pueda hacer la Comunión sin pensar en el mundo ni dejar de ofrecer por el mundo una dificultad del trabajo (cap. 16). El impulso no se añade a la vida cristiana: nace de la conciencia de que lo que se vive no se vive para sí.
+
+**La compañía destinada a la fecundidad.** Quien cree en Jesús es tomado por la fuerza del misterio de Cristo y llevado dentro de su personalidad, de modo que la compañía se vuelve un solo cuerpo; y ese cuerpo «si dilata, è destinato a dilatarsi, a essere fecondo», destinado a entrar en todo el mundo (cap. 19). El ejemplo histórico es el del liceo Berchet: «eravamo fatti per prendere il mondo», y dos años después los primeros que salían del liceo pidieron ir a misión, en el único caso de realidad misionera pensada y sostenida económicamente por muchachos (cap. 19).
+
+**Pueblo y pertenencia.** A medida que se dilata, la compañía se manifiesta como [[pueblo]]: un pueblo distinto, que percibe, concibe, juzga, quiere y decide de otro modo, con una pertenencia totalizante y católica que genera una cultura nueva y una moralidad nueva (cap. 19). Pero la modalidad concreta de esa fecundidad no es un proyecto genérico: es el [[carisma]], la «fattispecie» con que el Espíritu ha hecho encontrar y amar a Cristo; seguir la compañía «en cuanto camino a la verdad» es la forma concreta de imitar a Cristo y, por tanto, de ser misionero (cap. 18).
+
 ## Distinciones importantes
 
 - **Misión ad gentes**: anuncio inicial a quienes no conocen a Cristo

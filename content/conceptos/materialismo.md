@@ -37,6 +37,17 @@ CEC §2289-2291: En el contexto de la dignidad de la persona y el derecho a la p
 
 TPCr trata el materialismo como uno de los errores modernos que afectan la vida cristiana. En el contexto del pecado de [[avaricia]] y del amor desordenado a los [[bienes_temporales]], el materialismo práctico se manifiesta en la idolatría de las riquezas, el [[consumo]] excesivo y la indiferencia ante los valores espirituales. Constituye un obstáculo grave para la [[perfección_cristiana]].
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+Lucas Lucas define el materialismo como «la absolutización de una característica real del hombre: el ser-en-el-mundo», y estudia cuatro formas (cap. X, «Interpretación materialista del hombre»):
+
+- **Marxista**, con su raíz en Feuerbach («el misterio de la teología es la antropología»; «*homo homini deus est*»): Marx sustituye el Espíritu por la Materia y define la esencia del hombre como *praxis*; el hecho fundamental no es la actividad psicológica sino el trabajo que transforma el mundo material, la alienación está en las relaciones de producción y la religión es «opio del pueblo».
+- **Humanista** (Camus, Sartre, Gide): valores humanos sin trascendencia; en *La peste* la enfermedad simboliza la epidemia, la guerra, el dolor y la maldad del hombre, y la salvación se busca en «la salud» y en la fraternidad terrena.
+- **Del bienestar económico** (materialismo práctico o ético), presente también en las sociedades liberales, donde el capital es todo y el individuo sujeto e instrumento para acrecentarlo.
+- **Psicoanalítico**: Freud reduce la vida psíquica a la *libido* y al instinto de muerte, con la censura social y la sublimación; la psicología sería la tercera desmitificación tras Copérnico y Darwin.
+- **Sus tres caracteres**: **cientificismo** (sólo es verdadero lo medible), **ateísmo** (niega creación, inmortalidad y trascendencia) y **dogmatismo** (absolutiza un valor parcial) (cap. X, «Características generales del materialismo»).
+- **La crítica decisiva.** No se niega su verdad parcial —el hombre pertenece al mundo material y las condiciones económicas influyen realmente; hay en él sentido de la justicia y voluntad de humanización—, sino su **unilateralidad**: convertir un principio metodológico en tesis metafísica no es científico. Y cuando se destrona a Dios «a quien de verdad se ha asesinado es al hombre», que queda expuesto a las ideologías totalizantes y al permisivismo consumista, «un verdadero absolutismo del libertinaje» (cap. X, «Insuficiencia de las interpretaciones materialistas»).
+
 ## Distinciones importantes
 
 - **Materialismo teórico**: doctrina filosófica que niega la realidad espiritual
@@ -47,6 +58,10 @@ TPCr trata el materialismo como uno de los errores modernos que afectan la vida 
 ## Relaciones doctrinales
 
 El materialismo se relaciona con el [[ateísmo]], el [[consumo]] desordenado, los [[bienes_temporales]], y las [[riquezas]]. Es contrario a la [[fe]], a la [[esperanza]] y a la actitud cristiana ante los bienes de la tierra como dones de Dios.
+
+## Analizado para
+
+- [[el_hombre_espiritu_encarnado_analisis]] — exposición y crítica de las formas del materialismo
 
 ## Ver también
 

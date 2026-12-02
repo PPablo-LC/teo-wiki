@@ -74,7 +74,7 @@ Cuando el amor se vive en el matrimonio «comprende y supera la amistad y se pla
 
 ## Relaciones doctrinales
 
-Se relaciona con [[matrimonio]], [[sacramento_del_matrimonio]], [[fidelidad]], [[indisolubilidad]], [[procreación]], [[castidad]]
+Se relaciona con [[matrimonio]], [[sacramento_del_matrimonio]], [[fidelidad]], [[indisolubilidad]], [[procreación]], [[castidad]] y, como su forma de alianza, con el [[carácter_esponsal_del_amor]].
 
 ## Ver también
 

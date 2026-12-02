@@ -13,7 +13,7 @@ tags: ["resumen", "conversión_reparación-proteger_sanar"]
 ## Conceptos básicos referenciados
 
 - [[interés_superior_del_menor]] — principio rector que guía todas las actuaciones de la Congregación
-- [[abusos_sexuales_en_la_iglesia]] — fenómeno que la Congregación pretende erradicar con medidas concretas
+- [[abuso_sexual_de_menores]] — fenómeno que la Congregación pretende erradicar con medidas concretas
 - [[ambientes_seguros]] — estándares de prevención, respuesta y supervisión en instituciones de la Legión de Cristo
 - [[justicia_restaurativa]] — procesos restaurativos para encuentro, escucha y sanación con víctimas
 - [[prescripcion_de_delitos_canonicos]] — posibilidad de levantar prescripción para juzgar abusos del pasado

@@ -12,7 +12,7 @@ tags: ["resumen", "conversión_reparación-proteger_sanar"]
 
 ## Conceptos básicos referenciados
 
-- [[abusos_sexuales_en_la_iglesia]] — fenómeno de abuso sexual de menores por parte del clero, reconocido como plaga universal
+- [[abuso_sexual_de_menores]] — fenómeno de abuso sexual de menores por parte del clero, reconocido como plaga universal
 - [[capítulo_general_2020_legionarios_de_cristo]] — asamblea suprema de la Congregación para la que se elaboró el informe
 - [[comision_de_abusos_del_pasado]] — comisión interna creada en junio de 2019 para investigar el pasado
 - [[politica_de_ambientes_seguros]] — normativa implementada desde 2015 para prevención de abusos

@@ -86,6 +86,14 @@ criterio justo» (03, 235).
 Santa Teresita del Niño Jesús: un sacrificio, en vez de hacerlo a desgana, es mejor no
 hacerlo» (02, 237).
 
+### Según *Una presenza che cambia* (UPC)
+
+UPC corrige dos imágenes espontáneas del sacrificio. La primera es metodológica: «la questione non è cercare il sacrificio (e infatti cercare il sacrificio è contro natura), ma aderire a qualche cosa nel modo più consono a essa […] e che sia il più aderente possibile al mio destino, a ciò che desidero, a ciò che voglio, al cuore» (cap. 10). El sacrificio no se persigue por sí mismo —buscarlo va contra la naturaleza—, sino que es el modo de adherir a lo que corresponde al corazón; encontrada esa correspondencia no se puede uno quedar con la boca abierta, hay que lanzarse, como el niño ante el huevo de Pascua (cap. 10).
+
+La segunda invierte la lógica común: «Non è «togliere qualche cosa» il sacrificio cristiano, ma *non togliere niente*» (cap. 15). Lo muestra con el afecto particular dentro de una comunidad: quien tiene una predilección intensa por una persona está llamado a valorar todo lo que hay junto con la valoración de su sentimiento, y a tratarla como a las demás sin tratarla como a las demás. Ese es el sacrificio más grande, porque hace más luminosa la conciencia de la persona presente en lugar de recortar la realidad (cap. 15). De ahí la tesis que resume el capítulo: el sacrificio mayor es reconocer una Presencia.
+
+Un tercer matiz afecta a la relación entre sacrificio, razón y afecto: cuando alguien parte lejos por un fin que lo supera, «questo scopo ti illumina la fatica che fai» y uno dice «acepto anch'io», participando de su sacrificio (cap. 14). El sacrificio, lejos de disminuir la razón y el afecto, los exalta; y su medida es el centuplo: «Chi mi segue avrà la vita eterna e il centuplo quaggiù», es decir, «cento volte tanto l'esperienza che uno cerca per goderne» (cap. 14). Sin esa desproporción, la obediencia, la pobreza y la virginidad no se viven «come un possesso senza paragone più copioso delle cose che tutti desiderano», y la vida queda «rattrappita» (cap. 14).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[sacrificio_eucarístico]], [[misa]], [[redención]], [[cruz]], [[eucaristía]], [[adoración]], [[eucaristía]], [[sacerdocio]]

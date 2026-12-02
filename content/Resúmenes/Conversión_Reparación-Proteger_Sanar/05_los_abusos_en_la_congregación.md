@@ -12,7 +12,7 @@ tags: ["resumen", "conversión_reparación-proteger_sanar"]
 
 ## Conceptos básicos referenciados
 
-- [[abusos_sexuales_en_la_iglesia]] — fenómeno estudiado en la Congregación desde su fundación en 1941
+- [[abuso_sexual_de_menores]] — fenómeno estudiado en la Congregación desde su fundación en 1941
 - [[cadenas_de_abuso]] — patrón en el que víctimas se convierten en abusadores, perpetuando el ciclo
 - [[abusos_en_seminarios_menores]] — ámbito más vulnerable por factores de internado y formación
 - [[politica_de_ambientes_seguros]] — normativa implementada desde 2015 para prevención y respuesta

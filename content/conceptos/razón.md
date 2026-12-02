@@ -128,6 +128,14 @@ Con Éx 3 añade que «I Am cannot be defined; he is not a being among many, not
 
 Levering subraya el punto epistemológico: para Barron no hay una «razón natural» neutra fuera del Verbo y, menos aún, fuera del Verbo encarnado; la filosofía verdadera no contradice la teología revelada, y cuando la teología no tiene lugar en la universidad, todo el espectro del saber queda distorsionado (caps. 1 y 3).
 
+### Según *Una presenza che cambia* (UPC)
+
+UPC repite la tesis que atraviesa toda la fuente: la razón es «coscienza della realtà secondo la totalità dei suoi fattori», y un factor menos abole la razón (caps. 10, 15, 21). De ahí su aplicación al conocimiento de Dios: la realidad no está hecha sólo de lo que se ve, se toca y se siente —el banco y la idea de banco, la cara y la idea de cara son dos entidades distintas—, pero para llegar a lo invisible hay que partir de lo visible, como los pastores (Lc 2,8-20; cap. 10).
+
+**No hay razón sin afecto.** La consecuencia más propia de esta fuente es la unidad de *ratio* y *affectus*: «Un'affezione senza ragione non sta; una ragione senza affezione non è. Non c'è separabilità tra ragione e affezione» (cap. 14). Lo muestra en una decisión concreta —la partida de una joven a África—: el fin ilumina la fatiga y hace aceptable lo que como puro afecto no se aceptaría. La razón no es la facultad del cálculo frío opuesta al corazón, sino la apertura que reconoce todos los factores, incluido el «punto di fuga» por el que la realidad se vuelve signo de otra Presencia (cap. 17).
+
+**Razón y misterio.** El punto de fuga no clausura la razón: la deja abierta. Por eso reconocer que hay un motivo —misterioso— para la muerte «completa la ragione e si chiama fede» (cap. 6), y por eso la racionalidad tiene valor moral: es lo contrario del «homogeneísmo» que reduce todo a medida matemática y llama irracional a lo que no entra en sus categorías (cap. 19).
+
 ## Distinciones importantes
 
 - **Razón natural**: capacidad de conocer verdades accesible a la naturaleza humana sin revelación

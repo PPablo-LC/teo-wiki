@@ -53,6 +53,15 @@ vuelve transparente.
 - La cosa como signo; la realidad remite a Otro (15).
 - Crítica de la reducción inmanentista (12, 13).
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+- **Definición.** Trascendencia es «el movimiento con el que el hombre se supera continuamente a sí mismo» hacia el Absoluto; y esa estructura, afirmada implícitamente en todo conocimiento y acción, es lo que se llama **espiritualidad** (cap. X, «Trascendencia y espiritualidad del hombre»).
+- **Tres lecturas.** **Egocéntrica** (Platón, Aristóteles, los estoicos, Feuerbach, Nietzsche, Heidegger: superación de la propia precariedad para alcanzar un estado superior), **filantrópica** (Marx, Comte, Bloch, Garaudy: perfeccionamiento de la comunidad humana) y **teocéntrica** (Tomás, Blondel, Rahner, Marcel, Lonergan, De Finance), que es la que el autor sostiene (cap. X, «Diversas interpretaciones de "trascendencia"»).
+- **El método trascendental.** Siete pasos encadenados: el hombre no es un ente más porque tiene la *reditio completa*; la tiene porque abstrae; abstrae porque capta lo limitado en el horizonte de lo ilimitado; esa apertura es su estructura; su objeto es el ser ilimitado; el ser ilimitado es Dios; luego **la apertura del hombre a Dios es su constitución fundamental** (cap. X, «Espiritualidad y trascendencia teocéntrica», con Rahner).
+- **La objeción y su respuesta.** Que la trascendencia teocéntrica suponga a Dios se responde así: no presupone su demostración, sino que es ella misma prueba de la espiritualidad del hombre y de la existencia divina; la apertura no presenta a Dios como objeto inmediato, pero afirma el *esse absolutum* presente en toda apertura (cap. X).
+- **Positividad, no negación.** La espiritualidad no define al hombre por su inmaterialidad —aspecto verdadero pero parcial— sino por su **apertura a un Tú**: «el problema de la espiritualidad del hombre no se relaciona, en primer lugar, con la inmaterialidad de las facultades, sino con la subsistencia y unicidad de la persona» (cap. X).
+- **Efecto antropológico.** «Hay siempre una animalidad en su espiritualidad y una espiritualidad en su animalidad»: el hombre no es ángel ni bestia, y su apertura se determina primero como apertura al mundo (cap. X, «Características del ser espiritual del hombre»).
+
 ## Distinciones importantes
 
 - **Trascendencia vs. alejamiento**: no es huida del mundo, sino su lectura
@@ -65,6 +74,10 @@ vuelve transparente.
 
 - [[signo]] [[misterio]] [[punto_de_fuga]] [[pregunta_del_destino]] [[verdad]]
 - [[materialismo]] [[idolatría]] [[creación]] [[origen]] [[adoración]]
+
+## Analizado para
+
+- [[el_hombre_espiritu_encarnado_analisis]] — método trascendental y apertura al ser como apertura a Dios
 
 ## Ver también
 

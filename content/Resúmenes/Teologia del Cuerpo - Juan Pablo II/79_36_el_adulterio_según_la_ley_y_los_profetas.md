@@ -18,7 +18,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[estructuras_sociales_del_pecado]] — el derecho que combatía el pecado protegiéndolo
 - [[alianza]] — Yahvé-Esposo y la alianza con Israel
 - [[profetas]] — Oseas, Isaías, Ezequiel y el amor esponsal
-- [[amor_esponsal]] — Yahvé como Esposo de Israel
+- [[carácter_esponsal_del_amor|amor esponsal]] — Yahvé como Esposo de Israel
 - [[idolatría]] — la traición de Israel como «adulterio»
 - [[casuística]] — la superpuesta interpretación de los doctores
 - [[sermón_de_la_montaña]] — la revalorización del sentido ético

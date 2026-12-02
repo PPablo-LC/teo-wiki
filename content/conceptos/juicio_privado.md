@@ -56,6 +56,7 @@ Se opone a la [[tradición]] entendida como transmisión viva, al [[magisterio_d
 
 ## Ver también
 
+- [[juicio_doctrinal]]
 - [[desarrollo_doctrinal]]
 - [[antiguarismo]]
 - [[liberalismo_religioso]]

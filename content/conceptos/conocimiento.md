@@ -46,6 +46,14 @@ dominar sino dejarse transformar por lo conocido.
 - El **[[sentimiento]]** es un factor *potenciador* del conocer; el **[[prejuicio]]**, un factor *externo* que lo perturba (Tischreden 190, 04).
 - Conocer es **adherir**; la simpatía positiva es condición (Tischreden 189, 03).
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+- **Unión, no yuxtaposición.** El conocimiento humano no suma un conocer sensible y otro intelectual: los une íntimamente bajo tres aspectos —el objeto (lo inteligible se capta en lo sensible), la sucesión de los contenidos (no hay intuición intelectual separada) y la dependencia respecto al organismo, que es extrínseca y no intrínseca (cap. III, «La unión íntima de las dos dimensiones»).
+- **Las tres funciones.** El conocimiento cumple funciones de **adquisición**, **representación** y **producción**; son funciones del conocimiento humano completo, no de una facultad aislada (cap. III, «Funciones generales del conocimiento humano»).
+- **La abstracción como apertura.** Abstraer es separar la esencia del individuo y advertir que ese individuo limitado no agota la ilimitación de la esencia: «Pedro no agota la esencia humana, hay lugar también para Pablo». De ahí que el concepto sea abstracto, espiritual y universal, y esencialmente superior a la imagen sensible (cap. III; glosario, «Abstracción»).
+- **El cerebro no es el órgano de la inteligencia.** La inteligencia depende de la sensibilidad con dependencia extrínseca, pero el acto de conceptualizar no depende intrínsecamente de la materia; por el principio de causalidad, lo material no puede causar lo espiritual. La fórmula que lo resume: «el hombre no piensa con el cerebro, sino con la inteligencia» (cap. III; glosario, «Inteligencia. Cerebro»).
+- **Conciencia vivida y conciencia refleja.** La primera es saber concomitante al acto y es común con el animal; la segunda es propia del hombre, que no sólo piensa sino que sabe que piensa y puede decir «yo pienso» (cap. III; glosario, «Conciencia»).
+
 ## Distinciones importantes
 
 - **Conocimiento** (unión intelectual con lo real) ≠ **información**
@@ -59,6 +67,10 @@ dominar sino dejarse transformar por lo conocido.
 [[verdad]], [[razón]], [[fe]], [[fe_y_razón]], [[alma]], [[inteligencia]],
 [[visión_beatífica]], [[amistad_con_cristo]], [[escepticismo]],
 [[conocimiento_de_dios]], [[razón_instrumental]]
+
+## Analizado para
+
+- [[el_hombre_espiritu_encarnado_analisis]] — unión de lo sensible y lo intelectual, abstracción y distinción entre cerebro e inteligencia
 
 ## Ver también
 

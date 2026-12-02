@@ -40,6 +40,7 @@ Se relaciona con [[proceso_de_jesús]], [[blasfemia]], [[poncio_pilato]], [[sumo
 
 ## Ver también
 
+- [[caifás]]
 [[proceso_de_jesús]], [[blasfemia]], [[poncio_pilato]]
 
 ## Referencias

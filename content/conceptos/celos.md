@@ -49,7 +49,7 @@ En la vida ordinaria, la tradición moral distingue los celos del **amor herido*
 
 ## Relaciones doctrinales
 
-- [[amor]] y [[amor_esponsal]]: matriz de la imagen.
+- [[amor]] y [[carácter_esponsal_del_amor|amor esponsal]]: matriz de la imagen.
 - [[infidelidad]]: lo que los celos de Dios denuncian.
 - [[idolatría]]: su objeto propio en el plano religioso.
 - [[envidia]]: vicio vecino que hay que distinguir.
@@ -62,7 +62,7 @@ En la vida ordinaria, la tradición moral distingue los celos del **amor herido*
 - [[celo_apostólico]]
 - [[infidelidad]]
 - [[idolatría]]
-- [[amor_esponsal]]
+- [[carácter_esponsal_del_amor|amor esponsal]]
 - [[fidelidad]]
 
 ## Referencias

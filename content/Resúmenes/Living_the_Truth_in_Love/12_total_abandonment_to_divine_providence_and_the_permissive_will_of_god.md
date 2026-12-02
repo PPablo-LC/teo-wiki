@@ -18,7 +18,7 @@ tags: ["resumen", "testimonio", "providencia", "sufrimiento"]
 - [[voluntad_de_dios]] — voluntad antecedente y permisiva
 - [[sufrimiento_redentor]] — el dolor habitado por el amor
 - [[soledad]] — el lugar del encuentro
-- [[adicción]] — la esclavitud de la que se sale
+- [[adicciones|adicción]] — la esclavitud de la que se sale
 
 ## Contenido
 
@@ -45,7 +45,7 @@ abandono no es pasividad: es confianza activa.
 
 ### Abandono ante las adicciones
 
-Aplica la misma clave a la **[[adicción]]**: la conducta compulsiva es un
+Aplica la misma clave a la **[[adicciones|adicción]]**: la conducta compulsiva es un
 intento de llenar un vacío que solo la gracia puede habitar. El abandono
 consiste en dejar de luchar solo y aceptar la ayuda de Dios y de los demás.
 
@@ -59,5 +59,5 @@ explica el dolor, pero lo acompaña y lo vuelve fecundo.
 ## Ver también
 
 [[living_the_truth_in_love]] [[daniel_c_mattson]] [[providencia]]
-[[voluntad_de_dios]] [[sufrimiento_redentor]] [[soledad]] [[adicción]]
+[[voluntad_de_dios]] [[sufrimiento_redentor]] [[soledad]] [[adicciones|adicción]]
 [[esperanza]]

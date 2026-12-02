@@ -70,6 +70,16 @@ Elementos centrales en REG:
 
 Melina (Cap. V) presenta la persona como sujeto de la acción y destinataria del bien. El bien de la persona y los bienes para la persona se distinguen. La persona se realiza en la acción orientada al bien.
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+Lucas Lucas llega a la persona desde la cuestión previa de la **sustancialidad** del hombre: frente a la «teoría actualista» —que ve en el hombre un conjunto de actos sin sujeto y desemboca en una «onto-determinación» por la que el hombre sería dueño de su propio ser—, muestra que el *esse* tomista no es estático sino acto, y que en él se enraízan el proyecto y la libertad (cap. IX, «La teoría actualista» y «El dinamismo del ser»).
+
+- **La definición y sus elementos.** Asume la fórmula de Boecio, *rationalis naturae individua substantia*, y la de Tomás, *subsistens in rationali natura*, y la descompone en tres: la persona es **sustancia** (existe en sí; sustancia completa, porque el hombre es un todo sustancial), **sustancia individual** (el *subsistens*: *hypóstasis*, *suppositum*, *substantia individua*) y **naturaleza racional**, cuya diferencia específica es la *reditio completa* (cap. IX, «Quién es la persona humana»).
+- **Naturaleza, no ejercicio.** Distingue constitución primera —la profundidad sustancial que deriva de la naturaleza racional— y constitución segunda —el ejercicio de la autoconciencia y la autodeterminación—: la segunda no se da sin la primera, pero la primera puede darse sin la segunda (cap. IX; glosario, «Persona humana»). De ahí que sean personas el que duerme, el minusválido y el feto, y que la naturaleza humana de Cristo, no siendo subsistente, no sea persona.
+- **Unidad sustancial.** La persona no es un alma unida a un cuerpo: la forma sustancial —el espíritu— informa la materia prima y constituye un único ente. «Dualidad» no es «dualismo» (Pozo): el dualismo hace del cuerpo algo extrínseco, mientras la antropología unitaria afirma la unidad y considera la separación ontológicamente deficiente e innatural (cap. IX, «La unidad sustancial»).
+- **El Yo y la persona.** El término *persona* designa la constitución ontológica; el **Yo**, la psicológica. El Yo es punto unitario de referencia de todos los actos (conciencia concomitante) y se descubre como sujeto autoconsciente en el conocimiento reflejo (cap. IX, «Constitución psicológica de la persona»).
+- **Valor absoluto.** La persona es fin en sí porque está abierta al Absoluto: la inteligencia capta el ser en cuanto ser y la voluntad no se sacia con ningún bien finito. Su dignidad le viene de Dios, que la quiere así, absoluta, y ni siquiera Él la usa como medio; de ahí los derechos naturales y el derecho positivo (cap. IX, «Valor absoluto de la persona»).
+
 ## Distinciones importantes
 
 - **Persona vs. individuo**: el individuo se define por sí; la persona es
@@ -90,12 +100,17 @@ Melina (Cap. V) presenta la persona como sujeto de la acción y destinataria del
 - [[libertad]] [[responsabilidad]] — sus prerrogativas
 - [[sociedad]] [[bien_común]] — su contexto
 
+## Analizado para
+
+- [[el_hombre_espiritu_encarnado_analisis]] — definición boeciana, subsistencia, *reditio completa* y valor absoluto
+
 ## Ver también
 
 - [[imago_dei]] [[persona_humana]] [[dignidad_humana]]
 - [[destino]] [[vocación]] [[libertad]]
 - [[acogida]] [[caridad]] [[prójimo]]
 - [[il_miracolo_dellospitalità]] [[luigi_giussani]]
+- [[sustancia]] [[intersubjetividad]]
 
 ## Referencias
 

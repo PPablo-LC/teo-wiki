@@ -1,16 +1,18 @@
 ---
 type: Concepto Teológico
-title: Adicciones
-description: "Estado de dependencia patológica respecto a una sustancia, actividad o comportamiento, que esclaviza la voluntad y aparta al ser humano de su fin ultimo."
+title: "Adicciones"
+description: "Estado de dependencia patológica respecto a una sustancia, actividad o comportamiento, que esclaviza la voluntad y aparta al ser humano de su fin último."
+tags: ["moral", "ascética", "psicología"]
+timestamp: 2026-12-02
 ---
 # Adicciones
 
 > Área: Moral
-> Ultima actualización: 2026-06-03
+> Última actualización: 2026-12-02
 
 ## Definición
 
-Estado de dependencia patológica respecto a una sustancia, actividad o comportamiento, que esclaviza la voluntad y aparta al ser humano de su fin ultimo, constituyendo un desorden moral y espiritual que requiere remedio ascético, sacramental y pastoral.
+Estado de dependencia patológica respecto a una sustancia, actividad o comportamiento, que esclaviza la voluntad y aparta al ser humano de su fin último, constituyendo un desorden moral y espiritual que requiere remedio ascético, sacramental y pastoral.
 
 ## Desarrollo doctrinal
 
@@ -20,7 +22,7 @@ La adicción es reconocida por la teología moral como una forma de esclavitud d
 
 ### Según el Catecismo (CEC)
 
-El Catecismo aborda indirectamente las adicciones en el contexto de la virtud de la templanza (§1809) y los pecados de intemperancia. Se refiere a la esclavitud del pecado (§1739-1742) como perdida de la libertad espiritual. Condena el uso de drogas como gravemente ilícito (§2291).
+El Catecismo aborda indirectamente las adicciones en el contexto de la virtud de la templanza (§1809) y los pecados de intemperancia. Se refiere a la esclavitud del pecado (§1739-1742) como pérdida de la libertad espiritual. Condena el uso de drogas como gravemente ilícito (§2291).
 
 ### Según el análisis de conferencias para varones (notas)
 
@@ -31,7 +33,7 @@ Brian Cochran (my_personal_emmaus.md) desarrolla extensamente la doctrina de las
 ## Distinciones importantes
 
 - Adicción como enfermedad (aspecto psicológico) vs adicción como vicio (aspecto moral)
-- Responsabilidad plena vs atenuada segun el grado de libertad
+- Responsabilidad plena vs. atenuada según el grado de libertad
 - Adicción a sustancias (drogas, alcohol) vs adicción a comportamientos (trabajo, juego, pornografía)
 
 ## Relaciones doctrinales

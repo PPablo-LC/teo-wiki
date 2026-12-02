@@ -4,6 +4,7 @@ title: "Carácter esponsal del amor"
 description: "La forma de alianza del amor humano: exclusividad, definitividad y fecundidad como gramática del don, revelada en Gn 2,23-24 y cumplida en Cristo esposo."
 tags: ["dogmática", "moral", "teología_del_cuerpo"]
 timestamp: 2026-12-01
+aliases: ["amor esponsal"]
 ---
 
 # Carácter esponsal del amor

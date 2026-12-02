@@ -119,6 +119,14 @@ Véase también: [[castidad]], [[matrimonio]], [[continencia]], [[virginidad_de_
 
 **Virginidad y paternidad en el sacerdote.** Sheen lee la respuesta de María al ángel —«no conozco varón» (Lc 1,34)— como el equilibrio de la respuesta del sacerdote, que renuncia al amor terreno de una mujer como ella al de un hombre. Y como en María se unieron virginidad y maternidad por obra del Espíritu, así en el sacerdote deben unirse virginidad y paternidad: «esto no es esterilidad, sino fecundidad; no la ausencia de amor, sino su éxtasis» (cap. 17). El amor verdadero, además, impone por su naturaleza restricciones: el casado las acepta respecto de todas las mujeres menos una, el sacerdote no admite excepción, y lo hace en el ejercicio de una libertad perfecta (cap. 17).
 
+### Según *Una presenza che cambia* (UPC)
+
+En UPC la virginidad aparece como la forma más copiosa de un amor que se dilata: «Nella verginità questo avviene non verso un uomo o una donna, ma verso tutti quelli con cui Dio fa vivere, e da questo ridonda sul mondo» (cap. 9). No es una excepción al amor conyugal sino su figura más amplia: la unidad de los dos, trágicamente imposible sin Cristo, se vuelve posible en él, y en la virginidad esa unidad se realiza «hacia todos». De ahí una consecuencia que la fuente no oculta: «Se gli sposi non vivono la virtù della verginità, non vivono neanche il matrimonio: resta come un seme inevaso» (cap. 9), pues de lo que se trata es de la castidad propia del estado, no de una abstención sin más.
+
+**Fecundidad cultural e histórica.** La fuente recuerda que la concepción unitaria, profunda y ordenada de la familia «è derivata alla gente del medioevo dal modo con cui vedevano vivere i monaci tra di loro» (cap. 9): la virginidad vivida en compañía educa la forma de la vida familiar de un pueblo entero. Y en la *Legenda* final se describe a los [[memores_domini]] como quienes viven «la dedizione a Cristo e alla Chiesa nella verginità» como laicos, para «attuare una presenza missionaria proprio attraverso la forma della verginità» en la escuela, la oficina y la fábrica [UPC, `24_legenda.md`].
+
+**El centuplo como razón.** La virginidad solo se sostiene si se vive como un bien más copioso, no como una resta: quien no la vive «come un possesso senza paragone più copioso delle cose che tutti desiderano e che tutti cercano di afferrare», tiene una vida «rattrappita» e «intorpidita» (cap. 14). La frase que el Movimiento repite desde su inicio —«Chi mi segue avrà la vita eterna e il centuplo quaggiù»— se entiende así: «cento volte tanto l'esperienza che uno cerca per goderne» (cap. 14).
+
 ## Distinciones importantes
 
 - Virginidad ≠ castidad: la castidad es virtud para todos; la virginidad es estado de vida

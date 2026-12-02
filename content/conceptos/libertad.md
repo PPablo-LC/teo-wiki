@@ -264,12 +264,22 @@ Queda el precio. El episodio del tributo del templo (Mt 17,23-25) muestra que la
 
 Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/15_capitulo_11_comunionalidad_el_despertar_del_yo.md`, `19_capitulo_15_darse_cuenta.md`.
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+- **Qué es y qué no es la libertad.** «La libertad no es ser, ni sustancia, ni facultad, ni acto. Es sólo una característica de algunos actos volitivos»: un accidente de tercer grado, porque la sustancia es el hombre, la voluntad una de sus facultades y el acto volitivo procede de ella (cap. IV, introducción y «Definiciones y distinciones»).
+- **Tres libertades.** Distingue **libertad física**, **libertad moral** y **libertad de elección** o libre albedrío; expone y critica la posición determinista y enumera los límites y condicionamientos reales de la libertad (cap. IV, «Definiciones y distinciones» y «Negación y límites de la libertad»).
+- **Estructura del acto libre.** El acto libre procede sustancialmente de la voluntad y formalmente del entendimiento; la elección comporta examen (*discretio*) y deseo (*appetitio*), de modo que sin la colaboración de ambas potencias se llegaría a un arbitrio ciego (voluntarismo) (cap. IV; glosario, «Libertad de elección»).
+- **Del ser al deber ser.** La libertad no es sólo atributo de la naturaleza humana, presente en todos, sino «un ideal, una aspiración, una conquista»: pertenece al orden del ser y al del deber ser, y por eso se educa (cap. IV, «Significado humano de la libertad»).
+- **Libertad y opción fundamental.** Por debajo de los actos particulares, el hombre decide con la **opción fundamental** el sentido global de su vida; de ahí la distinción entre *acto humano* (libre) y *acto del hombre* (no libre) (cap. IV, «La opción fundamental»).
+- **Libertad e historicidad.** La historicidad humana no se da sin libertad, pero la libertad sola no la constituye: «la historicidad en sentido humano sólo se da donde la acción de la libertad... se despliega en un mundo» (Rahner, cap. VII, «La libertad»).
+
 ## Relaciones doctrinales
 
 La libertad se relaciona con el [[libre_albedrío]] (su fundamento ontológico), con el [[acto_humano]] (su ejercicio), con la [[gracia]] (su elevación), con la [[libertad_humana]] (su dimensión natural) y con la [[conciencia_moral]] (su regla próxima). Las reglas y la ley, lejos de coartarla, protegen y perfeccionan la [[libertad_cristiana]], en la línea de la [[ley_nueva_como_ley_de_libertad]].
 
 ## Analizado para
 
+- [[el_hombre_espiritu_encarnado_analisis]] — libertad de elección, opción fundamental y condicionamientos
 - [[jeff_lacour_true_freedom_through_prayer]]
 
 ## Ver también

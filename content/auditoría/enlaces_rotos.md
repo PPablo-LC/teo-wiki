@@ -3,13 +3,15 @@ type: Auditoría
 title: Enlaces sin resolver
 description: "Clasificación por causa de los wikilinks que no resuelven a ningún artículo en la wiki (2026-11-06)."
 tags: ["auditoría","mantenimiento"]
-timestamp: 2026-11-06
+timestamp: 2026-12-02
 ---
 
 # Enlaces sin resolver
 
 > Área: Mantenimiento
-> Última actualización: 2026-11-06
+> Última actualización: 2026-12-02
+
+> **Actualización 2026-12-02:** esta foto es del 2026-11-06. Desde entonces se resolvieron `[[jennifer_roback_morse]]` (`wiki/personas/jennifer_roback_morse.md`), `[[abuso_sexual_de_menores]]` y `[[adicciones]]`; sus filas se han retirado de la tabla y los enlaces entrantes se repuntaron (`[[adicción]]` → `[[adicciones|adicción]]`). El resto de la clasificación se conserva sin recalcular.
 
 ## Metodología
 
@@ -57,15 +59,12 @@ Huérfano real: no hay destino equivalente.
 | `[[cristiandad]]` | 5 | `Resúmenes/Evangelization and culture - 16_capitulos/07_benedict_xvi_and_europe.md` |
 | `[[evangelio_de_lucas]]` | 5 | `Resúmenes/Joy_to_the_World_capitulos/03_chapter_2_what_happens_in_bethlehem_.md` |
 | `[[historia_de_israel]]` | 5 | `Resúmenes/Introduccion_al_Antiguo_Testamento_capitulos/10_4_los_narradores_e_historiadores_de_israel.md` |
-| `[[jennifer_robach_morse]]` | 5 | `Resúmenes/Living_the_Truth_in_Love/21_understanding_the_sexual_revolution.md` |
 | `[[jueces]]` | 5 | `Resúmenes/Introduccion_al_Antiguo_Testamento_capitulos/20_13_leyendo_la_historia.md` |
 | `[[marana_tha]]` | 5 | `Resúmenes/Catecismo_Iglesia_Católica/11_segunda_parte.md` |
 | `[[patriarcas]]` | 5 | `Resúmenes/Introduccion_al_Antiguo_Testamento_capitulos/34_24_los_orígenes_de_israel.md` |
 | `[[suicidio]]` | 5 | `Resúmenes/Catecismo_Iglesia_Católica/19_tercera_parte.md` |
 | `[[teología_pastoral]]` | 5 | `Resúmenes/Priests_What_Lies_Ahead/03_el_sacerdote_como_maestro_pwl.md` |
 | `[[Pablo_apóstol]]` | 4 | `Resúmenes/The Rites and Wrongs of Liturgy_ Why Good Liturgy Matters/04_principle_i.md` |
-| `[[abusos_sexuales_en_la_iglesia]]` | 4 | `Resúmenes/Conversión_Reparación-Proteger_Sanar/01_comunicado_del_capítulo_general_ordinario_de_los_legionarios_de_cristo.md` |
-| `[[adicción]]` | 4 | `Resúmenes/Evangelization and culture - 3/01_from_the_desk_of_bishop_robert_barron.md` |
 | `[[ahitofel]]` | 4 | `Resúmenes/2_Samuel_Barron_Robert/20_2_samuel_17.md` |
 | `[[amoris_laetitia]]` | 4 | `conceptos/desarrollo_doctrinal.md` |
 | `[[apelación_al_papa]]` | 4 | `Resúmenes/denzinger_capitulos/18_san_marcos_336_primer_concilio_de_nicea_325_san_julio_i_337.md` |

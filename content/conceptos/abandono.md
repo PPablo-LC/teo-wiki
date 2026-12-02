@@ -57,7 +57,7 @@ Sheen dedica al tema el núcleo del relato de la Pasión (caps. 27-30), y lo pla
 - [[sufrimiento]]: la experiencia que lo vuelve inteligible.
 - [[obediencia]]: la entrega de la voluntad propia.
 - [[providencia]]: el gobierno del Padre que parece ausente.
-- [[noche_oscura_del_alma]]: la prueba en que el abandono se purifica.
+- [[noche_oscura|noche oscura del alma]]: la prueba en que el abandono se purifica.
 
 ## Ver también
 
@@ -65,7 +65,7 @@ Sheen dedica al tema el núcleo del relato de la Pasión (caps. 27-30), y lo pla
 - [[aceptación_de_la_voluntad_divina]]
 - [[sufrimiento]]
 - [[pasión_de_cristo]]
-- [[noche_oscura_del_alma]]
+- [[noche_oscura|noche oscura del alma]]
 - [[obediencia]]
 
 ## Referencias

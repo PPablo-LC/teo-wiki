@@ -19,7 +19,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[monogamia]] — la única justa analogía del monoteísmo
 - [[oseas]] — el matrimonio con la prostituta (Os 1-3)
 - [[ezequiel]] — Israel-esposa infiel (Ez 16)
-- [[amor_esponsal]] — la estructura interpersonal de la communio personarum
+- [[carácter_esponsal_del_amor|amor esponsal]] — la estructura interpersonal de la communio personarum
 - [[pecado_del_cuerpo]] — el adulterio como «pecado del cuerpo»
 - [[una_sola_carne]] — Gén 2, 24 como derecho y signo
 - [[misericordia]] — la elección de la esposa como acto de misericordia

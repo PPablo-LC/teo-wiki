@@ -62,6 +62,17 @@ El número dedicado a las postrimerías aporta una pedagogía cultural de la mue
 
 **La vida como promesa frente a la muerte (cap. V).** La expresión de Pavese —«la vita promette»— sintetiza la postura del hombre ante la muerte: la vida entera se ofrece como promesa que solo puede cumplirse más allá de la muerte; negarla es la negación desesperada (SR, `12_capitolo_quinto.md`, §81-95; `14_capitolo_settimo.md`, §16-30).
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+Lucas Lucas aborda la muerte desde una antropología del espíritu encarnado: el problema filosófico no es el morir sino el carácter mortal de la existencia, y sólo después de precisar la naturaleza de la muerte se puede formular la inmortalidad (cap. XII, introducción).
+
+- **Definición metafísica.** La muerte es la «crisis» de la unión sustancial: la forma sustancial humana se separa de la materia prima y el cadáver ya no es hombre porque está informado por otra forma. La transformación sustancial es un **límite, no un estado**: «no tiene sentido hablar del instante de la muerte como si se tratara de un estado» (cap. XII, «Reflexión metafísica»).
+- **Muerte humana, no sólo biológica.** No es la constatación de una ley objetiva ni la mera descomposición de un organismo, sino la destrucción de la existencia humana, la imposibilidad de actualizar ulteriormente la vida personal en el mundo. Es «humana» porque el espíritu está presente: «los entes que no saben que mueren no mueren, tan sólo perecen» (cap. XII, «La muerte humana trasciende el ámbito biológico»).
+- **Muere el hombre entero.** Contra el dualismo platónico y las antropologías materialistas que la circunscriben a lo biológico, el cuerpo humano es cuerpo-sujeto: «no es sólo el cuerpo lo que muere, muere el hombre» (cap. XII).
+- **El drama de la separación.** La muerte-separación es como una **amputación** (Pieper) y no puede presentarse como «fiesta de la libertad». Con la unicidad de la forma sustancial, el problema es cómo el alma puede separarse del cuerpo; Tomás responde viendo en la supervivencia un **estado imperfecto**, pues el alma tiende naturalmente a reunirse con el cuerpo (cap. XII, «El drama de la muerte humana»).
+- **La muerte del amado.** La experiencia decisiva no es la propia muerte sino la de la persona amada: allí se entiende existencialmente qué es ser mortal (Agustín, *Confesiones* IV; Marcel: el conflicto entre la muerte y el amor). Quien repite el sofisma de Epicuro «no ha hecho jamás la experiencia de un amor auténtico» (cap. XII, «Análisis fenomenológico»).
+- **Sin la muerte, la vida perdería valor.** «Un tiempo que no se acaba es ya un tiempo agotado»; pero si la muerte cancelara radicalmente la existencia personal, el sentido de la vida quedaría afectado, y por eso el problema remite a la inmortalidad (cap. XII, «La muerte como destrucción de la existencia humana»).
+
 ## Distinciones importantes
 
 - Muerte natural (consecuencia del pecado original) vs. muerte mística (unión con Cristo crucificado).
@@ -75,6 +86,7 @@ Se relaciona con [[pecado_original]], [[redención]], [[resurrección]], [[juici
 
 ## Analizado para
 
+- [[el_hombre_espiritu_encarnado_analisis]] — la muerte como drama de la separación y la exigencia de resurrección
 - [[christian_bobak_men_of_integrity]]
 - [[sean_glass_call_to_fortitude]]
 

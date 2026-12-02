@@ -118,6 +118,14 @@ En el caso de la persona humana, la condición natural es al mismo tiempo corpó
 
 La encíclica funda el valor humano de la corporalidad en la unidad de cuerpo y alma (DCE 5). Noriega desarrolla el argumento: porque el hombre es «una criatura unificada», «el cuerpo es capaz de expresar la persona, inaugurando un lenguaje enormemente significativo: el lenguaje del cuerpo», y los sentimientos mismos están «impregnados de inteligencia» (cap. 21, con Juan Pablo II y Nussbaum). Marengo y Crawford completan la lectura: Gn 2,23-24 y Ef 5,25 hacen del cuerpo el lugar de la alianza, de modo que la donación corporal es significante del amor conyugal y no un dato previo a él (DCE 11; caps. 16 y 19). Di Pietro extrae la consecuencia educativa: la formación afectiva pasa por el cuerpo, por la familia y por el aprendizaje del autocontrol (cap. 26).
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+- **Cuerpo humano, no cuerpo-cosa.** El cuerpo del hombre no es un objeto que el espíritu tenga delante ni un instrumento que use, sino **cuerpo-sujeto**: mediación de toda expresión y de toda relación con el mundo. El capítulo incluye un *excursus* sobre el concepto de «cuerpo humano» en santo Tomás para mostrar que la tradición no sostiene un cuerpo-cosa (cap. VI, «Cuerpo humano y cuerpo no-humano»).
+- **Lenguaje del cuerpo.** El cuerpo es expresividad y manifestación de la intimidad: no hay vida interior que no se manifieste corporalmente, ni gesto humano que no diga algo de la persona; de ahí que el lenguaje corporal pueda ser verdadero o mentiroso. Cita de Ortega y Gasset: «no es el cuerpo femenino quien nos revela el "alma femenina", sino el "alma" femenina quien nos hace ver femenino su cuerpo» (cap. VI, «El lenguaje del cuerpo»).
+- **Sexualidad como dimensión global.** La dualidad sexual es un dato fundamental que caracteriza a la persona entera —plano físico, psíquico y espiritual— y no se reduce a genitalidad; su significado es interpersonal, encuentro entre personas que se reconocen como tales, y tiende a la realización de la persona (cap. VI, «Carácter sexual del cuerpo humano»).
+- **Distintos y complementarios.** Varón y mujer son distintos en lo anatómico y en lo psíquico, «pero complementarios y con los mismos derechos»; de lo específico de la sexualidad humana deduce consecuencias prácticas para la virtud de la **castidad** (cap. VI, «La dualidad sexual» y «Lo específico de la sexualidad humana»).
+- **Datos que desmienten el puro instinto.** La incongruencia de las curvas de excitación masculina y femenina, la ausencia de períodos de celo y la relación entre excitación y emoción muestran que la sexualidad humana no es instinto animal sino dimensión configurada por la persona (cap. VI, «Características específicas de la sexualidad humana»).
+
 ## Distinciones importantes
 
 - **Cuerpo natural**: sujeto a las condiciones de la vida presente
@@ -137,6 +145,7 @@ La encíclica funda el valor humano de la corporalidad en la unidad de cuerpo y 
 
 ## Analizado para
 
+- [[el_hombre_espiritu_encarnado_analisis]] — cuerpo-sujeto, cuerpo humano frente al no-humano y sexualidad como dimensión personal
 - [[auténtica_día_2_lidera_tu_vida_con_dios]] — convergencia en teología del cuerpo como marco de comprensión de la identidad femenina
 - [[auténtica_día_3_aporta_al_mundo_con_tus_talentos]] — convergencia en el esquema cuerpo-espíritu-trabajo como expresión de la unidad sustancial del compuesto humano
 

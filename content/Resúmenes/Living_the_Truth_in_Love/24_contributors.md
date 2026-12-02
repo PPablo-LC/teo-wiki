@@ -48,4 +48,4 @@ explica el tono del libro —rigor y cercanía— y su intención pastoral.
 
 [[living_the_truth_in_love]] [[janet_e_smith]] [[paul_check]]
 [[allen_vigneron]] [[livio_melina]] [[bob_schuchts]] [[janelle_hallman]]
-[[jennifer_robach_morse]]
+[[jennifer_roback_morse]]

@@ -110,9 +110,22 @@ El **V Concilio de Letrán** (1513), Bula *Apostolici regiminis* (Sesión VIII):
 
 Selman recoge la posición tomista sobre la unidad psico-física: contra Platón (y Descartes), el alma es **forma del cuerpo** — es natural que las almas humanas estén encarnadas: «si solo el alma se salva, YO no me salvo»; el alma de Pedro no es Pedro, y orar a «Pedro» supone que tendrá de nuevo su cuerpo en la resurrección. El alma separada, sola, no es persona, pues no es la naturaleza humana entera. Es una sola forma sustancial (no tres almas: condena de Tempier, 1277) y **subsistente**: existe en sí, aunque sea forma del cuerpo, porque tiene una actividad propia que no es de órgano alguno (el entender); «el cerebro es necesario para el objeto del pensar (las imágenes), no para su ejercicio». Es inmaterial (conoce las naturalezas de todos los cuerpos, luego no tiene naturaleza de cuerpo) y por eso incorruptible: la forma no puede perderse a sí misma. No es «conciencia»: el concepto moderno de alma como conciencia no es el tomista.
 
+### Según *El hombre, espíritu encarnado* (HEE)
+
+- **Alma y espíritu.** En el hombre la forma sustancial es el espíritu, y tiene dos aspectos: es **alma** —forma sustancial del viviente, que informa la materia y la hace cuerpo orgánico vivo— y es **espíritu** —que, informando la materia, la trasciende; de ese ser trascendente provienen el entender y el querer—. Tomás lo formula así: el alma racional «es alma y es espíritu»: alma por lo que tiene de común con las otras almas, espíritu por su virtud intelectiva inmaterial (cap. IX, «El ente sustancial», con *Summ. Theol.* I, q. 76, a. 1, ad 1).
+- **Subsistencia.** La forma sustancial humana subsiste por sí misma, no en virtud de otro ser: el subsistir deriva de la espiritualidad, es decir, de tener un ser intrínsecamente independiente de la materia y un obrar propio que puede subsistir tras la disolución de la materia de la que es forma (cap. IX).
+- **No es la persona.** El alma «no es el hombre, ni es la persona: no es ser, sino principio de ser»; por eso el sujeto de la retribución es el hombre entero, y el estado del alma separada es «violento» e «innatural» (cap. XIII, «Anotaciones»).
+- **Creación inmediata.** El espíritu humano no procede por emanación panteísta ni por traducianismo (ni corpóreo ni espiritual: el espíritu es indivisible e intrínsecamente independiente de la materia), sino por **creación** de la nada, obra exclusiva de Dios; y es creado **con el cuerpo**, porque como forma sustancial no puede comenzar a existir sin la materia que lo limita e individualiza (cap. XI, «La creación del espíritu humano»; glosario, «Creación del espíritu humano»).
+- **Desde la concepción.** Frente a la tesis de las formas sucesivas —Aristóteles y buena parte del medievo, incluido Tomás—, el autor sostiene la **forma única**: el espíritu está presente desde el instante en que surge el cigoto, porque desde la concepción hay un individuo humano real, aunque no hayan madurado todas sus capacidades (cap. XI, «El momento de la creación del espíritu»).
+- **Uso metodológico del término.** El autor prefiere «espíritu» a «alma» por razones didácticas —muchos contemporáneos rechazan la noción de alma pero aceptan la de espíritu—, sin cambiar el contenido: trascendencia (espiritualidad) y subsistencia (sustancialidad, inmortalidad) (glosario, «Espíritu. Alma»).
+
 ## Relaciones doctrinales
 
 [[alma_espiritual]], [[hombre]], [[cuerpo]], [[espíritu]], [[inmortalidad]], [[resurrección_de_la_carne]], [[imagen_de_dios]], [[inhabitación_trinitaria]], [[unión_alma-cuerpo]], [[entendimiento_agente]], [[conocimiento_intelectual]], [[abstracción]], [[especies_inteligibles]]
+
+## Analizado para
+
+- [[el_hombre_espiritu_encarnado_analisis]] — el alma como forma sustancial subsistente, *anima* y *spiritus*, e inmortalidad
 
 ## Referencias
 

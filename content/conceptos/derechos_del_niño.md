@@ -156,7 +156,7 @@ jurídica es un deber; lo que no puede hacer el derecho es sustituir la realidad
 que protege.
 ### Según *Living the Truth in Love* (LTL)
 
-**[[jennifer_robach_morse]]** (cap. 20) desarrolla el argumento con la
+**[[jennifer_roback_morse]]** (cap. 20) desarrolla el argumento con la
 claridad de quien viene de la economía y el derecho. Su punto de partida es la
 asimetría entre el adulto y el niño: el niño «no necesita autonomía ni
 independencia», sino relación y cuidado de ambos progenitores, y por tanto
@@ -200,7 +200,7 @@ se opone a la lógica de la **[[revolución_sexual]]**; se relaciona con la
 ## Ver también
 
 [[familia]] [[matrimonio]] [[divorcio]] [[revolución_sexual]]
-[[jennifer_robach_morse]] [[dignidad_humana]] [[justicia]]
+[[jennifer_roback_morse]] [[dignidad_humana]] [[justicia]]
 [[acompañamiento_pastoral]]
 
 ## Referencias

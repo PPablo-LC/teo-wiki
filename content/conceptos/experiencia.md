@@ -74,6 +74,14 @@ experiencia del otro.
 
 Giussani define la experiencia como «vivere ciò che mi fa crescere» y como «accorgersi di crescere» en dos aspectos: capacidad de entender y capacidad de amar (III, 5-13). La experiencia auténtica consiste en «entender una cosa, descubrir su sentido»; ese sentido no lo creamos, sino que es la conexión objetiva de las cosas, que es la «Palabra de un Altro» (III, 15-23). El encuentro con un hecho objetivo (Cristo y la Iglesia) constituye el punto de partida de la **experiencia cristiana** (III, 47-59), que integra la gracia de la fe y la conciencia de la correspondencia (III, 61-65). La naturaleza es el lugar de esos rapporti objetivos que desarrollan la persona (III, 25-31).
 
+### Según *Una presenza che cambia* (UPC)
+
+UPC somete la experiencia a su prueba más exigente: distinguirla de lo que meramente se prueba. «Provare qualche cosa *non è* rendersi conto; sperimentare qualche cosa *è* rendersi conto» (cap. 15). Por eso es «terrible» confundir la experiencia con el resentimiento o con el sentimiento: el sentimiento es el estado de ánimo del momento, mientras que la experiencia es el darse cuenta de lo acontecido, que se vuelve memoria y contenido normal de la conciencia presente (cap. 15).
+
+**La experiencia como tribunal y como verificación.** La única pregunta interesante es si la Iglesia mantiene la promesa que hace; y para responder llama «como tribunale il cuore», al corazón en el máximo de sus niveles, y pide disponibilidad (cap. 15). La Iglesia no hace trampa —abandona su propuesta al contenido de la experiencia y no impone nada que uno, si no está persuadido, deba sin embargo aceptar—, pero tampoco el hombre puede hacer trampa: antes de juzgar lo que la Iglesia dice hay que probarlo, convertirlo en intento de experiencia, como para saber que un vino es bueno hay que beberlo y beberlo del modo que el vino exige. Es la primera fórmula que usó Jesús: «venid y ved» (Jn 1,39; cap. 15). A la inversa, seguir sin verificar por uno mismo, como si sólo otro verificara la hipótesis, es el vínculo yo-compañía que la fuente rechaza (cap. 14).
+
+**El centuplo como medida.** «Il centuplo quaggiù vuol dire cento volte tanto l'esperienza che uno cerca per goderne» (cap. 14): la experiencia cristiana no se propone como renuncia, sino como intensificación de la experiencia humana en el mismo campo y en las mismas cosas. Y el trabajo de parangonar cada acción con el propio corazón, sin interrupción, se llama conciencia; de lo contrario no se vive como hombre (cap. 14).
+
 ## Distinciones importantes
 
 - **Experiencia vs. impresión/emoción**: la experiencia incluye el juicio

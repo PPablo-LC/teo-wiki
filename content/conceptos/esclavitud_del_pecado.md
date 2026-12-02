@@ -17,6 +17,7 @@ La esclavitud del pecado es el estado de sujeción espiritual en que el pecado c
 
 ## Ver también
 
+- [[esclavitud]]
 [[pecado]], [[libertad]], [[liberación_del_pecado]], [[concupiscencia]], [[bautismo]], [[gracia_santificante]], [[hijos_de_dios]]
 
 ## Referencias

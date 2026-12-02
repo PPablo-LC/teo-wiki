@@ -73,6 +73,6 @@ ofrecer un bien positivo a todos.
 
 ## Ver también
 
-[[living_the_truth_in_love]] [[jennifer_robach_morse]] [[revolución_sexual]]
+[[living_the_truth_in_love]] [[jennifer_roback_morse]] [[revolución_sexual]]
 [[anticoncepción]] [[divorcio]] [[matrimonio]] [[familia]]
 [[ideología_de_género]] [[derechos_del_niño]]

@@ -21,7 +21,7 @@ tags:
 
 - [[oración]] — elevar la mente y el corazón hacia Dios (Juan Damasceno)
 - [[oración_contemplativa]] — encontrar el lugar donde aquí y ahora somos creados por Dios (Merton)
-- [[noche_oscura_del_alma]] — purificación de los sentidos y del espíritu según Juan de la Cruz
+- [[noche_oscura|noche oscura del alma]] — purificación de los sentidos y del espíritu según Juan de la Cruz
 - [[castillo_interior]] — Cristo habitando el centro del alma como fortaleza (Teresa de Ávila)
 - [[oración_de_petición]] — pedir sin cambiar a Dios: él expande nuestro corazón
 - [[vía_purgativa]] / [[vía_unitiva]] — proceso purgatorio que prepara para el matrimonio místico
@@ -54,4 +54,4 @@ Los últimos 27 años de Merton en Getsemaní: autobiografía polarizante (*La m
 
 ## Ver también
 
-- [[oración_contemplativa]] · [[noche_oscura_del_alma]] · [[castillo_interior]] · [[oración_de_petición]]
+- [[oración_contemplativa]] · [[noche_oscura|noche oscura del alma]] · [[castillo_interior]] · [[oración_de_petición]]

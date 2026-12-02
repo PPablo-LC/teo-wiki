@@ -15,7 +15,7 @@ tags: ["resumen", "conversión_reparación-proteger_sanar"]
 - [[conversión]] — llamado a la conversión personal e institucional ante el escándalo de los abusos
 - [[penitencia_y_reparacion]] — reconocimiento del daño causado y compromiso de reparación concreta
 - [[examen_de_conciencia]] — proceso reflexivo individual e institucional sobre las actitudes y omisiones
-- [[abusos_sexuales_en_la_iglesia]] — denuncia de los delitos y crímenes cometidos por miembros de la Congregación
+- [[abuso_sexual_de_menores]] — denuncia de los delitos y crímenes cometidos por miembros de la Congregación
 - [[ambientes_seguros]] — medidas y normas para protección de menores y adultos vulnerables
 - [[visita_apostolica_2009-2010]] — intervención de la Santa Sede para renovación de la Congregación
 - [[prescripcion_de_delitos_canonicos]] — solicitud de levantamiento de prescripción para juzgar abusos del pasado
