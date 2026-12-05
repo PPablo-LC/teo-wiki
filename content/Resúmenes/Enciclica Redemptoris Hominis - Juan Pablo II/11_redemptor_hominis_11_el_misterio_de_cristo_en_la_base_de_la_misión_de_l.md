@@ -14,7 +14,7 @@ tags: ["resumen", "redemptor hominis"]
 
 - [[autoconciencia_eclesial|conciencia de la Iglesia]] — formada «en el diálogo»
 - [[ateísmo]] — fenómeno estratificado sobre el mapa de las religiones, incluso como sistema político
-- [[semillas_del_verbo|gérmenes del Verbo]] — reflejos de una única verdad en las religiones
+- [[semina_verbi|gérmenes del Verbo]] — reflejos de una única verdad en las religiones
 - [[religión_judía|pueblo judío]] — patrimonio espiritual común; estima hacia el Islam
 - [[misión_de_la_iglesia|misión]] — revelar a Cristo al mundo, ayudar a cada hombre a encontrarse en Él
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Semina Verbi
+aliases: ["semillas_del_verbo", "semillas del verbo"]
 tags: ["teología_de_las_religiones", "fundamental"]
 
 timestamp: 2026-06-21

@@ -41,7 +41,7 @@ Ya en el número 3 de *Evangelization & Culture* (EAC-3), Fr. Blake Britton hab�
 
 ## Relaciones doctrinales
 
-[[videojuegos]], [[cultura_digital]], [[evangelización_de_la_cultura]], [[inculturación_del_evangelio]], [[beato_carlo_acutis]], [[semillas_del_verbo]]
+[[videojuegos]], [[cultura_digital]], [[evangelización_de_la_cultura]], [[inculturación_del_evangelio]], [[beato_carlo_acutis]], [[semina_verbi|semillas del Verbo]]
 
 ## Ver también
 

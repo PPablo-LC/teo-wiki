@@ -14,7 +14,7 @@ tags: ["resumen", "evangelization_and_culture_12", "god_and_gaming", "meet_the_b
 
 - [[evangelización_digital]] — uso de nuevos medios (YouTube) para proclamar a Cristo en la cultura
 - [[videojuegos]] — mayor industria de entretenimiento global (>1.000 millones de gamers, mayoría <45 años)
-- [[semillas_del_verbo]] — bondad, verdad, belleza presentes en el diseño de videojuegos
+- [[semina_verbi|semillas del Verbo]] — bondad, verdad, belleza presentes en el diseño de videojuegos
 - [[beato_carlo_acutis]] — patrón de God and Gaming: joven milenial, usó tecnología para gloria de Dios (web milagros eucarísticos)
 - [[integración_fe_vida]] — "both/and" católico: fe y tecnología, oración y gaming
 - [[testimonio_familiar]] — familia Bulman (6 hijos + 1 en el cielo) como testigo de alegría y apertura a la vida
