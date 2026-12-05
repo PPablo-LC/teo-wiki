@@ -235,6 +235,10 @@ El capítulo sobre la lujuria añade el diagnóstico y el remedio. El diagnósti
 
 De ahí las dos lecciones que la fuente extrae de la Tercera Palabra: «The only real escape from the demands of the flesh is to find something more than the flesh to love» y «Mary is the Refuge of Sinners» (CJC, `22_lust.md`). La castidad cristiana no se sostiene, pues, en la sola voluntad, sino en un amor más alto —Cristo y su Madre— que hace posible la entrega del amor menor, con esa «passionless passion, a wild tranquility» que Sheen toma de Francis Thompson.
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 2 propone una respuesta concreta a la tentación sexual que evita los dos extremos: «no condenar, no complacer, no excusar, sino liberar a la mujer» ante Dios (cap. 2). Lo desarrolla en cuatro pasos: reconocer y agradecer la belleza de la mujer; reconocer que la hemos usado egoístamente; reconocer la propia debilidad para verla con pureza; y pedir el poder de la Resurrección, el Espíritu Santo. Cita a Juan Pablo II —la liberación del corazón respecto de la lujuria es «condición de toda vida en común en la verdad»— y a Agustín: «obramos nuestra salvación por medio de las tentaciones» (cap. 2). El medio ordinario que propone es la Misa diaria, la confesión y la comunión.
+
 ## Distinciones importantes
 
 - **Castidad virginal**: abstención perpetua de toda delectación venérea por motivos sobrenaturales
@@ -252,6 +256,7 @@ La [[templanza]] es la virtud cardinal de la que la castidad es parte subjetiva.
 
 - [[strive_detox_from_porn]]
 - [[tim_barry_mortification_maketh_man]]
+- [[show_us_the_father]] — convergencia en la castidad como liberación del corazón y no mera represión; aporta los cuatro pasos ante la tentación (agradecer, reconocer el uso, reconocer la debilidad, pedir el Espíritu) y la centralidad de la Eucaristía y la confesión (cap. 2)
 
 ## Ver también
 [[templanza]], [[lujuria]], [[voto_de_castidad]], [[matrimonio]], [[pureza_de_corazón]], [[virginidad]], [[jorge_loring]], [[continencia]], [[incontinencia]], [[pudor]]

@@ -345,6 +345,13 @@ En la vida espiritual se prueba en la oración de petición y en la prueba: el q
 
 Su horizonte es escatológico y cristológico: la resurrección de Cristo, pues sin ella «everything in Christian theology, philosophy, social action, art, spirituality, and morality loses its *raison d'être*». La esperanza cristiana no es un añadido piadoso, sino la consecuencia de que el crucificado vive y reina (cap. 3).
 
+### Según *Vivendo nella carne* (VNC)
+
+- **La esperanza es tensión hacia el futuro.** «Spe erecti»: los apóstoles caminaban «diritto nella speranza» (Rm 12,12); Cristo es el objeto de la fe, el futuro el de la esperanza (cap. 14).
+- **La intensidad es el ansia de su gloria.** «L'intensità è lo struggimento per la gloria di Cristo»: una vida sin esa tensión se vuelve lánguida, sin densidad (cap. 14).
+- **Lo que falta en las casas es la esperanza.** «Quello che manca di più nelle case del Gruppo Adulto è proprio la virtù della speranza, che riguarda un futuro, che deve apparire» (cap. 14).
+- **La alegría se funda en la esperanza.** La letizia vive «nella certezza di un futuro»: sin la esperanza de la gloria, la alegría presente se agota y sobreviene la tristeza (cap. 17).
+
 ## Distinciones importantes
 
 - **Esperanza teologal ≠ optimismo.** El optimismo se apoya en el cálculo de las circunstancias; la esperanza, en la fidelidad de Dios y en sus promesas (CEC §1817). Por eso puede convivir con el realismo más severo sobre el presente.
@@ -370,6 +377,10 @@ En todos estos vínculos vale una regla: la esperanza no compite con nada ni sus
 ## Analizado para
 
 - [[adam_farber_fortitude_through_excellence_in_patience]]
+
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en imaginar y rediseñar el futuro frente al miedo al cambio; tensión por una esperanza puramente inmanente, sin promesa ni resurrección
 
 ## Ver también
 

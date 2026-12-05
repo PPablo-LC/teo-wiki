@@ -435,6 +435,12 @@ El comentario del Instituto Juan Pablo II dedica su segunda parte a precisar la 
 - [[sean_glass_call_to_fortitude]]
 - [[tim_barry_the_strength_of_meekness]]
 
+### Según *Vivendo nella carne* (VNC)
+
+- **La caridad es el ansia de que Cristo sea reconocido.** «Lo struggimento perché Cristo non è riconosciuto dagli uomini»: la fórmula más amorosa —la que comprende la caridad— no es un sentimiento, sino un deseo de gloria para los otros (cap. 14).
+- **El trabajo se vuelve caridad.** «Il lavoro diventa carità: servire il cammino dell'uomo perché cammini in modo più facile e meno doloroso verso il suo destino» (cap. 8).
+- **La caridad da densidad al presente.** La esperanza que da intensidad al presente se traduce en caridad cuando se vuelve servicio concreto al camino de los hombres (caps. 15, 17).
+
 ## Ver también
 
 [[virtud_de_la_caridad]], [[virtudes_teologales]], [[virtudes_infusas]]

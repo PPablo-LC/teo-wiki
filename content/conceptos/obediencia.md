@@ -150,6 +150,12 @@ La Hna. Mary Madeline Todd OP («Freedom in Obedience») plantea la pregunta cen
 - **El voto como empeñamiento de la libertad:** votar obediencia no pierde la libertad, la compromete — análogo al matrimonio: «todo compromiso bien ordenado limita opciones mientras expande el amor». Lewis (*Los cuatro amores*): quien encierra su corazón en el ataúd del egoísmo para no perderlo lo vuelve irrompible e irredimible; solo el amor libra de la prisión existencial del egoísmo.
 - **Conclusión:** «el acto más libre no es el más autónomo sino el más donante»; Cristo, que sudó sangre y aun así dijo sí al Padre (Jn 10,18), muestra hasta dónde puede aspirar la libertad humana.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **Obedecer es el gesto de la sabiduría.** «Il gesto semplice dell'adesione a tale forma... il gesto di tale obbedienza – rappresenta la saggezza con cui la forza creativa della potenza di Dio si articola, penetra, investe la nostra libertà» (cap. 5).
+- **No es automática.** «Per comportarti con le cose come Cristo vuole, devi obbedire a Cristo. E questo non è automatico!»: exige el sacrificio de la propia pretensión (cap. 5).
+- **«Vogare» es romper los límites.** «Vogare vuol dire rompere, accettare di rompere i limiti in cui tu vedresti le cose»; la obediencia abre la cosa al destino que la excede (cap. 5).
+
 ## Distinciones importantes
 
 - Obediencia a Dios (absoluta) vs. obediencia a los hombres (relativa, limitada por la ley de Dios).

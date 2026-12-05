@@ -347,6 +347,10 @@ Levering subraya que esta ética nupcial es cristocéntrica y no meramente natur
 
 Marengo lee el n. 11 de la encíclica como el lugar donde el amor varón-mujer aparece como «epítome» del amor (DCE 2 y 11): exclusividad, definitividad y monogamia no son añadidos morales sino la forma del amor esponsal, que tiene en Gn 2,23-24 y Ef 5,25 su gramática (cap. 19). Crawford desarrolla ese carácter de alianza (cap. 16). Marengo subraya además que la encíclica afirma una conexión entre *éros* y matrimonio «sin equivalente extrabíblico», frente a la tesis de Rougemont del «matrimonio, tumba del amor», y que la fidelidad se funda en el don recibido: «el amor puede ser mandado porque primero ha sido dado» (DCE 6 y 14; cap. 19).
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 2 define la esencia masculina como iniciativa en el amor que se entrega, y de ahí deduce la forma del matrimonio cristiano: el esposo «marca el paso» y es principal, aunque no exclusivamente, responsable del progreso de esa unión. Su criterio es el amor desinteresado: «un esposo debe amar a su mujer de modo desinteresado, buscando agradar a Dios y a ella», y testimoniar con su cuerpo que la dignidad de ella está por encima de su propio placer (cap. 2). Advierte que el interés desordenado del marido erosiona la sensibilidad de la esposa, que acaba viéndose a sí misma a través de las intenciones de él. La imagen del yugo —dos bueyes que tiran más que la suma de sus fuerzas— resume su visión de la corresponsabilidad conyugal.
+
 ## Distinciones importantes
 
 - **Matrimonio como contrato natural vs. como sacramento**: entre bautizados, el contrato válido es ipso facto sacramento
@@ -365,6 +369,7 @@ Marengo lee el n. 11 de la encíclica como el lugar donde el amor varón-mujer a
 - [[auténtica_día_2_lidera_tu_vida_con_dios]] — convergencia en aplicación de la teología del cuerpo al matrimonio (testimonio sobre el «nido vacío»)
 - [[alexander_marriage_gospels]] — convergencia en el matrimonio como sacramento y figura de Cristo y la Iglesia; aporta exégesis de las Bodas de Caná y conexión con la Cruz
 - [[familiaris_consortio]]
+- [[show_us_the_father]] — convergencia en el amor conyugal como donación y en la dignidad de la esposa frente a todo uso; aporta la imagen del yugo y el análisis de cómo las intenciones del marido configuran la autoimagen de la mujer (cap. 2)
 
 ## Ver también
 

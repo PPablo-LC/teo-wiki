@@ -17,7 +17,7 @@ tags: ["resumen", "jesus de nazaret ii"]
 - [[pascua]] — la «subida» de Jesús hacia su Pascua definitiva
 - [[salmo_118]] — «¡Hosanna, bendito el que viene en nombre del Señor!»
 - [[eucaristía]] — la Iglesia saluda al Señor que viene bajo el pan y el vino
-- [[niñez_espiritual]] — el «Hosanna» de los niños y Sal 8
+- [[infancia_espiritual|niñez espiritual]] — el «Hosanna» de los niños y Sal 8
 
 ## Contenido
 

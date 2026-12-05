@@ -159,17 +159,26 @@ El capítulo satírico describe los **tres principios de la educación regresiva
 
 Giussani desarrolla la educación en el capítulo 8 de las Tischreden: el desarrollo educativo consiste en que el individuo sienta indicado cada vez más claramente el destino, el fin, de modo que lo desée cada vez más, y en que sienta habitual la indicación del modo de caminar hacia él. La fiesta viene de la realidad: la realidad es la participación que el misterio del Ser hace de sí; si las palabras no llegan al corazón y el corazón no se abre, no hay fiesta.
 
+### Según *Show Us the Father* (SUF)
+
+El libro propone una pedagogía de la presencia más que de las técnicas. Sus tres modos de ser «rostro del Padre» son mirar, escuchar y tocar, y sus tres contextos, jugar, trabajar y orar (cap. 7). Señala dos errores simétricos: cargar al hijo con expectativas superiores a sus fuerzas —con riesgo de «agotamiento espiritual» y rechazo de la fe— y dejar pasar los años de formación hasta que el hijo se va sin sentido de misión (cap. 7). En la mesa propone preguntas abiertas («¿qué has aprendido hoy?») y un clima de afirmación, no de interrogatorio (cap. 5); y en el trabajo compartido, paciencia con la inexperiencia: no se trata de que la tarea salga bien, sino de trabajar al lado del hijo (cap. 7).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[educación_católica]], [[cultura]], [[familia]], [[escuela_católica]], [[formación]], [[verdad]]
 
-## Ver también
+## Analizado para
 
-[[educación_católica]], [[cultura]], [[familia]], [[escuela_católica]], [[formación]]
+- [[show_us_the_father]] — convergencia en la educación como acompañamiento y testimonio; aporta los tres modos de presencia (mirar, escuchar, tocar) y los dos errores que describe (presión prematura y dejadez), junto con la pedagogía del trabajo compartido
 
 ## Analizado en contexto cultural
 
+- [[pensando_en_sistemas]] — convergencia en la organización autónoma, la diversidad y el aprendizaje por ensayo y error; tensión porque la formación se reduce a capacidad sistémica, sin fin moral
 - [[corazon_de_amicis]] — convergencia en la educación integral del corazón (no mera instrucción), en la escuela como familia y en el maestro como padre espiritual; tensión por una educación moral-cívica sin formación en la fe, sin gracia y sin horizonte sobrenatural.
+
+## Ver también
+
+[[educación_católica]], [[cultura]], [[familia]], [[escuela_católica]], [[formación]]
 
 ## Referencias
 

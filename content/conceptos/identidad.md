@@ -14,7 +14,7 @@ timestamp: 2026-11-03
 La **identidad** es la unidad estable de la persona: aquello por lo que el
 yo es uno y el mismo a través del tiempo y se reconoce como sí mismo. En la
 antropología cristiana no es autoproclamación sino estructura de recepción:
-la persona se recibe de Dios ([[creación_del_alma|creada]] a su imagen), se
+la persona se recibe de Dios ([[creacionismo_alma|creada]] a su imagen), se
 conoce en la relación ([[filiación_divina|filial]]) y se decide en la
 libertad; su crisis moderna es la ideología de la autoinvención.
 
@@ -47,7 +47,7 @@ libertad; su crisis moderna es la ideología de la autoinvención.
 ## Relaciones doctrinales
 
 [[persona_humana]], [[imagen_de_dios]], [[filiación_divina]],
-[[creación_del_alma]], [[dignidad_humana]], [[cultura_de_la_autoinvención]],
+[[creacionismo_alma|creación del alma]], [[dignidad_humana]], [[cultura_de_la_autoinvención]],
 [[ideología_de_género]], [[vocación]], [[identidad_cristiana]], [[trinidad]]
 
 ## Ver también

@@ -41,6 +41,7 @@ Dios es «acto puro, sin sombra ni vestigio de potencialidad alguna» (TPCr, n. 
 
 ## Distinciones importantes
 
+- **Sombra bíblica ≠ sombra psicológica**: la noción junguiana —lo reprimido y no asumido de la personalidad, que se proyecta en otros— tiene artículo propio en [[sombra_psicológica]]; comparten la palabra, no el concepto.
 - Sombra protectora (Dios protege a su pueblo) vs. sombra fugaz (brevedad de la vida)
 - Sombra como figura del AT (realidad prefigurada) vs. realidad del NT (cumplimiento en Cristo)
 - Sombra que da vida (Pedro) vs. sombra de muerte (tinieblas)

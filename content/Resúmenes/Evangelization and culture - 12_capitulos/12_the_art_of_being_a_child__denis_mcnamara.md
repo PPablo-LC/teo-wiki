@@ -14,7 +14,7 @@ tags: ["resumen", "evangelization_and_culture_12", "infancia_teología", "maravi
 
 - [[maravilla]] — deseo de conocimiento que da placer (esperanza de adquirirlo + reposo en el bien conocido), Sto. Tomás, STh I-II.32.8
 - [[inocencia_original]] — restos de inocencia originaria en niños, no solo pecado original
-- [[niñez_espiritual]] — childlike vs. childish: simplicidad, asombro, receptividad desarmada
+- [[infancia_espiritual|niñez espiritual]] — childlike vs. childish: simplicidad, asombro, receptividad desarmada
 - [[vida_trinitaria]] — niños modelan algo de la vida de la Trinidad: aman sin guarda, confían implícitamente, receptividad ávida
 - [[cristo_niño]] — iconografía: Cristo infante domina representación del niño en era cristiana → imágenes de inocencia y sabiduría innata
 - [[teotokos_de_vladimir]] — icono de la Virgen de la Ternura: mejilla con mejilla, mano envolviendo cuello → ternura universal de María, madre de compasión por todos los que sufren

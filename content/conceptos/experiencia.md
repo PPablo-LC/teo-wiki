@@ -82,6 +82,13 @@ UPC somete la experiencia a su prueba más exigente: distinguirla de lo que mera
 
 **El centuplo como medida.** «Il centuplo quaggiù vuol dire cento volte tanto l'esperienza che uno cerca per goderne» (cap. 14): la experiencia cristiana no se propone como renuncia, sino como intensificación de la experiencia humana en el mismo campo y en las mismas cosas. Y el trabajo de parangonar cada acción con el propio corazón, sin interrupción, se llama conciencia; de lo contrario no se vive como hombre (cap. 14).
 
+### Según *Vivendo nella carne* (VNC)
+
+- **Se comprende desde una experiencia carnal.** «Da sensato apprende ciò che fa poscia d'intelletto degno»: el hombre no entiende a Dios por un discurso abstracto, sino desde una experiencia «normale nel senso della fattura», hecha de carne y de espíritu (cap. 1).
+- **La experiencia no es astratta.** «L'uomo non può capire nulla dello spirito... se non è una esperienza normale»: el Espíritu se conoce dentro la carne y los huesos de las cosas, y separarlo de ella lo vuelve una abstracción informe (cap. 1).
+- **La experiencia se juega en la compañía.** Implicarse en el camino exige «puntare su di esso le energie della propria sensibilità e della propria coscienza, cioè puntare su di esso la propria umanità» (cap. 3).
+- **El centuplo es experiencia.** La intensificación cristiana no sustituye la experiencia: es «il centuplo dell'affezione e della ragione» (cap. 9).
+
 ## Distinciones importantes
 
 - **Experiencia vs. impresión/emoción**: la experiencia incluye el juicio

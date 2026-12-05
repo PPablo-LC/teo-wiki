@@ -13,7 +13,7 @@ tags: ["resumen", "jesús de nazaret iii"]
 ## Conceptos básicos referenciados
 
 - [[anunciación|Anunciación]] — «Alégrate, llena de gracia»; María como hija de Sión y Arca de la Alianza
-- [[fiat_maría|el sí de María]] — obediencia libre, humilde y magnánima que abre la puerta a Dios (Bernardo)
+- [[fiat|el sí de María]] — obediencia libre, humilde y magnánima que abre la puerta a Dios (Bernardo)
 - [[humildad_de_san_josé|José, hombre justo (zaddik)]] — vive la ley como evangelio; discernimiento en sueños
 - [[concepción_virginal|nacimiento virginal, ¿mito o verdad?]] — sin paralelos paganos reales; piedra de toque de la fe
 

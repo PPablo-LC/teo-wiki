@@ -45,6 +45,10 @@ La ley de la cristalización ilustra cómo los pensamientos nobles atraen a otro
 JvC-Muj presenta el mismo principio: «En todo hombre hay un santo y un criminal» [JvC-Muj, Cap. II]. La guerra contra nosotros mismos es la primera condición del carácter: «La mejor defensa es el ataque. Quien empieza la ofensiva gran ventaja lleva. En el combate del alma has de atacar día tras día, aunque sólo sea en pequeñas escaramuzas, al ejército enemigo que está dentro de ti y cuyo nombre es pereza, comodidad, capricho, glotonería, curiosidad, desamor...» [JvC-Muj, Cap. II]. La joven de carácter debe combatir día tras día sus defectos, pues «la ley de la cristalización» muestra que los pensamientos nobles atraen a otros semejantes [JvC-Muj, Cap. II].
 
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 3 describe la estrategia del enemigo con tres tácticas que llevan al aislamiento: **intimidación** (convencer al padre de que no sirve como líder espiritual), **distracción** (su ocupación y sus aficiones) y **tentación** (que le impide transmitir la gracia); si triunfan, «el padre pierde su identidad, queda atrapado en la infancia y cae en el aislamiento» (cap. 3). Aplica el mismo esquema a los hijos con las tres concupiscencias de 1 Jn 2: la carne, el mundo y el demonio, cuya marca es la rebelión (1 Sam 15,23). Las armas que propone son concretas: oración, Misa y confesión frecuentes, custodia de las pantallas y la bendición diaria.
+
 ## Distinciones importantes
 
 - **Combate espiritual vs. obsesión demoníaca**: el combate espiritual es realista pero equilibrado; no obsesionarse con el demonio es tan importante como no ignorarlo
@@ -54,6 +58,10 @@ JvC-Muj presenta el mismo principio: «En todo hombre hay un santo y un criminal
 ## Relaciones doctrinales
 
 Se vincula con la [[tentación]], el [[discernimiento_de_espíritus]], la [[acedia]], la [[desolación_espiritual]], la [[noche_oscura]], los [[ejercicios_espirituales]], la [[mortificación]] y la [[purificación]].
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en el combate contra el mundo, la carne y el demonio; aporta el esquema intimidación-distracción-tentación aplicado específicamente a la paternidad y un elenco de remedios concretos (cap. 3)
 
 ## Ver también
 [[tentación]], [[discernimiento_de_espíritus]], [[acedia]], [[desolación_espiritual]]

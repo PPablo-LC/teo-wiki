@@ -41,6 +41,10 @@ La paternidad se vive en los ritos cotidianos: leer en voz alta con los hijos (*
 
 Pell ofrece la reflexión más amplia: la paternidad es central porque Jesús llamó Padre a Dios; desde el comienzo de la modernidad hay una sospecha y hostilidad difusa contra la paternidad, como si privara de libertad y autonomía, como si quisiéramos olvidar que hemos nacido de otro y que la vida nos ha sido dada. La ideología de género radicaliza esa negación al negar que el cuerpo tenga un significado previo a la voluntad. Juan Pablo II: el cuerpo es testigo de que la existencia es un don. El padre no es solo un amigo: pone límites, mantiene la disciplina y da ejemplo de sacrificio; su misericordia es señalar el camino de salvación. Jesús, nuevo Adán, es el modelo de masculinidad genuina.
 
+### Según *Show Us the Father* (SUF)
+
+Schadt desarrolla la paternidad como **vocación y batalla**, no como función accesoria. Su tesis, repetida en los siete capítulos: el padre humano es «el eslabón entre Dios Padre y sus hijos: la voz del Padre que no oyen, el rostro del Padre que no ven, el tacto del Padre que no sienten» (cap. 1). La prueba escriturística es Malaquías 4,5-6 —Dios convertirá el corazón de los padres hacia los hijos para que ellos se vuelvan al Padre— y la petición de Felipe: «muéstranos al Padre y nos basta» (Jn 14,8). De ahí su diagnóstico: «en el corazón de casi toda gran crisis moral cultural está la crisis de la paternidad»; la sociedad va por donde va la familia y la familia por donde va el padre. El ejercicio concreto de la paternidad se despliega como autoridad caritativa que protege, alimenta y enseña (caps. 3-6), y se aprende en la crisis y en el silencio, como José (caps. 4 y 7).
+
 ## Distinciones importantes
 
 - **Paternidad divina vs. paternidad humana**: la divina es infalible y perfecta; la humana es participación limitada y falible
@@ -50,6 +54,10 @@ Pell ofrece la reflexión más amplia: la paternidad es central porque Jesús ll
 ## Relaciones doctrinales
 
 [[dios_padre]], [[padre_nuestro]], [[filiación_divina]], [[familia]], [[matrimonio]], [[educación_católica]], [[paternidad_responsable]], [[maternidad]], [[deseo_de_hijos]]
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia con la paternidad como participación de la paternidad divina (Ef 3,15), con el acento puesto en la mediación concreta —mirada, voz, presencia— y en la autoridad caritativa; cautela: sus estadísticas de ausencia paterna son datos de divulgación, no verificados, y algunas expresiones sobre la jefatura del varón piden matiz (cap. 3)
 
 ## Ver también
 

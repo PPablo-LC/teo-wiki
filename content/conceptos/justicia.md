@@ -123,6 +123,10 @@ Ver artículo principal: [[virtud_de_la_justicia]]
 - [[closing_keynote_virtuous_leader]]
 - [[primeros_pasos_en_la_vida_espiritual]]
 
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en el arquetipo del «éxito que atrae al éxito» y en la nivelación periódica del terreno de juego; tensión por un horizonte de eficiencia sin fundamento en el derecho natural
+
 ## Ver también
 
 [[virtud_de_la_justicia]], [[virtudes_cardinales]], [[virtudes_infusas]], [[derecho]], [[injusticia]], [[juicio]], [[restitución]]

@@ -137,6 +137,18 @@ Elementos centrales en REG:
 
 Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/23_capitulo_19_una_compania_destinada_a_la_fecundidad.md`.
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 3 contiene la exposición más sistemática del libro. La autoridad del padre es **caritativa**: *auctoritas* viene de *auctor* (el que origina, crea, escribe, influye) y *caritas* significa valorar, estimar, amar; por tanto, es «el papel ordenado por Dios para escribir, crear e influir en la historia de su familia amando sacrificialmente» (cap. 3). Su fundamento es la distinción en la unidad: en la Trinidad hay una sola esencia y tres Personas iguales en dignidad y únicas en su papel; así, «la jefatura del varón sostiene la realeza de la mujer» (cap. 3). Sin esa autoridad la casa queda expuesta: «¿cómo puede uno entrar en la casa del fuerte y saquear sus bienes, si antes no ata al fuerte?» (Mt 12,29). El modelo es José, constituido «señor de su casa» (Sal 105,21).
+
+### Según *Conversaciones Cruciales* (CC)
+
+CC aborda la autoridad por su función decisoria: quien manda es quien **decide cómo se decide** y responde de que la decisión se ejecute (cap. 9). Distingue cuatro métodos legítimos —jerarquía, consulta, votación y consenso— y advierte de dos fallos simétricos: decidir sin escuchar, que produce resentimiento y obediencia aparente, y no decidir nunca, que deja el conflicto en manos de los más agresivos. La **insubordinación** —criticar en privado lo decidido en público, o bloquear lo acordado— debe tratarse con tolerancia cero, porque destruye la confianza más que el desacuerdo abierto.
+
+Su aportación más útil es el **cierre**: toda decisión se traduce en tareas con responsable, resultado, plazo y seguimiento; lo que no tiene dueño no se hace (cap. 9). Con ello da carnadura concreta a la autoridad como servicio ordenado al [[bien_común]] (CEC §1901-1904) y a la autoridad de los padres en la familia (CEC §2214), y coincide con la advertencia de que la autoridad sin rendición de cuentas se vuelve arbitraria.
+
+La tensión es de fundamento y de alcance: CC legitima la autoridad por su eficacia organizativa y no por su origen ni por su dimensión paterna; no trata la autoridad como servicio sacrificial ni la obediencia como virtud, sino como cumplimiento de lo acordado.
+
 ## Relaciones doctrinales
 
 Se relaciona con [[estado]], [[bien_común]], [[ley_justa]], [[comunidad_política]], [[democracia]], [[participación]]
@@ -151,6 +163,8 @@ Se relaciona con [[estado]], [[bien_común]], [[ley_justa]], [[comunidad_políti
 - [[joe_mcinerny_humble_greatness]]
 - [[john_wissler_leading_with_charity]]
 - [[sean_glass_call_to_fortitude]]
+- [[conversaciones_cruciales_analisis]] — convergencia en la autoridad como servicio que decide y rinde cuentas, y en el daño de la insubordinación; cautela: autoridad funcional, legitimada por resultados y no por su fundamento en el orden querido por Dios
+- [[show_us_the_father]] — convergencia en la autoridad como servicio y en la distinción de funciones sin menoscabo de la igual dignidad; cautela: la fórmula «la jefatura del varón sostiene la realeza de la mujer» es una expresión del autor, no doctrina magisterial, y debe leerse junto a la enseñanza sobre la igual dignidad de los cónyuges
 
 ## Ver también
 [[estado]], [[bien_común]], [[comunidad_política]], [[democracia]]

@@ -55,6 +55,12 @@ En la Tischrede 175 (AED, 26, 99-117), el templo es el punto de intersección de
 
 La realidad entera queda ante la alternativa: «La realtà: o tempio o abisso senza senso» (AED, 26, 125). En la conversación de Riva del Garda (AED, 05, 13), la santidad acontece «dentro il tempio di cui ci ha reso parte (costruttori, edificatori del tempio)», el templo de la compañía donde Dios habita.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **Construir el templo es edificar la unidad.** El templo «che si distrugge e si ricostruisce fino alla fine» es imagen del proyecto de Dios sobre el mundo, que tiene un nombre: Jesús (cap. 17).
+- **La gloria del Padre es el templo.** «La volontà del Padre è il tempio di Gerusalemme nel suo sfavillio d'oro al tramonto»: el templo material es signo de la gloria que lo supera (cap. 18).
+- **El templo se construye en las circunstancias.** La división en casas, decidida por otros y no por uno mismo, es «parte del disegno di Dio»: la obediencia concreta construye el templo (cap. 18).
+
 ## Distinciones importantes
 
 - Templo edificio material vs. Templo espiritual (Cristo, la Iglesia, el cristiano)

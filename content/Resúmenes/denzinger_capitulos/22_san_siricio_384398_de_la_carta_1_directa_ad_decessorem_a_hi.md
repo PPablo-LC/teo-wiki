@@ -15,7 +15,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[primado_del_romano_pontífice]] — autoridad del papa como sucesor de Pedro
 - [[bautismo_de_los_herejes]] — controversia sobre la validez del bautismo administrado por herejes
 - [[matrimonio_cristiano]] — sacramento de la unión conyugal
-- [[celibato_eclesiástico]] — compromiso de castidad de los clérigos
+- [[celibato_sacerdotal|celibato eclesiástico]] — compromiso de castidad de los clérigos
 - [[monacato]] — vida religiosa de los monjes
 - [[virginidad_de_maría]] — perpetua virginidad de la Madre de Dios
 - [[arrianismo]] — herejía que niega la consustancialidad del Hijo
@@ -52,4 +52,4 @@ tags: ["resumen", "denzinger capitulos"]
 
 ## SAN SIRICIO, 384-398 — Carta a Himerio
 
-La Carta Directa ad decessorem es un documento fundamental que aborda múltiples cuestiones disciplinares: (1) El [[primado_del_romano_pontífice]], afirmado como heredero de la administración de San Pedro; (2) El [[bautismo_de_los_herejes]], reafirmando que el bautismo administrado por los arrianos no debe repetirse; (3) El [[matrimonio_cristiano]], prohibiendo que una doncella desposada contraiga matrimonio con otro; (4) El [[celibato_eclesiástico]], imponiendo a los clérigos la obligación de castidad desde su ordenación, bajo pena de deposición; (5) Las ordenaciones de los monjes; (6) La [[virginidad_de_maría]], afirmando que María no tuvo otros hijos de Cristo.
+La Carta Directa ad decessorem es un documento fundamental que aborda múltiples cuestiones disciplinares: (1) El [[primado_del_romano_pontífice]], afirmado como heredero de la administración de San Pedro; (2) El [[bautismo_de_los_herejes]], reafirmando que el bautismo administrado por los arrianos no debe repetirse; (3) El [[matrimonio_cristiano]], prohibiendo que una doncella desposada contraiga matrimonio con otro; (4) El [[celibato_sacerdotal|celibato eclesiástico]], imponiendo a los clérigos la obligación de castidad desde su ordenación, bajo pena de deposición; (5) Las ordenaciones de los monjes; (6) La [[virginidad_de_maría]], afirmando que María no tuvo otros hijos de Cristo.

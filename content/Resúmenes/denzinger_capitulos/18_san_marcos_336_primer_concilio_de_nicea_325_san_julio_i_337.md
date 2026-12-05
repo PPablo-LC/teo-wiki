@@ -16,7 +16,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[sucesión_apostólica]] — transmisión del ministerio episcopal desde los Apóstoles
 - [[obispo_de_roma]] — título del papa en los primeros siglos
 - [[concilio_ecuménico]] — asamblea de obispos con autoridad doctrinal
-- [[apelación_al_papa]] — derecho de apelar al obispo de Roma
+- [[apelación_canónica|apelación al papa]] — derecho de apelar al obispo de Roma
 
 ## Contenido
 
@@ -33,4 +33,4 @@ Este texto es un testimonio fundamental del [[primado_del_romano_pontífice]]: S
 
 ## SAN MARCOS, 336 — SAN JULIO I, 337-352
 
-Documento de San Julio I (D-57a) que defiende el [[primado_del_romano_pontífice]] con un argumento de la sucesión apostólica: la Iglesia de Roma, gobernada por los Apóstoles Pedro y Pablo, tiene el derecho de ser informada primero en las disputas entre obispos y de determinar lo justo. Es uno de los testimonios más antiguos del derecho de [[apelación_al_papa]].
+Documento de San Julio I (D-57a) que defiende el [[primado_del_romano_pontífice]] con un argumento de la sucesión apostólica: la Iglesia de Roma, gobernada por los Apóstoles Pedro y Pablo, tiene el derecho de ser informada primero en las disputas entre obispos y de determinar lo justo. Es uno de los testimonios más antiguos del derecho de [[apelación_canónica|apelación al papa]].

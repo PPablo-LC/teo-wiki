@@ -93,6 +93,10 @@ responsabilidad; impone diálogo, escucha y espera y devuelve a la sexualidad su
 sentido de don fecundo. En griego, *methodos* es «camino para realizar un
 valor»: la regulación natural invita a crecer en aceptación, escucha y entrega.
 
+### Según *Show Us the Father* (SUF)
+
+El libro insiste en la responsabilidad del padre por las consecuencias estructurales de su presencia o ausencia: divorcios, adicciones, pornografía, embarazos adolescentes, abandono escolar y delincuencia aumentan, según los estudios que cita, cuando el padre falta física o espiritualmente (cap. 1). «La paternidad es como el oxígeno: los seres humanos no pueden vivir sin oxígeno y la sociedad no puede sobrevivir sin padres» (cap. 1). Frente a la objeción de la propia insignificancia —«¿qué puede hacer un solo hombre?»— responde con la Escritura (Jn 15,5; Flp 4,13) y con la historia de José de Egipto: por un solo hombre se salvó el mundo del hambre (Gn 41,55). La responsabilidad se concreta en decisiones: dejar el trabajo a tiempo, cenar con los hijos, custodiar las pantallas, bendecirlos cada día.
+
 ## Relaciones doctrinales
 
 Se relaciona con [[procreación]], [[familia]], [[matrimonio]], [[anticoncepción]], [[amor_conyugal]]
@@ -103,6 +107,7 @@ Se relaciona con [[procreación]], [[familia]], [[matrimonio]], [[anticoncepció
 - [[joey_stevens_grit_perseverance]]
 - [[sean_glass_call_to_fortitude]]
 - [[strive_detox_from_porn]]
+- [[show_us_the_father]] — convergencia en la responsabilidad del padre por el bien de los hijos y de la sociedad; cautela: las cifras que maneja (Focus on the Family, Columbia, Taylor Marshall) proceden de divulgación y deben presentarse como indicios, no como datos verificados
 
 ## Ver también
 [[procreación]], [[familia]], [[matrimonio]], [[anticoncepción]], [[amor_conyugal]], [[familiaris_consortio]]

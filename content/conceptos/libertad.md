@@ -273,6 +273,13 @@ Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/15_capitulo_11_comunionalid
 - **Libertad y opción fundamental.** Por debajo de los actos particulares, el hombre decide con la **opción fundamental** el sentido global de su vida; de ahí la distinción entre *acto humano* (libre) y *acto del hombre* (no libre) (cap. IV, «La opción fundamental»).
 - **Libertad e historicidad.** La historicidad humana no se da sin libertad, pero la libertad sola no la constituye: «la historicidad en sentido humano sólo se da donde la acción de la libertad... se despliega en un mundo» (Rahner, cap. VII, «La libertad»).
 
+### Según *Vivendo nella carne* (VNC)
+
+- **La libertad no es elegir, sino adherir.** «La libertà non è scegliere, ma aderire a qualcosa che sceglie un Altro per te»; ese Otro se hace entender «attraverso le circostanze» (cap. 5).
+- **La circunstancia es el momento más sano de la libertad.** «Nella contingenza dentro la quale ci siamo venuti a trovare è il momento più sano della nostra libertà. Anche quando vi ci troviamo a nostro dispetto» (cap. 5).
+- **Libertad es amor.** «La libertà è amore, la vera libertà è l'amare»: la libertad se juega en acoger, no en pretender (cap. 9).
+- **La libertad se emplea en el encuentro.** «Usare tutta la sua libertà per l'incontro fatto»: usar la libertad es «accogliere, ricevere, accettare di ricevere» (cap. 14).
+
 ## Relaciones doctrinales
 
 La libertad se relaciona con el [[libre_albedrío]] (su fundamento ontológico), con el [[acto_humano]] (su ejercicio), con la [[gracia]] (su elevación), con la [[libertad_humana]] (su dimensión natural) y con la [[conciencia_moral]] (su regla próxima). Las reglas y la ley, lejos de coartarla, protegen y perfeccionan la [[libertad_cristiana]], en la línea de la [[ley_nueva_como_ley_de_libertad]].
@@ -281,6 +288,10 @@ La libertad se relaciona con el [[libre_albedrío]] (su fundamento ontológico),
 
 - [[el_hombre_espiritu_encarnado_analisis]] — libertad de elección, opción fundamental y condicionamientos
 - [[jeff_lacour_true_freedom_through_prayer]]
+
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en la organización autónoma, que exige libertad, experimentación y «perder el control»; tensión por una libertad sin verdad, entendida como elección pragmática entre paradigmas
 
 ## Ver también
 

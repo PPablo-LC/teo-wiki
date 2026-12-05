@@ -35,6 +35,10 @@ La **paternidad de Dios** es la revelación del Misterio como **Padre**: «Dio �
 - **Dios se da a través de padre y madre** — la primera pertenencia; el deseo de encontrar un padre (16, 43)
 - **Ninguno conoce al Padre sino el Hijo** — Mt 11,27; Lc 10,22 (03, 15)
 
+### Según *Show Us the Father* (SUF)
+
+Para Schadt, la paternidad de Dios no es un atributo abstracto sino el original del que toda paternidad humana es icono: el padre «es un icono, un símbolo eficaz —que transmite gracia— de Dios Padre» (cap. 1). La revelación de esa paternidad tiene un rostro: «el propósito de que Dios se hiciera hombre […] fue revelar definitivamente a la humanidad que Dios es nuestro Padre misericordioso» (cap. 1). Su argumento más original es ascensional: si los padres, «siendo malos», saben dar cosas buenas a sus hijos, cuánto más el Padre del cielo (Mt 7,11); meditar el propio amor de padre es la puerta para descubrir el amor del Padre. El capítulo 4 corrige la imagen deformada de un Padre que habría matado a su Hijo: «Dios Padre no mató a su Hijo. Lo matamos nosotros».
+
 ## Distinciones importantes
 
 - **Padre revelado ≠ padre humano** — la paternidad divina es «positividad radical»; el padre humano es su fuente- imagen, no su medida.
@@ -52,6 +56,10 @@ La **paternidad de Dios** es la revelación del Misterio como **Padre**: «Dio �
 - [[misericordia_divina]] — la positividad radical del Padre
 - [[confianza_en_dios]] — el abandono filial que brota del Padre
 - [[luigi_giussani]] — el Autor; [[dare_la_vita_per_lopera_di_un_altro]] — la fuente DLV
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en la paternidad divina como modelo y fuente de la humana (Mt 7,11; Ef 3,15); aporta la corrección pastoral de la imagen de un Padre airado que exige la muerte del Hijo
 
 ## Ver también
 

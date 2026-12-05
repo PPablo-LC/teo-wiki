@@ -94,9 +94,24 @@ La segunda invierte la lógica común: «Non è «togliere qualche cosa» il sac
 
 Un tercer matiz afecta a la relación entre sacrificio, razón y afecto: cuando alguien parte lejos por un fin que lo supera, «questo scopo ti illumina la fatica che fai» y uno dice «acepto anch'io», participando de su sacrificio (cap. 14). El sacrificio, lejos de disminuir la razón y el afecto, los exalta; y su medida es el centuplo: «Chi mi segue avrà la vita eterna e il centuplo quaggiù», es decir, «cento volte tanto l'esperienza che uno cerca per goderne» (cap. 14). Sin esa desproporción, la obediencia, la pobreza y la virginidad no se viven «come un possesso senza paragone più copioso delle cose che tutti desiderano», y la vida queda «rattrappita» (cap. 14).
 
+### Según *Vivendo nella carne* (VNC)
+
+- **El sacrificio está en el «sobre» cada cosa.** «Il sacrificio sta nel sopra ogni cosa (sopra non vuol dire che salta via: è uno sfondamento dei limiti)»: es amar a Cristo sobre cada cosa para amarlo en cada cosa (cap. 5).
+- **Sin dramaticidad no hay vida.** «Senza drammaticità non esiste vita! E la drammaticità è il sacrificio di qualcosa che si desidera, affinché avvenga qualcosa di più grande» (cap. 5).
+- **El verdadero sentido del dolor cristiano.** «Chi accetta il sacrificio nella cosa che deve fare riceve quaggiù il centuplo»: el dolor no es la meta, pero sin él no se recibe la vida (cap. 9).
+- **Sacrificio y resurrección.** Las religiones ofrecen las primicias, pero sólo en Cristo el sacrificio se vuelve «morte e resurrezione» (cap. 5).
+
+### Según *Show Us the Father* (SUF)
+
+El secreto 6 define el sacrificio por su etimología —*sacer* y *facere*, «hacer sagrado»— y lo aplica al padre: «¿qué ofrece el padre? A sí mismo»: su ego, sus deseos desordenados y sus tentaciones de amor egoísta (cap. 6). Con los Magos, ofrece oro (el dinero ganado con su trabajo, gastado en la familia), incienso (la oración por la mujer y los hijos) y mirra (la muerte a la propia voluntad para liderar sirviendo). El sacrificio se vuelve real en lo pequeño: lavar los platos, cambiar un pañal cuando apetece ver el partido. Su fórmula, aprendida en la discapacidad de su hija: «no *tengo* que servir a Anna Marie; *puedo* servirla. Servirla es un don» (cap. 6).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[sacrificio_eucarístico]], [[misa]], [[redención]], [[cruz]], [[eucaristía]], [[adoración]], [[eucaristía]], [[sacerdocio]]
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en el sacrificio como ofrenda de sí y en su valor santificador; aporta la etimología aplicada a la paternidad, la imagen del oro, el incienso y la mirra, y la conversión del «tener que servir» en «poder servir» (cap. 6)
 
 ## Ver también
 

@@ -149,9 +149,17 @@ Describe también la patología contraria: la rapidez de las comunicaciones hace
 
 Finalmente, une silencio y caridad: «Only in solitariness is true spirituality born, when the soul stands naked before its God», y en ese descubrimiento nace el amor al prójimo, porque se ve al otro como real o potencial hijo de Dios. Como medios concretos menciona el «Retreat Movement» estadounidense —fines de semana de silencio, oración y purificación de la conciencia— y la costumbre romana de lavarse las manos al salir del negocio.
 
+### Según *Show Us the Father* (SUF)
+
+Para Schadt, «el primer lenguaje de Dios es el silencio» (cap. 4, parafraseando a san Juan de la Cruz) y el ruido es táctica del enemigo: cita a C. S. Lewis —«haremos del universo entero un ruido»— y compara la música de Disneyland, que marca el ritmo de la gente, con la música del «hazlo ya» que impide oír a Dios (cap. 4). Propone una «tienda del encuentro» fuera del campamento: un lugar dedicado exclusivamente a Dios, y unos horarios protegidos con celo, porque «el grado en que protejas tu vida de oración será el grado en que protejas a tu familia» (cap. 4). El modelo es José, que oraba «mientras consideraba» la crisis (Mt 1,20) y no se durmió en ella.
+
 ## Relaciones doctrinales
 
 Se relaciona con [[oración_contemplativa]], [[recogimiento_interior]], [[guardia_del_corazón]], [[mortificación]], [[ascética]], [[mística]], [[presencia_de_dios]], [[escucha]], [[vos_estis_lux_mundi]], [[vademécum_del_ddf]], [[notitia_criminis]], [[sigilo_sacramental]], [[secreto_de_oficio]], [[teología_negativa]] y la [[poesía]] que llega hasta el umbral del gran silencio.
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en el silencio como condición para escuchar a Dios; aporta la «tienda del encuentro» como espacio y tiempo reservados y la lectura de José como hombre de silencio activo (cap. 4)
 
 ## Ver también
 

@@ -276,6 +276,17 @@ Frente a una concepción puramente interior o cartesiana, insiste en la **corpor
 
 La oración es además **comunitaria** por su misma estructura: quien ora desde el centro participa de la coinherencia trinitaria, y orar por otros u ofrecer el sufrimiento unido al de Cristo es participar de la comunión del centro (cap. 6). De ahí que Barron una la oración a las peregrinaciones, las procesiones eucarísticas y el ayuno: la conversión interior necesita estímulo y expresión encarnados.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **Orar es tomar conciencia de las palabras de Jesús.** «Bisogna pregare sempre, perché pregare è: prender coscienza delle parole con cui Gesù spiegò la nostra esistenza» (Lc 18,1) (cap. 2).
+- **La oración nace del impacto del acontecimiento.** Sin la conciencia de la presencia de Cristo, repetir fórmulas es «pietismo»: bello por la música, no por las palabras (cap. 2).
+- **La repetición como camino.** Del rezo repetido «si incomincia a capire»; sin la conciencia de lo que se dice, la repetición agrava el problema en vez de resolverlo (cap. 15).
+- **La hora de silencio.** La oración exige la hora de silencio y el trabajo sobre las palabras, para que la esperanza se encienda (cap. 12).
+
+### Según *Show Us the Father* (SUF)
+
+El secreto 4 presenta la oración como **escucha y ofrenda**. Su método es el de Mt 7,9-11 en tres pasos: llevar a la oración las propias experiencias de padre, comparar los sentimientos hacia los hijos con el amor del Padre y concluir que Dios nos ama y desea más de lo que imaginamos (cap. 4). La oración es «una ofrenda de uno mismo a Dios», como el tamborcito que sólo tiene su tambor, y funciona como una transfusión: basta quedarse quieto y dejar que Dios infunda su vida. Para la lucha concreta propone la Misa diaria, la confesión y la comunión —incluso acercándose con los brazos cruzados a pedir la bendición cuando no se puede comulgar— (cap. 2). Y sostiene que «un padre que reza en privado acabará dirigiendo la oración familiar» (cap. 4).
+
 ## Distinciones importantes
 
 - Oración en sentido amplio: cualquier movimiento del alma hacia Dios por cualquier virtud infusa.
@@ -286,6 +297,10 @@ La oración es además **comunitaria** por su misma estructura: quien ora desde 
 ## Relaciones doctrinales
 
 Se relaciona con la [[vida_de_oración]], los [[grados_de_oración]], la [[meditación]], la [[contemplación]] y la [[oración_litúrgica]]. También con la [[fidelidad_a_la_gracia]], pues la perseverancia final se obtiene ordinariamente por la oración.
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en la oración como trato con el Padre y como ofrenda de sí; aporta el método de tres pasos de Mt 7,9-11 a partir de la experiencia paterna y el recurso a la Misa diaria en la lucha espiritual
 
 ## Ver también
 

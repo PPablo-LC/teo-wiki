@@ -16,7 +16,7 @@ tags: ["resumen", "maternidad", "matrimonio", "medicina", "providence", "santida
 - [[maternidad]] — decisión heroica: «Primero salvemos al niño… Por mí no se preocupe»; «No se pueden cuidar tres niños teniendo que sacrificar a otro».
 - [[matrimonio]] — «una sola alma y un solo corazón»; cartas llenas de ternura encarnación de la fe; fidelidad absoluta a la moral cristiana.
 - [[medicina]] — misión sacerdotal: «tocamos a Jesús en el cuerpo de nuestros enfermos… Que Jesús se deje ver en medio de nosotros».
-- [[providence]] / [[providencia_divina]] — «Si no cree en la Providencia divina… mata persuadida de que es mejor… Si se tiene fe en la Providencia… la razón sigue percibiendo las evidencias».
+- [[providencia_divina]] — «Si no cree en la Providencia divina… mata persuadida de que es mejor… Si se tiene fe en la Providencia… la razón sigue percibiendo las evidencias».
 - [[conversión]] — familiaridad con Jesús que empieza con un encuentro; en familia cristiana el milagro de la conversión es «fácil como volverse a mirar a su madre al oír su voz».
 - [[oración]] — vida de oración diaria, meditación, acción de gracias; en el lecho de muerte rechazó estupefacientes para estar consciente rezando.
 - [[caridad]] — hacia enfermos crónicos, «viejecitos», jóvenes madres; «hacer la verdad amable ofreciendo ejemplo atractivo y si es posible heroico».
@@ -30,7 +30,7 @@ tags: ["resumen", "maternidad", "matrimonio", "medicina", "providence", "santida
 - [[beatificación]] — Pablo VI (Ángelus 23 sept 1973), Juan Pablo II, cardenal Martini la señalaron como ejemplo; proceso canónico concluyó beatificación.
 - [[consejos_evangélicos]] — propósitos a los 16 años: «hacerlo todo por Jesús», «morir antes que pecado mortal», «via de la humillación más corta para santidad».
 - [[acción_católica]] — responsabilidades educativas; guiones para juventudes femeninas.
-- [[providence]] — confianza en Dios Padre: «Dios podía cuidar a sus otros hijos, pero ni siquiera Dios habría podido cuidar al que llevaba en su seno si ella lo rechazaba».
+- [[providencia_divina|providencia]] — confianza en Dios Padre: «Dios podía cuidar a sus otros hijos, pero ni siquiera Dios habría podido cuidar al que llevaba en su seno si ella lo rechazaba».
 - [[fe]] — fe que da rostro filial y paternal a la Providencia.
 - [[humildad]] — «No he sido consciente de estar viviendo con una santa» (marido); Juana: «me siento tan pequeña, tan incapaz… ¿seré digna de él?».
 - [[esperanza]] — «Con fe y esperanza me he confiado al Señor incluso contra la terrible palabra de la ciencia».

@@ -104,6 +104,10 @@ Lucas Lucas llega a la persona desde la cuestión previa de la **sustancialidad*
 
 - [[el_hombre_espiritu_encarnado_analisis]] — definición boeciana, subsistencia, *reditio completa* y valor absoluto
 
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en la racionalidad limitada y en la necesidad de estructuras que corrijan la inclinación al bien inmediato; tensión porque explica la conducta por información y presión, sin culpa moral
+
 ## Ver también
 
 - [[imago_dei]] [[persona_humana]] [[dignidad_humana]]

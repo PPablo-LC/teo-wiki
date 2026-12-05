@@ -99,6 +99,10 @@ Gattamorta articula caridad, bien común y subsidiariedad: la caridad comparte u
 - [[closing_keynote_virtuous_leader]]
 - [[john_wissler_virtuous_leadership]]
 
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en la tragedia de los recursos comunes y en la corrupción estructural del bien común; tensión porque sus soluciones (exhortación, privatización, regulación) prescinden de la caridad y de la conversión
+
 ## Ver también
 
 [[justicia_social]], [[virtud_de_la_justicia]], [[virtud_de_la_caridad]], [[persona_humana]], [[solidaridad]]

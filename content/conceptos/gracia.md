@@ -223,6 +223,12 @@ Esta convicción tiene consecuencias morales y espirituales. Las virtudes infusa
 
 En el camino espiritual, la gracia es lo que permite reconocerse pecador sin desesperar: solo en la luz del amor misericordioso de Cristo se advierte la propia imperfección, y solo la gracia sostiene el arrepentimiento y la reparación (cap. 6). Barron insiste en que no podemos salvarnos con recursos propios porque están desordenados; la salvación es don.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **La gracia es la energía de Dios en su designio.** «La grazia è la parola che definisce il muoversi dell'energia di Dio per compiere il suo disegno»: no es un adorno, es la fuerza que lleva la historia a su cumplimiento (cap. 18).
+- **La gracia es la genialidad del artista.** «Il quadro di Dio è il mondo; la grazia è la genialità, è la forza con cui Dio conduce a compimento il suo disegno» (cap. 18).
+- **«Con la grazia operante del disegno di Dio».** El trabajo «riempie lo spazio tra la resurrezione di Cristo e la resurrezione finale»: la gracia opera en las acciones concretas (cap. 18).
+
 ## Distinciones importantes
 
 - Gracia santificante (habitual) vs. gracias actuales

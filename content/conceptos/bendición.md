@@ -33,6 +33,10 @@ El c. 1169 establece que pueden impartir bendiciones los presbíteros y diácono
 La bendición (*beraka* en hebreo, *eulogía* en griego) es un don de vida y fecundidad expresado por la palabra. En el AT, Dios bendice la creación (*Gen 1,28*), a los patriarcas (*Gen 12,3*), y el pueblo de la alianza. El gesto supremo de Cristo en la tierra es su bendición (*Lc 24,50-51*). La bendición alcanza su plenitud en la Eucaristía, «cáliz de bendición» (*1Cor 10,16*), y el don perfecto de Dios es el Espíritu Santo, que es en nosotros la bendición recibida (*Ef 1,3*). La bendición tiene siempre una estructura de doble dirección: don que desciende de Dios y acción de gracias que se eleva a Él [VocTeoBib, «Bendición»].
 
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 7 eleva la bendición paterna a eje de la construcción espiritual del hijo: «un padre bendice para construir y construye para bendecir» (cap. 7). Su fundamento es la cadena Abraham-Isaac-Jacob-José y el hecho de que Jesús se dejara bendecir por José, como se dejó bautizar por Juan: si el Hijo de Dios fue bendecido por un padre humano, cuánto más los hijos de los hombres. El rito que propone es deliberadamente sencillo: elegir un momento fijo —antes de dormir o antes del colegio—, imponer las manos, trazar la señal de la cruz en la frente e invocar a Dios, con la fórmula de Nm 6,24-26. Dios es la fuente de toda bendición; el padre, su transmisor.
+
 ## Distinciones importantes
 
 - **Bendición constitutiva vs. invocativa**: la primera transforma la realidad bendecida en sagrada (consagración de una iglesia); la segunda implora la protección divina sin cambio ontológico (bendición de una casa).
@@ -42,6 +46,10 @@ La bendición (*beraka* en hebreo, *eulogía* en griego) es un don de vida y fec
 ## Relaciones doctrinales
 
 Las bendiciones se relacionan con los [[sacramentos]] como sacramentales que disponen a la gracia sin producirla *ex opere operato*. Participan del misterio de la [[liturgia]] como acción santificadora de la Iglesia. La bendición eucarística es una forma de [[adoración_eucarística]].
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en la bendición como transmisión de la gracia de Dios a través del padre; aporta un rito cotidiano y concreto (imposición de manos, señal de la cruz, Nm 6,24-26) y su fundamento en la bendición de Jesús por José (cap. 7)
 
 ## Ver también
 

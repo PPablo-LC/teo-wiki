@@ -65,6 +65,14 @@ La confianza tiene también una forma eclesial y litúrgica: Bartimeo grita *ele
 
 **Corresponder a la confianza.** Cuando se comprueba que usan bien la libertad concedida, se les puede dar «total libertad» (11:119); cuando abusan de ella, hay que obrar con dureza (11:117), sin que la confianza se vuelva un derecho adquirido.
 
+### Según *Conversaciones Cruciales* (CC)
+
+CC trata la confianza como una realidad **específica y graduada**, no como una atmósfera general: se confía en alguien *para algo concreto*, y esa confianza se apoya en dos componentes, la **motivación** (que busque mi bien) y la **capacidad** (que sepa hacerlo) (cap. 10). De ahí que la desconfianza en un ámbito no se extienda necesariamente a los demás, y que la confianza rota se repare hablando del incidente concreto, no con declaraciones generales.
+
+Distingue además tres conversaciones que suelen confundirse: sobre el **contenido**, sobre el **patrón** que se repite y sobre la **relación** misma; cada una exige un tratamiento distinto, y mezclarlas produce la sensación de que el otro «siempre hace lo mismo». Su análisis de la confianza como algo que se **gana** —y que no debe concederse antes de tiempo ni retirarse por un solo fallo— coincide con la observación de ECP ya recogida en este artículo.
+
+Converge asimismo con la *fe en el prójimo* de Giussani: creer en otra persona con motivos adecuados es la forma natural de la certidumbre (SR, cap. II). La tensión está en el horizonte: la confianza de CC es **predictibilidad funcional**, una expectativa que se administra; la confianza teologal es [[abandono_en_la_providencia|abandono]] en Otro que no falla, y la primera no la sustituye ni la mide.
+
 ## Distinciones importantes
 
 - **Confianza natural vs. confianza sobrenatural**: la primera se apoya en criaturas y es vana; la segunda se funda en la omnipotencia y fidelidad de Dios.
@@ -74,6 +82,10 @@ La confianza tiene también una forma eclesial y litúrgica: Bartimeo grita *ele
 ## Relaciones doctrinales
 
 La confianza se vincula con la [[fe]], la [[esperanza]], la [[humildad]], la [[oración]], la [[fidelidad]], la [[parresía]], la [[seguridad_de_la_salvación]], el [[abandono_en_la_providencia]], la [[pobreza_de_espíritu]] y el [[amor]] filial.
+
+## Analizado para
+
+- [[conversaciones_cruciales_analisis]] — convergencia en la confianza específica y graduada, fundada en la motivación y la capacidad del otro; cautela: predictibilidad funcional, que no sustituye la confianza teologal
 
 ## Ver también
 

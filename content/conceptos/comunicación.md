@@ -45,6 +45,14 @@ La búsqueda de la verdad es elemento esencial para la democracia. El desinteré
 Se requiere una **ecología de la comunicación** que incluya: normas públicas transparentes, fortalecimiento de organismos intermedios, periodismo serio, formación crítica en escuelas y familias, y la integración de saberes en la universidad (§137). Las comunidades cristianas deben comprometerse con una comunicación transparente y la búsqueda honesta de los hechos (§138).
 
 
+### Según *Conversaciones Cruciales* (CC)
+
+CC aporta el análisis de la **conversación difícil**: aquella en la que hay opiniones opuestas, mucho en juego y emociones intensas (cap. 1). Distingue en toda intervención dos niveles: el **contenido** (de qué se habla) y las **condiciones** (cómo se está sintiendo el interlocutor respecto de lo que se dice), y advierte que quien solo atiende al contenido pierde el mensaje que de verdad se está transmitiendo (cap. 4).
+
+Su regla de veracidad es **separar los hechos de las conclusiones**: describir lo observable antes de añadir la interpretación, y reconocer la propia historia como historia, no como dato (caps. 6-7). El método **CRIB** —hechos, historia, invitación, prudencia verbal— ordena esa transmisión; el **ANIME** añade el estímulo de las pruebas y la cautela de no exagerar, no usar absolutos ni adjetivos injuriosos. La **seguridad** se restablece con el **Contraste**, que explicita lo que no se quiere decir antes de lo que sí.
+
+Converge con la exigencia de que la comunicación sea «siempre verdadera e íntegra, salvadas la justicia y la caridad» (CEC §2494) y con la advertencia de que la mentira rompe el tejido social (§2486). La diferencia está en el criterio: CC evalúa la comunicación por su eficacia para obtener resultados; la doctrina, por su conformidad con la verdad y el bien del otro. El método puede servir a la [[caridad]] o a la manipulación, y no trae en sí mismo la norma que lo distingue.
+
 ## Distinciones importantes
 
 - **Información veraz vs. desinformación**: la primera sirve al bien común; la segunda es violencia contra la capacidad de conocer
@@ -55,6 +63,10 @@ Se requiere una **ecología de la comunicación** que incluya: normas públicas 
 ## Relaciones doctrinales
 
 La comunicación se funda en la [[virtud_de_la_verdad]] y el [[octavo_mandamiento]]. Se ordena al [[bien_común]] y a la [[justicia_social]]. La desinformación se relaciona con la [[mentira]] y la [[calumnia]]. La ecología de la comunicación se inscribe en la [[ecología_integral]].
+
+## Analizado para
+
+- [[conversaciones_cruciales_analisis]] — convergencia en la veracidad de la palabra y en la denuncia del silencio y la violencia verbal; cautela: horizonte instrumental, sin referencia al fin último ni a la ley moral
 
 ## Ver también
 

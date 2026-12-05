@@ -80,6 +80,14 @@ Conexión práctica: no se puede guardar rencor ni hasta la puesta del sol, pues
 
 [IC, Libro VIII — Del vicio de la ira (`22_capitulo.md`)]
 
+### Según *Conversaciones Cruciales* (CC)
+
+CC sostiene que **no son los demás quienes nos enfadan**: entre el hecho y la emoción se interpone una **historia** que nosotros contamos (cap. 6). El «Camino a la Acción» —ver, contar una historia, sentir, actuar— muestra que la emoción nace de la interpretación y no directamente de la conducta ajena, de modo que quien atribuye su cólera al otro se declara incapaz de gobernarla. Describe tres historias astutas que encienden la ira y la justifican: la de la **Víctima** («no es culpa mía»), la del **Villano** («es malvado») y la del **Desvalido** («no puedo hacer nada»).
+
+Añade un dato de experiencia: el **Estilo Bajo Presión** —la adrenalina, el cuerpo que se activa, la palabra que se acelera— explica por qué en esos momentos decimos lo que luego lamentamos, y de ahí la recomendación de recuperar la calma y separar el hecho de la historia antes de hablar (cap. 6; cap. 7). Esto converge con la doctrina de la ira como pasión del apetito irascible, que no es pecado en sí pero cuyo desorden sí lo es (CEC §2302), y con la observación de Casiano de que retirarse al desierto no cura la ira si no se retira uno de sus miserias.
+
+La diferencia es de lenguaje y de fin: CC habla de emociones que se gestionan para conversar mejor, sin nombrar el pecado, la [[mansedumbre]] ni la [[paciencia]] como virtudes que hay que pedir. Su análisis del mecanismo es aprovechable; su terapia, incompleta.
+
 ## Distinciones importantes
 
 - Ira pasional: movimiento natural del apetito irascible (no pecaminoso en sí)

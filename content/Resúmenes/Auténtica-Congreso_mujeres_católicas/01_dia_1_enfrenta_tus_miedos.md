@@ -23,7 +23,7 @@ tags: ["resumen", "espiritualidad", "mujer", "psicología", "biblia"]
 - [[providencia_divina]] — Dios actúa en la historia personal
 - [[discernimiento]] — capacidad de distinguir la voluntad de Dios
 - [[teología_del_cuerpo]] — enseñanza de Juan Pablo II sobre el cuerpo y la sexualidad
-- [[autoconocimiento]] — conocimiento profundo de uno mismo para crecer
+- [[conocimiento_de_sí]] — conocimiento profundo de uno mismo para crecer
 - [[miedo]] — obstáculo principal a superar
 - [[identidad_cristiana]] — quién soy en Cristo
 - [[filiación_divina]] — ser hija amada de Dios

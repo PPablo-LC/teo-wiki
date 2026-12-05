@@ -73,9 +73,17 @@ la calidad y la dignidad de la vida ([[día_del_señor]], [[eucaristía]],
 [[descanso]]).
 
 
+### Según *Show Us the Father* (SUF)
+
+El libro presenta el domingo como «signo definitivo de la Nueva Alianza y signo de que el padre humano confía en que su Padre del cielo seguirá proveyendo para él» (cap. 5). Por eso no debería hacerse en él trabajo servil ni profesional, y si el horario laboral impide santificarlo, el autor pide revisar los motivos del trabajo: «como con mi nueva bicicleta, hay un modo de parar, aunque duela» (cap. 5). La eucaristía dominical es, además, el modelo de la mesa familiar: Cristo reúne a los suyos en torno al altar como el padre los reúne en torno a la cena.
+
 ## Relaciones doctrinales
 
 El domingo se fundamenta en la [[resurrección_de_cristo]] y se relaciona con la [[eucaristía]], la [[liturgia]], el [[año_litúrgico]] y el [[descanso_festivo]]. Es la concreción semanal del misterio pascual. Guarda paralelismo con el sábado judío como día del Señor, cumplido y superado en la Nueva Alianza.
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en el domingo como día del Señor y descanso; aporta su lectura como acto de confianza en la providencia y su relación con la mesa familiar (cap. 5)
 
 ## Ver también
 

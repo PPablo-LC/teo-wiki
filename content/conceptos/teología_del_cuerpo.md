@@ -153,6 +153,10 @@ permisivismo —«eros sin ethos», «eros sin amor»—: ambos separan sexualid
 persona y amor y tratan la diferencia como accidente manipulable. El *ethos*,
 respeto y don de la persona, es la forma madura del *eros*.
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 2 se apoya expresamente en Juan Pablo II: el cuerpo revela el misterio de Dios y es signo de su amor eterno, y «el hombre se convierte en imagen de Dios, no tanto en el momento de la soledad, cuanto en el momento de la comunión» (audiencia general del 14 de noviembre de 1979). De ahí deduce que el cuerpo del varón indica su misión: es cuerpo de iniciador, «ordenado a marcar el paso del amor que se entrega» (cap. 2). La unión de los esposos, abierta a un tercero, imagen al Padre, al Hijo amado y al Amor que de ellos procede. El autor aplica esta antropología a la paternidad concreta: el cuerpo del padre educa, y su contacto —abrazo, beso en la frente, mano en el hombro— transmite el amor del Padre (cap. 7).
+
 ## Distinciones importantes
 
 - **Teología del cuerpo vs. antropología dualista:** el cuerpo no es algo añadido al espíritu sino que expresa la persona en su totalidad
@@ -166,6 +170,10 @@ respeto y don de la persona, es la forma madura del *eros*.
 ## Relaciones doctrinales
 
 Se relaciona con el amor humano, la vocación al don de sí, la imagen de Dios como communio personarum, la pureza de corazón como virtud que custodia la verdad del amor, y la redención escatológica del cuerpo. La teología del cuerpo constituye la base de la antropología adecuada de Juan Pablo II y fundamenta la ética sexual cristiana en el significado esponsal del cuerpo. Se vincula también con la [[dignidad_humana]], la [[dignidad_de_la_mujer]], el [[matrimonio]], la [[castidad]], la [[sexualidad]], la [[encarnación]], la [[creación_del_hombre]], el [[personalismo]], la [[feminidad]], la [[varón_y_mujer]] y la [[resurrección_de_la_carne]].
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia con la teología del cuerpo de Juan Pablo II, citada expresamente; aporta la aplicación de la «comunión de personas» a la misión del varón y al lenguaje corporal del padre (caps. 2 y 7)
 
 ## Ver también
 

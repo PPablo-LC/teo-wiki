@@ -42,6 +42,10 @@ En su mensaje para la Jornada por la Santificación Sacerdotal, León XIV sitúa
 
 León XIV dedica un énfasis particular a la vida de oración del sacerdote como raíz de todo el ministerio. Exhorta a cultivar «el tiempo de estar con el Señor, de escuchar la Palabra de Dios, con la oración de los Salmos, esta alabanza al Señor». Advierte contra el riesgo de reducir la oración a la rutina: «no solo la rutina de recitar lo más rápido posible el breviario, que también llevo en el celular». La oración auténtica incluye «la capacidad de entrar en diálogo, de escuchar de verdad y de expresar las dificultades que llevo en el corazón: "¿Por qué, Señor?, ¿qué quieres de mí?, ¿qué puedo hacer?"». Sin esta vida de oración, dice el Papa, ningún esfuerzo pastoral puede ser fructífero, porque «con esta experiencia de una vida auténticamente arraigada en el Señor, podemos ofrecer algo que no es nuestro» [L_XIV-ClerRom, 19.02.2026].
 
+### Según *Show Us the Father* (SUF)
+
+El capítulo 4 concreta la vida de oración en tres decisiones: **espacio** (un lugar apartado y accesible, lejos de la electrónica y del desorden), **tiempo** (levantarse antes que la familia, como María Magdalena el domingo de Resurrección; idealmente mañana, mediodía y noche, organizando el día en torno a Dios y no a Dios en torno al día) y **constancia** (horarios fijos, protegidos como se protege un partido o una noche de amigos) (cap. 4). El criterio que ofrece es memorable: el grado en que se protege la oración es el grado en que se protege a la familia. La oración familiar —misa, oración de las comidas, un decenario del rosario, el Evangelio del día— aparece como su fruto natural.
+
 ## Distinciones importantes
 
 La vida de oración no se identifica exclusivamente con la oración mental; comprende también la oración vocal, litúrgica y las prácticas que mantienen el espíritu de oración a lo largo del día. La influencia de la oración ha de dejarse sentir a todo lo largo del día, embalsamando todas las horas y ocupaciones (n.502).
@@ -55,6 +59,7 @@ Se relaciona íntimamente con todos los [[grados_de_oración]], la [[meditación
 - [[brian_cochran_my_personal_emmaus]]
 - [[jeff_lacour_true_freedom_through_prayer]]
 - [[tim_barry_mortification_maketh_man]]
+- [[show_us_the_father]] — convergencia en la necesidad de constancia y de tiempos fijos de oración; aporta el esquema espacio-tiempo-constancia y el criterio de que la oración protegida mide la protección de la familia (cap. 4)
 
 ## Ver también
 

@@ -31,6 +31,14 @@ Según Tomás de Aquino, el objeto de la pureza es la facultad del deseo sensibl
 
 El respeto al cuerpo es el paso de lo negativo a lo positivo: la pureza no es solo evitar el mal, sino mantener el cuerpo en santidad y respeto. El cuerpo no es objeto de uso, sino signo de la persona llamada a la comunión.
 
+### Según *Conversaciones Cruciales* (CC)
+
+CC identifica el **Respeto Mutuo** como la condición que hace posible que el diálogo continúe: «el respeto es como el aire», se nota cuando falta y entonces ninguna palabra llega a su destino (cap. 5). Se pierde por dos vías típicas: juzgar al otro incompetente o juzgarlo malvado; ambas convierten la conversación en defensa de la propia superioridad. Se restablece reconociendo la humanidad del interlocutor, con la **disculpa** cuando hubo ofensa y con el **Contraste** —«no quiero decir que seas…», «lo que sí quiero decir es…»—.
+
+Es un respeto **incondicional a la persona** que no depende de su conducta ni de que tenga razón: se puede cuestionar con firmeza lo que hace sin retirarle el reconocimiento de su dignidad. En esto coincide con la advertencia evangélica contra el [[juicio_temerario|juicio temerario]] y con la exigencia de interpretar en sentido favorable las palabras del prójimo (CEC §2478).
+
+Su diferencia con el respeto del que trata el artículo es de objeto: aquí no se habla de reverencia al cuerpo y a la intimidad, sino de la consideración debida al interlocutor en el trato. La una y la otra se fundan en lo mismo, la [[dignidad_humana]], pero CC lo trata como recurso técnico de la conversación y no como exigencia moral que obliga en conciencia.
+
 ## Distinciones importantes
 
 - **Respeto** ≠ **represión**: el respeto es actitud positiva de reverencia a la persona; la represión es negación sin orden.
@@ -40,6 +48,10 @@ El respeto al cuerpo es el paso de lo negativo a lo positivo: la pureza no es so
 ## Relaciones doctrinales
 
 El respeto es la dimensión positiva de la [[pureza_de_corazón]], se enraíza en la [[templanza]], se orienta a la [[dignidad_del_cuerpo]] y al [[autodominio]], y ordena el [[corazón]] según el [[ethos_de_la_redención]].
+
+## Analizado para
+
+- [[conversaciones_cruciales_analisis]] — convergencia en el respeto incondicional a la persona como condición del trato y en la condena del juicio sobre la competencia o la maldad del otro; cautela: respeto técnico de la conversación, sin la reverencia al cuerpo que trata el artículo
 
 ## Ver también
 

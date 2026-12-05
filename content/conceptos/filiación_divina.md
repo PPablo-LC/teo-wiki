@@ -75,6 +75,10 @@ Hahn hace de la filiación divina el eje del capítulo 6 y la presenta como la c
 
 [HHQ, cap. 6]
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 4 plantea la vida cristiana como **batalla por la filiación**: «la batalla es creer que se es hijo del Padre» y «para llegar a ser un gran padre hay que ser antes un gran hijo, y la esencia de un gran hijo es su confianza en el mayor de los Padres» (cap. 4). La confianza no es asentimiento intelectual —«también los demonios creen y tiemblan» (Sant 2,19)— sino el salto a la red que salva. Las pruebas —la discapacidad de su hija, la pérdida del empleo, el cáncer— se leen como el lugar donde se libra esa batalla: la duda desvía la gracia y la confianza la desbloquea. Cita Rom 8,32 y Jn 6,37: «al que viene a mí no lo echaré fuera».
+
 ## Distinciones importantes
 
 - Filiación natural (propia del Verbo) vs. filiación adoptiva (propia del cristiano por gracia).
@@ -90,6 +94,7 @@ Se relaciona con la [[gracia_santificante]], la [[inhabitación_trinitaria]], el
 ## Analizado para
 
 - [[jeff_lacour_true_freedom_through_prayer]]
+- [[show_us_the_father]] — convergencia en la filiación como confianza filial y no sólo como estatuto jurídico; aporta la lectura de la prueba como combate por creer que Dios es Padre (caps. 1 y 4)
 
 ## Analizado en contexto cultural
 

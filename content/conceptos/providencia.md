@@ -174,6 +174,10 @@ La contrapartida espiritual es la confianza: la existencia cristiana se entiende
 
 Levering subraya que esa confianza no es fatalismo: como el Dios providente se revela en la cruz como amor autoentregado, el mal y la libertad humana siguen siendo reales, pero no tienen la última palabra (cap. 6).
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 5 ofrece una teología del trabajo como colaboración con la providencia. En Caná, los sirvientes llenan las tinajas «hasta el borde» —trabajo excelente— y el agua sigue siendo agua hasta que Cristo la convierte en vino: «sin nuestra agua no hay vino; sin vino, sólo agua» (cap. 5). El trabajo comienza en Dios, se hace para Dios y sólo Dios lo transforma en gracia. En el secreto 6 amplía la imagen: las obras hechas en secreto son como la niebla que sube y que Dios reúne en nubes para que llueva sobre la tierra (cap. 6). Y el domingo es el signo de que el padre confía en que su Padre del cielo seguirá proveyendo (cap. 5).
+
 ## Distinciones importantes
 
 - **Providencia (razón del orden) vs. gobierno (ejecución del orden)**: la primera es eterna; la segunda, temporal.
@@ -191,6 +195,7 @@ Se relaciona con la [[predestinación]] (q.23, que es la providencia respecto al
 - [[auténtica_día_1_enfrenta_tus_miedos]] — convergencia en la Tierra Prometida como confianza en la providencia para la vida presente; tensión leve: énfasis inmanente sin mención explícita de la trascendencia escatológica
 - [[auténtica_día_3_aporta_al_mundo_con_tus_talentos]] — convergencia en el proyecto de Dios para cada persona (cita de Benedicto XVI)
 - [[clarkson_gospels_human_suffering]] — convergencia en la permisión del mal y la confianza en Dios; aporta reflexión sobre el libro de Job y la transformación del mal en bien (Kintsugi)
+- [[show_us_the_father]] — convergencia en la providencia como gobierno divino que se sirve de las causas segundas; aporta las imágenes de Caná (el agua que Dios convierte en vino) y de las nubes (las obras secretas que Dios reúne) aplicadas al trabajo y a la oración
 
 ## Ver también
 

@@ -92,6 +92,10 @@ Frente a ella, el autor presenta la castidad como el único preservativo seguro:
 
 Véase también: [[castidad]], [[concupiscencia]], [[vicio]], [[costumbre]], [[lucha_contra_la_carne]].
 
+### Según *Show Us the Father* (SUF)
+
+El diagnóstico del capítulo 2 es contundente: «la lujuria intenta divorciar el amor del sacrificio» y, al hacerlo, impide al varón alcanzar su identidad, encadenándolo en la infancia (cap. 2). Lo ilustra con Rick, que a punto de cumplir cuarenta confiesa que sigue sintiéndose un niño porque buscaba en la pornografía validez, consuelo y poder sin sacrificio. Y con Don, veinte años de adicción secreta, cuya hija confiesa poco después un embarazo de padre incierto: «no podemos dar lo que no tenemos» (cap. 2). Su fórmula resume la moral del libro: «si das, vives; si usas, pierdes».
+
 ## Distinciones importantes
 
 - **Lujuria (vicio capital)** vs. **pecados contra la castidad**: la lujuria es el vicio capital del que brotan diversas especies de pecados
@@ -102,6 +106,10 @@ Véase también: [[castidad]], [[concupiscencia]], [[vicio]], [[costumbre]], [[l
 ## Relaciones doctrinales
 
 La lujuria se opone a la [[castidad]]. Es hija de la [[concupiscencia]] y produce [[ceguera_espiritual]], contraria al [[don_de_entendimiento]]. Se relaciona con la [[gula]] (que es su antesala). Es uno de los siete pecados capitales y enemigo del alma junto con el [[mundo]], el [[demonio]] y la [[carne]].
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en la lujuria como desorden que impide la donación de sí; aporta la tesis de que encadena al varón en la infancia y los casos de transmisión del clima familiar a los hijos (cap. 2)
 
 ## Ver también
 

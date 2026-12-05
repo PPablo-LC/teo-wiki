@@ -101,6 +101,13 @@ secuencia» (01, 357).
 
 - [[los_dones_de_la_imperfeccion_brene_brown]] — la pertenencia junto al amor como experiencia esencial humana; convergencia con la vocación a la comunión; tensión por horizonte inmanente.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **La pertenencia nace del encuentro.** «L'incontro è l'emergenza di qualcosa che non hai fatto tu e da cui non ti puoi liberare... perciò gli appartieni» (cap. 3).
+- **No hay nada que el hombre exija más que pertenecer.** «L'uomo è stato creato, perciò l'uomo appartiene: non c'è niente che l'uomo esiga più che l'appartenere»; sin esa experiencia el hombre anda «sbandato» (cap. 2).
+- **Pertenecer a la compañía es buscar a Cristo en ella.** En la compañía no se busca la compañía: «tu nella compagnia cerchi Cristo», y la compañía se vuelve «luogo rivelatore di Cristo» (cap. 3).
+- **El «mío» es aquello a lo que pertenezco.** Sólo la conciencia de pertenencia sostiene la conciencia del yo; sin ella la personalidad se pierde (cap. 15).
+
 ## Distinciones importantes
 
 - Pertenecer ≠ encajar: el primero exige identidad; el segundo, conformidad.

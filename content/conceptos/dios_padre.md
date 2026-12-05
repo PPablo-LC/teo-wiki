@@ -40,6 +40,10 @@ El Denzinger recoge la forma romana del Símbolo Apostólico que profesa: «Creo
 
 **El único Padre y la participación (Reginald Floeder, 23_soul_floeder.md).** Contra la confusión moderna que entiende la paternidad como mera proyección o figura cultural, Floeder insiste con radicalidad en que «solo hay un Padre: el Padre» — el Padre eterno que engendra al Hijo en el seno de la Trinidad. Toda paternidad humana, y de modo singular la del sacerdote, es únicamente *participación* en esta única paternidad divina. La estatura espiritual del padre se mide por su capacidad de ser hijo: «los que llegan a una celestial altura son los que primero aprenden a vivir como hijos», recibiendo de Dios lo que no pueden procurarse a sí mismos. La paternidad verdadera no se fabrica ni se produce, sino que se engendra «por vía de comunicación de la vida recibida de Dios». Esto da a la paternidad humana (y a la misión del sacerdote como «icono del Padre» en la persona de Cristo) un carácter radicalmente teocéntrico: el padre es puente hacia aquel que es el único Padre.
 
+### Según *Show Us the Father* (SUF)
+
+El libro entero es una catequesis sobre la mirada del Padre. Su punto de partida es experiencial: buscamos la aprobación del padre humano «porque su mirada transmite algo trascendente», y en último término deseamos la mirada del Padre (cap. 1). El Padre se revela como quien «está en secreto»: la limosna, la oración y el ayuno se hacen ante Él, «que ve en lo secreto» (Mt 6,3-6.17-18), y esa discreción es el modelo del obrar paterno (cap. 6). La tesis más fuerte: «Dios “necesita” que seamos padres porque nuestros hijos necesitan a Dios Padre» (cap. 1). Y la cautela más útil: gran parte de la incredulidad masculina nace de proyectar en Dios el carácter del propio padre (cap. 1).
+
 ## Distinciones importantes
 
 - **Persona del Padre = Dios entero**, pero no es toda la Trinidad (no es el Hijo ni el Espíritu Santo)
@@ -49,6 +53,10 @@ El Denzinger recoge la forma romana del Símbolo Apostólico que profesa: «Creo
 ## Relaciones doctrinales
 
 Se relaciona con la [[santísima_trinidad]], el [[persona_del_hijo|Hijo]] y el [[persona_del_espíritu_santo|Espíritu Santo]], la [[creación]] (obra apropiada al Padre), la [[filiación_divina]] (don de la gracia), la [[providencia_divina]], la [[inhabitación_trinitaria]], la [[oración]] (especialmente el [[padre_nuestro]]) y la [[revelación]].
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en el Padre que se revela en Cristo y en la mediación paterna de su mirada; aporta el diagnóstico de la proyección del padre terrenal sobre Dios y la imagen del Padre «que está en secreto» (Mt 6)
 
 ## Ver también
 

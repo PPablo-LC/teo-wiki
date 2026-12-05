@@ -23,7 +23,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[simonía]] — condena de las ordenaciones simoníacas
 - [[usura]] — condena de los prestamistas usurarios
 - [[falsa_penitencia]] — condena de la penitencia que no abandona el pecado
-- [[celibato_eclesiástico]] — prohibición de concubinas a los clérigos
+- [[celibato_sacerdotal|celibato eclesiástico]] — prohibición de concubinas a los clérigos
 - [[sacramentos]] — condena de los que niegan la validez de los sacramentos (Pedro de Bruis)
 - [[trinidad]] — profesiones de fe trinitarias (San León IX, Eugenio III)
 

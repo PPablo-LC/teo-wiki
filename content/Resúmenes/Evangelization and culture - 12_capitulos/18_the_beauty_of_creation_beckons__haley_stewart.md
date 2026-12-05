@@ -17,7 +17,7 @@ tags: ["resumen", "evangelization_and_culture_12", "el_jardin_secreto", "frances
 - [[belleza_creación]] — mediadora del mensaje de amor de Dios al alma humana; evangeliza a través de sus obras
 - [[evangelización_a_través_de_la_belleza]] — participación en asombro y belleza de la creación es contagiosa; nos vuelve evangelizadores
 - [[laudato_si]] — Francisco: "Más que un problema a resolver, el mundo es un misterio gozoso para ser contemplado con alegría y alabanza" (§12)
-- [[niñez_espiritual]] — despertar del cinismo a gozo infantil (childlike joy); Mary y Colin aprenden a ver mundo sacramentalmente
+- [[infancia_espiritual|niñez espiritual]] — despertar del cinismo a gozo infantil (childlike joy); Mary y Colin aprenden a ver mundo sacramentalmente
 - [[maternidad_espiritual]] — **Susan Sowerby** (madre de Martha y Dickon): encarna calor materno, sabiduría práctica, abnegación; vestido azul + abrazo materno → **simbolismo mariano**
 - [[comunión_de_los_santos]] — fuerza invisible del amor materno impulsa trama; muestra bondad, verdad, belleza que apuntan a Dios
 - [[magia_vs_dios]] — niños llaman "magia" a su transformación; Dickon les enseña Doxología → alaban a Dios "de quien fluyen todas las bendiciones"; fuerza de vida y amor **nombrada: es Dios**

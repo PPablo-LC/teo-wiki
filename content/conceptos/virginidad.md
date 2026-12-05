@@ -127,6 +127,13 @@ En UPC la virginidad aparece como la forma más copiosa de un amor que se dilata
 
 **El centuplo como razón.** La virginidad solo se sostiene si se vive como un bien más copioso, no como una resta: quien no la vive «come un possesso senza paragone più copioso delle cose che tutti desiderano e che tutti cercano di afferrare», tiene una vida «rattrappita» e «intorpidita» (cap. 14). La frase que el Movimiento repite desde su inicio —«Chi mi segue avrà la vita eterna e il centuplo quaggiù»— se entiende así: «cento volte tanto l'esperienza che uno cerca per goderne» (cap. 14).
 
+### Según *Vivendo nella carne* (VNC)
+
+- **La virginidad es posesión con un distanciamiento dentro.** «Verginità: possesso con un distacco dentro. E in questo distacco sta il punto di vista esatto in cui vedi la grandezza delle cose» (cap. 5).
+- **No es exclusión ni amputación de la experiencia.** «Non è una esclusione o un tagliar via un'esperienza... ma la verità dell'esperienza»: no se renuncia a amar, se ama de verdad (cap. 5).
+- **El distanciamiento permite venerar.** «Apparteniamo a questa compagnia con un distacco dentro»: sólo así la compañía se vuelve «tenda» y no ídolo (cap. 5).
+- **La virginidad es el milagro de la unidad.** «Solo l'amore consapevole alla presenza di Cristo fa percepire tutte le cose come coinvolte in unità» (cap. 14).
+
 ## Distinciones importantes
 
 - Virginidad ≠ castidad: la castidad es virtud para todos; la virginidad es estado de vida

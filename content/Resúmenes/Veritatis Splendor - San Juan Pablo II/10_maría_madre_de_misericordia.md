@@ -14,7 +14,7 @@ tags: ["resumen", "veritatis splendor"]
 
 - [[misericordia_divina]] — Cristo enviado por el Padre como revelación de la misericordia; su plenitud en el don del Espíritu
 - [[espiritualidad_mariana|María Madre de todos]] — le confía Jesús su Iglesia y toda la humanidad al pie de la cruz
-- [[fiat_maría|«Haced lo que él os diga»]] — orden de Caná dirigida a todo ser humano
+- [[fiat|«Haced lo que él os diga»]] — orden de Caná dirigida a todo ser humano
 - [[humildad_de_maría|Sede de la Sabiduría]] — acoge y medita los acontecimientos que no siempre comprende
 
 ## Contenido

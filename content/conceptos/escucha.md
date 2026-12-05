@@ -39,6 +39,14 @@ El Motu Proprio del 29 de marzo de 2019 (§4) reconoce explícitamente «a color
 
 Aunque CAM se centra en la remoción de obispos por [[negligencia_pastoral|negligencia]], su presupuesto teológico — la Iglesia como madre amorosa que trata y protege con especial afecto a los más pequeños e indefensos — fundamenta el deber de escucha y acogida de las víctimas como expresión de la maternidad de la Iglesia.
 
+### Según *Conversaciones Cruciales* (CC)
+
+CC ofrece la descripción práctica más detallada de la escucha activa en la literatura de gestión: el método **PRPO** —**p**reguntar, **r**eflejar, **p**arafrasear, **o**frecer hipótesis— (cap. 8). Preguntar abre; reflejar devuelve la emoción («pareces dolido»); parafrasear devuelve el contenido con otras palabras; ofrecer hipótesis propone una lectura que el otro puede corregir. Los cuatro movimientos comparten una regla: **no anticipar** lo que el otro va a decir ni responder antes de haber entendido.
+
+A ello se añade el **ABC del desacuerdo**: estar de acuerdo en lo que se comparte, construir sobre lo ya aceptado y comparar las diferencias en lugar de atacarlas. CC insiste en que **entender no es estar de acuerdo** y en que la escucha no cede la propia convicción: es la condición para que el otro se sienta seguro y pueda decir lo que de otro modo callaría.
+
+Converge con la escucha recíproca que el discernimiento comunitario exige y con la advertencia sinodal de que la [[sinodalidad|conversación en el Espíritu]] presupone escucha desarmada. Su límite: en CC la escucha es un medio para que la conversación rinda; en la tradición espiritual es también acogida de la palabra de Dios y del hermano como lugar de su manifestación, y por eso no se mide por el resultado de la reunión.
+
 ## Distinciones importantes
 
 - Escucha espiritual (abierta a la acción del Espíritu) vs. mera audición (proceso sensorial)
@@ -48,6 +56,10 @@ Aunque CAM se centra en la remoción de obispos por [[negligencia_pastoral|negli
 ## Relaciones doctrinales
 
 Se relaciona con [[conversación_en_el_espíritu]], [[discernimiento]], [[discernimiento_de_espíritus]], [[sinodalidad]], [[oración]], [[silencio]].
+
+## Analizado para
+
+- [[conversaciones_cruciales_analisis]] — convergencia en la escucha activa (PRPO) y en la regla de entender antes de responder; cautela: escucha como medio para el resultado de la conversación, no como acogida de la palabra del hermano
 
 ## Ver también
 

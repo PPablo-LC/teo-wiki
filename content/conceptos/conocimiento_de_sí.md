@@ -34,7 +34,7 @@ Verdad práctica del espíritu que consiste en conocer la propia realidad interi
 
 ## Ver también
 
-[[humildad]], [[examen_de_conciencia]], [[dirección_espiritual]], [[conciencia]], [[conversión]], [[misericordia]], [[discernimiento_vocacional]], [[oración]], [[autoconocimiento]], [[ascesis]]
+[[humildad]], [[examen_de_conciencia]], [[dirección_espiritual]], [[conciencia]], [[conversión]], [[misericordia]], [[discernimiento_vocacional]], [[oración]], [[ascesis]]
 
 ## Referencias
 

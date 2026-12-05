@@ -48,6 +48,10 @@ Número inaugural de la revista del Word on Fire Institute dedicado íntegrament
 
 **Impulso puritano vs. sensibilidad encarnacionista (Barron).** «Es una de las señas del catolicismo que usamos la creatividad y resistimos el impulso puritano, muy profundo dentro de toda religión» (Barron): esa sensibilidad encarnacionista hizo posibles las mayores expresiones artísticas de la cultura occidental.
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 5 afirma que el hombre, creado a imagen del Creador, «ha sido creado para crear»: sólo Dios crea de la nada, pero ordena que lo imitemos creando con lo creado, y Jesús dijo que su Padre «trabaja hasta ahora» (Jn 5,17), afirmación que casi le costó la lapidación (cap. 5). Narra sus vacaciones de Navidad sin crear: deprimido, cansado y gruñón, «como pez fuera del agua», hasta que entendió que el hombre no es una máquina de producción sino que está llamado a crear para ser don. De ahí su tesis: también las aficiones deben tener calidad creativa, y el trabajo, lejos de ser un mal necesario, ayuda a descubrir la propia identidad.
+
 ## Distinciones importantes
 
 - **Creación divina ≠ creatividad humana:** solo Dios crea *ex nihilo*; el hombre refacciona lo existente.
@@ -59,6 +63,10 @@ Número inaugural de la revista del Word on Fire Institute dedicado íntegrament
 ## Relaciones doctrinales
 
 Se funda en la [[imagen_de_dios]] y la [[creación]]; se ejerce mediante la [[razón]] y el [[libre_albedrío]], con la [[intencionalidad]] como nota distintiva de la mente frente a la materia; desemboca en el [[arte]] y la [[belleza]]; se corrompe en la [[soberbia]] que pretende crear valores; se renueva por la [[gracia]] y la [[conversión]], y encuentra su paradigma trinitario en el engendramiento del Verbo.
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en el hombre como imagen del Creador y en la creatividad como vocación; aporta el testimonio de la desorientación sin creación y la extensión de esa vocación al trabajo y a las aficiones (cap. 5)
 
 ## Ver también
 

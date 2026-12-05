@@ -15,7 +15,7 @@ tags: ["resumen", "constutuciones de los legionarios de cristo-2020"]
 - [[vida_fraterna_religiosa]]
 - [[proyecto_comunitario]]
 - [[corrección_fraterna]]
-- [[clausura_religiosa]]
+- [[clausura|clausura religiosa]]
 - [[silencio]]
 - [[hábito_religioso]]
 - [[medios_de_comunicación]]
@@ -44,7 +44,7 @@ Toda persona tiene derecho a la intimidad y a comunicarse libremente. Durante la
 
 **Clausura (CLC 41):**
 
-En todas las casas se observará la [[clausura_religiosa]], quedando siempre reservada exclusivamente a los miembros una parte de la misma, determinada por el director territorial a propuesta del superior.
+En todas las casas se observará la [[clausura|clausura religiosa]], quedando siempre reservada exclusivamente a los miembros una parte de la misma, determinada por el director territorial a propuesta del superior.
 
 **Silencio y habitación (CLC 41):**
 

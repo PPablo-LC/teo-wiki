@@ -109,6 +109,10 @@ Arthur Brooks aporta el matiz del corazón: junto al deber de cuidar a «estos m
 
 Se relaciona con [[caridad]], [[justicia]], [[doctrina_social_de_la_iglesia]], [[bien_común]], [[cuerpo_místico]], [[destino_universal_de_los_bienes]].
 
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en la virtud social y en la interdependencia real del mundo; tensión porque el criterio es la resiliencia del sistema, no la fraternidad de los hijos de Dios
+
 ## Ver también
 
 [[solidaridad]], [[caridad]], [[justicia_social]], [[doctrina_social_de_la_iglesia]]

@@ -36,6 +36,10 @@ El ensayo «Forging Fathers» de Fr. John P. Floeder [EAC-17, 23_soul_floeder.md
 
 **El sacerdote como icono del Padre.** El primer varón de la Santísima Trinidad es la única fuente de la paternidad. El sacerdote no es esa fuente, pero puede recibir su amor, ser transformado por él y, en Jesús —«quien me ha visto a mí, ha visto al Padre» (Jn 14,9)—, ser un icono del Padre: «los padres se forjan solo en el crisol del amor divino».
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 3 desarrolla la distinción que da nombre al concepto: «la paternidad no es meramente ni esencialmente biológica. Cualquier hombre puede ser padre biológico, pero hace falta un hombre de verdad para ser padre espiritual» (cap. 3). La base es Mc 9,37: recibir al hijo «en mi nombre» es recibir a Cristo y, con Él, al Padre; de ahí que un sacerdote amigo del autor hable del «estatuto casi eucarístico» del hijo. Recibir no es convivir: la receptividad es activa, como la de la esposa que recibe al marido y se le entrega. El modelo es san José, que adoptó espiritualmente a un hijo que no era suyo; y el autor aplica la misma lógica a su hija con discapacidad: «no era yo quien tenía que salvar a Anna Marie, sino ella quien tenía que salvarme a mí».
+
 ## Distinciones importantes
 
 - **Paternidad biológica vs. espiritual**: la biológica se da por la generación; la espiritual, por la participación en la gracia de la paternidad de Dios.
@@ -44,6 +48,10 @@ El ensayo «Forging Fathers» de Fr. John P. Floeder [EAC-17, 23_soul_floeder.md
 ## Relaciones doctrinales
 
 La paternidad espiritual se fundamenta en la [[filiación_divina]] y se relaciona con la [[dios_padre]], la [[paternidad]] humana, el [[sacerdocio_ministerial]] y el [[amor]] que transforma.
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en la paternidad como recepción activa del hijo y no mera generación (Mc 9,37), con el ejemplo de José; aporta el criterio pastoral de la adopción espiritual aplicado también al hijo no esperado o con discapacidad
 
 ## Ver también
 

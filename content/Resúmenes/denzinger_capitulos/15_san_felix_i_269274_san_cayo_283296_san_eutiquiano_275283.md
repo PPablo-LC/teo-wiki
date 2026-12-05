@@ -15,7 +15,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[matrimonio]] — unión entre un hombre y una mujer
 - [[indisolubilidad_del_matrimonio]] — el vínculo conyugal no se disuelve
 - [[adulterio]] — pecado contra la fidelidad conyugal
-- [[celibato_eclesiástico]] — compromiso de castidad de los clérigos
+- [[celibato_sacerdotal|celibato eclesiástico]] — compromiso de castidad de los clérigos
 - [[bautismo]] — sacramento de iniciación cristiana
 - [[confirmación]] — sacramento que perfecciona el bautismo
 - [[obispo]] — sucesor de los Apóstoles

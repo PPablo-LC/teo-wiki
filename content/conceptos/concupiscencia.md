@@ -104,6 +104,10 @@ Pío V, en la bula *Ex omnibus afflictionibus* (1567), condenó los errores de B
 
 Después del pecado, la conducta moral recta comporta esfuerzo: la natural ordenación a Dios es contrastada por el desorden causado por el pecado original y por los pecados actuales; este principio de desorden, llamado «concupiscencia» o «fomes peccati», se atribuye a la «carne» (Catecismo, n. 2515). Este desorden moral se manifiesta sobre todo en el inmoderado amor de sí mismo, en el deseo de autoafirmación y, especialmente, en cerrarse al querer de Dios, es decir, en el orgullo: lo peor de la concupiscencia se encuentra en el amor propio, que toma cuerpo en los diversos apetitos humanos (en el espiritual y en los sensitivos) e impulsa al pecado. San Pablo describe la tensión y la lucha que turba el corazón humano: «La carne tiene apetencias contrarias al espíritu, y el espíritu contrarias a la carne [...] de forma que no hacéis lo que quisierais» (Ga 5, 16-17). Ya en el hombre en cuanto ser compuesto existe una cierta tensión entre el «espíritu» y la «carne»; pero esta lucha pertenece a la herencia del pecado, del que es una consecuencia y, a la vez, una confirmación. Pablo no discrimina ni condena el cuerpo, que con el alma espiritual constituye la naturaleza del hombre y su subjetividad personal: «Si vivimos según el Espíritu, obremos también según el Espíritu» (Ga 5, 25) [Ele_Xto_Stos, Cap. III, §3c].
 
+### Según *Show Us the Father* (SUF)
+
+El libro trata la concupiscencia como el terreno donde se libra el combate: «la tentación no es pecado; sólo cuando nos involucramos con ella y empezamos a elegirla se convierte en pecado» (cap. 2). Distingue entre retener la tentación —que la agrava— y liberarla hacia Dios, y compara el mar de Galilea, que tiene vida porque el Jordán entra y sale, con el mar Muerto, sin salida y estéril. Recuerda además el sentido original de «pecado»: la palabra griega que usaban los arqueros para «errar el blanco», siendo el blanco la comunión eterna con Dios (cap. 2). Cita a Agustín: la salvación se obra «por medio de las tentaciones».
+
 ## Distinciones importantes
 
 - **Concupiscencia** ≠ **pecado**: la concupiscencia es inclinación al mal; el pecado es el acto de la voluntad que consiente en ella.
@@ -114,6 +118,10 @@ Después del pecado, la conducta moral recta comporta esfuerzo: la natural orden
 ## Relaciones doctrinales
 
 La concupiscencia es consecuencia del [[pecado_original]] y pérdida del don preternatural de la [[integridad]]. Se relaciona con la [[tentación]], la [[mortificación]], la [[ascética]] y la [[lucha_espiritual]]. La [[gracia_actual]] y los [[sacramentos]] son los medios para vencerla.
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en la distinción entre tentación y pecado consentido; aporta las imágenes del mar de Galilea y del mar Muerto y la etimología del pecado como «errar el blanco» aplicadas a la vida familiar (cap. 2)
 
 ## Ver también
 

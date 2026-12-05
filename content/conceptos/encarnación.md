@@ -298,6 +298,12 @@ De ahí su respuesta a la objeción de que la Encarnación ahoga la autonomía d
 
 Con Jean-Luc Marion, Barron añade que la teología cristocéntrica no hace un «ídolo» de Jesús: en los Evangelios es icono que nos llama a entrar en él para ver al Padre, de modo que la visión recta termina en no-ver y en escuchar una palabra de mandato, como en la Transfiguración (cap. 3).
 
+### Según *Vivendo nella carne* (VNC)
+
+- **Dios se ha hecho hombre.** «Dio s'è fatto uomo»: la encarnación no es una idea, es un hecho concreto en la carne y los huesos del mundo (cap. 1).
+- **Lo espiritual no se dice sin la carne.** «Pur vivendo nella carne, noi viviamo nella fede del figlio di Dio»: la encarnación es la ley de todo conocimiento de Dios (cap. 1).
+- **El Misterio tiene un nombre concreto.** «Cristo ha portato il miracolo di chiamare Gesù di Nazareth il Mistero che fa tutte le cose»: sin la encarnación, el Misterio queda sin rostro (cap. 8).
+
 ## Distinciones importantes
 
 - **Encarnación vs. unión hipostática**: la Encarnación es el acto de asumir la naturaleza humana; la unión hipostática es el estado permanente de la unión de las dos naturalezas en la persona del Verbo.

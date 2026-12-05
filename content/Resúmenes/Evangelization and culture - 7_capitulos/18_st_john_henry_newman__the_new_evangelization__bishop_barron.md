@@ -14,7 +14,7 @@ tags: ["resumen", "evangelization_and_culture", "evangelización"]
 
 - [[evangelización]] — Newman como relevante para la nueva evangelización
 - [[conciencia]] — la conciencia como voz de Dios en el ser humano
-- [[asentimiento]] — la distinción entre asentimiento real y notional
+- [[asentimiento_real_y_notional|asentimiento]] — la distinción entre asentimiento real y notional
 
 ## Contenido
 

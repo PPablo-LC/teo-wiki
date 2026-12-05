@@ -38,6 +38,10 @@ Ver artículo principal: [[virtud_de_la_templanza]]
 - [[tim_barry_mortification_maketh_man]]
 - [[tim_barry_the_strength_of_meekness]]
 
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en la adicción como desplazamiento de la carga y en el coste de desengancharse; tensión por un enfoque de incentivos que no llega a la virtud
+
 ## Ver también
 [[virtud_de_la_templanza]], [[virtudes_cardinales]], [[virtudes_infusas]]
 

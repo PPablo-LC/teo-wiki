@@ -127,6 +127,13 @@ En *Heaven in Stone and Glass* el simbolismo de la catedral se cumple en la litu
 
 Barron denuncia como «catolicismo beige» la pérdida de riqueza litúrgica y devocional del postconcilio —estatuas, vidrieras, incienso, gregoriano, procesiones—, recordando que nada de eso lo ordenó el Concilio (cap. 1). Su recuperación de la belleza litúrgica no es nostalgia, sino condición para que la fe tenga cuerpo y no se vuelva un conjunto de abstracciones desechables.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **La liturgia dice la esencia de la realidad.** «Le parole della Messa, della liturgia dicono l'essenza di tutta la realtà»: rezar la liturgia es dejar que las palabras nombren lo real (cap. 8).
+- **«En cada cosa y sobre toda cosa».** La oración litúrgica «amandoti in ogni cosa e sopra ogni cosa» enseña a amar las singularidades dentro del horizonte total (cap. 5).
+- **El trabajo es su eco.** «Il lavoro è l'eco della liturgia e l'espansione del mistero della salvezza in ogni momento e attività» (cap. 8).
+- **La liturgia muestra el nexo entre presente y futuro.** En la Ascensión «si vede il nesso tra il presente e il futuro»: el futuro de Cristo da densidad al presente (cap. 14).
+
 ## Distinciones importantes
 
 - **Lex orandi, lex vivendi ≠ apéndice ceremonial**: la liturgia es la matriz primera de la fe y la fuente de la vida moral; la doctrina se formula después de la alabanza, no antes (cap. 4).

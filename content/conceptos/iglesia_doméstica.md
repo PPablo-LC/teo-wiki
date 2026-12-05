@@ -84,6 +84,10 @@ El fascículo presenta de este modo la iglesia doméstica como primera célula d
 En la «especie de Iglesia doméstica» los padres deben ser «para sus hijos los primeros predicadores de la fe, mediante la palabra y el ejemplo, y deben fomentar la vocación propia de cada uno, pero con un cuidado especial la vocación sagrada» (SHVS 26, citando el ConcVatII). Dar la vida y educar es la «primera obligación» de los padres en el seno de la iglesia doméstica (SHVS 5). La familia debe ser ante todo «casa de fe y de oración en la que se percibe la presencia de Dios Padre, se acoge la Palabra de Jesús, se siente el vínculo de amor, don del Espíritu»; la vida de familia es «interpretada como vocación de Dios y actuada como respuesta filial a su llamada» (SHVS 62-63).
 
 
+### Según *Show Us the Father* (SUF)
+
+El secreto 6 desarrolla la noción con detalle: el padre, «como Cristo, es el sacerdote de su familia», y su sacerdocio tiene dos notas, «el secreto y el sacrificio» (cap. 6). Ser sacerdote es «ofrecerse en sacrificio por su mujer y sus hijos para que sean santos»; las funciones concretas son proteger, alimentar y enseñar, que suponen el ejercicio de la autoridad caritativa (cap. 3). La Sagrada Familia es «la primera iglesia doméstica» y su modelo. De ahí su conclusión eclesiológica: «la mejor manera de renovar la Iglesia universal es revitalizar la micro iglesia de la familia», que sitúa en el corazón de la nueva evangelización (cap. 6).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[familia]], [[matrimonio]], [[sacramento_del_matrimonio]], [[iglesia]], [[misión_de_la_iglesia]]
@@ -94,6 +98,7 @@ Se relaciona con [[familia]], [[matrimonio]], [[sacramento_del_matrimonio]], [[i
 - [[christian_bobak_men_of_integrity]]
 - [[joey_stevens_grit_perseverance]]
 - [[stewart_teaching_kids_gospels]] — convergencia en el hogar como primera escuela de fe; aporta testimonios y prácticas de lectura evangélica en familia
+- [[show_us_the_father]] — convergencia en la familia como iglesia doméstica y en el sacerdocio del padre entendido como ofrenda de sí; aporta la conexión explícita entre renovación de la familia y nueva evangelización (cap. 6)
 
 ## Ver también
 [[familia]], [[matrimonio]], [[sacramento_del_matrimonio]], [[iglesia]], [[familiaris_consortio]], [[esperanza]], [[hospitalidad]], [[encarnación]]

@@ -79,6 +79,10 @@ El fundamento último es el amor crucificado: «Only *nailed* love is free» (CJ
 
 El diario de [[papa_francisco]] muestra la confianza como fruto de una vida probada por el cansancio, la vejez, la enfermedad y la tentación. Bergoglio confía sus preocupaciones a Dios con gestos sencillos —las notitas bajo la imagen de [[san_josé]] dormido— y en la oración de madrugada con la [[sagrada_escritura]]. La crisis espiritual de 2021-2022, que él mismo nombra como «curiosidad reduccionista», se resuelve no por autosuficiencia, sino por volver a la verdad, a la humildad y a la misericordia. En la etapa final, la lectura de *La segunda llamada* de [[rené_voillaume]] refuerza esta confianza: el desánimo ante la propia miseria no es la última palabra, porque una vida entregada es posible con Cristo. El documento *C’est la confiance* y la devoción mariana aparecen en la fuente como signos de una confianza filial renovada.
 
+### Según *Show Us the Father* (SUF)
+
+La confianza es, para Schadt, «la esencia de la creencia» y «la esencia de nuestra relación con Dios» (cap. 1). Su imagen es el edificio en llamas: creer que la red existe no salva; hay que saltar. La prueba no es teórica: narra la hipoxia de su hija Anna Marie, el despido y el diagnóstico de cáncer, y confiesa la tentación de creer que Dios está en contra. La respuesta que propone no es un optimismo sino una convicción: «en el corazón de toda crisis, prueba y sufrimiento está la intensa batalla por confiar en que Dios es Padre» (cap. 1), y «la duda desvía la gracia, mientras que la confianza desbloquea su gracia transformadora».
+
 ## Distinciones importantes
 
 - **Confianza filial vs. presunción**: la confianza se apoya en la misericordia de Dios con humildad; la presunción espera la salvación sin méritos ni arrepentimiento
@@ -91,9 +95,13 @@ El diario de [[papa_francisco]] muestra la confianza como fruto de una vida prob
 - Se apoya en la [[providencia_divina]]
 - Se expresa en la [[oración]] de petición
 
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en la confianza como adhesión personal y no mero asentimiento (Sant 2,19); aporta el testimonio del sufrimiento propio como escuela de confianza filial (cap. 1)
+
 ## Ver también
 
-[[abandono_en_dios]], [[filiación_divina]], [[providencia_divina]], [[esperanza]], [[oración]], [[dificultades]], [[desesperación]]
+[[abandono_en_dios]], [[filiación_divina]], [[providencia_divina]], [[esperanza]], [[oración]], [[tribulación]], [[desesperación]]
 
 ## Referencias
 

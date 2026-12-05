@@ -231,6 +231,13 @@ Sheen subraya que la fe no es credulidad ni confianza emocional: «Faith is the 
 
 La fuente añade dos precisiones que completan el tratado clásico. La primera es que la fe no libra de la Cruz: «Faith does not mean being taken *down* from a cross; it means be *lifted* up to heaven — sometimes by a cross» (CJC, `31_faith.md`); por eso el objeto de la fe es Dios y no las cosas de la tierra, y por eso la cuarta palabra —pronunciada en la oscuridad— es a la vez grito de abandono y acto de fe: «My God, my God!». La segunda es que la fe es hábito infuso: «not an acquired habit like swimming, but an infused habit given to us by God in Baptism», que crece con la práctica hasta dar testimonio de Dios en medio del abandono.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **La fe es un juicio afirmativo de ser.** «La fede è un giudizio affermativo di essere, un giudizio che afferma un essere: questo uomo... è Dio»: no es una hipótesis, sino el reconocimiento de una Presencia concreta (cap. 1).
+- **La fe es abandono a la autoridad de otro.** «La conoscenza della fede è un abbandono certo e sicuro all'autorità di un altro»: se cree porque Alguien ha hablado y su vida se ha visto (cap. 2).
+- **La fe dice sobre la experiencia palabras más verdaderas.** La fe no se opone a la experiencia: le dice «parole sulla esperienza più vere» y es «l'aspetto più alto e profondo dell'esperienza» (cap. 2).
+- **El acto de fe.** «Riconoscere Cristo come presenza che ci costituisce, questo è l'atto di fede» (cap. 14).
+
 ## Relaciones doctrinales
 
 Ver artículo principal: [[virtud_de_la_fe]]

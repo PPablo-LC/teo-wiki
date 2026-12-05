@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization_and_culture", "homilética"]
 ## Conceptos básicos referenciados
 
 - [[predicación]] — la homilía como mosaico de fe
-- [[asentimiento]] — el asentimiento real como transformación de la fe
+- [[asentimiento_real_y_notional|asentimiento]] — el asentimiento real como transformación de la fe
 - [[eucaristía]] — la Misa como sacrificio re-presentado
 
 ## Contenido

@@ -102,6 +102,10 @@ La arquitectura gótica le sirve para expresar esa maternidad: su vastedad y osc
 
 Levering presenta así una mariología no devocionalista sino eclesial y arquitectónica: María es figura de la Iglesia que gesta a los hijos de Dios, y su maternidad se ejerce mediante la Escritura, las imágenes y la doctrina que la Iglesia transmite (cap. 4).
 
+### Según *Show Us the Father* (SUF)
+
+María aparece en el libro como la **Mujer recibida**, camino de humildad y de fecundidad espiritual. El autor sostiene que Dios Padre confió su don más precioso a una mujer antes que el Hijo y que Juan al pie de la cruz, y que José, icono del Padre, lo imitó confiando su misión a María: «para ser gran padre hay que recibir a la Madre» (cap. 2). En el capítulo 1 la presenta como **Arca nueva**: contenía el maná verdadero, el cumplimiento de la Ley y el sacerdocio perfecto, y la nube de la gloria la cubrió como cubrió el arca (Ex 40,34). De ahí la lectura del temor de José: no la creyó adúltera, sino que se sintió indigno ante el misterio.
+
 ## Distinciones importantes
 
 - **Culto de hiperdulía ≠ culto de latría**: solo Dios recibe culto de latría; a María se le tributa el culto más alto de veneración que corresponde a una criatura.
@@ -119,6 +123,10 @@ Levering presenta así una mariología no devocionalista sino eclesial y arquite
 - [[mediación_de_maría]] — la mediación singular de María.
 - [[nueva_eva]] — María como Nueva Eva.
 - [[corredención]] — la cooperación de María a la redención.
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en María como Arca de la Nueva Alianza y como camino de humildad; cautela: la interpretación del temor de José ante el misterio (con Tomás y Agustín) es una lectura discutida, y la expresión «recibir a la Madre» es propuesta pastoral del autor (caps. 1 y 2)
 
 ## Ver también
 

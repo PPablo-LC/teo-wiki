@@ -134,6 +134,10 @@ Gattamorta precisa el estatuto de la doctrina social: no es una ideología, no s
 
 [[bien_común]], [[solidaridad]], [[subsidiariedad]], [[dignidad_humana]], [[ley_natural]]
 
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencias amplias en los comunes, el éxito acumulativo, la subsidiariedad de las jerarquías y la responsabilidad; tensión por un horizonte secular que reestructura sistemas sin contar con la gracia
+
 ## Referencias
 
 - CEC §1877-1948

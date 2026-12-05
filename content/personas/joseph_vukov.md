@@ -30,7 +30,7 @@ En el Issue 19 de *Evangelization & Culture* firma la *Feature* «A Catholic Ant
 
 ## Relaciones
 
-[[unidad_alma_cuerpo]], [[gnosticismo]], [[reduccionismo]], [[imagen_de_dios]], [[creación_del_alma]], [[dignidad_humana]], [[antropología_teológica]], [[evangelización]]
+[[unidad_alma_cuerpo]], [[gnosticismo]], [[reduccionismo]], [[imagen_de_dios]], [[creacionismo_alma|creación del alma]], [[dignidad_humana]], [[antropología_teológica]], [[evangelización]]
 
 ## Ver también
 

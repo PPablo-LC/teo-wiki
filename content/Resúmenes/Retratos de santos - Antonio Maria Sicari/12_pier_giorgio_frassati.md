@@ -33,7 +33,7 @@ tags: ["resumen", "vocación_laical", "eucaristía", "caridad", "política", "ju
 - [[progresismo]] — en su época era «progresista» (radical, aplicaba Evangelio al pie de la letra, no admitía comodidades); hoy sería tachado de «reaccionario, integrista».
 - [[asociacionismo]] — tomó dirección círculo Cesare Balbo para regenerarlo; FUCI: propuso disolución para confluir en «juventud católica» amplia.
 - [[testimonio]] — Filippo Turati (socialista): «era realmente un hombre… joven y rico eligió trabajo y bien… creyente convencido… acto como cree, habla como siente, obra como predica».
-- [[providence]] / [[providencia_divina]] — confió en Dios aun en sufrimientos; «Cristo no muere».
+- [[providencia_divina]] — confió en Dios aun en sufrimientos; «Cristo no muere».
 - [[sacerdocio_bautismal]] — Turati describe palabras que Iglesia usa al consagrar ministros; «cristianos laicos son también sacerdotes por la fuerza de su mismo bautismo».
 
 ## 1. El problema de la identidad laical

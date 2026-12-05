@@ -104,6 +104,13 @@ Con N. T. Wright, Barron distingue la resurrección de las concepciones del Segu
 
 Levering señala el rendimiento teológico de esa insistencia: la resurrección permite entender la potencia transhistórica de la vida de Jesús y su señorío, y sostiene la entera arquitectura cristocéntrica y teocéntrica de su teología (cap. 3).
 
+### Según *Vivendo nella carne* (VNC)
+
+- **Muerte y resurrección sólo se dicen de Cristo.** «Morte e resurrezione si può dire soltanto di Cristo. E di coloro che lo seguono!»: no es un mito, es el cumplimiento de una vida concreta (cap. 14).
+- **La resurrección es exaltación de la carne.** No es evasión del tiempo y del espacio: es «la exaltazione della carne», la victoria sobre los límites desde dentro de ellos (cap. 13).
+- **Engendra un hombre nuevo.** La resurrección, reconocida, «genera un tipo nuovo, una figura nuova di uomo»; no repite lo viejo, inaugura una experiencia (cap. 12).
+- **El Resucitado vuelve a la experiencia.** La fe de los apóstoles no se apoya en una idea: es «la percezione di una Presenza dentro il presente» (cap. 12).
+
 ## Distinciones importantes
 
 - No es una reanimación (como la de Lázaro, que volvió a morir)

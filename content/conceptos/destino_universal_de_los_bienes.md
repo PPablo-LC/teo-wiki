@@ -75,6 +75,10 @@ León XIV desarrolla el destino universal de los bienes en los §§65-67 de *Mag
 - Supone la [[justicia_social]] y la [[solidaridad]]
 - Exige la práctica de la [[caridad]]
 
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en el mecanismo por el que el interés particular erosiona el recurso común; tensión porque descarta la exhortación moral como poco fiable y no menciona la caridad
+
 ## Ver también
 
 [[bien_común]], [[justicia_social]], [[solidaridad]], [[propiedad_privada]], [[bienes_temporales]], [[pobreza]], [[desprendimiento]], [[virtud_de_la_justicia]]

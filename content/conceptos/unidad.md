@@ -40,6 +40,13 @@ La unidad de la Iglesia se expresa en un solo cuerpo, un solo Espíritu, una sol
 
 Giussani aborda la unidad en el capítulo 2 (*Realidad de salvación*) y en la introducción a La Thuile (cap. 4): la unidad es la condición primera del abandono en la compañía, la unidad en la que se afirma la autoridad —el poder nuevo que ha entrado con Cristo y por eso con su Madre—, y la unidad hace del lugar un milagro. La unidad se despierta y se realiza por el Espíritu desde lo alto, y la unidad implica la libertad, que debe abrazarse y aceptarse.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **El milagro mayor es la unidad.** «Non esiste miracolo più grande che l'unità»: la unidad de voces y vidas atestigua lo que ninguna idea produce (cap. 14).
+- **La virginidad es el milagro de la unidad.** Sólo «l'amore consapevole alla presenza di Cristo» hace percibir todas las cosas «come coinvolte in unità» (cap. 14).
+- **La unidad no uniforma.** Exalta «l'individualità irriducibile, la personalità irriducibile» de cada uno en la misma pertenencia (cap. 14).
+- **La regla suprema de una sociedad.** «La regola suprema di una società, affinché viva bene, è che tutti i suoi cittadini tendano a fare la volontà di Dio»: sin ese fin, la unidad se vuelve organización (cap. 18).
+
 ## Relaciones doctrinales
 
 [[unidad_de_la_iglesia]], [[notas_de_la_iglesia]], [[iglesia]], [[iglesia_cuerpo_místico]], [[papa]], [[colegio_episcopal]], [[ecumenismo]], [[comunión]]

@@ -38,7 +38,7 @@ Los cristianos orientales tradicionalmente ven el *oikoumene* como varias iglesi
 
 La cultura no solo se refiere a lo heredado del pasado sino que es dinámica, fluida y de límites difusos. Una liturgia congelada en un momento puede ser defendida encarecidamente, pero eso no se debe confundir con expresar ante Dios quiénes somos como discípulos hoy.
 
-En la actualidad, la mayoría de los cristianos viven en situaciones multiculturales: el cristianismo es solo una opción entre otras. Esto se parece más al mundo que conocía [[Pablo_apóstol|Pablo]] de Tarso que al de nuestros abuelos. Negociar entre la visión de ritual como expresión de continuidad étnica y ritual como expresión de una decisión deliberada por el [[evangelio]] es una tarea urgente.
+En la actualidad, la mayoría de los cristianos viven en situaciones multiculturales: el cristianismo es solo una opción entre otras. Esto se parece más al mundo que conocía [[san_pablo|Pablo]] de Tarso que al de nuestros abuelos. Negociar entre la visión de ritual como expresión de continuidad étnica y ritual como expresión de una decisión deliberada por el [[evangelio]] es una tarea urgente.
 
 ### Whose Community?
 

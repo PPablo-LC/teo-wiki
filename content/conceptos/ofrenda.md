@@ -55,6 +55,13 @@ Por eso la ofrenda es «già l'esperienza di un possesso completo» (AED, 22, 43
 
 Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/16_capitulo_12_presentes_a_una_presencia.md`, `22_capitulo_18_la_santidad_la_cosa_mas_simple.md`.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **La ofrenda reconoce que todo es de Cristo.** «L'offerta è riconoscere che tutto è fatto di Cristo, "Tutto in Lui consiste"» (Col 1,17): no es un añadido, es el reconocimiento del fundamento (cap. 14).
+- **La palabra que une presente y futuro.** «La parola più intensamente espressiva nel nostro presente è la parola offerta»: ofrecer es reconocer la consistencia presente y gritar que se manifieste (cap. 14).
+- **La ofrenda implica dos factores.** «Il riconoscimento di ciò in cui la realtà consiste» y «il grido pieno di sicurezza e di amore che questo... si manifesti» (cap. 18).
+- **La madurez de ofrecer es abrazar.** «La maturità offrire è abbracciare»: ofrecer no es elegir lo agradable, sino abrazar la circunstancia que Dios da (cap. 18).
+
 ## Distinciones importantes
 
 - **Ofrenda material vs. ofrenda espiritual**: la primera son dones sensibles (pan, vino, dinero); la segunda es la entrega de la propia vida a Dios

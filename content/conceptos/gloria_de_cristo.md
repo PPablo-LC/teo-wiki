@@ -16,6 +16,13 @@ description: "La gloria propia de la persona del Verbo encarnado, manifestada en
 
 La gloria de Cristo es la manifestación plena de su divinidad en la humanidad santísima del [[verbo_divino|Verbo Encarnado]], que pertenece a Cristo por derecho propio en virtud de la [[unión_hipostática]]. Esta gloria, velada durante la vida terrena en el estado de [[kenosis|anonadamiento]], se manifiesta en la [[transfiguración]], se consuma en la [[resurrección_de_cristo|Resurrección]] y la [[ascensión_de_cristo|Ascensión]], y se ejerce perpetuamente en la sesión a la derecha del Padre. La gloria de Cristo es principio de la [[glorificación]] de los elegidos y fundamento de su señorío universal sobre la Iglesia y el cosmos.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **La gloria de Cristo es el esplendor de la realidad.** No es un añadido piadoso: es «Cristo che si svela ad ogni occhio, ad ogni sguardo e ad ogni cuore come la consistenza di ogni cosa» (cap. 14).
+- **La gloria no uniforma, exalta lo irrepetible.** «Non livella o pianifica tutte le cose quasi fossero un volto omogeneo, ma in ogni cosa esalta l'individualità irriducibile, la personalità irriducibile» (cap. 14).
+- **El trabajo es su eco.** «Il lavoro è l'eco della liturgia e l'espansione del mistero della salvezza», y la liturgia «dice l'essenza di tutta la realtà» (cap. 8).
+- **El milagro mayor es público.** Que un hombre «consacri a Cristo pubblicamente tutta la sua vita» es el milagro más grande que puede ocurrir en la historia, porque testimonia que Cristo es «lo splendore del mondo» (cap. 18).
+
 ## Ver también
 
 [[unión_hipostática]], [[transfiguración]], [[resurrección_de_cristo]], [[ascensión_de_cristo]], [[kenosis]], [[señorío_de_cristo]], [[gloria]], [[escatología]]

@@ -18,7 +18,7 @@ tags: ["resumen", "constutuciones de los legionarios de cristo-2020"]
 - [[comunidad_religiosa]]
 - [[caridad_fraterna]]
 - [[disciplina_religiosa]]
-- [[clausura_religiosa]]
+- [[clausura|clausura religiosa]]
 - [[corrección_fraterna]]
 - [[hábito_religioso]]
 - [[medios_de_comunicación]]
@@ -44,7 +44,7 @@ Para dar testimonio de la consagración y fomentar la [[vida_fraterna_religiosa]
 
 ### Clausura y silencio
 
-Observar la [[clausura_religiosa]] y fomentar en las casas un ambiente que facilite el silencio, la unión con Dios, la práctica de las virtudes, el estudio y la [[vida_común]].
+Observar la [[clausura|clausura religiosa]] y fomentar en las casas un ambiente que facilite el silencio, la unión con Dios, la práctica de las virtudes, el estudio y la [[vida_común]].
 
 ### Corrección fraterna
 

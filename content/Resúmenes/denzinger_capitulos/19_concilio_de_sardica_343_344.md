@@ -13,7 +13,7 @@ tags: ["resumen", "denzinger capitulos"]
 ## Conceptos básicos referenciados
 
 - [[primado_del_romano_pontífice]] — autoridad del papa como sucesor de Pedro
-- [[apelación_al_papa]] — derecho de apelar al obispo de Roma
+- [[apelación_canónica|apelación al papa]] — derecho de apelar al obispo de Roma
 - [[concilio]] — asamblea de obispos
 - [[juicio_eclesiástico]] — proceso canónico contra obispos
 - [[deposición]] —_remoción de un obispo de su sede
@@ -36,4 +36,4 @@ tags: ["resumen", "denzinger capitulos"]
 
 ## CONCILIO DE SARDICA, 343-344
 
-Cánones del Concilio de Sárdica (actual Sofía, Bulgaria) que establecen el derecho de [[apelación_al_papa]] para los obispos juzgados: el obispo de Roma puede ordenar la renovación del juicio y designar jueces. También se prohíbe nombrar un nuevo obispo en la sede mientras la apelación esté pendiente. La Carta Quod Semper confirma que todas las provincias deben acudir «a su cabeza, es decir, a la sede de Pedro Apóstol». Son textos fundamentales para el [[primado_del_romano_pontífice]].
+Cánones del Concilio de Sárdica (actual Sofía, Bulgaria) que establecen el derecho de [[apelación_canónica|apelación al papa]] para los obispos juzgados: el obispo de Roma puede ordenar la renovación del juicio y designar jueces. También se prohíbe nombrar un nuevo obispo en la sede mientras la apelación esté pendiente. La Carta Quod Semper confirma que todas las provincias deben acudir «a su cabeza, es decir, a la sede de Pedro Apóstol». Son textos fundamentales para el [[primado_del_romano_pontífice]].

@@ -12,7 +12,7 @@ tags: ["resumen", "evangelization and culture - 20 capitulos"]
 
 ## Conceptos básicos referenciados
 
-- [[icono]] — imagen que apunta a algo mayor, en el arte y en la fe
+- [[iconos|icono]] — imagen que apunta a algo mayor, en el arte y en la fe
 - [[idolatría]] — peligro de adorar la imagen en sí misma en lugar de lo que representa
 - [[arte]] — medio para elevar la mirada hacia lo trascendente
 - [[fe]] — la transformación en Cristo a través de la cruz

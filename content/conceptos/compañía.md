@@ -106,6 +106,13 @@ Elementos centrales en REG:
 - «Senza un'altra cosa che eccede il rapporto, il rapporto **non starebbe**»: la compañía se sostiene por algo que la excede (Tischreden 197, 08).
 - El primer encuentro es el mundo (el estupor del ser); en su vértice, Cristo (01).
 
+### Según *Vivendo nella carne* (VNC)
+
+- **En la compañía se busca a Cristo, no la compañía.** «Non è l'impegno con la compagnia... tu nella compagnia cerchi Cristo»; buscarse a sí mismos en ella la vuelve un club (cap. 3).
+- **La compañía es la tienda donde está Cristo.** La compañía «incomincia a diventare luogo rivelatore di Cristo» cuando se la vive puntando en ella la propia humanidad (cap. 3).
+- **La certeza de la realización está en la objetividad de la historia.** «La certezza della propria realizzazione sta nell'oggettività della storia con cui Dio si è reso Presenza»: no en el afecto subjetivo, sino en los hechos de una historia concreta (cap. 5).
+- **La historia es semilla, no fotografía.** «La storia è un seme che diventa pianta»: la compañía de hoy no es idéntica a la de ayer, pero es la misma historia objetiva (cap. 5).
+
 ## Distinciones importantes
 
 - **Compañía como medio vs. como fin**: La compañía es instrumento del camino hacia Cristo, método de la fe. Hacerla fin es el «equivoco» que la corrompe.

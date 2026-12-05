@@ -252,6 +252,10 @@ Dos consecuencias más. La humildad es **camino del conocimiento**: ningún cien
 
 Sheen enmarca todo esto en un diagnóstico cultural: la tendencia moderna a la afirmación del yo «has not produced much happiness, for the more the ego asserts itself, the more miserable it becomes»; la humildad no es popular porque se ha olvidado la grandeza de Dios, y al expandir el pequeño yo hacia el Infinito se ha hecho parecer trivial la verdadera infinitud divina.
 
+### Según *Show Us the Father* (SUF)
+
+Para Schadt, la humildad es «el fundamento de todas las virtudes» y casi sinónimo de magnanimidad (cap. 6). Su argumento literario: Tolkien no eligió a Aragorn, a Legolas ni a Faramir para llevar el Anillo porque, siendo valientes, les faltaba la humildad; quien cree poder manejar el poder de Dios por sí mismo es como Boromir, que acaba consumido por él. La humildad se obtiene abrazando humillaciones, que suelen llegar precisamente en la vida familiar: «la iglesia doméstica no es refugio frente a las humillaciones, sino lugar de purificación por ellas» (cap. 6). Y su paradoja culminante es José: el padre más oculto, del que no se conserva una palabra, es hoy quizá el padre más conocido de la historia.
+
 ## Distinciones importantes
 
 - **Humildad vs. magnanimidad**: no son opuestas sino complementarias; una inclina hacia abajo (conteniendo el apetito desordenado), la otra hacia arriba (empujando a empresas grandes por Dios)
@@ -275,9 +279,14 @@ La humildad se opone directamente a la [[soberbia]], primer pecado capital. Es r
 - [[kevin_mulaney_prudence_decisions]]
 - [[sean_glass_call_to_fortitude]]
 - [[tim_barry_the_strength_of_meekness]]
+- [[show_us_the_father]] — convergencia en la humildad como fundamento de la vida espiritual y en las humillaciones como camino; aporta la contraposición Frodo/Boromir y la paradoja de José, el padre oculto y glorificado (cap. 6)
+
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en que todo saber es modelo y en el reconocimiento del límite; tensión porque desemboca en el desconocimiento como actitud final y no en el misterio que se revela
 
 ## Ver también
-[[soberbia]], [[don_de_temor]], [[mansedumbre]], [[virgen_maría]], [[perfección_cristiana]], [[virtud_de_la_religión]], [[modestia]], [[magnanimidad]], [[humor]], [[san_felipe_neri]], [[g_k_chesterton]], [[ego]]
+[[soberbia]], [[don_de_temor]], [[mansedumbre]], [[virgen_maría]], [[perfección_cristiana]], [[virtud_de_la_religión]], [[modestia]], [[magnanimidad]], [[humor]], [[san_felipe_neri]], [[g_k_chesterton]], [[ego]], [[complejidad]]
 
 ## Referencias
 

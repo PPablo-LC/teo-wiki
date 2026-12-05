@@ -72,6 +72,13 @@ Barron recorre después las notas paulinas: la paciencia como señal de que no s
 
 El comentario del Instituto Juan Pablo II lee la encíclica como una rehabilitación del amor en su unidad —«el amor es una sola realidad, aunque con muchas y variadas manifestaciones»— y subraya que esa unidad es dinámica, no una armonía de ideas (cap. 20). Noriega muestra que el sentimiento es «una chispa inicial maravillosa» que sólo madura cuando el amor se convierte en «preocupación y cuidado por el otro» y busca su verdadero bien (DCE 6 y 17; cap. 21). Orsuto desarrolla la definición clásica de amistad —«*idem velle atque idem nolle*» (Salustio, *De coniuratione Catilinae* 20, 4)— hasta la comunión de voluntades con Cristo (Jn 15,14-15; cap. 20). Pérez-Soba precisa que todo amor humano es, en su origen, respuesta a un amor ofrecido: «como él nos ha amado primero, también el amor puede brotar como respuesta en nosotros» (DCE 1 y 17; cap. 22). La síntesis del volumen: el amor no se define por la intensidad del afecto sino por su capacidad de buscar el bien del amado y de comprometer al hombre entero (caps. 21-22).
 
+### Según *Vivendo nella carne* (VNC)
+
+- **Amar es acoger.** «La libertà è amore, la vera libertà è l'amare. Proprio per questo amare è innanzitutto accogliere; altrimenti diventa pretendere, pretesa»: la pretensión crea el amor como exigencia de sí (cap. 9).
+- **Elegir el objeto del amor.** «Non siamo esortati a non amare, ma a scegliere l'oggetto del nostro amore» (Agustín): el problema no es amar más o menos, sino qué se ama (cap. 9).
+- **El amor es forma del vínculo.** El vínculo con Cristo ocurre dentro del tiempo y del espacio y coincide con el vínculo con el otro: no hay amor a Dios sin amor concreto (caps. 6-7).
+- **Amar en cada cosa y sobre toda cosa.** La oración litúrgica «amandoti in ogni cosa e sopra ogni cosa» expresa el amor como apertura a la totalidad que permite amar cada singularidad (cap. 5).
+
 ## Relaciones doctrinales
 
 [[caridad]], [[virtudes_teologales]], [[virtud_de_la_caridad]], [[amor_conyugal]], [[amor_propio]], [[unión_transformante]]

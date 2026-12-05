@@ -223,6 +223,10 @@ de lejos», fruto y don sobreabundante de un amor que tiene en Dios su origen y
 su destino. La familia así fundada es una morada para la esperanza: «porque nos
 ha nacido un niño, se nos ha dado un hijo» (Is 9).
 
+### Según *Show Us the Father* (SUF)
+
+La familia es, en este libro, «micro iglesia» y «icono de la Trinidad»: «la familia humana es una versión creada de la Trinidad, y está ordenada por Dios para lanzar a la humanidad a la realidad increada de Dios» (cap. 6). La comunión familiar recuerda perpetuamente el amor eterno de las tres Personas y es el vínculo que une a los hijos con su patria. De ahí la tesis estratégica: «si el mundo ha de convertirse, la Iglesia debe renovarse; si la Iglesia […] la familia; y si la familia, el padre» (cap. 1). El lugar donde esa comunión se vuelve visible es la mesa: la cena familiar es símbolo del altar y la reunión de la familia, símbolo de la Iglesia (cap. 5).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[matrimonio]], [[iglesia_doméstica]], [[santuario_de_la_vida]], [[bien_común]], [[subsidiariedad]], [[educación_de_los_hijos]]
@@ -235,6 +239,7 @@ Se relaciona con [[matrimonio]], [[iglesia_doméstica]], [[santuario_de_la_vida]
 - [[sean_glass_call_to_fortitude]]
 - [[stewart_teaching_kids_gospels]] — convergencia en la familia como iglesia doméstica; aporta testimonios contemporáneos y estrategias prácticas de lectura evangélica familiar, integrando la liturgia del día en la vida doméstica
 - [[familiaris_consortio]]
+- [[show_us_the_father]] — convergencia en la familia como iglesia doméstica e imagen de la Trinidad; aporta la centralidad de la cena familiar como signo del altar y el diagnóstico de la «micro iglesia» como clave de la renovación eclesial
 
 ## Analizado en contexto cultural
 

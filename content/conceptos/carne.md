@@ -33,6 +33,13 @@ El término bíblico «carne» (*basar* en hebreo, *sarx* en griego) no designa 
 
 Royo Marín dedica un capítulo completo a la lucha contra la propia carne (Parte III, Libro I, Cap. 4). La describe como un enemigo interno mil veces más terrible que el mundo y el demonio. Señala que la carne nos hace guerra de dos modos: por su horror instintivo al sufrimiento y por su afán insaciable de gozar. Propone remedios como la huida de las ocasiones, la consideración de la dignidad del cristiano, el recuerdo de la pasión de Cristo, la oración y los sacramentos.
 
+### Según *Vivendo nella carne* (VNC)
+
+- **El cristianismo es la religión más materialista.** «Pur vivendo nella carne, noi viviamo nella fede del figlio di Dio» (Gal 2,20): lo espiritual no se dice sin la carne, y «l'esperienza dell'uomo è fatta di carne e di spirito» (cap. 1).
+- **La carne como lugar del conocimiento de Dios.** El mundo creado —«di sassi e di terra... di tempo e di spazio»— es el punto de partida material desde el que se comprende a Dios y a Cristo (cap. 1).
+- **La carne es el lugar del encuentro.** El encuentro con Cristo «avviene nella realtà umana in forma umana»: no hay acceso a Él fuera de la humanidad concreta (cap. 3).
+- **La carne exaltada.** La resurrección «è l'esaltazione della carne»: no evasión del cuerpo, sino su cumplimiento (cap. 13).
+
 ## Distinciones importantes
 
 - La «carne» en sentido paulino no equivale al cuerpo material, sino a la naturaleza humana caída y rebelde.

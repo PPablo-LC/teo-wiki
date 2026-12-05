@@ -115,6 +115,10 @@ Su aportación más original es el desplazamiento del misterio: «What is myster
 
 (LIWL, 21_pain_and_suffering 46_suffering)
 
+### Según *Show Us the Father* (SUF)
+
+El libro no idealiza el dolor: lo atraviesa. El autor narra la discapacidad cerebral de su hija, el despido y el cáncer, y formula la tentación común —«¿Dios está contra nosotros?»— para responder que en toda prueba se libra la batalla por confiar en que Dios es Padre (caps. 1 y 4). Su corrección teológica más importante está en el capítulo 4: «Dios Padre no mató a su Hijo. Lo matamos nosotros»; el Hijo se ofreció libremente, y Dios sana la herida haciéndose el más herido. La escena culminante es Anna Marie, consolada tras una burla, mirando el crucifijo: «creo que ya entiendo… me toca sufrir con Jesús… y eso me hace feliz» (cap. 7).
+
 ## Distinciones importantes
 
 - Sufrimiento como castigo vs. sufrimiento como prueba
@@ -135,6 +139,7 @@ Se relaciona con [[cruz]], [[pasión_de_cristo]], [[redención]], [[dolor]], [[p
 - [[john_wissler_leading_with_charity]]
 - [[sean_glass_call_to_fortitude]]
 - [[clarkson_gospels_human_suffering]] — convergencia en el sentido redentor del sufrimiento; aporta perspectiva de la belleza como teodicea y el valor del lamento
+- [[show_us_the_father]] — convergencia en el valor redentor del sufrimiento unido a Cristo y en la corrección de la imagen de un Padre que castiga; aporta el testimonio familiar y la escena de Anna Marie ante el crucifijo (cap. 7)
 
 ## Ver también
 [[cruz]], [[pasión_de_cristo]], [[redención]], [[dolor]], [[prueba]], [[job]], [[siervo_de_yahvé]]

@@ -14,7 +14,7 @@ tags: ["resumen", "evangelization and culture - 10"]
 
 - [[lectura_espiritual]] — la lectura como visión de la plenitud
 - [[fe_y_belleza]] — Mt 5,8: los limpios de corazón verán a Dios
-- [[icono]] — el icono nos mira; el ídolo congela la mirada
+- [[iconos|icono]] — el icono nos mira; el ídolo congela la mirada
 - [[virtud_de_la_estudia]] — el trabajo del alma
 - [[lectio_divina]] — «¿Cómo lees?» (Lc 10,26)
 

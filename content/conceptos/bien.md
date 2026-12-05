@@ -65,6 +65,10 @@ Se relaciona con [[felicidad]], [[virtudes]], [[libertad]], [[ley_natural]],
 [[ley_moral_natural]], [[acto_humano]], [[cristo]], [[vocación]],
 [[persona]], [[deseo]], [[amor]].
 
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en la deriva que erosiona los criterios morales y en la necesidad de criterios absolutos; tensión porque el análisis sistémico no puede fundamentar por qué algo es bueno
+
 ## Ver también
 
 [[felicidad]], [[virtudes]], [[libertad]], [[ley_natural]],

@@ -196,9 +196,13 @@ De ahí la práctica: decir la verdad aunque duela, como los apóstoles, Padre P
 
 Se relaciona con [[libertad_humana]], [[justicia]], [[caridad]], [[conciencia_moral]], [[ley_natural]], [[libertad]], [[entendimiento]] y la exigencia de verdad como estructura de la vida humana en SR.
 
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en el «no distorsionarás la información» y en la crítica del lenguaje que oculta la realidad; tensión por una verdad funcional, medida por sus efectos y no por su conformidad con el ser
+
 ## Ver también
 
-[[libertad_humana]], [[justicia]], [[caridad]], [[conciencia_moral]], [[humor]], [[sátira]]
+[[libertad_humana]], [[justicia]], [[caridad]], [[conciencia_moral]], [[humor]], [[sátira]], [[paradigma]]
 
 ## Referencias
 

@@ -73,17 +73,30 @@ Sheen contempla la Pasión como el gran caso de prudencia práctica: «The great
 
 El capítulo ofrece además una antropología de la prudencia como gobierno del amor. El entendimiento rebaja el objeto a su medida; la voluntad, en cambio, «always goes out to meet the object» (CJC, `23_prudence.md`): si amas algo te elevas a su nivel, y «As our loves are, that we are». De ahí que la formación del carácter sea «fundamentally the inculcation of proper ideals» y que Sheen explique la crisis educativa del mundo por haber desligado la moral de todo amor más noble que el amor propio. En esa pedagogía, María es el ideal concreto que hace posible la templanza de los jóvenes, y la civilización se mide por lo que hace con la mujer: «The level of any civilization is the level of its womanhood».
 
+### Según *Conversaciones Cruciales* (CC)
+
+CC aporta una prudencia de la deliberación y de la palabra. En la deliberación, la regla es **decidir cómo decidir** antes de discutir el fondo: determinar quién decide, con qué método —jerarquía, consulta, votación, consenso— y con qué plazo, porque la mayor parte de los conflictos no nacen de la decisión sino de expectativas distintas sobre el procedimiento (cap. 9). En la palabra, la **prudencia verbal** del método ANIME pide no exagerar, no recurrir a absolutos («siempre», «nunca») ni a adjetivos injuriosos, y decir lo que se quiere decir con la menor carga innecesaria (cap. 7); el **Contraste** —qué no se pretende y qué sí— es su complemento (cap. 5).
+
+Esto es aplicación concreta de la *recta ratio agibilium* a los singulares contingentes (CEC §1806; SmTh II-II q.47): el prudente no solo elige el fin bueno, sino el modo y el momento de proponerlo. La obra acierta al mostrar que la torpeza en el modo puede arruinar un consejo recto.
+
+Su límite es el de siempre: la prudencia que describe es **táctica**, orientada a que la conversación funcione. No incluye la referencia al fin último, ni el juicio sobre la licitud del medio, ni la posibilidad de que lo prudente sea callar por caridad o denunciar aunque el vínculo se rompa. Sin esos elementos, la «prudencia verbal» puede degenerar en retórica.
+
 ## Relaciones doctrinales
 
 Ver artículo principal: [[virtud_de_la_prudencia]]
 
-## Ver también
+## Analizado para
 
-[[virtud_de_la_prudencia]], [[virtudes_cardinales]], [[virtudes_infusas]], [[don_de_consejo]], [[imprudencia]], [[negligencia]], [[astucia]], [[humor]]
+- [[conversaciones_cruciales_analisis]] — convergencia en la deliberación sobre el modo y el momento (decidir cómo decidir, prudencia verbal, Contraste); cautela: prudencia táctica, sin referencia al fin último ni a la licitud del medio
 
 ## Analizado en contexto cultural
 
+- [[pensando_en_sistemas]] — convergencia en la previsión ante los retrasos («más vale prevenir que curar») y en el discernimiento del verdadero bien del sistema; tensión por una prudencia puramente técnica, sin referencia al fin último ni a la ley moral
 - [[caperucita_roja]] — ausencia total de prudencia como defecto capital; imprudencia paradigmática
+
+## Ver también
+
+[[virtud_de_la_prudencia]], [[virtudes_cardinales]], [[virtudes_infusas]], [[don_de_consejo]], [[imprudencia]], [[negligencia]], [[astucia]], [[humor]]
 
 ## Referencias
 

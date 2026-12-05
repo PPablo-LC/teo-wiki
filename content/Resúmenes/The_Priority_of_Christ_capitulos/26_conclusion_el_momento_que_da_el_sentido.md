@@ -14,7 +14,7 @@ tags: ["resumen", "cristología", "encarnación", "icono", "santidad", "postlibe
 
 - [[encarnación]] — radicalidad olvidada por la escolástica decadente
 - [[prioridad_de_cristo]] — Jesús sitúa a la filosofía, la ética y la cultura
-- [[icono]] — los santos como imágenes vivas de Jesús
+- [[iconos|icono]] — los santos como imágenes vivas de Jesús
 - [[cuerpo]] — conocimiento de Dios «a través de los pies», encarnado y corporal
 - [[crucifixión]] — el Cristo que unge los ojos enfermos de pecado
 - [[resurrección]] — el Señor crucificado y resucitado como salida

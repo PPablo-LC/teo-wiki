@@ -16,7 +16,7 @@ tags: ["resumen", "libertad", "conciencia", "psicología", "culpa", "responsabil
 - [[conciencia]] — ley moral que guía
 - [[culpa]] — proyectada fuera o debajo
 - [[responsabilidad]] — lo que hace al hombre hombre
-- [[jung]] — crítica a la psicología sin espíritu
+- [[carl_gustav_jung|Jung]] — crítica a la psicología sin espíritu
 - [[dostoievski]] — la profecía del dictador
 
 ## El rompecabezas y el barco

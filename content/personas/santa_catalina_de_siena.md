@@ -2,13 +2,13 @@
 type: Persona
 title: "Santa Catalina de Siena"
 tags: ["personas", "santas", "mística", "doctora_de_la_iglesia"]
-timestamp: 2026-11-07
+timestamp: 2026-12-05
 description: "Catalina de Siena (1347–1380), virgen, mística, doctora de la Iglesia, copatrona de Europa y de Italia."
 ---
 # Santa Catalina de Siena
 
 > Área: Personas / Santas
-> Última actualización: 2026-11-07
+> Última actualización: 2026-12-05
 
 ## Contexto histórico
 
@@ -50,6 +50,22 @@ Mons. Tihámer Tóth la propone como ejemplo del sentido cristiano del sufrimien
 
 La lección que Tóth extrae es que Dios no abandona al alma probada: la prueba no la destruye, sino que la talla, como el cincel al mármol. El sufrimiento no se busca por sí mismo —«No has de buscar el sufrimiento; pero si viene, míralo a la cara con la frente levantada»—, sino que se recibe como medios que la Providencia ordena al bien definitivo.
 
+### Según *Saint Catherine of Siena* (SCS)
+
+Paul Murray, dominico y teólogo espiritual, dedica a Catalina una biografía teológica cuyo subtítulo es ya su tesis: *mística de fuego, predicadora de libertad*. No es edición de textos ni relato cronológico, sino un recorrido por la **libertad** cateriniana en tres partes —de la esclavitud a la libertad, el fuego y la sombra del yo, y el lema dominico «Laudare, Benedicere, Praedicare»—. Catalina es, para Murray, **apóstol antes que escolástica** —«una *Summa* incendiada»—, y el hilo de toda su obra es la convicción de Jn 8,32: «la verdad os hará libres»; Congar veía en esa «mezcla de verdad y libertad» una gracia propia de la Orden de Predicadores, a la que Catalina se vinculó sin entrar en clausura (parte III, introducción).
+
+**La libertad «que es mujer».** Murray subraya el escándalo de su libertad de movimiento: una laica que recorre Siena, escribe a papas y señores y no se deja encerrar provoca murmuraciones; frente a la «señora Pobreza» de Francisco, Catalina personifica «la libertad, que es mujer» (*la libertà, che è donna*; cap. 1). Su antropología es concreta: las tres potencias —memoria, entendimiento y voluntad— son las tres puertas del alma, y la voluntad es la puerta fuerte, el «tesoro» que ni el demonio ni los hombres pueden arrebatar (cap. 2).
+
+**Del miedo a la libertad.** Frente a los tres enemigos clásicos —mundo, carne y demonio—, Catalina diagnostica en la raíz el **miedo**: «¡Oh, qué peligroso es ese miedo! Corta los brazos del santo deseo. Nos ata y nos impide conocer la verdad» (cap. 2). Lo llama casi siempre «temor servil», el que esclaviza, y por eso desea ver a Gregorio XI «libre de temor servil» y con solo «temor santo»; el «viento del miedo» convierte los árboles de amor en árboles de muerte y llega a hacernos temer la propia sombra. La respuesta no es la dureza, sino la [[misericordia]] —«la más suave de las madres»— y la [[paciencia]], «la virtud que nunca es vencida»: «¡No más miedo!», escribe a Costanza Soderini.
+
+**Las dos libertades.** El capítulo sobre Pico della Mirandola confronta la *Oratio de hominis dignitate* —el hombre «libre y soberano escultor de ti mismo»— con la libertad que nace del *fiat* de María y se recibe como don: «Te hago libre, para que no estés sujeto sino a mí» (cap. 3). Murray cierra la comparación con Franzen —«la libertad no es suficiente»— y con Marianne Moore: «no eres libre hasta que te ha hecho cautivo la creencia suprema».
+
+**Autoconocimiento y sombra.** El doble mandato —«nunca dejes el conocimiento de ti misma» y «abre el ojo de tu mente y mira dentro de mí»— articula la parte II: el yo no se conoce mirándose a solas, sino en el «espejo suave de Dios» (parte II, introducción). La revelación «tú eres la que no es y yo soy el que es» no anula al yo: lo sitúa. Murray describe la «noche del autoconocimiento», la purificación del apego, la distinción entre el odio de sí y el odio del pecado, y ordena el material en nueve imágenes —celda, fuente, mar pacífico, sepulcro, establo, noche, pozo, círculo completo y casa— (cap. 4). El diálogo con [[carl_gustav_jung|Jung]] es el más arriesgado: la [[sombra_psicológica|sombra]], la [[proyección]] y la individuación se comparan con la doctrina cateriniana del pecado como no-ser ([[mal|privatio boni]]); hay acuerdo en reconocer la sombra y en no juzgar al prójimo, pero Murray marca el límite de la comparación: Jung no tiene doctrina del pecado y Catalina no tiene individuación (cap. 5).
+
+**Alabar, bendecir, predicar.** La parte III lee el lema dominico como tres «libertades *para*» (parte III, introducción): **alabar** —la oración como asombro, «¡Oh suavidad del amor!», «¡Oh amante loco!», el Oficio Divino aprendido milagrosamente—; **bendecir** —la [[afabilidad]] que reanima a los desanimados, «tendrás un nombre»—; y **predicar** —María Magdalena «apóstol de los apóstoles», las cartas como púlpito, las cartas a [[gregorio_xi|Gregorio XI]] y a Urbano VI, «la Roca viva», y la [[justicia]] que necesita [[misericordia]]—. La libertad culmina en servicio: «dar fruto en otras almas» (caps. 6-8).
+
+**Cautelas.** La libertad como hilo único del corpus es la tesis interpretativa de Murray, no un juicio magisterial; el recurso a categorías junguianas es comparativo y él mismo señala sus límites; y las páginas sobre «mi propio sexo» o el deseo de predicar «disfrazada de hombre» han de leerse en la sociedad del siglo XIV, sin convertir el dato en programa. La frase «el amor de mí no puede existir en el infierno» es una expresión mística del amor divino que no se contiene ante el mal, no un enunciado sobre la suerte de los condenados.
+
 ## Distinciones importantes
 
 - **Teología simbólica, no escolástica**: Catalina no construye un sistema, sino que piensa con imágenes (el puente, el mar, la sangre, el espejo), que expresan una experiencia mística real y no un mero adorno literario (PP).
@@ -60,6 +76,10 @@ La lección que Tóth extrae es que Dios no abandona al alma probada: la prueba 
 
 [[mujer]], [[paz]], [[educación_para_la_paz]], [[diálogo]], [[cristo_puente]], [[sangre_de_cristo]], [[éxtasis]], [[sufrimiento]], [[providencia]]
 
+## Analizado para
+
+- [[saint_catherine_of_siena]] — convergencia en la libertad como don restaurado por Cristo, en el miedo como raíz de la esclavitud y en el lema dominico como servicio; cautela: la lectura de la libertad como hilo único es tesis del autor y el diálogo con Jung es comparativo, no doctrinal
+
 ## Ver también
 
 [[santa_brígida_de_suecia]], [[asi_mueren_los_santos]], [[mística]], [[providencia]], [[sufrimiento]], [[tentación]]
@@ -69,3 +89,4 @@ La lección que Tóth extrae es que Dios no abandona al alma probada: la prueba 
 - JPII, *Muj 22: El testimonio de Santa Catalina de Siena*, Ángelus 12-II-1995.
 - A. M. Sicari, *Así mueren los santos*, cap. III (Rialp, 2020).
 - JvC, Mons. Tihámer Tóth, *El joven de carácter*, cap. III.
+- P. Murray, OP, *Saint Catherine of Siena: Mystic of Fire, Preacher of Freedom*, 2019 (SCS), caps. 1-8 y las introducciones a las partes II y III.

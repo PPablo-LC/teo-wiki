@@ -45,9 +45,13 @@ GS 37: El progreso altamente beneficioso para el hombre también encierra «gran
 
 Se relaciona con [[medio_ambiente]], [[creación]], [[ecología_humana]], [[destino_universal_de_los_bienes]], [[desarrollo_sostenible]], [[administración_de_la_creación]]
 
+## Analizado en contexto cultural
+
+- [[pensando_en_sistemas]] — convergencia en los límites del crecimiento y en la conversión de recursos renovables en no renovables; tensión porque la creación aparece como reserva de recursos y no como don recibido
+
 ## Ver también
 
-[[medio_ambiente]], [[creación]], [[ecología_humana]], [[desarrollo_sostenible]]
+[[medio_ambiente]], [[creación]], [[ecología_humana]], [[desarrollo_sostenible]], [[límites_del_crecimiento]]
 
 ## Referencias
 

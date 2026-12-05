@@ -13,7 +13,7 @@ tags: ["resumen", "cruzando el umbral de la esperanza"]
 ## Conceptos básicos referenciados
 
 - [[nueva_evangelización|nueva evangelización]] — anuncio renovado ante los retos del mundo contemporáneo
-- [[in_statu_missionis|in statu missionis]] — la Iglesia entera en estado de misión
+- [[iglesia_misionera|in statu missionis]] — la Iglesia entera en estado de misión
 - [[evangelii_nuntiandi|Evangelii nuntiandi]] — exhortación de Pablo VI, interpretación del magisterio conciliar
 - [[redemptoris_missio|Redemptoris missio]] — encíclica: nueva primavera de la evangelización
 - [[areópagos_modernos|modernos areópagos]] — ciencia, cultura y medios de comunicación como nuevos púlpitos
@@ -22,7 +22,7 @@ tags: ["resumen", "cruzando el umbral de la esperanza"]
 
 El gran relanzamiento de la evangelización nunca ha estado ausente («¡Ay de mí si no predicase el Evangelio!», 1 Cor 9,16). El Papa recorre su historia: la misteriosa llamada que llevó a Pablo a Europa (Hch 16), el discurso del areópago ateniense —fracaso aparente ante la mención de la Resurrección— y su santa obstinación hasta Roma; las comunidades nacidas de sus cartas; la época heroica de Ignacio de Antioquía y Policarpo. Evangelizar es kérygma y catequesis, pero también la reflexión teológica de los Padres y la obra de los concilios, surgidos para expresar la verdad revelada en lenguaje convincente para la civilización helénica.
 
-En el primer milenio, el encuentro con los pueblos migrantes trajo también el arrianismo; destacan Cirilo y Metodio, apóstoles y padres de la cultura eslavas en nombre de la unidad entre Oriente y Occidente. A fines del XV, desde España y Portugal, la Providencia abrió América mientras la Iglesia perdía pueblos al norte de los Alpes; hacia Oriente trabajaron Francisco Javier y Mateo Ricci (inculturación en China); el «pequeño rebaño» asiático muestra vitalidad fruto de la persecución (Corea, Vietnam, China). La Iglesia está *[[in_statu_missionis|in statu missionis]]*: África se vuelve continente de vocaciones mientras decrecen en Europa.
+En el primer milenio, el encuentro con los pueblos migrantes trajo también el arrianismo; destacan Cirilo y Metodio, apóstoles y padres de la cultura eslavas en nombre de la unidad entre Oriente y Occidente. A fines del XV, desde España y Portugal, la Providencia abrió América mientras la Iglesia perdía pueblos al norte de los Alpes; hacia Oriente trabajaron Francisco Javier y Mateo Ricci (inculturación en China); el «pequeño rebaño» asiático muestra vitalidad fruto de la persecución (Corea, Vietnam, China). La Iglesia está *[[iglesia_misionera|in statu missionis]]*: África se vuelve continente de vocaciones mientras decrecen en Europa.
 
 No hay motivo para derrotismo: si el mundo no es católico confesionalmente, está penetrado por el Evangelio. Pero existe una poderosa antievangelización; por eso *Redemptoris missio* habla de modernos areópagos —ciencia, cultura, medios de comunicación, élites intelectuales—. La [[evangelii_nuntiandi|Evangelii nuntiandi]] de Pablo VI interpretó el magisterio conciliar; la nueva evangelización responde a los nuevos retos, sin nada que ver con restauración ni proselitismo: la Iglesia «es por naturaleza misionera» (*Ad Gentes* 2).
 

@@ -27,7 +27,7 @@ tags: ["resumen", "summa theologiae"]
 - [[persona_del_padre]], [[persona_del_hijo]], [[verbo_divino]], [[imagen_del_hijo]]
 - [[espíritu_santo]]
 - [[creación]], [[ex_nihilo]]
-- [[mal]], [[privatio_boni]]
+- [[mal]] (*privatio boni*)
 - [[ángeles]], [[naturaleza_angélica]], [[conocimiento_angélico]], [[voluntad_angélica]]
 - [[pecado_de_los_ángeles]], [[demonio]], [[pena_de_los_demonios]]
 - [[obra_de_los_seis_días]], [[cuerpos_celestes]]
@@ -102,7 +102,7 @@ El Doctor de la verdad católica tiene por misión no sólo ampliar y profundiza
 
 - **Q.44–45 — Creación**: [[creación]] es hacer algo de la nada; solo Dios puede crear; la creación es común a toda la Trinidad.
 - **Q.46 — Principio de duración**: El mundo no existió siempre; comenzó por libre voluntad de Dios.
-- **Q.47–48 — Diversificación y el mal**: La multitud de criaturas proviene de la intención divina; el [[mal]] es [[privatio_boni|privación del bien]], no naturaleza; se divide en pena y culpa.
+- **Q.47–48 — Diversificación y el mal**: La multitud de criaturas proviene de la intención divina; el [[mal]] es privación del bien, no naturaleza; se divide en pena y culpa.
 - **Q.49 — Causa del mal**: Dios no es causa del mal de culpa; el mal no puede subsistir sin sujeto bueno.
 
 ### Los ángeles y los demonios

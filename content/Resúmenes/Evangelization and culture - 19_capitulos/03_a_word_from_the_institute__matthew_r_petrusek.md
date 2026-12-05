@@ -16,7 +16,7 @@ tags: ["resumen", "evangelization and culture - 19 capitulos"]
 - [[persona_humana]] — confundir la IA con la humanidad es y será siempre un error categorial
 - [[unidad_alma_cuerpo]] — todos somos una unidad de cuerpo y alma
 - [[alma]] — la IA no tiene alma, y nosotros sí; el alma no pertenece al reino del tiempo y del espacio
-- [[creación_del_alma]] — crear o reemplazar el alma es prerrogativa exclusiva del Creador
+- [[creacionismo_alma|creación del alma]] — crear o reemplazar el alma es prerrogativa exclusiva del Creador
 - [[imagen_de_dios]] — somos cuerpos con alma creados a imagen y semejanza de Dios
 - [[pecado]] — todos estamos caídos
 - [[salvación]] — todos estamos invitados a romper las cadenas del pecado y de la muerte entrando en relación con el Señor crucificado y resucitado y su Iglesia

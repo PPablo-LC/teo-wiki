@@ -14,7 +14,7 @@ tags: ["resumen", "la vocacion explicada - san juan pablo ii"]
 
 - [[espiritualidad_mariana|los jóvenes y María]] — portadora de juventud y belleza que no pasan jamás
 - [[humildad_de_maría|Maestra en Caná]] — «Haced lo que Él os diga»: secreto más profundo de su vida
-- [[fiat_maría|el sí de María]] — «He aquí la esclava del Señor»: momento de su vocación
+- [[fiat|el sí de María]] — «He aquí la esclava del Señor»: momento de su vocación
 - [[maternidad_espiritual|María Madre acogida «en su casa»]] — invitación a abrirla corazones y conciencias
 
 ## Contenido

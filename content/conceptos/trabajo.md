@@ -101,6 +101,17 @@ Los **remedios** son dos, y su distinción es la clave del capítulo. El económ
 
 (LIWL, 38_why_work_is_boring 47_prayer)
 
+### Según *Vivendo nella carne* (VNC)
+
+- **El trabajo es liturgia.** «Il lavoro è liturgia», y la liturgia «è il lavoro più grande, proprio perché porta inscritto... il racconto di ciò che essa è»: el trabajo dice la esencia de toda la realidad (cap. 8).
+- **El trabajo es caridad.** «Il lavoro diventa carità: servire il cammino dell'uomo perché cammini... verso il suo destino» (cap. 8).
+- **Colaboración a la redención.** «Con la grazia operante del disegno di Dio, il lavoro riempie lo spazio tra la resurrezione di Cristo e la resurrezione finale» (cap. 18).
+- **Hasta el trabajo que hiere es ofrenda.** «L'offerta in un lavoro che ti ferisce è più grande»: aceptar la circunstancia que duele como parte del designio es ofrecer más que lo agradable (cap. 18).
+
+### Según *Show Us the Father* (SUF)
+
+El secreto 5 sostiene que la identidad no se deriva de la ocupación: «en el trabajo —me guste o no— soy reemplazable; en casa, como esposo y padre, soy irreemplazable» (cap. 5). El trabajo es siervo de la familia y no al revés; su fin es alimentarla temporal y espiritualmente (Jn 6,27), y «el trabajo es la recaudación de fondos de nuestro ministerio: la familia» (cap. 5). Denuncia la distracción laboral —el «Anillo Único» de Tolkien que ata desde el teléfono— y el respeto humano que busca ser notado en vez de ser conocido por Dios. Su modelo es José, *tekton*, que con el salario reunía el alimento y con el alimento reunía a la familia en torno a la mesa (cap. 5).
+
 ## Distinciones importantes
 
 - Trabajo creador (Gén 2,15) vs. trabajo fatigoso (Gén 3,17-19)
@@ -116,6 +127,10 @@ Se relaciona con la [[creación]], el [[descanso_sabático]], la [[justicia_soci
 
 - [[morir-con-cero]] — convergencia en la crítica al trabajo excesivo que impide vivir; tensión por la visión puramente instrumental del trabajo, sin dimensión vocacional ni de participación en la obra creadora de Dios
 - [[corazon_de_amicis]] — convergencia en la dignidad del trabajo manual («el trabajo no ensucia»), en la prioridad del trabajador sobre el producto y en la constancia como camino de excelencia; tensión por un trabajo ordenado al deber cívico y familiar, sin dimensión vocacional, redentora ni escatológica.
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en el trabajo como servicio y colaboración con Dios (Caná); aporta la distinción identidad/ocupación, la crítica de la distracción laboral y la cadena salario-alimento-mesa familiar en José (cap. 5)
 
 ## Ver también
 

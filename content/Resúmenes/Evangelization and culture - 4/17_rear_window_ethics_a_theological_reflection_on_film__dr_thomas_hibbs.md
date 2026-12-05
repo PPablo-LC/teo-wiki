@@ -14,7 +14,7 @@ tags: ["resumen", "evangelization_and_culture", "cine", "ética"]
 
 - [[ética]] — la ética de la contemplación cinematográfica
 - [[cine]] — tres películas como escuela de percepción moral
-- [[icono]] — la diferencia entre ídolo e ícono en Marion
+- [[iconos|icono]] — la diferencia entre ídolo e ícono en Marion
 
 ## Contenido
 

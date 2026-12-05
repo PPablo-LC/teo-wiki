@@ -75,6 +75,12 @@ Elementos centrales en REG:
 - **Cristo da el nombre del Misterio** ([[johann_adam_möhler]]): la primera dimora del hombre es el rapporto con Cristo (08).
 - El misterio del «**più**»: el Misterio se percibe como respuesta a la [[melancolía]]; se reconoce su existencia ante todo en la oración (Tischreden 99, 11).
 
+### Según *Vivendo nella carne* (VNC)
+
+- **El misterio no se esconde: se revela.** «È mistero non perché si nasconde, è mistero perché si rivela... il nascosto che si rivela»: no es lo incomprensible, sino lo que se da a conocer (cap. 9).
+- **Cristo nombra el Misterio.** «Cristo ha portato il miracolo di chiamare Gesù di Nazareth il Mistero che fa tutte le cose»: sin el nombre concreto, el misterio queda sin rostro (cap. 9).
+- **El misterio se da dentro de la carne.** No hay acceso al Misterio fuera de la realidad concreta: el cristianismo es «la religione più materialista» (cap. 13).
+
 ## Distinciones importantes
 
 - **Misterio en la Biblia vs. misterios paganos**: el misterio bíblico no es esotérico ni iniciático; es un secreto divino revelado públicamente en Cristo y accesible por la fe.

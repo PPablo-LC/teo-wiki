@@ -29,6 +29,10 @@ La paternidad divina se revela progresivamente. Yahveh es padre de Israel en el 
 
 Jesús revela a Dios como Padre en un sentido único: «Abba» *Mc 14,36*, distinguiendo «mi Padre» de «vuestro Padre» *Mt 7,21* *11,27 p*. Es el Hijo único, que penetra los secretos del Padre y los revela *Mt 11,25ss*. Los primeros teólogos explicitan esta revelación: hay en Dios un misterio de paternidad trascendente y eterna. Por la fe bautismal, los hombres son adoptados como hijos *Gal 4,5ss* *Rom 8,14-17* y pueden llamar a Dios «Abba, Padre». La vida filial se expresa en la oración y en la caridad fraterna *1Jn 5,1*.
 
+### Según *Show Us the Father* (SUF)
+
+La exégesis del libro se apoya en dos versículos que ya sostienen este artículo. El primero, Ef 3,14-15: «doblo mis rodillas ante el Padre de nuestro Señor Jesucristo, de quien toma nombre toda paternidad en el cielo y en la tierra»; de ahí concluye que «el padre humano es nombrado y reclamado a imagen del Padre eterno» (cap. 1). El segundo, la doble profecía de Malaquías 4,6 y Lucas 1,17: la última palabra del Antiguo Testamento y la primera del Nuevo sobre el plan de Dios coinciden en que Dios «convertirá el corazón de los padres hacia los hijos» para que los hijos se vuelvan al Padre. El autor lee en ese paralelismo la clave de la historia de la salvación aplicada a la familia.
+
 ## Distinciones importantes
 
 - **Padres carnales vs. Padre celestial**: la paternidad humana es participación de la paternidad divina *Ef 3,14s*
@@ -38,6 +42,10 @@ Jesús revela a Dios como Padre en un sentido único: «Abba» *Mc 14,36*, disti
 ## Relaciones doctrinales
 
 Se relaciona con [[dios_padre]], [[jesucristo]], [[hijo]], [[abraham]], [[filiación_divina]], [[adopción_sobrenatural]], [[trinidad]].
+
+## Analizado para
+
+- [[show_us_the_father]] — convergencia en Ef 3,14-15 como fundamento de la paternidad humana y en el paralelo Mal 4,6 / Lc 1,17; aporta la lectura pastoral de ese paralelo como ley de transmisión de la fe en la familia
 
 ## Ver también
 

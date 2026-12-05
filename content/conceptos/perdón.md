@@ -172,6 +172,10 @@ El ejemplo extremo es el perdón de los enemigos en la hora de la muerte: Esteba
 
 Pérez-Soba muestra que el perdón es la forma concreta de la universalidad del amor divino: el amor «electivo» de Dios (DCE 9) alcanza también a los enemigos, «que no están separados de la providencia divina sino que son más bien destinatarios de una oferta de perdón capaz de convertirlos en amigos» (cap. 22). Anderson, comentando DCE 26-29, recuerda que la misericordia «completa el sentido de la justicia impidiéndole encerrarse en el círculo de la venganza» (*Libertatis conscientia* 57; cap. 25). Belardinelli advierte del riesgo inverso: una filantropía ideologizada que, en nombre de la justicia universal, renuncia al bien posible y se vuelve destructiva (cap. 23).
 
+### Según *Show Us the Father* (SUF)
+
+El perdón ocupa un lugar decisivo en la conversión del propio autor. Tras la hipoxia de su hija Anna Marie, un familiar le ofreció costear una demanda contra el hospital; cuanto más pensaba en demandar, más crecía su resentimiento contra la niña, hasta que oyó interiormente: «Devin, si no los perdonas, nunca aceptarás a Anna Marie tal como es» (cap. 3). Llamó a la enfermera jefe y la perdonó. En el secreto 6 añade dos precisiones: el perdón es «el corazón de la iglesia doméstica» y pedirlo exige decir «¿me perdonas?» y no sólo «lo siento», porque el «lo siento» mantiene el control mientras la súplica entrega el corazón (cap. 6). El ejemplo extremo es Jay, que perdió un hijo atropellado por su propia hija y se negó a perderla también a ella.
+
 ## Distinciones importantes
 
 - Perdón de la culpa vs. remisión de la pena temporal
@@ -187,6 +191,7 @@ Pérez-Soba muestra que el perdón es la forma concreta de la universalidad del 
 
 - [[adam_farber_fortitude_through_excellence_in_mercy]]
 - [[adam_farber_fortitude_through_excellence_in_patience]]
+- [[show_us_the_father]] — convergencia en el perdón como condición de la reconciliación y del amor familiar; aporta el testimonio del perdón a los responsables de la discapacidad de su hija y la distinción entre «lo siento» y «¿me perdonas?» (caps. 3 y 6)
 
 ## Ver también
 

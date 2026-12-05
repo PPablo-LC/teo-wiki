@@ -77,6 +77,14 @@ Giussani trata la afectividad en la Tischrede 128: la comunionalidad es la condi
 - **La emoción muestra la unidad del compuesto.** Con su mecanismo —ocasión, valoración, respuesta— y sus efectos orgánicos, no hay estado afectivo puramente espiritual ni puramente corporal (cap. V, «La emoción»).
 - **Placer y dolor.** «El placer no es otra cosa que el descanso del apetito en el bien» (Tomás); su relatividad se formula en la **ley del contraste** (depende del estado previo) y la **ley de las circunstancias** (depende del contexto). El placer es un bien del viviente, pero no el criterio último de la acción: de ahí la necesidad de educar la afectividad (cap. V, «El placer y el dolor»).
 
+### Según *Conversaciones Cruciales* (CC)
+
+CC describe la génesis de la emoción en la conversación con el **Camino a la Acción**: vemos algo, **nos contamos una historia**, sentimos y actuamos (cap. 6). El orden importa: la emoción no viene directamente del hecho ajeno sino de la interpretación que lo acompaña, y por eso puede educarse —revisando la historia— sin necesidad de negar lo que se siente. La obra añade un vocabulario para nombrar emociones con precisión, porque el que solo distingue «bien» y «mal» no puede decir qué le pasa ni pedir lo que necesita.
+
+Su observación sobre el **Estilo Bajo Presión** —la activación fisiológica que acompaña al desacuerdo y que empuja a hablar antes de pensar— confirma la unidad psicosomática del afecto: no hay emoción puramente espiritual ni puramente corporal. Y su insistencia en que **sentir no es decidir** coincide con la doctrina de que las pasiones no son en sí mismas buenas ni malas, sino que la moralidad alcanza a los actos que de ellas se siguen y al consentimiento que se les da (CEC §1762-1775).
+
+Lo que falta es la dimensión del hábito y de la culpa: CC trata la emoción como información que se gestiona, no como pasión que se ordena con la [[templanza]] ni como materia de conversión. Su aportación es descriptiva y pedagógica, y en ese registro es valiosa.
+
 ## Distinciones importantes
 
 - **Afectividad vs. sentimentalismo**: la afectividad integra emociones y sentimientos en la verdad del ser; el sentimentalismo los absolutiza desconectándolos de la razón y la voluntad
@@ -89,6 +97,7 @@ Se relaciona con [[emociones_y_fe]], [[corazón]], [[pasiones]], [[emotivismo]],
 
 ## Analizado para
 
+- [[conversaciones_cruciales_analisis]] — convergencia en la unidad psicosomática de la emoción y en la posibilidad de educar la respuesta afectiva; cautela: emoción como información que se gestiona, sin referencia a la templanza ni al pecado
 - [[el_hombre_espiritu_encarnado_analisis]] — compendio de filosofía del hombre sobre los sentimientos, las emociones y las pasiones, y su educación
 
 ## Ver también

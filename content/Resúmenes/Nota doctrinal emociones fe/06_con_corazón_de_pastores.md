@@ -12,7 +12,7 @@ tags: ["resumen", "nota doctrinal emociones fe"]
 
 ## Conceptos básicos referenciados
 
-- [[fiat_maría|María, acto de fe perfecto]] — «He aquí la esclava del Señor; hágase en mí según tu palabra» (Lc 1,38)
+- [[fiat|María, acto de fe perfecto]] — «He aquí la esclava del Señor; hágase en mí según tu palabra» (Lc 1,38)
 - [[sana_afectividad|sana afectividad]] — emociones y sentimientos integrados en la experiencia creyente
 
 ## Contenido
