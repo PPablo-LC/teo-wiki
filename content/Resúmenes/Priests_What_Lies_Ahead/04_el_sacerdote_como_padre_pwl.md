@@ -16,7 +16,7 @@ tags: ["resumen", "eclesiología", "teología_del_sacerdocio", "cultura", "sacra
 
 - [[paternidad_sacerdotal]] — el sacerdote representa a Cristo Cabeza
 - [[celibato_sacerdotal]] — signo de paternidad espiritual y amor universal
-- [[sacramentos]] — no son funciones, sino encuentros con Cristo vivo
+- [[sacramento|sacramentos]] — no son funciones, sino encuentros con Cristo vivo
 - [[sacramentalidad]] — sin dimensión sacramental no hay Iglesia católica
 - [[secularización]] — tres niveles de retirada de la fe
 - [[minorías_creativas]] — los nuevos movimientos y los pequeños *colleges*
@@ -58,6 +58,6 @@ El gnosticismo: movimiento amplio y diverso de los primeros siglos; a veces filo
 ## Ver también
 
 [[priests_what_lies_ahead]] [[george_pell]] [[paternidad_sacerdotal]]
-[[celibato_sacerdotal]] [[sacramentos]] [[sacramentalidad]]
+[[celibato_sacerdotal]] [[sacramento|sacramentos]] [[sacramentalidad]]
 [[secularización]] [[minorías_creativas]] [[nuevos_movimientos]]
 [[desarrollo_doctrinal]] [[gnosticismo]] [[pelagianismo]]

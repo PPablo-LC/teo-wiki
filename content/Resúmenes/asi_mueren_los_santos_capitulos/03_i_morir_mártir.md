@@ -12,7 +12,7 @@ tags: ["resumen", "asi mueren los santos capitulos"]
 
 ## Conceptos básicos referenciados
 
-[[martirio]], [[martirio_cotidiano]], [[eucaristía]], [[libertad_de_la_iglesia]], [[conciencia]], [[ley_moral_natural]], [[santo_tomás_becket]], [[tomás_moro]], [[mártires_carmelitas_de_compiègne]], [[beato_miguel_agustín_pro]], [[beato_vladimir_ghika]], [[san_maximiliano_kolbe]], [[beato_franz_jägerstätter]], [[beato_tito_brandsma]], [[san_oscar_romero]], [[beato_pino_puglisi]]
+[[martirio]], [[martirio_cotidiano]], [[eucaristía]], [[libertad_de_la_iglesia]], [[conciencia]], [[ley_natural|ley_moral_natural]], [[santo_tomás_becket]], [[tomás_moro]], [[mártires_carmelitas_de_compiègne]], [[beato_miguel_agustín_pro]], [[beato_vladimir_ghika]], [[san_maximiliano_kolbe]], [[beato_franz_jägerstätter]], [[beato_tito_brandsma]], [[san_oscar_romero]], [[beato_pino_puglisi]]
 
 ## Contenido
 
@@ -64,7 +64,7 @@ elige diez figuras del segundo milenio:
 8. **[[beato_tito_brandsma]]** (1881-1942): el educador contra el
    nacionalsocialismo; dio vida a la enfermera que lo ejecutó.
 9. **[[san_oscar_romero]]** (1917-1980): «Ningún soldado está obligado
-   a obedecer una orden contra la ley de Dios» ([[ley_moral_natural]]);
+   a obedecer una orden contra la ley de Dios» ([[ley_natural|ley_moral_natural]]);
    asesinado en el ofertorio: «sustituyendo en el último momento las
    hostias y el vino que iba a consagrar por su propia carne y sangre».
 10. **[[beato_pino_puglisi]]** (1937-1993): el párroco contra la mafia;

@@ -32,7 +32,7 @@ La comunión jerárquica es esencial: el Colegio no tiene autoridad sin comunió
 - [[pueblo_de_dios]]
 - [[colegialidad_episcopal]]
 - [[primado_del_romano_pontífice]]
-- [[cuerpo_místico_de_cristo]]
+- [[cuerpo_místico|cuerpo_místico_de_cristo]]
 - [[comunión_con_cristo]]
 - [[iglesia]]
 

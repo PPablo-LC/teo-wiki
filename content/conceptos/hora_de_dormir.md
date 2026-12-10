@@ -53,7 +53,7 @@ Se relaciona con las vigilias nocturnas, la vida comunitaria, el [[oficio_divino
 
 ## Ver también
 
-[[oficio_divino]], [[vigilias]], [[silencio]], [[modestia]], [[trabajo_manual]], [[lectio_divina]]
+[[oficio_divino]], [[vigilia]], [[silencio]], [[modestia]], [[trabajo_manual]], [[lectio_divina]]
 
 ## Referencias
 

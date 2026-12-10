@@ -32,7 +32,7 @@ La teología moral católica ha experimentado un desarrollo significativo a lo l
 
 ## Ver también
 
-[[ley_moral_natural]], [[virtudes_morales]], [[conciencia_moral]], [[acto_humano]], [[pecado]]
+[[ley_natural|ley_moral_natural]], [[virtudes_morales]], [[conciencia_moral]], [[acto_humano]], [[pecado]]
 
 ## Referencias
 

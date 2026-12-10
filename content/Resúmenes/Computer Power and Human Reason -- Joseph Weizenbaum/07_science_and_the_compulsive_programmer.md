@@ -19,7 +19,7 @@ tags: ["resumen", "computer power and human reason -- joseph weizenbaum", "cienc
 - [[antropología]] — la hipótesis «el hombre, visto como sistema comportante, es bastante simple» de Simón como reducción inaceptable
 - [[imagen_de_dios]] — implícita en la crítica al reduccionismo del hombre a mero mecanismo
 - [[alma]] — la «interioridad» del hombre entero que la ciencia no ilumina
-- [[técnica]] — el laboratorio como tecnología de dominio, distinto de la sabiduría
+- técnica — el laboratorio como tecnología de dominio, distinto de la sabiduría
 - [[conciencia]] — el programador busca «certeza» en el computador como quien reza
 - [[cultura]] — la ilusión de omnipotencia como virus que se propaga a la sociedad moderna
 

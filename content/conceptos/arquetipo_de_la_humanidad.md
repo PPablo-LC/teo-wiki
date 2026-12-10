@@ -67,11 +67,11 @@ Finalmente, Cristo no quiere tanto ser admirado cuanto **participado**: «Yo soy
 
 ## Relaciones doctrinales
 
-El arquetipo se funda en la [[unión_hipostática]] y la [[encarnación]], y se despliega en la doctrina de la [[gracia]] y del [[cuerpo_místico_de_cristo]]. Se relaciona con [[imago_dei]] (Cristo como imagen perfecta del Padre), con [[mediador]] y con [[libertad]], y su lógica propia es la [[trascendencia_no_competitiva]]. La excelencia de su gracia remite a [[gracia_habitual]] y a [[cabeza_de_la_iglesia]].
+El arquetipo se funda en la [[unión_hipostática]] y la [[encarnación]], y se despliega en la doctrina de la [[gracia]] y del [[cuerpo_místico|cuerpo_místico_de_cristo]]. Se relaciona con [[imago_dei]] (Cristo como imagen perfecta del Padre), con [[mediador]] y con [[libertad]], y su lógica propia es la [[trascendencia_no_competitiva]]. La excelencia de su gracia remite a [[gracia_habitual]] y a [[cabeza_de_la_iglesia]].
 
 ## Ver también
 
-[[jesucristo]], [[encarnación]], [[unión_hipostática]], [[gracia]], [[imago_dei]], [[mediador]], [[libertad]], [[cuerpo_místico_de_cristo]], [[trascendencia_no_competitiva]], [[santo_tomás_de_aquino]], [[thomas_aquinas_spiritual_master]]
+[[jesucristo]], [[encarnación]], [[unión_hipostática]], [[gracia]], [[imago_dei]], [[mediador]], [[libertad]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[trascendencia_no_competitiva]], [[santo_tomás_de_aquino]], [[thomas_aquinas_spiritual_master]]
 
 ## Referencias
 

@@ -17,7 +17,7 @@ Publicaciones escritas, especialmente las de contenido religioso o moral, que re
 
 ## Desarrollo doctrinal
 
-La potestad de la Iglesia sobre las [[publicaciones]] deriva de su misión de custodiar el depósito de la fe. El [[magisterio]] establece normas para la censura previa de libros sobre [[sagrada_escritura]], teología, derecho canónico y catequesis.
+La potestad de la Iglesia sobre las [[publicaciones]] deriva de su misión de custodiar el depósito de la fe. El [[magisterio_de_la_iglesia|magisterio]] establece normas para la censura previa de libros sobre [[sagrada_escritura]], teología, derecho canónico y catequesis.
 
 ## Perspectivas por fuente
 
@@ -27,7 +27,7 @@ Los libros sobre la [[sagrada_escritura]] necesitan [[imprimatur]] del ordinario
 
 ## Ver también
 
-[[imprimatur]], [[censor_de_libros]], [[magisterio]], [[publicaciones]]
+[[imprimatur]], [[censor_de_libros]], [[magisterio_de_la_iglesia|magisterio]], [[publicaciones]]
 
 ## Referencias
 

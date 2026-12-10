@@ -16,7 +16,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[privilegio_paulino]] — el cónyuge infiel abandonado puede pasar a segundas nupcias
 - [[matrimonio_rato]] — el matrimonio rato entre fieles no se disuelve por la infidelidad de un cónyuge
 - [[bautismo]] — efecto, carácter, materia y ministro del sacramento
-- [[carácter_bautismal]] — impreso incluso en quien recibe el bautismo coaccionado condicionalmente
+- [[carácter_sacramental|carácter_bautismal]] — impreso incluso en quien recibe el bautismo coaccionado condicionalmente
 - [[pecado_original]] — contraído sin consentimiento, perdonado sin consentimiento en el bautismo
 - [[eucaristía]] — transubstanciación, «mysterium fidei» y verdad del cuerpo y la sangre de Cristo
 - [[transubstanciación]] — conversión del pan en el cuerpo y del vino en la sangre
@@ -24,7 +24,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[trinidad]] — profesión de fe trinitaria
 - [[encarnación]] — una sola persona divino-humana en Cristo
 - [[iglesia]] — una sola Iglesia fuera de la cual nadie se salva
-- [[sacramentos]] — validez independiente del mérito del ministro
+- [[sacramento|sacramentos]] — validez independiente del mérito del ministro
 - [[resurrección_de_los_muertos]] — esta misma carne resucitará
 - [[infierno]] — castigo o premio según las obras en esta carne
 - [[limosna]] — sufragios por los difuntos
@@ -56,7 +56,7 @@ tags: ["resumen", "denzinger capitulos"]
 **Del efecto del bautismo (y del carácter)** [Carta *Maiores Ecclesiae causas* a Imberto, arzobispo de Arles, fines de 1201]:
 
 - **D-410** El [[bautismo]] sucedió a la circuncisión: quien renació del agua y del Espíritu Santo obtiene la entrada al reino de los cielos; por la circuncisión se perdonaba el pecado original y se evitaba la condenación, pero no se llegaba al reino, cerrado hasta la muerte de Cristo; por el bautismo, rubricado por la sangre de Cristo, se perdona la culpa y se llega al reino. A los párvulos, la mayoría de los autores no concede que por falta de consentimiento no se les infunda la fe, la caridad y las demás virtudes; unos afirman que se les perdona la culpa pero no se les confiere la gracia; otros que se les perdonan la culpa y se les infunden las virtudes en cuanto al hábito, no en cuanto al uso. Hay que distinguir: pecado original y actual; el original, contraído sin consentimiento, se perdona sin consentimiento en virtud del sacramento; el actual, cometido con consentimiento, no se perdona sin consentimiento. La pena del pecado original es la carencia de la visión de Dios.
-- **D-411** Es contrario a la religión cristiana forzar a nadie, contra su voluntad persistente, a recibir el cristianismo. Quien es atraído violentamente por terrores y suplicios y, para no sufrir daño, recibe el bautismo, recibe impreso el [[carácter_bautismal|carácter de cristiano]] y como quien quiso condicionalmente, aunque absolutamente no quisiera, ha de ser obligado a la observancia de la fe. Quien nunca consiente, sino que se opone en absoluto, no recibe ni la realidad ni el carácter del sacramento. Los que duermen o están dementes, si en ellos perdura el propósito de contradicción, no reciben el carácter; otra cosa si habían sido catecúmenos con propósito de bautizarse. Imprime el carácter la operación sacramental cuando no halla óbice de la voluntad contraria.
+- **D-411** Es contrario a la religión cristiana forzar a nadie, contra su voluntad persistente, a recibir el cristianismo. Quien es atraído violentamente por terrores y suplicios y, para no sufrir daño, recibe el bautismo, recibe impreso el [[carácter_sacramental|carácter de cristiano]] y como quien quiso condicionalmente, aunque absolutamente no quisiera, ha de ser obligado a la observancia de la fe. Quien nunca consiente, sino que se opone en absoluto, no recibe ni la realidad ni el carácter del sacramento. Los que duermen o están dementes, si en ellos perdura el propósito de contradicción, no reciben el carácter; otra cosa si habían sido catecúmenos con propósito de bautizarse. Imprime el carácter la operación sacramental cuando no halla óbice de la voluntad contraria.
 
 **De la materia del bautismo** [Carta *Non ut apponeres* a Toria, arzobispo de Drontheim, 1 de marzo de 1206]:
 
@@ -97,4 +97,4 @@ tags: ["resumen", "denzinger capitulos"]
 
 ## GREGORIO VIII, 1187 CLEMENTE III, 1187-1191 CELESTINO III, 1191-1198 INOCENCIO III, 1198-1216
 
-Cuestiones doctrinarias de Inocencio III: la forma sacramental del [[matrimonio]], el [[privilegio_paulino]] y el vínculo conyugal, el efecto y el [[carácter_bautismal|carácter]] del [[bautismo]], su materia y ministro, la [[transubstanciación]] y la «mysterium fidei», la celebración simulada de la misa, el ministro de la [[confirmación]] y la profesión de fe propuesta a los valdenses (D-404 a D-427).
+Cuestiones doctrinarias de Inocencio III: la forma sacramental del [[matrimonio]], el [[privilegio_paulino]] y el vínculo conyugal, el efecto y el [[carácter_sacramental|carácter]] del [[bautismo]], su materia y ministro, la [[transubstanciación]] y la «mysterium fidei», la celebración simulada de la misa, el ministro de la [[confirmación]] y la profesión de fe propuesta a los valdenses (D-404 a D-427).

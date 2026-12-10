@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Sanación interior
+aliases: ["herida emocional", "heridas emocionales"]
 tags: [espiritualidad, psicología]
 timestamp: 2026-07-02
 description: "Proceso de curación de heridas emocionales, traumas y memorias profundas del alma mediante la acción del Espíritu Santo, integrando elementos de la psicología con la oración y los sacramentos."
@@ -17,7 +18,7 @@ Proceso de curación de heridas emocionales, traumas y memorias profundas del al
 
 ## Ver también
 
-[[curación]], [[espíritu_santo]], [[perdón]], [[dirección_espiritual]]
+[[sanación|curación]], [[espíritu_santo]], [[perdón]], [[dirección_espiritual]]
 
 ## Referencias
 

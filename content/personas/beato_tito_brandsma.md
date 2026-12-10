@@ -53,11 +53,11 @@ darle muerte».
 Según [[asi_mueren_los_santos]], Brandsma encarna la resistencia
 intelectual y pedagógica del cristiano ante la ideología totalitaria y el
 martirio que engendra vida incluso en el propio verdugo (cf.
-[[martirio]], [[ley_moral_natural]], [[compasión]]).
+[[martirio]], [[ley_natural|ley_moral_natural]], [[compasión]]).
 
 ## Ver también
 
-[[martirio]], [[ley_moral_natural]], [[carmelo]], [[martirio_cotidiano]]
+[[martirio]], [[ley_natural|ley_moral_natural]], [[carmelo]], [[martirio_cotidiano]]
 
 ## Referencias
 

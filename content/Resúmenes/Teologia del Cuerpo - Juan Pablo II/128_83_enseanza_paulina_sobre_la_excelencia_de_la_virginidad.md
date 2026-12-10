@@ -21,7 +21,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[san_pablo]] — la experiencia personal del Apóstol en su argumentación
 - [[cristo]] — «Señor», calificado con este nombre en primer lugar (cf. Flp 2, 11)
 - [[iglesia]] — el Cuerpo de Cristo (cf. Col 1, 18)
-- [[cuerpo_místico_de_cristo]] — los miembros del Cuerpo de Cristo
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — los miembros del Cuerpo de Cristo
 - [[agradar_a_dios]] — la motivación subjetiva de la continencia: «agradar al Señor» (1 Cor 7, 32)
 - [[gracia]] — la vida en gracia de Dios, sinónimo de agradar a Dios
 - [[santidad]] — «agradar a Dios» como síntesis teológica de la santidad

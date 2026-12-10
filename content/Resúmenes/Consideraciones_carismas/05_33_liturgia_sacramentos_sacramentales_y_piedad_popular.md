@@ -12,7 +12,7 @@ tags: ["resumen", "consideraciones carismas"]
 
 ## Conceptos básicos referenciados en este capítulo
 
-- [[sacramentos]] — signos eficaces de la gracia instituidos por Cristo, medio ordinario de santificación
+- [[sacramento|sacramentos]] — signos eficaces de la gracia instituidos por Cristo, medio ordinario de santificación
 - [[sacramentales]] — signos sagrados que expresan efectos espirituales obtenidos por la intercesión de la Iglesia
 - [[liturgia]] — culto público de la Iglesia, centro de la vida espiritual
 - [[piedad_popular]] — expresiones variadas de piedad en torno a la vida sacramental
@@ -25,7 +25,7 @@ tags: ["resumen", "consideraciones carismas"]
 
 ### Los sacramentos como medio ordinario de santificación
 
-El [[espíritu_santo]] actúa ex [[opere_operato]] a través de los siete [[sacramentos]], que son el medio ordinario para la santificación del hombre, porque son signos eficaces de la gracia instituidos por Cristo.
+El [[espíritu_santo]] actúa ex [[opere_operato]] a través de los siete [[sacramento|sacramentos]], que son el medio ordinario para la santificación del hombre, porque son signos eficaces de la gracia instituidos por Cristo.
 
 ### Los sacramentales
 

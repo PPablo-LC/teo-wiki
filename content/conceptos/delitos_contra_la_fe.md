@@ -26,15 +26,15 @@ En el derecho penal canónico, los **graviora delicta** contra la virtud de la f
 
 - **Delito (externo, imputable, sancionado)** ≠ pecado interno: la herejía formal requires pertinacia externa; la duda interna no es delito.
 - **Excomunión** ≠ expulsión definitiva: no borra el bautismo ni excluye de la conversión; llama al retorno.
-- ≠ **delitos contra la moral o contra los sacramentos**: categoría distinta de graviora delicta (véase [[delitos_contra_el_sexto_mandamiento]], [[delitos_contra_la_penitencia]], [[delitos_contra_la_eucaristía]] si existe).
+- ≠ **delitos contra la moral o contra los sacramentos**: categoría distinta de graviora delicta (véase [[delitos_contra_el_sexto_mandamiento]], [[delitos_contra_la_penitencia]], [[delitos_contra_la_eucaristia]] si existe).
 
 ## Relaciones doctrinales
 
-[[delitos_canónicos]], [[apostasía]], [[herejía]], [[cisma]], [[excomunión]], [[fe]], [[unidad_de_la_iglesia]], [[magisterio]], [[derecho_penal_canónico]], [[Pascite_Gregem_Dei]]
+[[delitos_canónicos]], [[apostasía]], [[herejía]], [[cisma]], [[excomunión]], [[fe]], [[unidad_de_la_iglesia]], [[magisterio_de_la_iglesia|magisterio]], [[derecho_penal_canónico]], [[pascite_gregem_dei]]
 
 ## Ver también
 
-[[delitos_canónicos]], [[apostasía]], [[herejía]], [[cisma]], [[excomunión]], [[fe]], [[unidad_de_la_iglesia]], [[magisterio]], [[sacramentorum_sanctitatis_tutela|SST]], [[normae_de_gravioribus_delictis|SST-2010]], [[delitos_contra_la_moral]]
+[[delitos_canónicos]], [[apostasía]], [[herejía]], [[cisma]], [[excomunión]], [[fe]], [[unidad_de_la_iglesia]], [[magisterio_de_la_iglesia|magisterio]], [[sacramentorum_sanctitatis_tutela|SST]], [[normae_de_gravioribus_delictis|SST-2010]], [[delitos_contra_la_moral]]
 
 ## Referencias
 

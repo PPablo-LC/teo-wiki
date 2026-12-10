@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Escatología
+aliases: ["escatología bíblica"]
 tags: ["escatología"]
 
 timestamp: 2026-09-02

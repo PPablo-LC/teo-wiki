@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Víctima
+aliases: ["víctimas"]
 tags: ["moral", "derecho_canónico"]
 
 timestamp: 2026-05-31
@@ -37,7 +38,7 @@ En el culto pagano y en el levítico **el sacerdote y la víctima eran distintos
 
 En la Encarnación el Hijo de Dios introdujo algo enteramente nuevo: **unió en sí mismo sacerdocio y victimidad**. No ofreció nada excepto a sí mismo (Ef 5,2), y su victimidad no fue tragedia, porque nadie le quitó la vida: la entregó por sí mismo (Jn 10,18). Los dos textos que parecen contradecirse —«fue contado entre los malhechores» (Lc 22,37) y «santo, inocente, sin mancha, separado de los pecadores» (Hb 7,26)— se complementan: fue contado entre los pecadores porque era la víctima por sus pecados, y separado de ellos porque era sacerdote sin pecado (cap. 1).
 
-De ahí la aplicación al ministro: si Cristo se ofreció, también el sacerdote debe ofrecerse (Gal 2,20; Rom 12,1), y la Eucaristía lo compromete a ello, pues en la naturaleza la muerte es condición de la vida —el trigo debe ser triturado y la uva pisada antes de ser sacramento— y «cada vez que coméis este pan… anunciáis la muerte del Señor» (1 Cor 11,26). Comer el Pan de la Vida sin aportar muerte propia equivaldría a ser parásito del [[cuerpo_místico_de_cristo]] (cap. 1). El cuerpo entra en esta ofrenda: no solo el alma y la mente del sacerdote están implicados en su ministerio, sino el cuerpo, quebrantado y hecho víctima (1 Cor 6,13; Rom 12,1), como los cántaros de Gedeón, que solo dieron luz al quebrarse (Jue 7,18-20).
+De ahí la aplicación al ministro: si Cristo se ofreció, también el sacerdote debe ofrecerse (Gal 2,20; Rom 12,1), y la Eucaristía lo compromete a ello, pues en la naturaleza la muerte es condición de la vida —el trigo debe ser triturado y la uva pisada antes de ser sacramento— y «cada vez que coméis este pan… anunciáis la muerte del Señor» (1 Cor 11,26). Comer el Pan de la Vida sin aportar muerte propia equivaldría a ser parásito del [[cuerpo_místico|cuerpo_místico_de_cristo]] (cap. 1). El cuerpo entra en esta ofrenda: no solo el alma y la mente del sacerdote están implicados en su ministerio, sino el cuerpo, quebrantado y hecho víctima (1 Cor 6,13; Rom 12,1), como los cántaros de Gedeón, que solo dieron luz al quebrarse (Jue 7,18-20).
 
 ## Distinciones importantes
 

@@ -42,7 +42,7 @@ Barron y Horn emplean el principio de razón suficiente en la lección sobre los
 
 ## Ver también
 
-- [[cinco_vías]]
+- [[pruebas_de_la_existencia_de_dios|cinco vías]]
 - [[dios]]
 - [[fe_y_razón]]
 

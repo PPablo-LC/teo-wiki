@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Espiritualidad
+aliases: ["espiritualidad_cristiana"]
 tags: ["ascética", "mística"]
 
 timestamp: 2026-11-30

@@ -45,7 +45,7 @@ Juan Pablo II, en su Carta Apostólica *Salvifici Doloris* (1984), enseña que e
 
 **Paradoja de la tristeza (Holyoak).** Los escalofríos estéticos son altamente placenteros, pero ¡la tristeza dispara más escalofríos que la alegría!: los poemas que evocan tristeza resultan especialmente eficaces; Stevenson: «Casa está el marino, casa desde el mar».
 
-**Moisés purgado antes de la misión (Ex 2).** Príncipe acostumbrado a que todo salga a su manera; mata al egipcio sin prudencia; huida a Madián como proceso de purgación (como Abraham, Jacob, José, Pablo): vida humilde pastoreando rebaños; Gershom: «forastero he sido en tierra extranjera». Véase [[purificación_del_corazón]].
+**Moisés purgado antes de la misión (Ex 2).** Príncipe acostumbrado a que todo salga a su manera; mata al egipcio sin prudencia; huida a Madián como proceso de purgación (como Abraham, Jacob, José, Pablo): vida humilde pastoreando rebaños; Gershom: «forastero he sido en tierra extranjera». Véase [[pureza_de_corazón|purificación_del_corazón]].
 
 ### Según Evangelization & Culture, Issue 12 (EAC-12)
 

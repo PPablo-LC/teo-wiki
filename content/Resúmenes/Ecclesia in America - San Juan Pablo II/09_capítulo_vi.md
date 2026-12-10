@@ -14,7 +14,7 @@ tags: ["resumen", "ecclesia in america"]
 
 - [[nueva_evangelización|programa nuevo]] — anuncio claro e inequívoco de la persona de Jesucristo
 - [[evangelización_de_la_cultura|evangelizar la cultura]] — «la ruptura entre Evangelio y cultura es el drama de nuestro tiempo» (Pablo VI)
-- [[misión_ad_gentes|misión ad gentes]] — no guardar para sí las riquezas del patrimonio cristiano
+- [[misiones|misión ad gentes]] — no guardar para sí las riquezas del patrimonio cristiano
 
 ## Contenido
 

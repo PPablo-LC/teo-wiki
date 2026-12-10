@@ -17,7 +17,7 @@ tags: ["resumen", "habla señor que tu siervo escucha"]
 - [[virtudes_cristianas]] — tendencia natural de los más jóvenes a ser virtuosos
 - [[amistad]] — Jesucristo presentado como amigo que nunca falla
 - [[dirección_espiritual]] — el director espiritual y el plan de trabajo espiritual del alumno
-- [[sacramentos]] — principal punto de encuentro con Jesucristo en la adolescencia
+- [[sacramento|sacramentos]] — principal punto de encuentro con Jesucristo en la adolescencia
 - [[evangelios]] — medio para descubrir la persona fascinante de Jesucristo
 - [[eucaristía]] — intimidad con Jesús en el Sagrario y adoración comunitaria eucarística
 - [[sagrario]] — lugar perfecto para crecer en la intimidad con Jesús amigo

@@ -18,7 +18,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[sucesión_apostólica]] — negación de la sucesión de Pedro en el Papa
 - [[pecado_mortal]] — noción de que quien está en pecado mortal no tiene jurisdicción
 - [[eucaristía]] — presencia de Cristo bajo las especies de pan y vino
-- [[sacramentos]] — potestad de consagrar, absolver y bautizar
+- [[sacramento|sacramentos]] — potestad de consagrar, absolver y bautizar
 - [[indulgencias]] — concesión de indulgencias por el Papa y los obispos
 - [[excomunión]] — censura eclesiástica y potestad de los prelados
 - [[juramento]] — licitud del juramento y del perjurio
@@ -49,12 +49,12 @@ La bula *Inter cunctas* (22 de febrero de 1418) propone a los wicleffitas y huss
 - D-659-660: si creen que las condenaciones de Juan Wicleff, Juan Hus y Jerónimo de Praga fueron justas y que fueron herejes.
 - D-661: si creen que la sentencia contra los 45 artículos de Wicleff y los 30 de Hus fue verdadera y católica.
 
-Sobre los [[sacramentos]] y la fe práctica:
+Sobre los [[sacramento|sacramentos]] y la fe práctica:
 
 - D-662-665: licitud del [[juramento]], ilicitud del perjurio a sabiendas y del desprecio deliberado de los ritos de la Iglesia.
 - D-666-668: tras la consagración en el sacramento del altar, bajo el velo de pan y vino no queda pan y vino material, sino el mismo Cristo; bajo la sola especie de pan está también la sangre, alma y divinidad; ha de conservarse la costumbre de la comunión bajo la sola especie de pan.
 - D-669-671: el desprecio de la confirmación, extremaunción y solemnización del matrimonio es pecado mortal; es necesario confesarse con sacerdote idóneo; el sacerdote puede absolver al contrito.
-- D-672: un mal sacerdote, con debida materia, forma e intención, verdaderamente consagra, absuelve, bautiza y confiere los demás [[sacramentos]].
+- D-672: un mal sacerdote, con debida materia, forma e intención, verdaderamente consagra, absuelve, bautiza y confiere los demás [[sacramento|sacramentos]].
 
 Sobre la [[eucaristía]], el [[primado_del_papa]] y las censuras:
 

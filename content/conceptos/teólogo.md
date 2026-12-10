@@ -27,11 +27,11 @@ La Veritatis Splendor (§109-113) expone la misión del teólogo moralista en la
 
 ## Relaciones doctrinales
 
-Se relaciona con [[magisterio]], [[fe_y_razón]], [[revelación_divina]], [[iglesia_cuerpo_místico]]
+Se relaciona con [[magisterio_de_la_iglesia|magisterio]], [[fe_y_razón]], [[revelación_divina]], [[cuerpo_místico|iglesia_cuerpo_místico]]
 
 ## Ver también
 
-[[magisterio]], [[fe_y_razón]], [[revelación_divina]]
+[[magisterio_de_la_iglesia|magisterio]], [[fe_y_razón]], [[revelación_divina]]
 
 ## Referencias
 

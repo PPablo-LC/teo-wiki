@@ -45,11 +45,11 @@ La transmisión de la fe es la comunicación del Evangelio que la Iglesia realiz
 
 ## Relaciones doctrinales
 
-La transmisión de la fe se apoya en la [[revelación]] y se concreta en la [[tradición_apostólica]] y la [[sagrada_escritura]]. Su sujeto es la [[iglesia]], con el [[magisterio]] y la [[sucesión_apostólica]], y su término es la [[fe]] de los creyentes. Se ordena a la [[evangelización]] y a la [[catequesis]].
+La transmisión de la fe se apoya en la [[revelación]] y se concreta en la [[tradición_apostólica]] y la [[sagrada_escritura]]. Su sujeto es la [[iglesia]], con el [[magisterio_de_la_iglesia|magisterio]] y la [[sucesión_apostólica]], y su término es la [[fe]] de los creyentes. Se ordena a la [[evangelización]] y a la [[catequesis]].
 
 ## Ver también
 
-[[revelación]], [[tradición_apostólica]], [[sagrada_escritura]], [[sucesión_apostólica]], [[magisterio]], [[evangelización]], [[catequesis]]
+[[revelación]], [[tradición_apostólica]], [[sagrada_escritura]], [[sucesión_apostólica]], [[magisterio_de_la_iglesia|magisterio]], [[evangelización]], [[catequesis]]
 
 ## Referencias
 

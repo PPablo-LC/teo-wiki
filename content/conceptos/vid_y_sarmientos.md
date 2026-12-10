@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Vid y sarmientos
+aliases: ["vid_y_los_sarmientos"]
 tags: ["dogmática", "cristología"]
 
 timestamp: 2026-06-22

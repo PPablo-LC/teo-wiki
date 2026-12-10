@@ -15,7 +15,7 @@ tags: ["resumen", "saint thomas aquinas capitulos"]
 - [[analogía]] — el capítulo entero
 - [[participación]] — la analogía del ser
 - [[esencia_y_existencia]] — identidad en Dios
-- [[simplicidad_de_dios]] — los muchos nombres no componen a Dios
+- [[simplicidad_divina|simplicidad de Dios]] — los muchos nombres no componen a Dios
 - [[verbo]] — la única semejanza adecuada
 
 ## Contenido

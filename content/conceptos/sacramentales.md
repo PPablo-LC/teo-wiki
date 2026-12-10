@@ -52,11 +52,11 @@ Entre las expresiones de la piedad popular en América se menciona «el uso de s
 
 ## Relaciones doctrinales
 
-Los sacramentales disponen para recibir los [[sacramentos]] y santifican la vida cotidiana. Se relacionan con el [[agua_bendita]], el [[exorcismo]], las [[reliquias]], las [[imágenes_sagradas]] y el [[escapulario]]. Preparan el alma para la [[gracia_santificante]].
+Los sacramentales disponen para recibir los [[sacramento|sacramentos]] y santifican la vida cotidiana. Se relacionan con el [[agua_bendita]], el [[exorcismo]], las [[reliquias]], las [[imágenes_sagradas]] y el [[escapulario]]. Preparan el alma para la [[gracia_santificante]].
 
 ## Ver también
 
-[[sacramentos]], [[agua_bendita]], [[exorcismo]], [[reliquias]], [[imágenes_sagradas]], [[escapulario]]
+[[sacramento|sacramentos]], [[agua_bendita]], [[exorcismo]], [[reliquias]], [[imágenes_sagradas]], [[escapulario]]
 
 ## Referencias
 

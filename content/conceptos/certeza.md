@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Certeza"
+aliases: ["certeza moral", "certeza_moral"]
 description: "Adhesión firme del hombre a lo verdadero, basada en motivos razonables; en Giussani, la certeza moral es propia del conocimiento de la realidad humana y de la fe."
 tags: ["epistemología", "teología_fundamental", "fe", "razón"]
 timestamp: 2026-09-12

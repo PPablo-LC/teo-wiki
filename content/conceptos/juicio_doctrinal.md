@@ -67,7 +67,7 @@ De ahí la fórmula que usan los artículos de este wiki al remitir a este conce
 
 - [[juicio_privado]]
 - [[juicio_temerario]]
-- [[magisterio]]
+- [[magisterio_de_la_iglesia|magisterio]]
 - [[depósito_de_la_fe]]
 - [[desarrollo_doctrinal]]
 - [[conciencia]]

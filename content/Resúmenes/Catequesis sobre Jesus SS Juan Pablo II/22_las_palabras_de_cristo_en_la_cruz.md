@@ -19,7 +19,7 @@ tags: ["resumen", "catequesis sobre jesus ss juan pablo ii"]
 - [[amor_de_dios]] — El amor del Padre que acompaña y explica la muerte redentora del Hijo.
 - [[muerte_de_cristo]] — La muerte de Cristo como acontecimiento histórico, real y fecundo para la salvación.
 - [[maría]] — María, Madre de Jesús, constituida Madre de la Iglesia desde lo alto de la cruz.
-- [[abandono_de_dios]] — El grito de Jesús «Dios mío, ¿por qué me has abandonado?» y su desolación en la cruz.
+- [[abandono|abandono de Dios]] — El grito de Jesús «Dios mío, ¿por qué me has abandonado?» y su desolación en la cruz.
 - [[descenso_a_los_infiernos]] — El artículo del Símbolo «descendió a los infiernos»: la morada de los muertos y la extensión de la redención.
 - [[expiación]] — Jesús, víctima de propiciación y expiación por los pecados del mundo entero.
 

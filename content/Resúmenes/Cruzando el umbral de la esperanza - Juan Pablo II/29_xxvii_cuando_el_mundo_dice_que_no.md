@@ -14,7 +14,7 @@ tags: ["resumen", "cruzando el umbral de la esperanza"]
 
 - [[relativismo|relativismo moral]] — gran amenaza de la civilización occidental (Veritatis splendor)
 - [[humanae_vitae|Humanae vitae]] — Pablo VI luchando contra el relativismo ante el bien esencial del hombre
-- [[fe_en_la_iglesia|fe en la Iglesia]] — creemos en la Iglesia como misterio y constituimos la Iglesia
+- [[fe_de_la_iglesia|fe en la Iglesia]] — creemos en la Iglesia como misterio y constituimos la Iglesia
 - [[mártires_del_siglo_xx|mártires del siglo XX]] — multitud que sigue al Cordero, base de la nueva Europa
 
 ## Contenido

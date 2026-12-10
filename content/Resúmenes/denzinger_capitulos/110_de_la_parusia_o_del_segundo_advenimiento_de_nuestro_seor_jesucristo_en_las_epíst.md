@@ -20,8 +20,8 @@ tags: ["resumen", "denzinger capitulos"]
 - [[cisma]] — cismáticos materiales, recepción de sacramentos en artículo de muerte
 - [[penitencia]] — absolución a los cismáticos moribundos
 - [[extremaunción]] — unción de los cismáticos moribundos, sepultura eclesiástica
-- [[sacramentos]] — administración bajo condición a los moribundos
-- [[espiritismo]] — condena de las prácticas espiritistas
+- [[sacramento|sacramentos]] — administración bajo condición a los moribundos
+- [[ocultismo|espiritismo]] — condena de las prácticas espiritistas
 - [[teosofía]] — inconciliabilidad de las doctrinas teosóficas con la fe católica
 - [[magisterio_de_la_iglesia]] — autoridad de la Comisión Bíblica y del Santo Oficio
 

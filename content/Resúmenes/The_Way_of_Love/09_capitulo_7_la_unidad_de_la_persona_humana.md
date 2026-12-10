@@ -15,7 +15,7 @@ tags: ["resumen", "antropología_cristiana", "amor", "cuerpo", "libertad"]
 - [[antropología_cristiana]] — el hombre como sujeto que ama, uno en cuerpo y alma
 - [[amor]] — experiencia originaria que unifica al sujeto y abre a la revelación
 - [[cuerpo]] — *provincia libertatis*, *provincia communionis*, casa del hombre y templo
-- [[unidad_de_cuerpo_y_alma]] — «It is neither the spirit alone nor the body alone that loves»
+- [[unidad_alma_cuerpo]] — «It is neither the spirit alone nor the body alone that loves»
 - [[libertad]] — no autonomía pura: arraigada, recibida y ordenada al amor
 - [[éxodo]] — el éxtasis del *eros* convertido en camino hacia la comunión
 - [[corazón]] — sede de los afectos corporales y núcleo de la persona

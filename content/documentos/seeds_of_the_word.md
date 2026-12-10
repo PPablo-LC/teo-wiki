@@ -55,7 +55,7 @@ La advertencia complementaria recorre la cuarta parte: así como lo verdadero se
 
 ## Conceptos tratados
 
-[[cultura]] · [[evangelización]] · [[cine]] · [[secularización]] · [[fe]] · [[razón_y_fe]] · [[escritura]] · [[cristología]] · [[encarnación]] · [[resurrección]] · [[redención]] · [[sacrificio]] · [[gracia]] · [[pecado_original]] · [[conciencia_moral]] · [[idolatría]] · [[libertad]] · [[matrimonio]] · [[sexualidad]] · [[doctrina_social_de_la_iglesia]] · [[cristianismo_y_política]] · [[iglesia]] · [[sacerdocio]] · [[sacramento]] · [[martirio]] · [[ateísmo]] · [[providencia]] · [[esperanza]] · [[misericordia]] · [[justicia]] · [[sufrimiento]] · [[amor]] · [[belleza]] · [[arte]]
+[[cultura]] · [[evangelización]] · [[cine]] · [[secularización]] · [[fe]] · [[fe_y_razón|razón_y_fe]] · [[escritura]] · [[cristología]] · [[encarnación]] · [[resurrección]] · [[redención]] · [[sacrificio]] · [[gracia]] · [[pecado_original]] · [[conciencia_moral]] · [[idolatría]] · [[libertad]] · [[matrimonio]] · [[sexualidad]] · [[doctrina_social_de_la_iglesia]] · [[cristianismo_y_política]] · [[iglesia]] · [[sacerdocio]] · [[sacramento]] · [[martirio]] · [[ateísmo]] · [[providencia]] · [[esperanza]] · [[misericordia]] · [[justicia]] · [[sufrimiento]] · [[amor]] · [[belleza]] · [[arte]]
 
 ## Distinciones importantes
 
@@ -71,7 +71,7 @@ La advertencia complementaria recorre la cuarta parte: así como lo verdadero se
 - [[cultura]]: lugar teológico donde aparecen tanto fragmentos de verdad como idolatrías y sucedáneos.
 - [[secularización]]: contexto que dispersa los fragmentos del ícono cristiano y genera sustitutos del anhelo sobrenatural.
 - [[encarnación]] y [[gracia]]: fundamento de la posibilidad de encontrar verdad y belleza fuera de los límites visibles de la Iglesia.
-- [[razón_y_fe]]: Barron defiende la compatibilidad entre ciencia y fe frente al relato de guerra.
+- [[fe_y_razón|razón_y_fe]]: Barron defiende la compatibilidad entre ciencia y fe frente al relato de guerra.
 - [[conciencia_moral]] y [[libertad]]: clave de su lectura antropológica del cine, la sexualidad y la vida pública.
 
 ## Ver también
@@ -80,7 +80,7 @@ La advertencia complementaria recorre la cuarta parte: así como lo verdadero se
 - [[cultura]]
 - [[secularización]]
 - [[cine]]
-- [[razón_y_fe]]
+- [[fe_y_razón|razón_y_fe]]
 
 ## Referencias
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Cosa juzgada
+aliases: ["cosa_juzgada_canónica"]
 tags: ["derecho_canónico"]
 
 timestamp: 2026-05-26

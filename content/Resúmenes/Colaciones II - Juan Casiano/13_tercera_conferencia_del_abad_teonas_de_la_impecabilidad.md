@@ -13,10 +13,10 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "impecabilidad", "pecado-orig
 ## Conceptos básicos referenciados
 
 - [[impecabilidad]] — Imposibilidad de pecar, virtud debatida
-- [[pecado-original]] — Prevaricación de Adán que vendió a toda su descendencia
+- [[pecado_original|pecado-original]] — Prevaricación de Adán que vendió a toda su descendencia
 - [[contemplación]] — Sumo bien al que aspiran los santos
 - [[humildad]] — Virtud de reconocer la propia fragilidad
-- [[cuerpo-de-pecado]] — Condición mortal que aleja de la contemplación
+- [[cuerpo_de_pecado]] — Condición mortal que aleja de la contemplación
 - [[comunión]] — Remedio para las dolencias espirituales
 - [[abad-teonas]] — Anciano que enseña sobre la impecabilidad
 

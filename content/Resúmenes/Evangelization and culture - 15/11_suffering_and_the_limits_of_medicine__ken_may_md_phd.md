@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 15"]
 ## Conceptos básicos referenciados
 
 - [[sufrimiento_cristiano]] — el sufrimiento como problema central de la experiencia humana y barrera para la fe
-- [[sufrimiento_espiritual]] / [[cuidado_paliativo]] — el «sufrimiento del alma», que la medicina no alcanza
+- [[sufrimiento_espiritual]] / [[cuidados_paliativos|cuidado_paliativo]] — el «sufrimiento del alma», que la medicina no alcanza
 - [[compasión]] / [[acompañamiento_pastoral]] — «el secreto del cuidado del paciente es cuidar del paciente»; presencia solidaria
 - [[sufrimiento_redentor]] — ofrecer el dolor a Dios para compartir el sufrimiento de Cristo por la redención del mundo
 - [[providencia]] — no es nuestro entender el plan de Dios (lección de Job)

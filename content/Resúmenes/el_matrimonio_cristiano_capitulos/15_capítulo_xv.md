@@ -14,7 +14,7 @@ tags: ["resumen", "el matrimonio cristiano toth"]
 
 - [[respeto al niño]] · [[res sacra puer]] — el niño es cosa santa
 - [[amor paterno]] — fuerza inagotable
-- [[educación_cristiana]] · [[misión sacerdotal de los padres]]
+- [[educación_cristiana]] · [[mision_sacerdotal_de_los_padres]]
 - [[madre de los macabeos]] · [[bautismo]] · [[vida_sobrenatural]] · [[oración en familia]]
 
 ## Contenido

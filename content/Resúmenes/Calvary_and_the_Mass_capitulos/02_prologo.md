@@ -17,7 +17,7 @@ tags: ["resumen", "liturgia", "eucaristía", "sacrificio", "fulton_sheen"]
 - [[sacrificio_de_la_misa]] — el mismo sacrificio del Calvario, con distinto modo de oblación
 - [[misa]] — memorial actual del Calvario
 - [[altar]] — centro del culto cristiano
-- [[cuerpo_místico_de_cristo]] — unión del fiel con el Hijo amado
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — unión del fiel con el Hijo amado
 - [[siete_palabras_de_cristo]] — las siete «notas divinas» que estructuran la obra
 
 ## La Muerte, acto supremo de Cristo

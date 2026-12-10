@@ -45,7 +45,7 @@ canonización de su fundador.
 
 Scola representa la continuidad entre la teología de la familia y la
 espiritualidad del movimiento: su fórmula —la familia como «via maestra» y
-«scuola di comunión» cuya ley es el [[don_total_de_sí]]— es la
+«scuola di comunión» cuya ley es el [[don_de_sí|don total de sí]]— es la
 formalización doctrinal de la praxis de acogida que el volumen MDO
 describe. Su paréntesis «don total de sí» coincide con la tesis de Giussani
 de que la [[hospitalidad]] es «el dar todo».

@@ -129,7 +129,7 @@ Tóth lo cita dos veces. En el capítulo II, al tratar la fuerza de la voluntad,
 
 ## Relaciones doctrinales
 
-Se relaciona con [[aristóteles]], [[agustín_de_hipona]], [[escolástica]], [[summa_theologiae]], [[existencia_de_dios]], [[analogía_del_ser]], [[ley_natural]], [[gracia]], [[virtudes]], [[sacramentos]].
+Se relaciona con [[aristóteles]], [[agustín_de_hipona]], [[escolástica]], [[summa_theologiae]], [[existencia_de_dios]], [[analogía_del_ser]], [[ley_natural]], [[gracia]], [[virtud|virtudes]], [[sacramento|sacramentos]].
 
 ## Analizado para
 

@@ -21,7 +21,7 @@ tags: ["resumen", "capitulos lc frg"]
 - [[laicos_consagrados_del_regnum_christi]]
 - [[sociedad_de_vida_apostólica]]
 - [[constituciones_legionarios_de_cristo]]
-- [[Reglamento_de_los_Fieles_Asociados_a_la_Federación_Regnum_Christi]]
+- [[reglamento_de_los_fieles_asociados_a_la_federación_regnum_christi]]
 - [[ecyd]]
 
 

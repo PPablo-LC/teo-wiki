@@ -23,7 +23,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 -[[comunio_personarum]] — la communio personarum instaurada por el don recíproco
 - [[custodia_del_don]] — la responsabilidad especial del varón
 - [[acto_conyugal]] — la unidad «una sola carne»
-- [[espíritu_y_cuerpo]] — la oposición nascida en el corazón entre espíritu y cuerpo
+- [[unidad_alma_cuerpo|espíritu y cuerpo]] — la oposición nascida en el corazón entre espíritu y cuerpo
 - [[triple_concupiscencia]] — el estado del espíritu según 1 Jn 2, 16
 - [[sermón_de_la_montaña]] — el llamamiento de Cristo al corazón (Mt 5, 27-28)
 - [[deseo]] — el «deseo del cuerpo» más potente que el «deseo de la mente»

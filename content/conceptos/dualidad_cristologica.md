@@ -53,7 +53,7 @@ Y recuerda que las divisiones posteriores, «porque interpretaban diversamente e
 
 ## Relaciones doctrinales
 
-La dualidad cristológica se define en los [[concilios_cristologicos]] y constituye la [[unión_hipostática]]; se explica por la [[comunicación_de_idiomas]] y la [[persona_de_cristo]]; sostiene la [[redención_de_cristo]] y los [[sacramentos]], y se distingue de la [[divinidad_de_cristo|naturaleza divina de Cristo]] y de la [[filiación_divina_de_cristo]] solo por razón.
+La dualidad cristológica se define en los [[concilios_cristologicos]] y constituye la [[unión_hipostática]]; se explica por la [[comunicación_de_idiomas]] y la [[persona_de_cristo]]; sostiene la [[redencion_de_cristo]] y los [[sacramento|sacramentos]], y se distingue de la [[divinidad_de_cristo|naturaleza divina de Cristo]] y de la [[filiacion_divina_de_cristo]] solo por razón.
 
 ## Ver también
 

@@ -40,7 +40,7 @@ tags: ["resumen", "teologia_de_la_perfeccion_cristiana", "sacerdocio", "vida_rel
 - [[apostolado_seglar]]
 - [[bautismo]]
 - [[confirmación]]
-- [[cuerpo_místico_de_cristo]]
+- [[cuerpo_místico|cuerpo_místico_de_cristo]]
 - [[gracia_santificante]]
 - [[caridad]]
 - [[función_sacerdotal_profética_y_real]]

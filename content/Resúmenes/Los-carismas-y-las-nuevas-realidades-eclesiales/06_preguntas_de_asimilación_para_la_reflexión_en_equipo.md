@@ -15,7 +15,7 @@ tags: ["resumen", "los-carismas-y-las-nuevas-realidades-eclesiales"]
 - [[movimientos_eclesiales]] — realidades asociativas de fieles
 - [[regnum_christi]] — movimiento eclesial del cual forman parte los Legionarios de Cristo
 - [[legionarios_de_cristo]] — instituto de vida consagrada masculina
-- [[Christifideles_laici]] — Exhortación apostólica postsinodal de San [[juan_pablo_ii]]
+- [[christifideles_laici]] — Exhortación apostólica postsinodal de San [[juan_pablo_ii]]
 - [[evangelii_gaudium]] — Exhortación apostólica del Papa Francisco
 - [[vocación]] — llamamiento de Dios a cada persona
 - [[complementariedad]] — complemento mutuo entre diferentes estados de vida
@@ -33,7 +33,7 @@ El subsidio concluye con siete preguntas de asimilación diseñadas para la refl
 
 2. **Definición personal**: ¿Qué entiendes tú por un "movimiento eclesial"?
 
-3. **Criterios de eclesialidad**: ¿Cuáles son los criterios de eclesialidad enunciados en la exhortación apostólica postsinodal *[[Christifideles_laici]]*?
+3. **Criterios de eclesialidad**: ¿Cuáles son los criterios de eclesialidad enunciados en la exhortación apostólica postsinodal *[[christifideles_laici]]*?
 
 4. **Fecundidad para la misión**: ¿Cuáles características propias de los movimientos consideras especialmente fecundos para la misión de la [[iglesia]]?
 

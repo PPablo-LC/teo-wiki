@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Dignidad de la persona
+aliases: ["dignidad_personal"]
 tags: ["moral", "antropología_teológica"]
 
 timestamp: 2026-05-29

@@ -34,7 +34,7 @@ El autor presenta ejemplos concretos de la brecha entre palabras/gestos y experi
 
 1. **La [[liturgia_de_la_palabra]]**: Se habla de la importancia de escuchar la Palabra del Señor, pero se apresura la proclamación y se teme al silencio. Decir "Palabra del Señor" e inmediatamente pasar a otra cosa no corresponde al honor que reclamamos para estas lecturas.
 
-2. **La imagen de la mesa**: Se usa abundantemente el lenguaje de estar reunidos alrededor de la mesa del Señor, de banquete de bienvenida (parábola del [[Hijo_pródigo]], Jesús comiendo con Zaqueo), pero la experiencia real es estar en un auditorio mirando una mesa con una sola persona, el presidente. Una vez que un grupo ha experimentado estar realmente alrededor de la mesa, surge una nueva comprensión de la comunión como evento humano y cristiano.
+2. **La imagen de la mesa**: Se usa abundantemente el lenguaje de estar reunidos alrededor de la mesa del Señor, de banquete de bienvenida (parábola del [[hijo_pródigo]], Jesús comiendo con Zaqueo), pero la experiencia real es estar en un auditorio mirando una mesa con una sola persona, el presidente. Una vez que un grupo ha experimentado estar realmente alrededor de la mesa, surge una nueva comprensión de la comunión como evento humano y cristiano.
 
 3. **Ser hermanos y hermanas**: El lenguaje de hermandad implica igualdad ante el Padre celestial. La [[eucaristía]] es una de las instituciones más antiguas donde la igualdad humana era parte fundamental: los pobres debían compartir con los ricos; todos debían recibir bienvenida. Pero la liturgia a menudo es un ejercicio de separaciones.
 

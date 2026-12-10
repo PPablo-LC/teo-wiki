@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Sagrada Escritura
+aliases: ["escritura_sagrada"]
 tags: ["dogmática", "teología_fundamental"]
 
 timestamp: 2026-10-02

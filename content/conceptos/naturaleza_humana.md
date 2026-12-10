@@ -84,7 +84,7 @@ La Veritatis Splendor (§46-50) aborda el debate sobre naturaleza y libertad en 
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[gracia_santificante]], el [[pecado_original]], la [[persona_humana]], el [[alma]], el [[cuerpo]], la [[dignidad_humana]] y la [[redención]], la [[unión_alma-cuerpo]], el [[entendimiento_agente]], la [[voluntad]], el [[libre_albedrío]].
+Se relaciona con la [[gracia_santificante]], el [[pecado_original]], la [[persona_humana]], el [[alma]], el [[cuerpo]], la [[dignidad_humana]] y la [[redención]], la [[unidad_alma_cuerpo|unión alma-cuerpo]], el [[entendimiento_agente]], la [[voluntad]], el [[libre_albedrío]].
 
 ## Ver también
 

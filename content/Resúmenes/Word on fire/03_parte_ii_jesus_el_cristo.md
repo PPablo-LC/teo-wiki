@@ -11,7 +11,7 @@ tags: ["cristología", "resurrección", "eucaristía", "teología_bíblica"]
 
 ## Conceptos básicos referenciados
 
-[[cristo_rey]], [[resurrección_de_cristo]], [[pasión_de_cristo]], [[eucaristía]], [[epifanía]], [[universalidad_de_la_salvación]], [[buen_samaritano]], [[redención]], [[transfiguración]], [[cuerpo_místico_de_cristo]], [[gracia]], [[martirio]]
+[[cristo_rey]], [[resurrección_de_cristo]], [[pasión_de_cristo]], [[eucaristía]], [[epifanía]], [[universalidad_de_la_salvación]], [[buen_samaritano]], [[redención]], [[transfiguración]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[gracia]], [[martirio]]
 
 ## Contenido
 

@@ -28,7 +28,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[vida_eterna]] — la plena experiencia escatológica de la gracia
 - [[significado_virginal]] — el significado esponsalicio en dimensión virginal
 - [[amor]] — la «gama de experiencias» de la verdad y del amor
-- [[escatología_bíblica]] — el encontrarse con el misterio del Dios viviente
+- [[escatología|escatología bíblica]] — el encontrarse con el misterio del Dios viviente
 
 ## Contenido
 

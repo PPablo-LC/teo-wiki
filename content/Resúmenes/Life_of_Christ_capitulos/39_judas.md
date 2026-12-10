@@ -13,7 +13,7 @@ tags: ["resumen", "judas_iscariote", "traición_de_judas", "avaricia", "eucarist
 ## Conceptos básicos referenciados
 
 - [[judas_iscariote]] — el único judeano del colegio apostólico y su tesorero
-- [[traición_de_judas]] — del anuncio del Pan de Vida al bocado en la Cena
+- traición de Judas — del anuncio del Pan de Vida al bocado en la Cena
 - [[avaricia]] — «a kind of a root sin» de la que brota la traición
 - [[eucaristía]] — el Pan de Vida como principio y fin de la traición
 - [[demonio]] — «Satan can possess only willing victims»

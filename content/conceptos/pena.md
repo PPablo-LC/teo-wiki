@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Pena"
+aliases: ["penas"]
 description: "Privación de un bien debido infligida como consecuencia del pecado."
 tags: [moral, escatología, tomismo]
 timestamp: 2026-07-11

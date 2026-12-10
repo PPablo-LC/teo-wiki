@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Libertad cristiana
+aliases: ["libertad-cristiana"]
 tags: ["teología_moral"]
 
 timestamp: 2026-10-02

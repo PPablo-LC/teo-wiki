@@ -1,4 +1,5 @@
 ---
+aliases: ["preambula fidei", "preambula_fidei", "preámbula fidei"]
 type: Concepto Teológico
 title: Preámbulos de la fe
 tags: ["dogmática", "filosofía"]

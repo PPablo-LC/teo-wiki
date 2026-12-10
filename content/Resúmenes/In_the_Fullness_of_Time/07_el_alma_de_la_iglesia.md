@@ -12,7 +12,7 @@ tags: ["resumen", "iglesia_cuerpo_místico", "espíritu_santo", "pentecostés"]
 
 ## Conceptos básicos referenciados
 
-- [[iglesia_cuerpo_místico]] — cuerpo, cabeza y alma
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — cuerpo, cabeza y alma
 - [[espíritu_santo]] — alma de la Iglesia
 - [[pentecostés]] — constitución formal del Cuerpo místico
 - [[tradición]] — cambio de vestidos, no de doctrina

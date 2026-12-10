@@ -12,7 +12,7 @@ tags: ["resumen", "mariología"]
 
 ## Conceptos básicos referenciados
 
-[[concepción_virginal_de_jesús]], [[san_josé]], [[virginidad_de_maría]]
+[[concepcion_virginal_de_jesus]], [[san_josé]], [[virginidad_de_maría]]
 
 ## Contenido
 
@@ -32,7 +32,7 @@ En Lc 1,27 María está «desposada» con José: legalmente casada, aunque aún 
 
 La explicación más coherente es que María haya asumido un voto de virginidad, que José aceptó. El capítulo siguiente buscará el fundamento en Nm 30 y en la abstinencia de José (Mt 1,24-25).
 
-[[virginidad_de_maría]], [[concepción_virginal_de_jesús]], [[san_josé]]
+[[virginidad_de_maría]], [[concepcion_virginal_de_jesus]], [[san_josé]]
 
 ## Referencias
 

@@ -51,11 +51,11 @@ Jesús es reconocido como profeta por el pueblo, pero su condición supera la de
 
 ## Relaciones doctrinales
 
-La misión profética de Cristo se relaciona con la [[revelación]] y con la [[palabra_de_dios]]; se ejerce en la predicación del [[reino_de_los_cielos]] y en las [[parábolas]]; se consuma en el [[misterio_pascual]], y se prolonga en el [[magisterio]], la [[predicación]] y el [[testimonio]] de los fieles. Se distingue por razón de la [[misión_sacerdotal_de_cristo]] y de la [[realeza_de_cristo]].
+La misión profética de Cristo se relaciona con la [[revelación]] y con la [[palabra_de_dios]]; se ejerce en la predicación del [[reino_de_los_cielos]] y en las [[parábolas]]; se consuma en el [[misterio_pascual]], y se prolonga en el [[magisterio_de_la_iglesia|magisterio]], la [[predicación]] y el [[testimonio]] de los fieles. Se distingue por razón de la [[misión_sacerdotal_de_cristo]] y de la [[realeza_de_cristo]].
 
 ## Ver también
 
-[[revelación]], [[palabra_de_dios]], [[profeta]], [[parábolas]], [[reino_de_los_cielos]], [[magisterio]], [[testimonio]], [[misión_sacerdotal_de_cristo]], [[realeza_de_cristo]], [[evangelización]]
+[[revelación]], [[palabra_de_dios]], [[profeta]], [[parábolas]], [[reino_de_los_cielos]], [[magisterio_de_la_iglesia|magisterio]], [[testimonio]], [[misión_sacerdotal_de_cristo]], [[realeza_de_cristo]], [[evangelización]]
 
 ## Referencias
 

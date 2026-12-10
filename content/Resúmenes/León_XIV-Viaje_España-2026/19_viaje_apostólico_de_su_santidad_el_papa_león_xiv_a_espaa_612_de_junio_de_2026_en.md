@@ -13,7 +13,7 @@ tags: ["resumen", "león xiv-viaje españa-2026"]
 ## Conceptos básicos referenciados en este capítulo
 
 - [[iglesia_pueblo_de_dios]] — Iglesia viva que peregrina y resuena con los gozos y esperanzas de los hombres.
-- [[iglesia_cuerpo_místico]] — cuerpo de Cristo edificado por los diversos dones y ministerios.
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — cuerpo de Cristo edificado por los diversos dones y ministerios.
 - [[piedra_angular]] — Cristo, fundamento sobre el que se edifica la Iglesia (1 P 2,6-8).
 - [[civilización_del_amor]] — meta de la construcción eclesial para los "arquitectos sabios".
 - [[cruz]] / [[tomar_la_cruz]] — primera actitud: abrazar la cruz de Cristo para atravesar el mar del mundo.

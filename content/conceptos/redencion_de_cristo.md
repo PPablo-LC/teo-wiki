@@ -62,7 +62,7 @@ El Aquinate precisa que el precio no se pagó al diablo sino a Dios: «no era pr
 
 ## Relaciones doctrinales
 
-La redención presupone la [[encarnación]] y se cumple en el [[misterio_pascual]]; se aplica por la [[gracia]] y los [[sacramentos]], particularmente el [[bautismo]] y la [[eucaristía]], y se comprende desde el [[siervo_de_yahvé]] y la [[expiación]]. Se ordena a la [[justificación]], a la [[gracia_de_adopcion]] y a la [[salvación]], y se celebra en la [[cruz]] y en la [[pascua]].
+La redención presupone la [[encarnación]] y se cumple en el [[misterio_pascual]]; se aplica por la [[gracia]] y los [[sacramento|sacramentos]], particularmente el [[bautismo]] y la [[eucaristía]], y se comprende desde el [[siervo_de_yahvé]] y la [[expiación]]. Se ordena a la [[justificación]], a la [[gracia_de_adopcion]] y a la [[salvación]], y se celebra en la [[cruz]] y en la [[pascua]].
 
 ## Ver también
 

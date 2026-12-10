@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 ## Conceptos básicos referenciados
 
 - [[benedicto_xvi]] — la figura real de Benedicto XVI frente a su imagen mediática
-- [[magisterio]] — el Magisterio y la función del Prefecto de la CDF
+- [[magisterio_de_la_iglesia|magisterio]] — el Magisterio y la función del Prefecto de la CDF
 - [[interioridad]] / [[libertad_interior]] — la gran libertad interior del papa
 - [[fe]] / [[esperanza]] — el testimonio de la esperanza (1 Pe 3,15)
 - [[dignidad_humana]] / [[dignidad_de_la_persona]] — la persona humana

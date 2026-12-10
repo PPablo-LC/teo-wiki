@@ -43,7 +43,7 @@ El día 2 de este devocionario se sirve de la misma escena (Lc 23,43) para ilust
 
 ## Relaciones doctrinales
 
-[[contrición]], [[penitencia]], [[fe]], [[salvación]], [[misericordia]], [[cruz]], [[calvario]], [[siete_palabras_de_cristo]], [[ofertorio]], [[juicio_universal]], [[cuerpo_místico_de_cristo]]
+[[contrición]], [[penitencia]], [[fe]], [[salvación]], [[misericordia]], [[cruz]], [[calvario]], [[siete_palabras_de_cristo]], [[ofertorio]], [[juicio_universal]], [[cuerpo_místico|cuerpo_místico_de_cristo]]
 
 ## Ver también
 

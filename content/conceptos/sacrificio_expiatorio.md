@@ -81,14 +81,14 @@ La serie *Catholicism* de Robert Barron confronta la doctrina de la expiación c
 
 ## Relaciones doctrinales
 
-El sacrificio expiatorio es el corazón de la [[redención]] y de la [[expiación]], y se comprende desde la [[cruz]] y la [[resurrección_de_cristo]]. Supone la [[encarnación]], pues sólo el Verbo encarnado puede ofrecer una obediencia corpórea que abarque a toda la humanidad, y la [[unión_hipostática]], que hace posible el valor infinito de su oblación. Se prolonga en la [[eucaristía]] —memorial del sacrificio—, en el [[sacerdocio_de_cristo]] y en el [[sacerdocio_ministerial]], y se aplica en el sacramento de la [[reconciliación]]. Remite también a la [[satisfacción_vicaria]], al [[siervo_de_yahvé]] y al [[cordero_de_dios]], y a la doctrina del [[pecado]] y del [[castigo]], sin los cuales la palabra «expiación» pierde su referencia.
+El sacrificio expiatorio es el corazón de la [[redención]] y de la [[expiación]], y se comprende desde la [[cruz]] y la [[resurrección_de_cristo]]. Supone la [[encarnación]], pues sólo el Verbo encarnado puede ofrecer una obediencia corpórea que abarque a toda la humanidad, y la [[unión_hipostática]], que hace posible el valor infinito de su oblación. Se prolonga en la [[eucaristía]] —memorial del sacrificio—, en el [[sacerdocio_de_cristo]] y en el [[sacerdocio_ministerial]], y se aplica en el sacramento de la [[reconciliación]]. Remite también a la [[satisfacción]], al [[siervo_de_yahvé]] y al [[cordero_de_dios]], y a la doctrina del [[pecado]] y del [[castigo]], sin los cuales la palabra «expiación» pierde su referencia.
 
 ## Ver también
 
 - [[redención]]
 - [[expiación]]
 - [[cruz]]
-- [[satisfacción_vicaria]]
+- [[satisfacción]]
 - [[siervo_de_yahvé]]
 - [[cordero_de_dios]]
 - [[eucaristía]]

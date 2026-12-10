@@ -70,13 +70,13 @@ moral como sistema autónomo.
 ## Relaciones doctrinales
 
 Se relaciona con [[teología_moral]], [[veritatis_splendor]], [[fe]],
-[[gracia]], [[moral_cristiana]], [[moral_autónoma]], [[ley_moral_natural]],
+[[gracia]], [[moral_cristiana]], [[moral_autónoma]], [[ley_natural|ley_moral_natural]],
 [[verdad]], [[libertad]].
 
 ## Ver también
 
 [[teología_moral]], [[veritatis_splendor]], [[fe]], [[gracia]],
-[[moral_cristiana]], [[moral_autónoma]], [[ley_moral_natural]],
+[[moral_cristiana]], [[moral_autónoma]], [[ley_natural|ley_moral_natural]],
 [[verdad]], [[libertad]]
 
 ## Referencias

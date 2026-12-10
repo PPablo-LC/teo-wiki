@@ -1,6 +1,7 @@
 ---
 type: Documento
 title: "Pascendi Dominici Gregis"
+aliases: ["pascendi dominici gregis"]
 description: "Carta Encíclica de Pío X (8 de septiembre de 1907) que condena el modernismo como 'síntesis de todas las herejías', analizando sus raíces filosóficas y teológicas."
 tags: ["magisterio_pontificio", "modernismo", "fe_y_razón", "dogma"]
 timestamp: 2026-07-01

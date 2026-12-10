@@ -18,7 +18,7 @@ tags: ["resumen", "eucaristia misterio de amor toth"]
 - [[sacrificio_de_la_misa]] — renovación incruenta del Calvario
 - [[sacrificio_de_la_cruz]] — el sacrificio único, actualizado en la misa
 - [[sacerdocio]] — Cristo sacerdote y víctima
-- [[sacerdocio real]] — participación de los fieles (1 Pe 2,9)
+- [[sacerdocio_común_de_los_fieles|sacerdocio real]] — participación de los fieles (1 Pe 2,9)
 - [[sacerdote en persona christi]] — el celebrante como instrumento de Cristo
 
 ## Contenido

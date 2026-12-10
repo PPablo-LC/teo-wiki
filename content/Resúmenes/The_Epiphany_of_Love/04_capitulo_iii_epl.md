@@ -15,7 +15,7 @@ tags: ["resumen", "teología_moral", "teología_fundamental"]
 ## Conceptos básicos referenciados
 
 - [[razón_práctica]] — la dimensión práctica de la razón
-- [[magisterio]] — la respuesta del Magisterio a la autonomía moral
+- [[magisterio_de_la_iglesia|magisterio]] — la respuesta del Magisterio a la autonomía moral
 - [[fe]] — la relevancia de la fe para la praxis
 - [[verdad]] — la verdad sobre el bien
 
@@ -48,4 +48,4 @@ mediante el riesgo de la acción.
 ## Ver también
 
 [[the_epiphany_of_love]] [[livio_melina]] [[razón_práctica]]
-[[magisterio]] [[fe]] [[verdad]]
+[[magisterio_de_la_iglesia|magisterio]] [[fe]] [[verdad]]

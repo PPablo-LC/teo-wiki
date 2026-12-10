@@ -60,7 +60,7 @@ La jerarquía de orden «está formada por los obispos, presbíteros y ministros
 
 ## Ver también
 
-[[orden_sacerdotal]], [[diácono]], [[sacramentos]], [[iglesia_cuerpo_místico]], [[magisterio_de_la_iglesia]]
+[[orden_sacerdotal]], [[diácono]], [[sacramento|sacramentos]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[magisterio_de_la_iglesia]]
 
 ## Referencias
 

@@ -41,7 +41,7 @@ El Papa analiza la cristología de Pablo y de Juan. Pablo: «Su punto de partida
 
 ## Relaciones doctrinales
 
-[[divinidad_de_cristo]], [[mediación_de_cristo]], [[encarnación]], [[redención]], [[concilios_cristológicos]], [[símbolo_apostólico]], [[símbolo_niceno_constantinopolitano]], [[cristología]]
+[[divinidad_de_cristo]], [[mediación_de_cristo]], [[encarnación]], [[redención]], [[concilios_cristologicos]], [[símbolo_apostólico]], [[símbolo_niceno-constantinopolitano|símbolo niceno constantinopolitano]], [[cristología]]
 
 ## Referencias
 

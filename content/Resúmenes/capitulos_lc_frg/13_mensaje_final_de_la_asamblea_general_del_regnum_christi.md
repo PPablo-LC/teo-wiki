@@ -20,7 +20,7 @@ tags: ["resumen", "capitulos lc frg"]
 - [[consagradas_del_regnum_christi]]
 - [[laicos_consagrados_del_regnum_christi]]
 - [[sociedad_de_vida_apostólica]]
-- [[Reglamento_de_los_Fieles_Asociados_a_la_Federación_Regnum_Christi]]
+- [[reglamento_de_los_fieles_asociados_a_la_federación_regnum_christi]]
 
 
 ## Contenido
@@ -31,7 +31,7 @@ Mensaje oficial de la [[asamblea_general_regnum_christi]] al término de su segu
 
 ### Introducción
 
-La segunda fase continuó los trabajos iniciados en abril con los fines de aprobar los *Estatutos de la [[federación_regnum_christi]]* para presentarlos a ratificación de los órganos supremos de las ramas y a aprobación de la Santa Sede; aprobar el *[[Reglamento_de_los_Fieles_Asociados_a_la_Federación_Regnum_Christi]]*; y ofrecer orientaciones para la puesta en marcha.
+La segunda fase continuó los trabajos iniciados en abril con los fines de aprobar los *Estatutos de la [[federación_regnum_christi]]* para presentarlos a ratificación de los órganos supremos de las ramas y a aprobación de la Santa Sede; aprobar el *[[reglamento_de_los_fieles_asociados_a_la_federación_regnum_christi]]*; y ofrecer orientaciones para la puesta en marcha.
 
 ### Desarrollo de la Asamblea
 

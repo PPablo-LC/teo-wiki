@@ -17,7 +17,7 @@ La santidad (del latín *sanctitas*) es la perfección de la caridad por la cual
 
 ## Desarrollo doctrinal
 
-Dios es el único santo por esencia. La santidad de las criaturas es participación de la santidad divina. Dios llama a todos los hombres a la santidad: «Sed santos, porque yo, el Señor vuestro Dios, soy santo» (Lv 19,2). El Concilio Vaticano II, en *Lumen Gentium*, dedica el capítulo V a la «llamada universal a la santidad».
+Dios es el único santo por esencia. La santidad de las criaturas es participación de la santidad divina. Dios llama a todos los hombres a la santidad: «Sed santos, porque yo, Yahvéh, vuestro Dios, soy santo» (Lv 19,2). El Concilio Vaticano II, en *Lumen Gentium*, dedica el capítulo V a la «llamada universal a la santidad».
 
 La santidad cristiana consiste formalmente en la caridad, es decir, en el amor a Dios sobre todas las cosas y al prójimo por Dios. Los medios para alcanzarla son la gracia santificante, los sacramentos, la oración, la práctica de las virtudes y la docilidad a los dones del Espíritu Santo.
 
@@ -25,9 +25,9 @@ La santidad cristiana consiste formalmente en la caridad, es decir, en el amor a
 
 ### Según el Catecismo (CEC)
 
-El Catecismo enseña que «la Iglesia es santa porque Cristo, el Hijo de Dios, la amó como a su esposa y se entregó a sí mismo por ella para santificarla» (§823). La santidad de la Iglesia es la fuente de la santidad de sus miembros (§824-825).
+El Catecismo enseña que «Cristo, el Hijo de Dios, a quien con el Padre y con el Espíritu se proclama "el solo santo", amó a su Iglesia como a su esposa» (§823). La santidad de la Iglesia es la fuente de la santidad de sus miembros (§824-825).
 
-Todos los fieles están llamados a la plenitud de la vida cristiana y a la perfección de la caridad (§826-828). «Los santos han sido siempre la fuente y el origen de renovación en las circunstancias más difíciles de la historia de la Iglesia» (§828). La Iglesia canoniza a los santos para proponerlos como modelos e intercesores.
+Todos los fieles están llamados a la plenitud de la vida cristiana y a la perfección de la caridad (§826-828). «Los santos y las santas han sido siempre fuente y origen de renovación en las circunstancias más difíciles de la historia de la Iglesia» (§828). La Iglesia canoniza a los santos para proponerlos como modelos e intercesores.
 
 ### Según el Compendio (CompDS)
 
@@ -42,7 +42,7 @@ El Señor Jesús predicó a todos sus discípulos «la santidad de vida, de la q
 «Es, pues, completamente claro que todos los fieles, de cualquier estado o condición, están llamados a la plenitud de la vida cristiana y a la perfección de la caridad» [ConcVatII, LG §40]. Esta santidad se cultiva en los múltiples géneros de vida y ocupaciones, cada uno según los dones y funciones que le son propios: pastores, presbíteros, esposos y padres cristianos, trabajadores, enfermos [ConcVatII, LG §41]. «El primero y más imprescindible don es la caridad», que rige todos los medios de santificación [ConcVatII, LG §42].
 ### Según Royo Marín (TPCr)
 
-Royo Marín dedica toda su obra a la perfección cristiana o santidad. La santidad consiste formalmente en la caridad: «La perfección cristiana consiste esencial y formalmente en la caridad» (Parte II, Cap. 2). Todas las demás virtudes y medios están ordenados a la caridad.
+Royo Marín dedica toda su obra a la perfección cristiana o santidad. La santidad consiste formalmente en la caridad: «La perfección cristiana consiste especialmente en la perfección de la caridad» (Parte II, Cap. 2). Todas las demás virtudes y medios están ordenados a la caridad.
 
 Distingue grados de santidad: incipiente (principiantes, vía purgativa), progresante (adelantados, vía iluminativa) y perfecta (perfectos, vía unitiva). La unión transformante o matrimonio espiritual es la cumbre de la santidad en esta vida, según la doctrina de los grandes místicos.
 
@@ -80,11 +80,11 @@ Juan Pablo II desarrolla la llamada universal a la santidad (cf. *Lumen Gentium*
 
 ### Según Evangelization & Culture n.º 8 «Humor» (EAC-8)
 
-**El santo como persona de humor divino:** «Un santo puede definirse como alguien con divino sentido del humor, pues un santo nunca toma este mundo en serio como la Ciudad Permanente» (Fulton Sheen). El número documenta el humor de los santos: Felipe Neri con media barba rapada y su «Escuela de la Alegría Cristiana»; San Lorenzo desde la parrilla («¡Denme la vuelta!»); Teresa de Ávila («Hay tiempo de penitencia y tiempo de perdices»; «Si así tratas a tus amigos, no te extraña que tengas tan pocos»); Tomás Moro bromeando sobre su barba ante el verdugo; Santa Teresita imitada con humor en un convento carmelita. La santidad no anula la humanidad: los carmelitas que ahogan risas durante la liturgia muestran que «estas mujeres santas eran plenamente humanas» (Sor Gorman). El humor es fruto de la amistad con Cristo, que hace «brotar creatividad y humor», y testigo del gozo de una vida plenamente humana orientada al cielo.
+**El santo como persona de humor divino:** «Un santo puede definirse como alguien con divino sentido del humor, pues un santo nunca toma este mundo en serio como la Ciudad Permanente» (Fulton Sheen). El número documenta el humor de los santos: Felipe Neri con media barba rapada y su «Escuela de la Alegría Cristiana»; San Lorenzo desde la parrilla, pidiendo que lo dieran la vuelta; Teresa de Ávila («Hay tiempo de penitencia y tiempo de perdices»; «Si así tratas a tus amigos, no te extraña que tengas tan pocos»); Tomás Moro bromeando sobre su barba ante el verdugo; Santa Teresita imitada con humor en un convento carmelita. La santidad no anula la humanidad: los carmelitas que ahogan risas durante la liturgia muestran que «estas mujeres santas eran plenamente humanas» (Sor Gorman). El humor es fruto de la amistad con Cristo, que hace «brotar creatividad y humor», y testigo del gozo de una vida plenamente humana orientada al cielo.
 
 ### Según Evangelization & Culture n.º 20 «Sport» (EAC-20)
 
-**San Sebastián, patrón de los atletas (05_lives.md):** Zelda Caldwell presenta a San Sebastián como modelo de santidad deportiva: mártir que «soportó el martirio con la fortaleza de un atleta». Su imagen —atada a un poste, flechada— se ha vuelto icono de la resistencia física unida a la fe. La devoción a San Sebastián entre deportistas muestra que la santidad no es ajena al cuerpo: el atleta que ofrece su cuerpo en el deporte puede ofrecerlo también en el martirio. «La flecha que hiere el cuerpo del santo se convierte en flecha que hiere el corazón de Dios por amor».
+**San Sebastián, patrón de los atletas (05_lives.md):** Zelda Caldwell presenta a San Sebastián como modelo de santidad deportiva: mártir que soportó el martirio con la fortaleza de un atleta. Su imagen —atada a un poste, flechada— se ha vuelto icono de la resistencia física unida a la fe. La devoción a San Sebastián entre deportistas muestra que la santidad no es ajena al cuerpo: el atleta que ofrece su cuerpo en el deporte puede ofrecerlo también en el martirio, y la flecha que hiere el cuerpo del santo se convierte en flecha que hiere el corazón de Dios por amor.
 
 **El deporte como camino a la santidad (23_soul.md):** Fr. Stephen Gadberry articula explícitamente el deporte como itinerario de santidad mediante las tres vías tradicionales: **vía purgativa** = aprender las reglas y ordenar las pasiones (humildad); **vía iluminativa** = perfeccionar las habilidades con práctica y docilidad (perfección virtuosa); **vía unitiva** = jugar por el juego mismo, libertad del que ama al Dador más que al don. «Rightly ordered and understood, sports can lead us to God. Play ball.» La santidad en el deporte no es un añadido piadoso, sino la plenitud de la actividad deportiva bien vivida.
 
@@ -95,7 +95,7 @@ Juan Pablo II desarrolla la llamada universal a la santidad (cf. *Lumen Gentium*
 La meditación «La santità del cristiano» (cap. 10) sintetiza la doctrina en cuatro tesis que cada retrato del libro ilustra en vivo:
 
 1. **Santidad como vocación universal**: «Non ideo vocati quia sancti, sed ideo sancti quia vocati» (Agustín). La llamada no es la separación de un pueblo santo entre pueblos impuros (como en el AT) sino «vocazione universale»: Dios ha abierto «una 'casa di santità' dove tutti possono essere ospitati» (cf. LG 40; Mt 5,48). «Tutti i cristiani hanno la vocazione di essere santi e tutti gli altri uomini hanno la vocazione di diventare cristiani» (parafraseando Péguy).
-2. **Santidad como don-avvenimiento**: nueva creación, regeneración, nueva nacimiento, inabitación del Espíritu (2 Cor 5,17; 1 P 1,3); los «dieci privilegi» del bautismo según Juan Crisóstomo. Contra el «virus pelagiano» que recurre en cada época: «che pretendiate di far consistere la grazia di Cristo nel suo esempio e non nel suo dono» (Agustín, *C. Iulianum*). «La santità non consiste nel fatto che l'uomo dà tutto, ma nel fatto che Dio prende tutto» (Adrienne von Speyr). Y también el peligro opuesto: el protestantismo erró «non perché ha affermato la salvezza per la 'sola fede', ma perché ha trascurato d'affermare con pari vigore che con la fede ci si abbandona a Cristo in modo da produrre necessariamente ancor più opere» — como Teresa de Ávila: el matrimonio espiritual tiende «a produrre opere e opere».
+2. **Santidad como don-avvenimiento**: nueva creación, regeneración, nueva nacimiento, inabitación del Espíritu (2 Cor 5,17; 1 P 1,3); los «dieci privilegi» del bautismo según Juan Crisóstomo. Contra el «virus pelagiano» que recurre en cada época: «che pretendiate di far consistere la grazia di Cristo nel suo esempio e non nel suo dono» (Agustín, *C. Iulianum*). «La santità non consiste nel fatto che l'uomo dà tutto, ma nel fatto che Dio prende tutto» (Adrienne von Speyr). Y también el peligro opuesto: el protestantismo erró «non perché ha affermato la salvezza per la 'sola fede', ma perché ha trascurato d'affermare con pari vigore che con la fede ci si abbandona a Cristo in modo da produrre necessariamente e severamente ancor più opere buone» — como Teresa de Ávila: el matrimonio espiritual tiende «a produrre opere e opere».
 3. **Santidad como compito (tarea)**: «Ogni dono affida un compito», sintetizado por la tradición como «diventa quello che sei». Hay «un volto comune» (Col 3,10-15: misericordia, bondad, humildad, dulzura, paciencia, caridad como «vincolo della perfezione») y una impronta personal «proprio quodam modo»: santidad «per me» es «fare la volontà che Dio ha su di me», no un modelo abstracto. El fundamento: «la santità è il riflesso della figura dell'Unico in cui l'umanità si è compiuta secondo tutte le potenzialità: Gesù Cristo» (Giussani) — la [[cristiformidad]] como única forma de la santidad, reflejada en improntas irrepetibles. Claudel: «Santità non è baciare sulla bocca un lebbroso... ma fare la volontà di Dio, prontamente, si tratti di stare al proprio posto o di salire più in alto». Santa Teresita: la santidad sin modelos possibles hasta hallar «il suo posto, datole da Dio».
 4. **Santidad eclesial**: «Non c'è santo la cui santità non si identifichi con un ministero che serve all'edificazione dell'intero corpo»; ninguna santidad aislada: la vocación está «inscritta dentro un perímetro ecclesiale». El gesto pleno de la santidad es «farsi eucarestia, nel distribuire la propria esistenza come cibo» (Ef 5,25-26; Rm 12,1; 1 Tes 5,18: «fate eucarestia di tutte le cose»).
 
@@ -104,20 +104,11 @@ Los retratos muestran además la santidad sin orgullosa separación: «Fu il pi�
 ### Según La convenienza umana della fede (CUDF)
 
 Para Giussani la santidad no es un estado del alma, sino un factor
-histórico. «La santidad es un factor no abstracto de la vida del tiempo y del
-espacio, es el factor que determina últimamente el camino de lo humano, la
-humanización del cosmos» (03, 203).
+histórico. La santidad es un factor no abstracto de la vida del tiempo y del espacio, el factor que determina últimamente el camino de lo humano, la humanización del cosmos (03, 203).
 
-**Madre Teresa lo entiende así.** «“Madre Teresa”, pregunta el entrevistador,
-“¿debemos mirar este mundo de pobres, de hambrientos, a esta humanidad enferma como
-a un peso, a un castigo, o a una esperanza?” “Ah —pienso que para nosotros es un
-privilegio el hecho de que tengamos la oportunidad de transformar nuestro amor a
-Dios en acción viviente, sirviendo y cuidando de ellos”» (03, 205).
+**Madre Teresa lo entiende así.** En la entrevista, Madre Teresa responde que para ella es un privilegio tener la oportunidad de transformar el amor a Dios en acción viviente, sirviendo y cuidando de los pobres (03, 205).
 
-**La diferencia con el servicio social.** «Uno de los responsables de la asistencia
-social, aquí en Nueva Delhi, ha dicho: “Vosotros y nosotros estamos haciendo el
-mismo trabajo social, pero hay una diferencia entre vosotros y nosotros: nosotros lo
-hacemos por algo, vosotros lo hacéis a alguien”» (03, 205).
+**La diferencia con el servicio social.** Un responsable de la asistencia social de Nueva Delhi le dijo que hacían el mismo trabajo social, pero con una diferencia: ellos lo hacían por algo, y los cristianos lo hacían a alguien (03, 205).
 
 ### Según *The Epiphany of Love* (EPL)
 
@@ -127,15 +118,15 @@ Melina (Introducción) presenta la santidad como vocación y como criterio de la
 
 La homilía sobre Is 6,1-8 expone la santidad como la diferencia divina por excelencia. El «Santo, Santo, Santo» de los serafines —cuyo nombre significa «fuego»— no canta una distancia espacial o metafísica, sino una alteridad que trasciende e incluye la distinción entre cercanía y lejanía ordinarias: con Kathryn Tanner, Dios es «otherly other». El trono alto convive con la orla del manto que llena el templo, y el humo que hace cerrar los ojos recuerda que «el que es» no puede aparecer como objeto de estudio; Ratzinger comparaba los tratados sobre Dios con el incienso litúrgico, que oscurece el objeto y frustra al que intenta conocerlo.
 
-La santidad se comunica por participación: Dios no es un ser justo sino la justicia misma, de modo que las criaturas justas, verdaderas y buenas son «serafines» encendidos con su perfección —«los ángeles están en todas partes, si tenemos ojos para ver»—. El encuentro con el Dios santo no deja intacto: sacude los cimientos y descubre el pecado propio (Chesterton: santo es quien sabe que es pecador; Pedro: «apártate de mí»), pero no para revolcarse en la culpa, sino para ser purificado por la brasa del altar y enviado: nadie en la Biblia recibe una experiencia de Dios sin una misión. En la Transfiguración, Tomás explica la *claritas* del cuerpo glorioso y la razón última de que la santidad se asocie a la luz: la luz es bella y la santidad es bella sobre todo, de modo que Cristo se transfigura para enamorarnos con la perspectiva de nuestra propia transfiguración.
+La santidad se comunica por participación: Dios no es un ser justo sino la justicia misma, de modo que las criaturas justas, verdaderas y buenas son «serafines» encendidos con su perfección —los ángeles están en todas partes, si tenemos ojos para ver—. El encuentro con el Dios santo no deja intacto: sacude los cimientos y descubre el pecado propio (Chesterton: santo es quien sabe que es pecador; Pedro: «apártate de mí»), pero no para revolcarse en la culpa, sino para ser purificado por la brasa del altar y enviado: nadie en la Biblia recibe una experiencia de Dios sin una misión. En la Transfiguración, Tomás explica la *claritas* del cuerpo glorioso y la razón última de que la santidad se asocie a la luz: la luz es bella y la santidad es bella sobre todo, de modo que Cristo se transfigura para enamorarnos con la perspectiva de nuestra propia transfiguración.
 
 ### Según The Strangest Way (STR)
 
-El primer capítulo de Barron desemboca en una tesis sobre la santidad que recorre el libro: ser santo no es ser una buena persona, sino participar de la vida divina. Cita a Godfrey Diekmann, *peritus* del Vaticano II, que a los noventa y dos años, golpeando con el bastón la rodilla de Barron, respondió a la pregunta de qué defendería hoy: «¡la deificación!». Los padres griegos —Orígenes, Gregorio de Nisa, Basilio— tenían como motivo central la *theiosis*: «el fin de la vida cristiana no es hacernos simplemente mejores, éticamente rectos, sino divinos, conformes a una participación en la vida de la Trinidad. Ser santo, arder con el fuego de la vida misma de Dios, es el punto».
+El primer capítulo de Barron desemboca en una tesis sobre la santidad que recorre el libro: ser santo no es ser una buena persona, sino participar de la vida divina. Cita a Godfrey Diekmann, *peritus* del Vaticano II, que a los noventa y dos años, golpeando con el bastón la rodilla de Barron, respondió a la pregunta de qué defendería hoy: la deificación. Los padres griegos —Orígenes, Gregorio de Nisa, Basilio— tenían como motivo central la *theiosis*: el fin de la vida cristiana no es hacernos simplemente mejores, éticamente rectos, sino divinos, conformes a una participación en la vida de la Trinidad; ser santo, arder con el fuego de la vida misma de Dios, es el punto.
 
-Su definición más citada es la de Chesterton: santo «solo significa un hombre que realmente sabe que es pecador». Barron la desarrolla con la imagen del vidrio y el sol: cuando la luz de Dios da de lleno en el alma se ven sus manchas, de modo que son los santos —los que orientaron la vida hacia la luz— quienes tienen conciencia más aguda de lo que aún está incompleto; «no son los neuróticos sino los santos quienes pueden decir que son pecadores». Y añade la sentencia de Cordelia en *Brideshead*: «nadie es nunca santo sin sufrimiento», porque la santidad se reduce al amor, al olvido de sí.
+Su definición más citada es la de Chesterton: santo solo significa un hombre que realmente sabe que es pecador. Barron la desarrolla con la imagen del vidrio y el sol: cuando la luz de Dios da de lleno en el alma se ven sus manchas, de modo que son los santos —los que orientaron la vida hacia la luz— quienes tienen conciencia más aguda de lo que aún está incompleto; no son los neuróticos sino los santos quienes pueden decir que son pecadores. Y añade la sentencia de Cordelia en *Brideshead*: nadie es nunca santo sin sufrimiento, porque la santidad se reduce al amor, al olvido de sí.
 
-La santidad tiene también una pedagogía estética. Como el béisbol o la pintura, el cristianismo es un mundo al que se entra porque se percibe como bello: «de lo bello (“¡es espléndido!”) a lo bueno (“¡debo jugarlo!”) a lo verdadero (“¡es recto!”)». Una vez que la belleza de la fe ha prendido, el devoto se somete a sus ritmos, instituciones, historia y drama, y «habiendo practicado, habiendo trabajado eso en su alma y en su carne, lo conocerá». Balthasar, citado por Barron, lo dice sin rodeos: los únicos teólogos verdaderos son los santos, los que han practicado la vida de Jesús.
+La santidad tiene también una pedagogía estética. Como el béisbol o la pintura, el cristianismo es un mundo al que se entra porque se percibe como bello: de lo bello (que es espléndido) a lo bueno (que hay que jugarlo) a lo verdadero (que es recto). Una vez que la belleza de la fe ha prendido, el devoto se somete a sus ritmos, instituciones, historia y drama, y habiendo practicado, habiendo trabajado eso en su alma y en su carne, lo conocerá. Balthasar, citado por Barron, lo dice sin rodeos: los únicos teólogos verdaderos son los santos, los que han practicado la vida de Jesús.
 
 ### Según Centered (CEN)
 
@@ -143,7 +134,7 @@ Kierkegaard decía que el santo es alguien cuya vida gira en torno a una sola co
 
 Lo contrario es la concupiscencia agustiniana: hemos sido hechos para Dios y nada finito nos sacia, de modo que al enganchar el deseo infinito a algo menor que Dios entramos en una espiral autodestructiva que hoy llamaríamos adicción. De ahí el ayuno: callar los deseos inmediatos para que despierte el deseo del centro. La imagen más poderosa es la tempestad calmada: el Cristo dormido en la barca representa ese lugar del alma donde estamos enraizados en el poder divino, en paz aunque todo lo demás se agite.
 
-El otro movimiento es saberse pecador: la proximidad a la luz revela las manchas, como el parabrisas al sol del mediodía; conocerlo no humilla, libera, y el engaño más peligroso es «estoy bien, tú estás bien». El tercer paso es descubrir que la vida no es sobre uno: frente al «ego-drama», el «teo-drama» de Balthasar, en el que cada uno tiene un papel —a veces mínimo y decisivo— que solo Dios ha escrito. El infierno, entonces, no es un castigo externo sino la elección libre de vivir fuera del amor; como decía Lewis, es el mismo amor de Dios el que enciende su fuego cuando se lo resiste. Las virtudes completan el cuadro: la libertad como disciplina del deseo, la «física espiritual» que hace que cada acto configure el carácter, y la caridad como participación en la vida misma de Dios, que es amor.
+El otro movimiento es saberse pecador: la proximidad a la luz revela las manchas, como el parabrisas al sol del mediodía; conocerlo no humilla, libera, y el engaño más peligroso es estoy bien, tú estás bien. El tercer paso es descubrir que la vida no es sobre uno: frente al «ego-drama», el «teo-drama» de Balthasar, en el que cada uno tiene un papel —a veces mínimo y decisivo— que solo Dios ha escrito. El infierno, entonces, no es un castigo externo sino la elección libre de vivir fuera del amor; como decía Lewis, es el mismo amor de Dios el que enciende su fuego cuando se lo resiste. Las virtudes completan el cuadro: la libertad como disciplina del deseo, la «física espiritual» que hace que cada acto configure el carácter, y la caridad como participación en la vida misma de Dios, que es amor.
 
 ### Según *The Theology of Robert Barron* (TBRB)
 
@@ -155,16 +146,16 @@ En *Catholicism* (2011), Barron recorre los santos desde la generación apostól
 
 ### Según *The Way of Love* (TWL)
 
-Di Pietro recoge la galería de santos con que la encíclica ilustra la caridad social —Francisco de Asís, Ignacio de Loyola, Juan de Dios, Camilo de Lelis, Vicente de Paúl, Luisa de Marillac, Cottolengo, Juan Bosco, Luis Orione, Teresa de Calcuta— y la tesis de DCE 40: «los santos son los verdaderos portadores de luz dentro de la historia, porque son hombres y mujeres de fe, esperanza y amor» (cap. 26). Su santidad no añade un devocional a la caridad: «renovaban constantemente su capacidad de amor al prójimo desde el encuentro con el Señor eucarístico y, a la inversa, ese encuentro adquiría realismo y profundidad en su servicio a los demás» (DCE 18). La formación del corazón propone ese testimonio como camino, pues a Dios no se le descubre sin un mensaje «apropiado, anunciado explícitamente y testimoniado» (cap. 26).
+Di Pietro recoge la galería de santos con que la encíclica ilustra la caridad social —Francisco de Asís, Ignacio de Loyola, Juan de Dios, Camilo de Lelis, Vicente de Paúl, Luisa de Marillac, Cottolengo, Juan Bosco, Luis Orione, Teresa de Calcuta— y la tesis de DCE 40: los santos son los verdaderos portadores de luz dentro de la historia, porque son hombres y mujeres de fe, esperanza y amor (cap. 26). Su santidad no añade un devocional a la caridad: renovaban constantemente su capacidad de amor al prójimo desde el encuentro con el Señor eucarístico y, a la inversa, ese encuentro adquiría realismo y profundidad en su servicio a los demás (DCE 18). La formación del corazón propone ese testimonio como camino, pues a Dios no se le descubre sin un mensaje apropiado, anunciado explícitamente y testimoniado (cap. 26).
 
 ### Según *Una presenza che cambia* (UPC)
 
-- **El santo es el que dice «yo».** «El santo es la persona que verdaderamente dice "yo", porque está presente a sí mismo, es dueño de sus acciones»; y el yo existe «en proporción del esfuerzo que se hace, de la tensión que se vive» hacia esa plenitud (cap. 18).
-- **La santidad coincide con la verdadera personalidad.** «Si uno se realiza a sí mismo, cumple la idea por la que fue creado»; la palabra santidad coincide en sentido total con la verdadera personalidad (cap. 18).
-- **La cosa más simple de la vida.** Es la cosa más fácil porque es el fin para el que el hombre fue creado: «la cosa más simple para Andrés y Juan fue reconocer a Jesús» (cap. 18).
-- **Sus dos enemigos.** La pretensión intelectualista —analizar por cuenta propia la dinámica del hombre hacia su destino— y la falta de afecto a la verdad, al «rostro bueno del Misterio» (cap. 18).
-- **El santo no es el que no se equivoca.** Con san Ambrosio: «el santo no es el que no se equivoca, sino el que se esfuerza continuamente por no equivocarse» (cap. 18).
-- **Santidad y humanidad.** «La santidad es la humanidad en su sencillez, porque no se olvida de sí, no se suspende, sino que prosigue a través de todo» (cap. 18, con la presentación de Martindale).
+- **El santo es el que dice «yo».** El santo es la persona que verdaderamente dice «yo», porque está presente a sí mismo y es dueño de sus acciones; y el yo existe en proporción del esfuerzo que se hace, de la tensión que se vive hacia esa plenitud (cap. 18).
+- **La santidad coincide con la verdadera personalidad.** Si uno se realiza a sí mismo, cumple la idea por la que fue creado; la palabra santidad coincide en sentido total con la verdadera personalidad (cap. 18).
+- **La cosa más simple de la vida.** Es la cosa más fácil porque es el fin para el que el hombre fue creado: la cosa más simple para Andrés y Juan fue reconocer a Jesús (cap. 18).
+- **Sus dos enemigos.** La pretensión intelectualista —analizar por cuenta propia la dinámica del hombre hacia su destino— y la falta de afecto a la verdad, al rostro bueno del Misterio (cap. 18).
+- **El santo no es el que no se equivoca.** Con san Ambrosio: el santo no es el que no se equivoca, sino el que se esfuerza continuamente por no equivocarse (cap. 18).
+- **Santidad y humanidad.** La santidad es la humanidad en su sencillez, porque no se olvida de sí, no se suspende, sino que prosigue a través de todo (cap. 18, con la presentación de Martindale).
 - **Santidad y vocación laical.** La santidad «no es del clero»: es un concepto que pertenece al hombre; subrayar desproporcionadamente la santidad del clero es clericalismo (caps. 16, 18).
 
 Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/22_capitulo_18_la_santidad_la_cosa_mas_simple.md`.
@@ -178,7 +169,7 @@ Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/22_capitulo_18_la_santidad_
 
 ## Relaciones doctrinales
 
-La santidad se funda en la [[gracia_santificante]], se expresa en las [[virtudes_infusas]] (especialmente la [[caridad]]), se perfecciona con los [[dones_del_espíritu_santo]] y se nutre de los [[sacramentos]]. Se relaciona con la [[perfección_cristiana]], la [[vida_de_oración]] y la [[comunión_de_los_santos]].
+La santidad se funda en la [[gracia_santificante]], se expresa en las [[virtudes_infusas]] (especialmente la [[caridad]]), se perfecciona con los [[dones_del_espíritu_santo]] y se nutre de los [[sacramento|sacramentos]]. Se relaciona con la [[perfección_cristiana]], la [[vida_de_oración]] y la [[comunión_de_los_santos]].
 
 ## Analizado para
 

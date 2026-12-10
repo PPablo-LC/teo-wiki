@@ -17,7 +17,7 @@ En la investigación de Brené Brown, la autenticidad «es la práctica diaria d
 
 ## Desarrollo doctrinal
 
-La autenticidad resuena con exigencias profundas de la tradición cristiana: la integridad entre vida interior y conducta externa, el rechazo de la [[hipocresía_religiosa]] (la máscara piadosa que busca agradar a los hombres), y la humildad como justo conocimiento de uno mismo. El «no te encojas, no te envanezcas» de Brown evoca ese equilibrio: ni anularse por miedo ni inflarse por vanidad.
+La autenticidad resuena con exigencias profundas de la tradición cristiana: la integridad entre vida interior y conducta externa, el rechazo de la [[hipocresía]] (la máscara piadosa que busca agradar a los hombres), y la humildad como justo conocimiento de uno mismo. El «no te encojas, no te envanezcas» de Brown evoca ese equilibrio: ni anularse por miedo ni inflarse por vanidad.
 
 La fe precisa y corrige el concepto en dos puntos. Primero, el «yo real» que hay que abrazar no es el yo empírico tal cual se presenta (con sus apetitos desordenados), sino el ser creado a imagen de Dios y llamado a una vocación: la autenticidad cristiana es conformidad con la verdad del propio ser ante Dios, no con la autoimagen del momento. Segundo, para la fe la autenticidad no se agota en la sinceridad consigo mismo: puede ser auténtico (fiel a sí) quien está equivocado; por eso la autenticidad está ordenada a la verdad y al bien, no es valor absoluto autosuficiente.
 

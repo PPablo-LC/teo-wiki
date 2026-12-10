@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Sensus fidei
+aliases: ["sensus_fidelium"]
 tags: ["eclesiología"]
 
 timestamp: 2026-05-26

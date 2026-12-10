@@ -20,7 +20,7 @@ tags: ["resumen", "caridad", "liderazgo_cristiano", "sacrificio_eucarístico"]
 - [[santos]] — San Maximiliano Kolbe como mártir de la caridad
 - [[martirio]] — entrega suprema por los demás
 - [[servicio]] — cuidar a los demás antes que a uno mismo
-- [[sacramentos]] — protección de la vida espiritual de los hombres
+- [[sacramento|sacramentos]] — protección de la vida espiritual de los hombres
 - [[justicia]] — hacer lo correcto, no lo fácil
 - [[amor_conyugal]] — la esposa como roca de la familia
 - [[matrimonio]] — sacramento que sostiene la vida familiar
@@ -53,7 +53,7 @@ Mártir de la caridad en Auschwitz: se ofreció voluntariamente en lugar de un p
 ## Historias personales de servicio
 
 ### Cpl. Armando Gonzales — Irak 2003
-Refugiado cubano, recién casado, esperando un hijo. Modelo de liderazgo en lo cotidiano: repartía paquetes, enviaba a sus hombres a comer primero, protegía su vida espiritual a través de los [[sacramentos]]. Su muerte trágica bajo un camión de tráiler demuestra que el liderazgo ordinario puede costar todo.
+Refugiado cubano, recién casado, esperando un hijo. Modelo de liderazgo en lo cotidiano: repartía paquetes, enviaba a sus hombres a comer primero, protegía su vida espiritual a través de los [[sacramento|sacramentos]]. Su muerte trágica bajo un camión de tráiler demuestra que el liderazgo ordinario puede costar todo.
 
 ### LCpl. Brandon Lara — Irak 2009
 Artillero en un MRAP, emboscado por Al-Qaeda. Eligió un fuego de precisión en lugar del fuego indiscriminado del .50 cal para proteger civiles y camaradas. Murió por metralla de granada. La [[justicia]] a veces exige el camino más peligroso.

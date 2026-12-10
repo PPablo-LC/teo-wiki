@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Renuncia y seguimiento
+aliases: ["renuncia", "renuncia a sí mismo"]
 tags: ["ascética", "moral"]
 
 timestamp: 2026-06-22

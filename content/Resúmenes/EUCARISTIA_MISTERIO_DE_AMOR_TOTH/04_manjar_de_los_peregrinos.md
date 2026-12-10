@@ -14,7 +14,7 @@ tags: ["resumen", "eucaristia misterio de amor toth"]
 
 - [[sagrada_comunión]] — el pan del camino del peregrino
 - [[frutos de la eucaristía]] — el cuádruple efecto: paz, victoria, ayuda, vida
-- [[santo viático]] — «medicina de la inmortalidad»
+- [[viático|santo viático]] — «medicina de la inmortalidad»
 - [[prenda de la resurrección]] — «semilla de vida eterna»
 - [[paz]] — fruto de la comunión en la guerra interior y exterior
 - [[sufrimiento]] — el cáliz del dolor sostenido por la mano de Cristo

@@ -16,7 +16,7 @@ tags: ["resumen", "il senso di dio e luomo moderno capitulos"]
 - [[iglesia]] — presencia de Cristo, prolongación de su fisionomía en la historia
 - [[cuerpo_místico]] — la comunidad total de los cristianos
 - [[primado_de_pedro]] — la autoridad de la Iglesia, Papa y obispos, como roca del sentido religioso
-- [[sacramentos]] — los gestos de la nueva alianza que continúan la encarnación
+- [[sacramento|sacramentos]] — los gestos de la nueva alianza que continúan la encarnación
 - [[gracia_santificante]] — la participación real en la vida de Dios operada por los sacramentos
 - [[liturgia]] — lugar del encuentro más personal con Dios y pedagogía suprema del sentido religioso
 - [[eucaristía]] — cumbre de la vida nueva del sentido religioso

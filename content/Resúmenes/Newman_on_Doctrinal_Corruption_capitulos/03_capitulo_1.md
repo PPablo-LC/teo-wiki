@@ -17,7 +17,7 @@ tags: ["resumen", "desarrollo_doctrinal", "newman", "historia", "providencia", "
 - [[depósito_de_la_fe]] — el contenido apostólico que la Iglesia custodia sin corromper
 - [[providencia]] — la acción divina en la historia, negada por la historiografía moderna
 - [[método_histórico]] — la hipótesis y su verificación en la investigación histórica
-- [[razón_y_fe]] — las «probabilidades antecedentes» del historiador
+- [[fe_y_razón|razón_y_fe]] — las «probabilidades antecedentes» del historiador
 - [[papado]] — el desarrollo del primado como argumento de conveniencia histórica
 - [[eucaristía]] — ejemplo de desarrollo: «This is my body»
 - [[herejía]] — el arrianismo, el gnosticismo y las disputas doctrinales

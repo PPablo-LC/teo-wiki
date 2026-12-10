@@ -41,7 +41,7 @@ Dios ha dado «sin medida» a Cristo el Espíritu Santo. Como explica Santo Tom�
 
 ## Relaciones doctrinales
 
-[[espíritu_santo]], [[cristo_donante_del_espíritu]], [[pentecostés]], [[nacimiento_de_la_iglesia]], [[iglesia_cuerpo_místico]], [[paráclito]], [[misiones_divinas]]
+[[espíritu_santo]], [[cristo_donante_del_espíritu]], [[pentecostés]], [[nacimiento_de_la_iglesia]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[paráclito]], [[misiones_divinas]]
 
 ## Ver también
 

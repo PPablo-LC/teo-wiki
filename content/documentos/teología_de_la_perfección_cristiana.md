@@ -1,6 +1,7 @@
 ---
 type: Documento
 title: Teología de la Perfección Cristiana
+aliases: ["teologia_perfeccion_cristiana"]
 tags: ["documentos"]
 
 timestamp: 2026-06-11

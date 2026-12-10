@@ -13,7 +13,7 @@ tags: ["resumen", "cristologia", "catequesis", "juan_pablo_ii", "hijo_del_hombre
 ## Conceptos básicos referenciados
 
 - [[hijo_del_hombre]] — Título que Jesús usa para hablar de sí mismo
-- [[dualidad_cristológica]] — Humanidad y divinidad de Cristo
+- [[dualidad_cristologica]] — Humanidad y divinidad de Cristo
 - [[daniel]] — Profecía del Hijo del hombre sobre las nubes
 - [[encarnación]] — Jesús como hombre verdadero
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Economía de la Salvación"
+aliases: ["plan_salvífico"]
 description: "Designio divino de Dios para salvar a la humanidad, manifestado progresivamente en la historia desde la creación hasta la consumación final."
 tags: ["teología", "historia_de_la_salvación", "dispensación"]
 timestamp: 2026-07-01
@@ -17,7 +18,7 @@ La **economía de la salvación** (del griego *oikonomía*, «administración»)
 
 ## Relaciones
 
-[[historia_de_la_salvación]], [[designio_divino]], [[alianza]], [[encarnación]], [[redención]], [[dispensación]], [[misterio_de_cristo]], [[providencia]], [[iglesia]], [[sacramentos]]
+[[historia_de_la_salvación]], [[designio_divino]], [[alianza]], [[encarnación]], [[redención]], [[dispensación]], [[misterio_de_cristo]], [[providencia]], [[iglesia]], [[sacramento|sacramentos]]
 
 ## Ver también
 

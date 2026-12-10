@@ -23,7 +23,7 @@ medio de Moisés, cuyo centro es el [[decálogo]]. Es ley santa y buena (Rom
   elegido, bajo la mediación de los ángeles y de Moisés; se ordena
   preparativamente a la [[ley_nueva]].
 - **Clasificación tomista** (SmTh I-II qq.98-105):
-  - **preceptos morales**: mandatos de la [[ley_moral_natural]] con
+  - **preceptos morales**: mandatos de la [[ley_natural|ley_moral_natural]] con
     autoridad divina (decálogo) — permanecen;
   - **preceptos ceremoniales** (culto, sacrificios, purificaciones) —
     figuras de Cristo, caducos con su venida;
@@ -50,13 +50,13 @@ medio de Moisés, cuyo centro es el [[decálogo]]. Es ley santa y buena (Rom
 
 ## Relaciones doctrinales
 
-[[decálogo]], [[ley_eterna]], [[ley_moral_natural]], [[ley_nueva]],
+[[decálogo]], [[ley_eterna]], [[ley_natural|ley_moral_natural]], [[ley_nueva]],
 [[moisés]], [[pueblo_elegido]], [[antigua_alianza]], [[torá]], [[sábado]],
 [[sermón_de_la_montaña]]
 
 ## Ver también
 
-[[decálogo]], [[ley_eterna]], [[ley_moral_natural]], [[ley_nueva]],
+[[decálogo]], [[ley_eterna]], [[ley_natural|ley_moral_natural]], [[ley_nueva]],
 [[moisés]], [[antigua_alianza]], [[torá]], [[sábado]], [[sermón_de_la_montaña]]
 
 ## Referencias

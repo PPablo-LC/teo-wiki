@@ -19,7 +19,7 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "castidad", "caridad"]
 - [[fornicación]] — Comercio carnal que aparta de Dios
 - [[paciencia]] — Virtud que extingue el fuego de la impureza
 - [[abad-queremón]] — Anciano ermitaño que enseña sobre la castidad
-- [[cuerpo-de-pecado]] — El hombre viejo con sus múltiples miembros viciosos
+- [[cuerpo_de_pecado]] — El hombre viejo con sus múltiples miembros viciosos
 
 ## EL ABAD QUEREMÓN HABLA DE LA CASTIDAD
 

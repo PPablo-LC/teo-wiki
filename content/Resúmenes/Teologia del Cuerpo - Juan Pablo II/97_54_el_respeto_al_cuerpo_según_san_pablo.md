@@ -19,7 +19,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 -[[appetitus_concupiscibilis]] — la facultad del deseo sensible (Santo Tomás)
 - [[abstinencia]] — la función «negativa» de la abstención de la impureza
 - [[mantenimiento]] — la función «positiva» del respeto al cuerpo
--[[Cuerpo_de_Cristo]] — la eclesiología de 1 Cor 12
+-[[cuerpo_de_cristo]] — la eclesiología de 1 Cor 12
 -[[miembros_más_débiles]] — la mayor decencia para los que carecen de ella
 - [[fornicación]] — huir la fornicación
 - [[senal]] — los signos de deber y dignidad del cuerpo

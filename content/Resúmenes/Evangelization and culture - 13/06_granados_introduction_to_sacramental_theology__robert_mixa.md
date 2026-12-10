@@ -12,11 +12,11 @@ tags: ["resumen", "evangelization and culture - 13"]
 
 ## Conceptos básicos referenciados
 
-- [[sacramentos]] — signos de Cristo en la carne
+- [[sacramento|sacramentos]] — signos de Cristo en la carne
 - [[encarnación]] — la salvación por la carne de Jesús centra la teología sacramental
 - [[eucaristía]] — fuente y cumbre de la vida cristiana
 - [[liturgia]] — contexto en que se celebran los sacramentos; lex orandi, lex credendi
-- [[teología_sacramental]] — el punto de vista desde el cual estudiar teología
+- [[teología_sacramental]] — la disciplina y la lógica sacramental de la economía; su mirada propia es la [[perspectiva_sacramental]]
 - [[iglesia]] — espacio sacramental, red de relaciones fundada en la comunión de Dios
 - [[nueva_evangelización]] — Cracovia, ciudad formada por los sacramentos
 - [[teología_del_cuerpo]] — visión de Juan Pablo II

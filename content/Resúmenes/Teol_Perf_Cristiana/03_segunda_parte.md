@@ -24,7 +24,7 @@ tags: ["resumen", "teologia_de_la_perfeccion_cristiana", "dogmatica", "ascetica"
 - [[perfección_y_mística]]
 - [[vida_sobrenatural]]
 - [[hijo_adoptivo_de_Dios]]
-- [[mérito_sobrenatural]]
+- [[merito_sobrenatural]]
 - [[inhabitación_trinitaria]]
 
 ## CAPÍTULO I — Naturaleza y organismo de la vida sobrenatural

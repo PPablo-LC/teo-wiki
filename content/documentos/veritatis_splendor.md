@@ -60,7 +60,7 @@ El **Capítulo III** sitúa la vida moral en el horizonte de Cristo crucificado.
 
 ## Ver también
 
-[[verdad]], [[libertad_humana]], [[ley_natural]], [[conciencia_moral]], [[acto_humano]], [[pecado_mortal]], [[seguimiento_de_cristo]], [[teología_moral]], [[magisterio]], [[ley_eterna]], [[ley_nueva]], [[mal_intrínseco]], [[opción_fundamental]], [[proporcionalidad]]
+[[verdad]], [[libertad_humana]], [[ley_natural]], [[conciencia_moral]], [[acto_humano]], [[pecado_mortal]], [[seguimiento_de_cristo]], [[teología_moral]], [[magisterio_de_la_iglesia|magisterio]], [[ley_eterna]], [[ley_nueva]], [[mal_intrínseco]], [[opción_fundamental]], [[proporcionalidad]]
 
 ## Referencias
 

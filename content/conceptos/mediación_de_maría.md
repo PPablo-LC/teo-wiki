@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Mediación de María
+aliases: ["mediación_mariana"]
 tags: ["dogmática", "mariología"]
 
 timestamp: 2026-10-19
@@ -23,7 +24,7 @@ La mediación mariana se funda en su Maternidad Divina y en su cooperación en l
 
 ### Según el Catecismo (CEC)
 
-«La función maternal de María respecto a los hombres de ninguna manera oscurece ni disminuye la única mediación de Cristo, sino que muestra su eficacia» [CEC §970]. María intercede por todos los hombres y distribuye los frutos de la redención [CEC §969]. Es invocada en la Iglesia como Abogada, Auxiliadora, Socorro, Mediadora [CEC §969; LG 62].
+«La misión maternal de María para con los hombres de ninguna manera disminuye o hace sombra a la única mediación de Cristo, sino que manifiesta su eficacia» [CEC §970]. María intercede por todos los hombres y distribuye los frutos de la redención [CEC §969]. Es invocada en la Iglesia como Abogada, Auxiliadora, Socorro, Mediadora [CEC §969; LG 62].
 
 ### Según Royo Marín (TPCr)
 
@@ -35,7 +36,7 @@ María es Mediadora universal de todas las gracias: toda gracia que Dios concede
 
 ### Según Elegidos en Cristo para ser santos (Ele_Xto_Stos)
 
-[Ele_Xto_Stos, Cap. III, §5] La mediación maternal de María nace del beneplácito de Dios y «brota de la sobreabundancia de los méritos de Cristo, se apoya en su mediación, depende totalmente de ella y de ella saca toda su eficacia; favorece, y de ninguna manera impide, la unión inmediata de los creyentes con Cristo» (LG, n. 60). Lo que la Iglesia entiende por mediación de María es que, según el designio de Dios, «incluso después de su Asunción a los cielos [...] por su múltiple intercesión sigue obteniéndonos los dones que nos aseguran la salvación eterna» (LG, n. 62). María recibió de Jesús una maternidad espiritual que tiene como fin otorgar la vida sobrenatural, mantenerla y hacerla madurar en los cristianos. Desde el punto de vista práctico, el abandono en María constituye el camino más fácil, más rápido y más seguro para alcanzar la unión siempre creciente con Cristo: «No se llega a Dios sino por medio de Jesucristo, ni se llega a Jesucristo sino por medio de María» (San Alfonso María de Ligorio, Las Glorias de María).
+[Ele_Xto_Stos, Cap. III, §5] La mediación maternal de María nace del beneplácito de Dios y «brota de la sobreabundancia de los méritos de Cristo, se apoya en su mediación, depende totalmente de ella y de ella saca toda su eficacia» (LG, n. 60); lejos de impedirla, favorece la unión inmediata de los creyentes con Cristo. Lo que la Iglesia entiende por mediación de María es que, según el designio de Dios, «incluso después de su Asunción a los cielos [...] por su múltiple intercesión sigue obteniéndonos los dones que nos aseguran la salvación eterna» (LG, n. 62). María recibió de Jesús una maternidad espiritual que tiene como fin otorgar la vida sobrenatural, mantenerla y hacerla madurar en los cristianos. Desde el punto de vista práctico, el abandono en María constituye el camino más fácil, más rápido y más seguro para alcanzar la unión siempre creciente con Cristo: «No se llega a Dios sino por medio de Jesucristo, ni se llega a Jesucristo sino por medio de María» (San Alfonso María de Ligorio, Las Glorias de María).
 
 ### Según Scott Hahn (Hail, Holy Queen)
 

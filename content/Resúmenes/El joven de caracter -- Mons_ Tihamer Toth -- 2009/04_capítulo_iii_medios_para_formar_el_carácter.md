@@ -31,7 +31,7 @@ tags: ["resumen", "el_joven_de_carácter", "carácter_moral", "examen_de_concien
 - [[seguimiento_de_cristo]] — la imitación de Jesucristo, modelo sublime de todo carácter.
 - [[oración]] — «el ala más vigorosa de la voluntad».
 - [[vigilancia]] — el joven con voluntad «ladra a las tentaciones»: está vigilante.
-- [[puntualidad]] — saber apreciar y aprovechar el tiempo.
+- puntualidad — saber apreciar y aprovechar el tiempo.
 - [[juventud]] — «gaudeamus igitur»: aprovechar la juventud para cumplir la voluntad de Dios.
 
 ## Contenido

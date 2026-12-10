@@ -54,11 +54,11 @@ Sobre la subida a Jerusalén: «“Como se iban cumpliendo los días de su asunc
 
 ## Relaciones doctrinales
 
-La vida pública presupone la [[encarnación]] y la [[vida_oculta_de_cristo]]; se inaugura en el [[bautismo_de_cristo]] y las [[tentaciones_de_cristo]]; se despliega en la predicación del [[reino_de_los_cielos]], la [[llamada_de_los_apóstoles]] y los [[milagros_de_jesus]]; culmina en la [[transfiguración]] y la [[entrada_en_jerusalén]], y se ordena al [[misterio_pascual]].
+La vida pública presupone la [[encarnación]] y la [[vida_oculta_de_cristo]]; se inaugura en el [[bautismo_de_jesús]] y las [[tentación_de_cristo|tentaciones_de_cristo]]; se despliega en la predicación del [[reino_de_los_cielos]], la [[llamada_de_los_apóstoles]] y los [[milagros_de_jesus]]; culmina en la [[transfiguración]] y la [[entrada_en_jerusalén]], y se ordena al [[misterio_pascual]].
 
 ## Ver también
 
-[[bautismo_de_cristo]], [[tentaciones_de_cristo]], [[reino_de_los_cielos]], [[llamada_de_los_apóstoles]], [[primado_petrino]], [[transfiguración]], [[entrada_en_jerusalén]], [[pasión_de_cristo]], [[vida_oculta_de_cristo]], [[evangelios]]
+[[bautismo_de_jesús]], [[tentación_de_cristo|tentaciones_de_cristo]], [[reino_de_los_cielos]], [[llamada_de_los_apóstoles]], [[primado_petrino]], [[transfiguración]], [[entrada_en_jerusalén]], [[pasión_de_cristo]], [[vida_oculta_de_cristo]], [[evangelios]]
 
 ## Referencias
 

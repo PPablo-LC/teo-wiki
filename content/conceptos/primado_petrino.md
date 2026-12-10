@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Primado petrino
+aliases: ["primado_romano"]
 tags: ["eclesiología"]
 
 timestamp: 2026-05-25

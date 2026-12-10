@@ -72,7 +72,7 @@ La época persa (538-332) comienza con el edicto de Ciro y la restauración (538
 
 ## Relaciones doctrinales
 
-La historia de Israel es el suelo del [[antiguo_testamento]] y de la [[historia_de_la_salvación]]: en ella se despliegan la [[alianza]], el [[éxodo]], la [[ley]], el [[sacrificio]], la [[realeza]] y la predicación de los [[profetas]], y en ella madura la espera del [[mesías]]. Sus etapas explican instituciones y libros: los [[patriarcas]], los [[jueces]], el [[templo_de_jerusalén]], el [[exilio]] y la [[diáspora]]. Teológicamente, su lógica es la de la [[elección]], la [[fidelidad]] y la [[infidelidad]] del pueblo, el [[castigo]] y la [[misericordia]] de Dios; y su desenlace histórico —la dominación romana— es el marco en que se anuncia el [[reino_de_dios]].
+La historia de Israel es el suelo del [[antiguo_testamento]] y de la [[historia_de_la_salvación]]: en ella se despliegan la [[alianza]], el [[éxodo]], la [[ley]], el [[sacrificio]], la [[realeza]] y la predicación de los [[profetas]], y en ella madura la espera del [[mesías]]. Sus etapas explican instituciones y libros: los [[patriarcas]], los [[jueces]], el [[templo_de_jerusalén]], el [[exilio]] y la [[dispersión|diáspora]]. Teológicamente, su lógica es la de la [[elección]], la [[fidelidad]] y la [[infidelidad]] del pueblo, el [[castigo]] y la [[misericordia]] de Dios; y su desenlace histórico —la dominación romana— es el marco en que se anuncia el [[reino_de_dios]].
 
 ## Ver también
 

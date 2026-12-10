@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Nuevo Testamento
+aliases: ["testamento_nuevo"]
 tags: ["dogmática", "sagrada_escritura"]
 
 timestamp: 2026-05-26

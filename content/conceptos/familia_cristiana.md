@@ -26,7 +26,7 @@ Iglesia, donde la fe se transmite como se transmite la vida.
 - **Iglesia doméstica**: los padres participan del sacerdocio bautismal y
   ejercen el «sacerdocio de la vida cristiana y familiar»: bendición de la
   mesa, oración cotidiana, primera evangelización de los hijos
-  ([[misión_sacerdotal_de_los_padres]]). La mesa-crucifijo-cuna de Tóth
+  ([[mision_sacerdotal_de_los_padres]]). La mesa-crucifijo-cuna de Tóth
   (EMC) es la iconografía clásica de esta enseñanza.
 - **Fines**: comunión conyugal, generación ([[fecundidad]]), educación
   cristiana de los hijos, hospitalidad y participación en la vida de la
@@ -56,7 +56,7 @@ doméstica como primer templo).
 ## Relaciones doctrinales
 
 [[matrimonio]], [[matrimonio_sacramento]], [[iglesia_esposa]],
-[[fecundidad]], [[maternidad]], [[paternidad]], [[misión_sacerdotal_de_los_padres]],
+[[fecundidad]], [[maternidad]], [[paternidad]], [[mision_sacerdotal_de_los_padres]],
 [[educación_del_carácter]], [[caridad]], [[nueva_evangelización]]
 
 ## Ver también

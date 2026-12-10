@@ -12,7 +12,7 @@ tags: ["resumen", "introduccion al antiguo testamento capitulos"]
 
 ## Conceptos básicos referenciados
 
-[[patriarcas]], [[éxodo]], [[conquista_de_canaán]], [[abrahán]]
+[[patriarcas]], [[éxodo]], [[conquista_de_canaán]], [[abraham|Abrahán]]
 
 ## Contenido
 

@@ -141,7 +141,7 @@ El caso del P. Maciel ha tenido repercusiones eclesiológicas amplias:
 - [[militia_christi]]: núcleo del carisma LC preservado tras la purificación.
 - [[legión_de_cristo]]: congregación fundada por él.
 - [[regnum_christi]]: movimiento fundado por él.
-- [[nuestro_padre]]: título conferido por el I Capítulo General (1980) a Maciel como intérprete único del carisma.
+- [[padre_nuestro]]: título conferido por el I Capítulo General (1980) a Maciel como intérprete único del carisma.
 - [[gobierno_congregacional]]: sistema de gobierno en el que Maciel ejerció autoridad absoluta como Director General vitalicio.
 - [[captación_de_líderes]]: metodología de selección y formación de líderes característica del modelo macielista.
 - [[mística_legionaria]]: sistema de espiritualidad estructurado alrededor de la figura y el magisterio de Maciel.

@@ -12,7 +12,7 @@ tags: ["resumen", "jesus de nazaret i"]
 
 ## Conceptos básicos referenciados
 
-- [[jesús_histórico_y_cristo_de_la_fe]] — la grieta moderna entre ambos que el libro quiere superar
+- [[jesus_historico|Jesús histórico y Cristo de la fe]] — la grieta moderna entre ambos que el libro quiere superar
 - [[método_histórico-crítico]] — indispensable pero insuficiente; sus límites internos
 - [[exégesis_canónica]] — lectura de cada texto en el conjunto de la única Escritura
 - [[hermenéutica_cristológica]] — Cristo como clave para entender la Biblia como unidad

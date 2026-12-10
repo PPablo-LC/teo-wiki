@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Vía Crucis
+aliases: ["viacrucis"]
 tags: ["ascética", "piedad_popular"]
 
 timestamp: 2026-11-21

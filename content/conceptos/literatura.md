@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Literatura"
+aliases: ["la_literatura"]
 description: "La literatura como arte que requiere un artista en relación, con la relación horizontal escritor-lector y la vertical creador-Creador."
 tags: [arte, antropología, cultura, teología_de_la_creación]
 timestamp: 2026-09-07

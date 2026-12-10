@@ -18,7 +18,7 @@ tags: ["resumen", "cristología", "encarnación", "icono", "santidad", "postlibe
 - [[cuerpo]] — conocimiento de Dios «a través de los pies», encarnado y corporal
 - [[crucifixión]] — el Cristo que unge los ojos enfermos de pecado
 - [[resurrección]] — el Señor crucificado y resucitado como salida
-- [[teología_postliberal]] — ni abstracción ni nueva concepción filosófica
+- [[teología_posliberal|teología_postliberal]] — ni abstracción ni nueva concepción filosófica
 
 ## Lough Dourg y el conocimiento encarnado
 

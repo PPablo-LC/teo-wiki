@@ -14,7 +14,7 @@ tags: ["resumen", "cristologia", "catequesis", "juan_pablo_ii", "seguimiento", "
 
 - [[seguimiento_de_cristo]] — Llamada personal a seguirle
 - [[vocación]] — Elección de Jesús
-- [[renuncia]] — Dejar todo por amor al Reino
+- [[renuncia_y_seguimiento]] — Dejar todo por amor al Reino
 - [[cruz]] — Tomar la cruz y seguirle
 
 ## Contenido

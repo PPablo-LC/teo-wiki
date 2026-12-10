@@ -51,11 +51,11 @@ Según [[asi_mueren_los_santos]], Jägerstätter es el paradigma del
 **objeto de conciencia** ante la ley injusta y del martirio «anónimo» y
 doméstico del siglo XX: un padre de familia sin cargo ni título que,
 solo, venció a un imperio con las Escrituras en la mano (cf.
-[[martirio]], [[conciencia]], [[ley_moral_natural]]).
+[[martirio]], [[conciencia]], [[ley_natural|ley_moral_natural]]).
 
 ## Ver también
 
-[[martirio]], [[conciencia]], [[ley_moral_natural]], [[martirio_cotidiano]]
+[[martirio]], [[conciencia]], [[ley_natural|ley_moral_natural]], [[martirio_cotidiano]]
 
 ## Referencias
 

@@ -46,7 +46,7 @@ Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/22_capitulo_18_la_santidad_
 
 ## Relaciones
 
-[[espíritu_santo]], [[dones_del_espíritu_santo]], [[carismas]], [[ministerios]], [[cuerpo_místico]], [[edificación_de_la_iglesia]], [[discernimiento]]
+[[espíritu_santo]], [[dones_del_espíritu_santo]], [[carismas]], [[ministerio]], [[cuerpo_místico]], [[edificación_de_la_iglesia]], [[discernimiento]]
 
 ## Ver también
 

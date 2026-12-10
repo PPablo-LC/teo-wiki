@@ -13,7 +13,7 @@ tags: ["resumen", "semana_santa", "resurrección", "sepulcro_vacío", "san_pablo
 ## Conceptos básicos referenciados
 
 - [[resurrección]] — «ha resucitado, no está aquí»
-- [[sepulcro_vacío]] — la piedra corrida y el joven de blanco
+- [[sepulcro_vacio]] — la piedra corrida y el joven de blanco
 - [[san_pablo]] — «si Cristo no resucitó, vuestra fe es vana»
 - [[fe]] — no cabe una tercera opción
 - [[cristianismo]] — plenitud de la revelación de Dios

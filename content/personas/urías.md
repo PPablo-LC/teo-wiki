@@ -44,11 +44,11 @@ Barron ([[segundo_libro_de_samuel_barron]]) lo presenta como el **polo moral opu
 
 ## Relaciones doctrinales
 
-Su figura se comprende junto a [[david]], [[betsabé]], [[joab]], [[natán]], [[abner]], [[segundo_libro_de_samuel_barron]], el [[adulterio]], el [[homicidio]], la [[conciencia_moral]], la [[justicia_divina]] y la [[realeza]] mal ejercida. Su muerte ilustra el [[abuso_de_poder]] y la [[mentira]] como encubrimiento, y anticipa la figura del [[justo]] inocente que sufre por la injusticia de los poderosos.
+Su figura se comprende junto a [[david]], [[betsabé]], [[joab]], [[natán]], [[abner]], [[segundo_libro_de_samuel_barron]], el [[adulterio]], el [[homicidio]], la [[conciencia_moral]], la [[justicia_divina]] y la [[realeza]] mal ejercida. Su muerte ilustra el [[abuso_de_autoridad|abuso_de_poder]] y la [[mentira]] como encubrimiento, y anticipa la figura del [[justo]] inocente que sufre por la injusticia de los poderosos.
 
 ## Ver también
 
-[[david]], [[betsabé]], [[joab]], [[natán]], [[abner]], [[segundo_libro_de_samuel_barron]], [[adulterio]], [[homicidio]], [[abuso_de_poder]], [[conciencia_moral]], [[justicia_divina]], [[justo]]
+[[david]], [[betsabé]], [[joab]], [[natán]], [[abner]], [[segundo_libro_de_samuel_barron]], [[adulterio]], [[homicidio]], [[abuso_de_autoridad|abuso_de_poder]], [[conciencia_moral]], [[justicia_divina]], [[justo]]
 
 ## Referencias
 

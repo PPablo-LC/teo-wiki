@@ -13,7 +13,7 @@ tags: ["resumen", "denzinger capitulos"]
 ## Conceptos básicos referenciados
 
 - [[predestinación]] — confesión de la doble predestinación: de los elegidos a la vida y de los impíos a la muerte
-- [[presciencia]] — Dios sabe de antemano los bienes y los males sin imponer necesidad
+- [[ciencia_de_dios|presciencia]] — Dios sabe de antemano los bienes y los males sin imponer necesidad
 - [[gracia]] — la criatura racional jamás vivió bienaventuradamente sin la gracia
 - [[libre_albedrío]] — debilitado por el pecado, reintegrado y sanado por la gracia
 - [[redención]] — la sangre de Cristo fue derramada por todos los hombres, con eficacia según la fe
@@ -45,4 +45,4 @@ tags: ["resumen", "denzinger capitulos"]
 
 ## III CONCILIO DE VALENCE, 855 (1)
 
-Seis cánones contra Juan Escoto que precisan la doctrina de la [[predestinación]] (doble: de los elegidos y de los impíos), la [[presciencia]], la [[gracia]] y el [[libre_albedrío]], la eficacia de la [[redención]] según la fe y el valor de los sacramentos (D-320 a D-325).
+Seis cánones contra Juan Escoto que precisan la doctrina de la [[predestinación]] (doble: de los elegidos y de los impíos), la [[ciencia_de_dios|presciencia]], la [[gracia]] y el [[libre_albedrío]], la eficacia de la [[redención]] según la fe y el valor de los sacramentos (D-320 a D-325).

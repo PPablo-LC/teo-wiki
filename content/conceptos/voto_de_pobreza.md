@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Voto de pobreza
+aliases: ["voto_pobreza"]
 tags: ["moral"]
 
 timestamp: 2026-05-25

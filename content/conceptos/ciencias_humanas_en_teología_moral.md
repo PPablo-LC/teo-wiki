@@ -43,7 +43,7 @@ El autor presenta el diálogo como:
 ## Relaciones doctrinales
 
 - [[teología_moral]] — La teología moral en diálogo con las ciencias humanas
-- [[ciencia_dón]] — La ciencia como don del Espíritu Santo
+- [[don_de_ciencia]] — La ciencia como don del Espíritu Santo
 - [[razón_natural_y_teología_moral]] — La razón como fuente de conocimiento
 
 ## Ver también

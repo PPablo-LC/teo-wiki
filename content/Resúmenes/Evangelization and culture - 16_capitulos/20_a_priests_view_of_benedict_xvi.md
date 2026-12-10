@@ -22,7 +22,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 - [[iglesia]] / [[notas_de_la_iglesia]] — la Iglesia como «una, santa, católica y apostólica»
 - [[mártir]] / [[martirio]] — Roma, ciudad consagrada por la sangre de los mártires
 - [[concilio_vaticano_ii]] — los movimientos del Vaticano II
-- [[teología]] / [[magisterio]] — el Magisterio y la erudición
+- [[teología]] / [[magisterio_de_la_iglesia|magisterio]] — el Magisterio y la erudición
 - [[caridad]] — la caridad como motivación (1 Cor. 13)
 
 ## A Priest's View of Benedict XVI

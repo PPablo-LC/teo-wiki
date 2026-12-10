@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Maternidad espiritual
+aliases: ["maternidad espiritual de María"]
 description: "La maternidad espiritual de María Santísima es su cooperación en el orden de la gracia para engendrar y educar a los hijos de Dios."
 timestamp: 2026-10-19
 ---

@@ -1,6 +1,7 @@
 ---
 type: Análisis Cultural
 title: "Las aventuras de Pinocho: Análisis cultural"
+aliases: ["pinocchio"]
 timestamp: 2026-06-23
 tags: ["literatura_infantil", "formación_moral", "redención", "paternidad", "mentira"]
 

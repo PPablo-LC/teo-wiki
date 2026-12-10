@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Pobres
+aliases: ["pobre"]
 tags: ["moral", "doctrina_social"]
 
 timestamp: 2026-06-23

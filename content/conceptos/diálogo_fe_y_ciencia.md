@@ -41,11 +41,11 @@ La encíclica recuerda que el Concilio Vaticano II enseña que «la investigaci�
 
 ## Relaciones doctrinales
 
-Se relaciona con [[fe_y_razón]], [[verdad]], [[razón_natural]], [[revelación_divina]], [[magisterio]], [[evangelización_de_la_cultura]]
+Se relaciona con [[fe_y_razón]], [[verdad]], [[razón_natural]], [[revelación_divina]], [[magisterio_de_la_iglesia|magisterio]], [[evangelización_de_la_cultura]]
 
 ## Ver también
 
-[[fe_y_razón]], [[verdad]], [[razón_natural]], [[revelación_divina]], [[magisterio]], [[cientificismo]]
+[[fe_y_razón]], [[verdad]], [[razón_natural]], [[revelación_divina]], [[magisterio_de_la_iglesia|magisterio]], [[cientificismo]]
 
 ## Referencias
 

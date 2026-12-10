@@ -21,7 +21,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[esposo]] — el esposo a imagen de Cristo
 - [[esposa]] — la esposa a imagen de la Iglesia
 - [[amor]] — el amor de Cristo a la Iglesia como modelo del amor conyugal
-- [[amor_nupcial]] — el carácter nupcial del amor de Cristo a la Iglesia
+- amor nupcial — el carácter nupcial del amor de Cristo a la Iglesia
 - [[bautismo]] — la purificación «mediante el lavado del agua, con la palabra» (Ef 5,26)
 - [[santificación]] — finalidad esencial del amor de Cristo a la Iglesia
 - [[gracia]] — la belleza de la gracia con que el Esposo adorna a la Esposa

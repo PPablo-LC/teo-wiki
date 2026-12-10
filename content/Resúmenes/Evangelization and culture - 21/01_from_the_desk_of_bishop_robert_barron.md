@@ -16,7 +16,7 @@ tags: ["resumen", "evangelization and culture - 21"]
 - [[derechos_inalienables]] — derechos que no pueden ser concedidos ni revocados por institución humana alguna
 - [[bien_común]] — fin al que deben servir las leyes y la cultura de una sociedad democrática
 - [[justicia]] — virtud que la democracia debe promover y que depende del reconocimiento de la dignidad humana
-- [[ley_moral_natural]] — base de los derechos inalienables, accesible a la razón y confirmada por la Revelación
+- [[ley_natural|ley_moral_natural]] — base de los derechos inalienables, accesible a la razón y confirmada por la Revelación
 - [[iglesia_y_estado]] — relación en la que la Iglesia no gobierna, pero sí proclama el contexto moral de toda actividad política
 
 ## Contenido

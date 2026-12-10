@@ -30,11 +30,11 @@ Llamada de Dios a la mujer a vivir la **maternidad** como don y tarea: la matern
 
 ## Relaciones doctrinales
 
-[[maternidad]], [[mujer]], [[feminidad]], [[familia]], [[matrimonio]], [[procreación]], [[educación]], [[virginidad_consagrada]], [[inmaculado_corazón_de_maría]], [[dignidad_humana]], [[misión_sacerdotal_de_los_padres]]
+[[maternidad]], [[mujer]], [[feminidad]], [[familia]], [[matrimonio]], [[procreación]], [[educación]], [[virginidad_consagrada]], [[inmaculado_corazón_de_maría]], [[dignidad_humana]], [[mision_sacerdotal_de_los_padres]]
 
 ## Ver también
 
-[[maternidad]], [[mujer]], [[feminidad]], [[familia]], [[procreación]], [[educación]], [[virginidad_consagrada]], [[inmaculado_corazón_de_maría]], [[vocación_matrimonial]], [[Mulieris_dignitatem]]
+[[maternidad]], [[mujer]], [[feminidad]], [[familia]], [[procreación]], [[educación]], [[virginidad_consagrada]], [[inmaculado_corazón_de_maría]], [[vocación_matrimonial]], [[mulieris_dignitatem]]
 
 ## Referencias
 

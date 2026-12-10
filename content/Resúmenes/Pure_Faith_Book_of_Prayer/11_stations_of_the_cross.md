@@ -12,7 +12,7 @@ tags: ["resumen", "oración", "viacrucis", "pasión_de_cristo"]
 
 ## Conceptos básicos referenciados
 
-- [[viacrucis]] — recorrido meditado de la Pasión del Señor
+- [[vía_crucis|viacrucis]] — recorrido meditado de la Pasión del Señor
 - [[pasión_de_cristo]] — misterio central de la redención
 - [[cruz]] — instrumento de la redención y escuela de amor
 - [[adoración_a_cristo_crucificado]] — «We adore thee O Christ, and we bless thee»

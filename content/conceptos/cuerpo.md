@@ -151,7 +151,7 @@ La encíclica funda el valor humano de la corporalidad en la unidad de cuerpo y 
 
 ## Ver también
 
-[[hombre]], [[alma]], [[resurrección]], [[virtud_de_la_templanza]], [[mortificación]], [[purificación_activa]], [[castidad]], [[unión_alma-cuerpo]]
+[[hombre]], [[alma]], [[resurrección]], [[virtud_de_la_templanza]], [[mortificación]], [[purificación_activa]], [[castidad]], [[unidad_alma_cuerpo|unión alma-cuerpo]]
 
 ## Referencias
 

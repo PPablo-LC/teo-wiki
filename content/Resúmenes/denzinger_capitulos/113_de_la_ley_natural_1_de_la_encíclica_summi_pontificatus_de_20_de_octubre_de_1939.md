@@ -18,7 +18,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[sagrada_escritura]] — inerrancia, géneros literarios, sentido literal y espiritual
 - [[dogma]] — inmutabilidad de los conceptos y términos sancionados por los Concilios
 - [[iglesia]] — miembros, Cuerpo místico, jurisdicción de los obispos, Espíritu Santo como alma
-- [[cuerpo_místico_de_cristo]] — uno con la Iglesia Católica Romana; María madre de los miembros
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — uno con la Iglesia Católica Romana; María madre de los miembros
 - [[evolución]] / [[poligenismo]] — límites y cautelas en ciencias biológicas y antropológicas
 - [[asunción_de_maría]] — definición dogmática de la Asunción corporal de la Virgen
 - [[unión_hipostática]] / [[ciencia_de_cristo]] — humanidad de Cristo, alma de Cristo

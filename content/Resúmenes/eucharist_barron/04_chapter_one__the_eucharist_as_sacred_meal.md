@@ -18,7 +18,7 @@ tags: ["resumen", "eucharist barron", "eucaristía"]
 - [[pascua]] y [[cordero_pascual]] — la comida que reúne al pueblo
 - [[banquete_escatológico]] — el monte santo de Isaías y la mesa del cielo
 - [[eucaristía]] — la Misa como re-presentación de toda esa historia
-- [[cuerpo_místico_de_cristo]] — la comunidad hecha cuerpo por la comunión
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la comunidad hecha cuerpo por la comunión
 
 ## La comida sagrada en el Antiguo Testamento
 

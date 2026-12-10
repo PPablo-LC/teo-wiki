@@ -37,11 +37,11 @@ Tras la muerte de Francisco (1226), surgieron tensiones sobre la interpretación
 
 ## Relaciones doctrinales
 
-Se relaciona con [[san_francisco_de_asís|Francisco de Asís]], [[pobreza_evangelica]], [[vida_consagrada]], [[obediencia]], [[fraternidad]], [[orden_franciscana]], [[minoridad_evangelica]].
+Se relaciona con [[san_francisco_de_asís|Francisco de Asís]], [[pobreza_evangélica]], [[vida_consagrada]], [[obediencia]], [[fraternidad]], [[orden_franciscana]], [[minoridad_evangelica]].
 
 ## Ver también
 
-[[san_francisco_de_asís|Francisco de Asís]], [[pobreza_evangelica]], [[orden_franciscana]], [[vida_consagrada]]
+[[san_francisco_de_asís|Francisco de Asís]], [[pobreza_evangélica]], [[orden_franciscana]], [[vida_consagrada]]
 
 ## Referencias
 

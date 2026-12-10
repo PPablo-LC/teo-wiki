@@ -28,7 +28,7 @@ Esta afirmación vincula la sacramentalidad de la Iglesia a su misión salvífic
 - [[iglesia_como_sacramento_universal_de_salvación]] (desarrollo más completo)
 - [[iglesia]]
 - [[misterio_de_la_iglesia]]
-- [[cuerpo_místico_de_cristo]]
+- [[cuerpo_místico|cuerpo_místico_de_cristo]]
 
 ## Ver también
 

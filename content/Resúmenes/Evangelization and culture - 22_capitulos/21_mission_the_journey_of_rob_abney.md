@@ -13,13 +13,13 @@ tags: ["resumen", "evangelization and culture - 22 capitulos"]
 ## Conceptos básicos referenciados
 
 - [[eucaristía]] — centro de la fe católica; Rob contempla las manos de Jesús instituyendo la Eucaristía
-- [[razón_y_fe]] — la fe católica se funda en la razón; doctrina y filosofía son compatibles
+- [[fe_y_razón|razón_y_fe]] — la fe católica se funda en la razón; doctrina y filosofía son compatibles
 - [[evangelización]] — el llamado a proclamar el Evangelio con valentía y sabiduría
 - [[santo_tomás_de_aquino]] — descubrimiento tardío de la filosofía tomista que transformó la fe de Rob
 - [[vocación]] — discernimiento de la llamada de Dios en el matrimonio, la familia y la vida profesional
 - [[valentía]] — orar por valentía y sabiduría para difundir el Evangelio en tiempos inciertos
 - [[comunidad_eclesial]] — la comunidad de católicos como apoyo en la vida de fe
-- [[dominicos]] — carisma dominicano basado en oración, comunidad, apostolado y estudio
+- [[orden_de_predicadores|dominicos]] — carisma dominicano basado en oración, comunidad, apostolado y estudio
 - [[liturgia]] — la Misa tradicional en latín como vía de conexión con la tradición
 
 ## Contenido

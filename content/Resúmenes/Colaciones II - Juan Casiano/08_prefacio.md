@@ -13,7 +13,7 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "cenobitismo", "anacorétismo
 ## Conceptos básicos referenciados
 
 - [[cenobitismo]] — Vida monástica en comunidad bajo una regla
-- [[anacorétismo]] — Vida solitaria de ermitaños
+- [[vida_eremítica|anacorétismo]] — Vida solitaria de ermitaños
 - [[conferencias-padres-desierto]] — Enseñanzas de los monjes egipcios
 - [[disciplina-monástica]] — Regla y costumbres de la vida religiosa
 - [[obispos-heladio-leonceo]] — Destinatarios de las primeras diez conferencias

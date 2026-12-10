@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Ídolos
+aliases: ["idolo", "ídolo"]
 tags: ["dogmática", "moral"]
 
 timestamp: 2026-06-02

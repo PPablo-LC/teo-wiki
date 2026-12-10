@@ -17,7 +17,7 @@ tags: ["resumen", "redemptoris mater"]
 - [[inmaculada_concepción]] — preservada de la herencia del pecado original «de modo eminente»
 - [[protoevangelio|Gn 3, 15]] — la «mujer» en el centro de la enemistad entre la simiente y la serpiente
 - [[kénosis_de_la_fe|kénosis de la fe]] — María junto a la Cruz participa por la fe del despojamiento de Cristo
-- [[maternidad_espiritual_de_maría|nueva maternidad]] — Caná y el testamento de la Cruz (Jn 19, 26-27)
+- [[maternidad_espiritual|nueva maternidad]] — Caná y el testamento de la Cruz (Jn 19, 26-27)
 - [[mediación_de_maría|mediación maternal]] — anticipada en las bodas de Caná
 
 ## Contenido

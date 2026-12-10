@@ -22,7 +22,7 @@ La defensa se despliega en tres momentos que estructuran los capítulos III a VI
 2. **La provocación** (cap. IV): la tesis racionalista y talmúdica de que «Jesús se hizo matar» se ve contradicha por el testimonio evangélico; Caifás pudo creer subjetivamente que obraba bien, pero «objetivamente ha hecho la mar de disparates» ([[caifás]]). La razón de Estado y el oportunismo no explican la inocencia de Cristo.
 3. **La defensa mesiánica** (caps. V-VIII): la expulsión de los tratantes del Templo es «un acto sorprendente» y una afirmación de autoridad tan neta que destruye la hipótesis de Renan de un simple moralista galileo; el interrogatorio sobre el bautismo de Juan (Mt 21,23-27) desenmascara a príncipes, escribas y ancianos; la parábola del Buen Samaritano corrige la casuística del doctor de la Ley; y el [[elenco_contra_fariseos]] cierra la serie.
 
-La defensa incluye la debida distinción entre la ley de Dios y las «excrecencias» humanas, y entre el respeto a la autoridad y la condescendencia con el crimen: «No tendrías autoridad sobre mí si no te viniera de arriba» (Jn 19,11), pero «decid a ese zorro que me venga a buscar». Cristo no defendió su vida evitando la verdad: «decir eso resultó para él suicidio: decir la Verdad» (CyF, cap. II). Por eso la defensa culmina en la cruz, donde el tributo verdadero es la sangre ([[dad_al_césar]], [[muerte_de_cristo]]).
+La defensa incluye la debida distinción entre la ley de Dios y las «excrecencias» humanas, y entre el respeto a la autoridad y la condescendencia con el crimen: «No tendrías autoridad sobre mí si no te viniera de arriba» (Jn 19,11), pero «decid a ese zorro que me venga a buscar». Cristo no defendió su vida evitando la verdad: «decir eso resultó para él suicidio: decir la Verdad» (CyF, cap. II). Por eso la defensa culmina en la cruz, donde el tributo verdadero es la sangre ([[dad_al_cesar]], [[muerte_de_cristo]]).
 
 Castellani distingue dos escenas de expulsión del Templo —Juan al comienzo, los sinópticos al final— y dos profericiones del elenco —Lucas 11 y Mateo 23— sin forzar su armonía (CyF, caps. VIII y apéndice II).
 
@@ -45,7 +45,7 @@ La «defensa» de Jesús en los evangelios pertenece al género de la apología 
 
 ## Relaciones doctrinales
 
-Se vincula con [[cristo]], [[fariseísmo]], [[elenco_contra_fariseos]], [[expulsión_de_los_tratantes_del_templo]], [[autoridad_religiosa]], [[caifás]], [[calumnia]], [[indignación_viril]] y [[verdad]].
+Se vincula con [[cristo]], [[fariseísmo]], [[elenco_contra_fariseos]], [[expulsion_de_los_tratantes_del_templo]], [[autoridad_religiosa]], [[caifás]], [[calumnia]], [[indignación_viril]] y [[verdad]].
 
 ## Ver también
 

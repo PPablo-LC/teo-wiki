@@ -14,7 +14,7 @@ tags: ["resumen", "jesus de nazaret ii"]
 
 - [[exégesis]] — método histórico-crítico y hermenéutica de la fe
 - [[método_histórico-crítico]] — ha dado lo esencial; necesita integrarse como disciplina teológica
-- [[jesús_histórico_y_cristo_de_la_fe]] — buscar al Jesús real de los Evangelios
+- [[jesus_historico|Jesús histórico y Cristo de la fe]] — buscar al Jesús real de los Evangelios
 - [[cristología]] — el libro no pretende ser una cristología ni una Vida de Jesús
 - [[encarnación]] — el «factum est»: la fe bíblica se apoya en hechos reales
 

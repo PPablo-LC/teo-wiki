@@ -13,7 +13,7 @@ tags: ["resumen", "comunicado capitular 2020"]
 ## Conceptos básicos referenciados
 
 - [[conversión_institucional]]
-- [[conversión_reparación]]
+- [[conversion_y_reparacion]]
 - [[reconciliación_institucional]]
 - [[proteger_y_sanar]]
 - [[abuso_de_autoridad]]

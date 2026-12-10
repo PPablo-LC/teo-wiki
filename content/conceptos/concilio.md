@@ -52,7 +52,7 @@ Royo Marín se apoya constantemente en las definiciones de los concilios —espe
 
 ## Ver también
 
-[[magisterio_de_la_iglesia]], [[depósito_de_la_fe]], [[dogmas]], [[tradición_apostólica]], [[iglesia_cuerpo_místico]]
+[[magisterio_de_la_iglesia]], [[depósito_de_la_fe]], [[dogmas]], [[tradición_apostólica]], [[cuerpo_místico|iglesia_cuerpo_místico]]
 
 ## Referencias
 

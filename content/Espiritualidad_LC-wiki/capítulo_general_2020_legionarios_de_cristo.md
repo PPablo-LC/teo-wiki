@@ -17,7 +17,7 @@ V Capítulo General ordinario de la [[legión_de_cristo]], celebrado en 2020. Co
 
 ## Ver también
 
-[[capítulo_general_extraordinario_2014]], [[constituciones_legionarios_de_cristo]], [[conversión_y_reparación]]
+[[capítulo_general_extraordinario_2014]], [[constituciones_legionarios_de_cristo]], [[conversion_y_reparacion]]
 
 ## Referencias
 

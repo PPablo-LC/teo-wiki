@@ -55,7 +55,7 @@ Juan Pablo II vincula el nacimiento de la Iglesia al misterio pascual. Del costa
 ## Relaciones doctrinales
 
 - [[iglesia]]: desarrollo completo de su naturaleza y misión.
-- [[cuerpo_místico_de_cristo]]: expresión central del misterio de la Iglesia (LG 7).
+- [[cuerpo_místico|cuerpo_místico_de_cristo]]: expresión central del misterio de la Iglesia (LG 7).
 - [[iglesia_como_sacramento_universal_de_salvación]]: aspecto sacramental del misterio (LG 1).
 - [[pueblo_de_dios]]: otra perspectiva sobre el mismo misterio (LG 2,9-17).
 - [[reino_de_dios]]: fin hacia el que tiende la Iglesia (LG 5).
@@ -64,7 +64,7 @@ Juan Pablo II vincula el nacimiento de la Iglesia al misterio pascual. Del costa
 
 ## Ver también
 
-[[iglesia]], [[cuerpo_místico_de_cristo]], [[pueblo_de_dios]], [[reino_de_dios]], [[iglesia_como_sacramento_universal_de_salvación]]
+[[iglesia]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[pueblo_de_dios]], [[reino_de_dios]], [[iglesia_como_sacramento_universal_de_salvación]]
 
 ## Referencias
 

@@ -12,7 +12,7 @@ tags: ["resumen", "fides et ratio"]
 
 ## Conceptos básicos referenciados
 
-- [[magisterio]] — ejerce con autoridad, a la luz de la fe, su discernimiento crítico en relación con las filosofías.
+- [[magisterio_de_la_iglesia|magisterio]] — ejerce con autoridad, a la luz de la fe, su discernimiento crítico en relación con las filosofías.
 - [[fe_de_la_iglesia]] — diaconía humilde pero tenaz en favor de la *recta ratio*.
 - [[razón_natural]] — razón por naturaleza orientada a la verdad, dotada de los medios para alcanzarla.
 - [[verdad]] — la razón orientada a ella; su unidad frente al racionalismo y el fideísmo.
@@ -33,7 +33,7 @@ El capítulo expone cómo el Magisterio ha intervenido en cuestiones filosófica
 
 #### El discernimiento del Magisterio como diaconía de la verdad
 
-La Iglesia no propone una filosofía propia ni canoniza una filosofía en particular. La [[filosofía]], incluso cuando se relaciona con la teología, debe proceder según sus métodos y reglas; la raíz de su autonomía radica en que la [[razón_natural]] está por naturaleza orientada a la [[verdad]] y cuenta en sí misma con los medios para alcanzarla. La historia ha mostrado desviaciones del pensamiento filosófico; no es competencia del [[magisterio]] colmar las lagunas de un razonamiento incompleto, pero sí su deber reaccionar con firmeza cuando tesis filosóficas discutibles amenazan la comprensión correcta del dato revelado.
+La Iglesia no propone una filosofía propia ni canoniza una filosofía en particular. La [[filosofía]], incluso cuando se relaciona con la teología, debe proceder según sus métodos y reglas; la raíz de su autonomía radica en que la [[razón_natural]] está por naturaleza orientada a la [[verdad]] y cuenta en sí misma con los medios para alcanzarla. La historia ha mostrado desviaciones del pensamiento filosófico; no es competencia del [[magisterio_de_la_iglesia|magisterio]] colmar las lagunas de un razonamiento incompleto, pero sí su deber reaccionar con firmeza cuando tesis filosóficas discutibles amenazan la comprensión correcta del dato revelado.
 
 El Magisterio puede y debe ejercer con autoridad, a la luz de la fe, su discernimiento crítico: indicar los presupuestos y conclusiones filosóficas incompatibles con la verdad revelada, y expresar su juicio sobre la compatibilidad de las escuelas de pensamiento con la palabra de Dios. Muchos contenidos filosóficos —los temas de Dios, del hombre, de su libertad y su obrar ético— afectan a la verdad revelada. Los Obispos ejercen este discernimiento como «testigos de la verdad» en una diaconía humilde pero tenaz, en favor de la recta razón, o sea, de la razón que reflexiona correctamente sobre la verdad.
 

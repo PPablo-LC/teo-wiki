@@ -13,7 +13,7 @@ tags: ["resumen", "teología sacramental", "moral"]
 ## Conceptos básicos referenciados
 
 - [[liturgia]] — *lex orandi, lex credendi, lex agendi*
-- [[virtudes]] — las teologales como forma de la acción cristiana
+- [[virtud|virtudes]] — las teologales como forma de la acción cristiana
 - [[caridad]] — la fe que obra por el amor
 - [[bautismo]] — el sacramento del que nace la vida moral
 - [[gracia]] — el don que acompaña y exige respuesta

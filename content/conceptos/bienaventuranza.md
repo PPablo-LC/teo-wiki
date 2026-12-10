@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Bienaventuranza
+aliases: ["beatitud"]
 tags: ["dogmática_—_escatología"]
 
 timestamp: 2026-09-15

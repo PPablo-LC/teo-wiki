@@ -16,14 +16,14 @@ tags: ["resumen", "formación religiosa de jóvenes -- tihamer toth", "catequesi
 - [[revelación]] — economía de la salvación que descansa en la intervención de Dios en la historia
 - [[dios]] — fundamento de toda vida religiosa, que quiere establecer relaciones de amor con nosotros
 - [[providencia_divina]] — patente hasta en la más pequeña florecilla
-- [[sacramentos]] — canales de la gracia, de importancia trascendental para el cristiano
+- [[sacramento|sacramentos]] — canales de la gracia, de importancia trascendental para el cristiano
 - [[bautismo]] — sacramento de iniciación cristiana
 - [[eucaristía]] — presencia real de Cristo, pan de la fe
 - [[sacramento_de_la_reconciliación]] — sacramento de la misericordia divina
 - [[confirmación]] — sacramento que hace soldados de Cristo
 - [[espíritu_santo]] — transforma el alma para hacernos parecidos a Jesucristo
 - [[moral_católica]] — moral que se ha de presentar en plan positivo
-- [[virtudes]] — lo que hay que vivir más que el pecado que hay que evitar
+- [[virtud|virtudes]] — lo que hay que vivir más que el pecado que hay que evitar
 - [[santidad]] — aspiración a la que hay que educar en coherencia con la fe
 - [[historia_de_la_iglesia]] — enseñanza con finalidad educativa que apoya la fe en hechos históricos
 - [[iglesia]] — institución más antigua del mundo, siempre en renovación, guiada por el Espíritu Santo
@@ -47,7 +47,7 @@ Se deben enseñar con la mayor claridad las verdades reveladas contenidas en el 
 
 ### Los Sacramentos
 
-Pongamos todo el empeño y tiempo necesarios para que los jóvenes conozcan y amén los [[sacramentos]], principalmente el [[bautismo]], la [[eucaristía]] y el [[sacramento_de_la_reconciliación]]. La [[confirmación]] deberá recibirse a una edad adecuada —se recomienda a los catorce o quince años— para que dé su mayor fruto, pues a esa edad los jóvenes comprenden mejor su importancia: nos hace soldados de Cristo para los combates del Señor. Así como el Espíritu de Dios se movía sobre las aguas (Génesis 1,2) para poner orden en el caos, el [[espíritu_santo]] va transformando nuestra alma. La preparación para la plenitud del Espíritu Santo es vivir el espíritu de amor, la constancia en el bien obrar, en la oración y en el [[apostolado]]. El día de la Confirmación no se repite en la vida: conviene celebrar cada año su aniversario asistiendo a Misa y comulgando con fervor, aplicando a la gracia de la Confirmación lo que dice San Pablo a Timoteo: «No descuides la gracia que tienes, la cual se te dio mediante la imposición de las manos» (I Timoteo 4,14).
+Pongamos todo el empeño y tiempo necesarios para que los jóvenes conozcan y amén los [[sacramento|sacramentos]], principalmente el [[bautismo]], la [[eucaristía]] y el [[sacramento_de_la_reconciliación]]. La [[confirmación]] deberá recibirse a una edad adecuada —se recomienda a los catorce o quince años— para que dé su mayor fruto, pues a esa edad los jóvenes comprenden mejor su importancia: nos hace soldados de Cristo para los combates del Señor. Así como el Espíritu de Dios se movía sobre las aguas (Génesis 1,2) para poner orden en el caos, el [[espíritu_santo]] va transformando nuestra alma. La preparación para la plenitud del Espíritu Santo es vivir el espíritu de amor, la constancia en el bien obrar, en la oración y en el [[apostolado]]. El día de la Confirmación no se repite en la vida: conviene celebrar cada año su aniversario asistiendo a Misa y comulgando con fervor, aplicando a la gracia de la Confirmación lo que dice San Pablo a Timoteo: «No descuides la gracia que tienes, la cual se te dio mediante la imposición de las manos» (I Timoteo 4,14).
 
 ### La moral católica
 

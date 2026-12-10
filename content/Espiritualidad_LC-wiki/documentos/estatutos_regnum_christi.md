@@ -1,6 +1,7 @@
 ---
 type: "Documento LC"
 title: "Estatutos del Movimiento Regnum Christi"
+aliases: ["estatutos del movimiento regnum christi"]
 description: "Marco estatutario del Movimiento Regnum Christi — naturaleza, grados, formación, votos específicos, vida consagrada, acción celular."
 tags: [regnum_christi, espiritualidad_lc, formacion, vida_consagrada, gobierno]
 timestamp: 2026-07-15

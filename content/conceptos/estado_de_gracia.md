@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Estado de gracia
+aliases: ["gracia_de_estado"]
 tags: ["dogmática", "ascética", "sacramental"]
 timestamp: 2026-08-24
 description: "Situación espiritual del alma en amistad con Dios por la gracia santificante, sin pecado mortal; condición para recibir dignamente la Eucaristía y fundamento de la vida cristiana que debe conquistarse y conservarse."

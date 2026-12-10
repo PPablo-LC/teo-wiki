@@ -14,7 +14,7 @@ tags: ["resumen", "recopilacion de mensajes a las mujeres - juan pablo ii"]
 
 - [[dignidad_de_la_mujer]] — igual dignidad y derechos inalienables
 - [[igualdad_desarrollo_y_paz]] — objetivos a garantizar a todas las mujeres
-- [[Conferencia_de_Pekin]] — ocasión para reafirmar el compromiso de la Iglesia
+- [[conferencia_de_pekín]] — ocasión para reafirmar el compromiso de la Iglesia
 - [[niñas_y_jóvenes]] — opción preferente de la Santa Sede en favor de las niñas
 
 ## Contenido

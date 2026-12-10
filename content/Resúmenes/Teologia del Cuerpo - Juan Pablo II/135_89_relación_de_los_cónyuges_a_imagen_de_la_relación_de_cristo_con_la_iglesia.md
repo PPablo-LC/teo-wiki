@@ -13,7 +13,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 ## Conceptos básicos referenciados
 
 - [[temor_de_cristo]] — la pietas nacida de la conciencia del misterio
-- [[pietas]] — el temor como respetuosidad: no miedo defensivo
+- pietas — el temor como respetuosidad: no miedo defensivo
 - [[sumisión_recíproca]] — «sujetos los unos a los otros»
 - [[amor_conyugal]] — el amor como expresión de la pietas
 - [[constro_vin_divino]] — el contrato no como dominio
@@ -28,7 +28,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[estructura_integradora]] — el fundamento sólido que integra
 - [[heraldo_del_misterio]] — el apóstol como heraldo del misterio
 - [[antropología_cristiana]] — la dimensión del misterio trascendente en la esencia del matrimonio
--[[adulterio_de_corazón]] — la insensitividad a la pornografía
+-[[adulterio_en_el_corazón]] — la insensitividad a la pornografía
 - [[conciencia]] — la conciencia de la elección eterna en Cristo
 
 ## Contenido

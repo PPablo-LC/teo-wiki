@@ -13,12 +13,12 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "perfección", "caridad"]
 ## Conceptos básicos referenciados
 
 - [[caridad]] — Amor perfecto que une al alma con Dios
-- [[perfección-cristiana]] — Meta última de la vida espiritual
-- [[temor-de-dios]] — Primer grado de la vida espiritual
+- [[perfección_cristiana|perfección-cristiana]] — Meta última de la vida espiritual
+- [[temor_de_dios|temor-de-dios]] — Primer grado de la vida espiritual
 - [[esperanza]] — Segundo grado de la vida espiritual
 - [[castidad]] — Virtud que purifica el corazón
-- [[vicios]] — Pasiones que apartan al hombre de Dios
-- [[virtudes]] — Hábitos que acercan al hombre a Dios
+- [[vicio]] — Pasiones que apartan al hombre de Dios
+- [[virtud|virtudes]] — Hábitos que acercan al hombre a Dios
 - [[obispo-arquebio]] — Obispo de Panéfesis, ejemplo de humildad
 - [[abad-queremón]] — Anciano ermitaño que enseña sobre la perfección
 

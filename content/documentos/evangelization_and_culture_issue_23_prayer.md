@@ -84,7 +84,7 @@ Esta fuente aporta una reflexión teológica, espiritual y pastoral sobre la ora
 - [[liturgia]], [[liturgia_de_las_horas]], [[eucaristía]] y [[adoración_eucarística]] — la oración litúrgica y eucarística
 - [[transfiguración]] y [[getsemaní]] — los misterios de la oración de Jesús
 - [[virtud_de_la_fe]], [[esperanza]] y [[virtud_de_la_caridad]] — la oración como acto de las virtudes teologales
-- [[pureza_de_corazón]] y [[desiertos]] — la purificación interior
+- [[pureza_de_corazón]] y [[desierto]] — la purificación interior
 - [[providencia_divina]] y [[abandono_en_la_providencia_divina]] — la oración del que se entrega
 - [[milagro]], [[fe_y_razón]] y [[ciencia]] — la oración y la evidencia empírica
 - [[lectio_divina]], [[palabra_de_dios]] y [[sagrada_escritura]] — la oración con la Escritura

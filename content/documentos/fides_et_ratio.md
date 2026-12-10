@@ -63,7 +63,7 @@ Los resúmenes estructurados de la obra están en `wiki/Resúmenes/Carta Encicli
 
 ## Ver también
 
-[[fe_y_razón]], [[revelación_divina]], [[verdad_revelada]], [[teología_fundamental]], [[filosofía_cristiana]], [[razón_natural]], [[conocimiento_de_dios]], [[teología]], [[verdad]], [[magisterio]], [[diálogo_fe_y_ciencia]], [[antropología_cristiana]], [[evangelización_de_la_cultura]]
+[[fe_y_razón]], [[revelación_divina]], [[verdad_revelada]], [[teología_fundamental]], [[filosofía_cristiana]], [[razón_natural]], [[conocimiento_de_dios]], [[teología]], [[verdad]], [[magisterio_de_la_iglesia|magisterio]], [[diálogo_fe_y_ciencia]], [[antropología_cristiana]], [[evangelización_de_la_cultura]]
 
 ## Referencias
 

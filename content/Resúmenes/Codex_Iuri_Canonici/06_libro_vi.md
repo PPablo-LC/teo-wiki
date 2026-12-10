@@ -13,7 +13,7 @@ tags: ["resumen", "codex iuri canonici"]
 ## Conceptos básicos referenciados
 
 - [[derecho_de_castigar]] — derecho originario y propio de la Iglesia de castigar con sanciones penales a los fieles delincuentes (cc. 1311–1312).
-- [[pena_medicinal]] / [[censura]] — excomunión, entredicho y suspensión (cc. 1331–1335).
+- [[pena_medicinal]] / [[censuras|censura]] — excomunión, entredicho y suspensión (cc. 1331–1335).
 - [[penas_expiatorias]] — prohibiciones, privaciones, traslados penales y expulsión del estado clerical (cc. 1336–1338).
 - [[imputabilidad]] — nadie puede ser castigado sin imputabilidad grave por dolo o culpa; eximentes y atenuantes (cc. 1321–1327).
 - [[excomunión]] — la más grave de las censuras, con efectos invalidantes en el fuero externo (c. 1331).

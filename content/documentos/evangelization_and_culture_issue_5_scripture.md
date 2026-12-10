@@ -86,7 +86,7 @@ El número combina hermenéutica bíblica (Rowland, Ramage, Ordway), análisis d
 
 ## Ver también
 
-[[escritura_biblia]], [[dei_verbum]], [[interpretación_bíblica]], [[hermenéutica_bíblica]], [[cuádruple_sentido]], [[evangelización]], [[eucaristía]], [[oración]], [[contemplación]], [[san_pablo]], [[san_mateo_apóstol]], [[belleza]], [[dignidad_humana]], [[ley_moral_natural]], [[imagen_de_dios]]
+[[escritura_biblia]], [[dei_verbum]], [[interpretación_bíblica]], [[hermenéutica_bíblica]], [[cuádruple_sentido]], [[evangelización]], [[eucaristía]], [[oración]], [[contemplación]], [[san_pablo]], [[san_mateo|san mateo apóstol]], [[belleza]], [[dignidad_humana]], [[ley_natural|ley_moral_natural]], [[imagen_de_dios]]
 
 ## Referencias
 

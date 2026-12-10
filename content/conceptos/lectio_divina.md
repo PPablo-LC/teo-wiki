@@ -43,7 +43,7 @@ La lectio en la RSB es anterior al término técnico *lectio divina*, pero const
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[palabra_de_dios]], la [[oración_mental]], la [[contemplación]], la [[meditación]] y la [[tradición_monástica]]. Es el método ordinario de la [[espiritualidad_cristiana]].
+Se relaciona con la [[palabra_de_dios]], la [[oración_mental]], la [[contemplación]], la [[meditación]] y la [[tradición_monástica]]. Es el método ordinario de la [[espiritualidad|espiritualidad cristiana]].
 
 ## Ver también
 

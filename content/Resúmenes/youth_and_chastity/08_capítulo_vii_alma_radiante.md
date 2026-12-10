@@ -22,7 +22,7 @@ tags: ["resumen", "youth_and_chastity", "pureza", "victoria_moral", "confesión"
 - [[continencia]] — «no es innata en el hombre»; se adquiere al precio de una dura lucha.
 - [[perseverancia]] — «constante vigilancia y perseverancia incansable» para vencer.
 - [[esperanza]] — «nadie se ha perdido irremediablemente a menos que él mismo haya abandonado la esperanza».
-- [[amor_por_cristo]] — «enamórate de Nuestro Señor Jesucristo».
+- [[amor_a_cristo|amor_por_cristo]] — «enamórate de Nuestro Señor Jesucristo».
 
 ## Contenido
 

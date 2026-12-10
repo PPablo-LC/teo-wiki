@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Madurez"
+aliases: ["desarrollo psicológico", "desarrollo psicologico"]
 description: "La madurez es la edad adulta de la libertad moral y espiritual: la etapa en que la persona, formada por la virtud y la gracia, domina sus actos y los ordena a un designio."
 tags: [teología_moral, ascética, antropología_teológica]
 timestamp: 2026-10-11

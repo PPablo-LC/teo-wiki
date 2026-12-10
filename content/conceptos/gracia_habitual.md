@@ -99,7 +99,7 @@ La gracia habitual es «raíz y fuente de todos los demás hábitos infusos». S
 
 ## Relaciones doctrinales
 
-La gracia habitual se identifica con la [[gracia_santificante]] y es el fundamento del [[organismo_sobrenatural]]. Se relaciona con la [[justificación]] (que la produce), con la [[inhabitación_trinitaria]] (que presupone), con las [[virtudes_infusas]] (que de ella proceden), con los [[sacramentos]] (que la confieren o aumentan) y con la [[gloria]] (de la que es semilla). En Cristo es principio de la [[gracia_capital]] y de la [[cabeza_de_la_iglesia]].
+La gracia habitual se identifica con la [[gracia_santificante]] y es el fundamento del [[organismo_sobrenatural]]. Se relaciona con la [[justificación]] (que la produce), con la [[inhabitación_trinitaria]] (que presupone), con las [[virtudes_infusas]] (que de ella proceden), con los [[sacramento|sacramentos]] (que la confieren o aumentan) y con la [[gloria]] (de la que es semilla). En Cristo es principio de la [[gracia_capital]] y de la [[cabeza_de_la_iglesia]].
 
 ## Ver también
 

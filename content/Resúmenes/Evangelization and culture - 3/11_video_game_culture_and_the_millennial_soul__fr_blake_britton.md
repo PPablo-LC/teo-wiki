@@ -14,7 +14,7 @@ tags: ["resumen", "evangelization_and_culture", "cultura", "evangelización"]
 
 - [[evangelización]] — la Iglesia como respuesta a las necesidades de los millennials
 - [[comunión]] — comunidad, identidad y misión como antropología del gaming
-- [[sacramentos]] — la Eucaristía como identidad
+- [[sacramento|sacramentos]] — la Eucaristía como identidad
 
 ## Contenido
 

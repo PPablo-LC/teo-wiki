@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Teofanía"
+aliases: ["teofanía del bautismo"]
 tags: ["teología_bíblica", "dogmática", "bíblico"]
 timestamp: 2026-10-31
 description: "Manifestación visible o perceptible de Dios a los hombres en la historia de la salvación, que culmina en la encarnación y en Pentecostés."

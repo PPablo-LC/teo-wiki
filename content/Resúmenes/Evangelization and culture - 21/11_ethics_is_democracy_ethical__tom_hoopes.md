@@ -18,7 +18,7 @@ tags: ["resumen", "evangelization and culture - 21"]
 - [[justicia]] — virtud que la democracia debe promover y que la acción política debe encarnar
 - [[dignidad_humana]] — base de los derechos inalienables, especialmente la dignidad del no nacido
 - [[conciencia_moral]] — capacidad interior que Mother Teresa invocó para defender la vida
-- [[ley_moral_natural]] — permanentes principios de la Declaración de Independencia y la Constitución
+- [[ley_natural|ley_moral_natural]] — permanentes principios de la Declaración de Independencia y la Constitución
 
 ## Contenido
 

@@ -17,7 +17,7 @@ La fidelidad conyugal es la virtud que compromete a los esposos a una entrega to
 
 ## Ver también
 
-[[matrimonio]], [[indisolubilidad_del_matrimonio]], [[alianza]], [[adulterio]], [[divorcio]], [[entrega_total]], [[amor_conyugal]]
+[[matrimonio]], [[indisolubilidad_del_matrimonio]], [[alianza]], [[adulterio]], [[divorcio]], [[entrega]], [[amor_conyugal]]
 
 ## Referencias
 

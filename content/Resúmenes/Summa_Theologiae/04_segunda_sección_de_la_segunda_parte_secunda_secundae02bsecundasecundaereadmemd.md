@@ -35,7 +35,7 @@ tags: ["resumen", "summa theologiae"]
 
 ### Prólogo
 
-Después de considerar, en general, las [[virtudes]] y los vicios, con lo demás que atañe a la moral, se debe tratar cada una de esas cosas en especial. En materia moral, las consideraciones generales resultan menos útiles, ya que las acciones se desarrollan en el plano de lo particular.
+Después de considerar, en general, las [[virtud|virtudes]] y los vicios, con lo demás que atañe a la moral, se debe tratar cada una de esas cosas en especial. En materia moral, las consideraciones generales resultan menos útiles, ya que las acciones se desarrollan en el plano de lo particular.
 
 ### Virtudes teológicas
 

@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization_and_culture", "agustín_de_hipona", "teología
 ## Conceptos básicos referenciados
 
 - [[amor_a_dios]] — el amor a Dios como cura del amor propio desordenado
-- [[sacramentos]] — la cura de la enfermedad del pecado
+- [[sacramento|sacramentos]] — la cura de la enfermedad del pecado
 - [[comunión]] — la verdadera comunidad en el amor de Dios
 
 ## Contenido

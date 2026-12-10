@@ -23,7 +23,7 @@ tags: ["resumen", "fortaleza", "familia", "fe", "conversión"]
 - [[comunidad]] — el hombre necesita de otros para crecer
 - [[discipulado]] — seguir a Cristo en comunidad
 - [[paternidad]] — responsabilidad espiritual desproporcionada del padre
-- [[transmisión_de_la_fe]] — el papel decisivo del padre en la fe de los hijos
+- [[transmision_de_la_fe]] — el papel decisivo del padre en la fe de los hijos
 
 ## Introducción: enfrentando el miedo
 
@@ -59,7 +59,7 @@ Comfort Zone → Fear Zone → Learning Zone → Growth Zone. Con apoyo, se atra
 
 ## El rol del padre en la transmisión de la fe
 
-El dato más impactante: si solo la madre lleva a misa a los hijos, solo el 2-3% continúa la fe; si ambos padres asisten, sube al 33%; pero si solo el padre asiste, salta al 44%. **Los padres tienen una influencia desproporcionada en la vida espiritual de sus hijos.** El [[transmisión_de_la_fe]] depende decisivamente del padre.
+El dato más impactante: si solo la madre lleva a misa a los hijos, solo el 2-3% continúa la fe; si ambos padres asisten, sube al 33%; pero si solo el padre asiste, salta al 44%. **Los padres tienen una influencia desproporcionada en la vida espiritual de sus hijos.** El [[transmision_de_la_fe]] depende decisivamente del padre.
 
 ## Llamado a la acción
 

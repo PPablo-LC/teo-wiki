@@ -61,11 +61,11 @@ El momento es «nothing more solemn exists on the face of God’s earth», porqu
 - Culmina en la [[eucaristía]]
 - Se realiza por el [[orden_sacerdotal]]
 - Implica participación en el sacerdocio de Cristo
-- Se relaciona con los [[sacramentos]] y [[sacramentales]]
+- Se relaciona con los [[sacramento|sacramentos]] y [[sacramentales]]
 
 ## Ver también
 
-[[eucaristía]], [[orden_sacerdotal]], [[sacramentos]], [[sacramentales]], [[estado_religioso]], [[estado_seglar]]
+[[eucaristía]], [[orden_sacerdotal]], [[sacramento|sacramentos]], [[sacramentales]], [[estado_religioso]], [[estado_seglar]]
 
 ## Referencias
 

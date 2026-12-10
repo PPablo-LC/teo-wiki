@@ -14,7 +14,7 @@ tags: ["resumen", "jesus de nazaret ii"]
 
 - [[getsemaní]] — la noche de la agonía de Jesús
 - [[oración_de_jesús]] — lucha filial hasta la obediencia total
-- [[voluntad_divina]] — «no se haga mi voluntad, sino la tuya»
+- [[voluntad_de_dios|voluntad_divina]] — «no se haga mi voluntad, sino la tuya»
 
 ## Contenido
 

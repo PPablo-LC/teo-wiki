@@ -17,11 +17,11 @@ tags: ["resumen", "siete_palabras_de_cristo", "perdón", "ignorancia", "miserico
 - [[ignorancia]] — condición de la misericordia; «it is not wisdom that saves»
 - [[misericordia]] — el perdón que alcanza a los que no saben
 - [[pecado]] — el mal que, conocido plenamente, excluiría del perdón
-- [[ángeles_caídos]] — los que «knew what they were doing» y no tienen redención
+- [[demonios|ángeles caídos]] — los que «knew what they were doing» y no tienen redención
 - [[infierno]] — la irrevocabilidad de la decisión angelical
 - [[eucaristía]] — el Pan de vida despreciado por ignorancia
 - [[confesión]] — el sacramento de la Penitencia en la enumeración de Sheen
-- [[cuerpo_místico_de_cristo]] — la Iglesia despreciada por ignorancia
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la Iglesia despreciada por ignorancia
 
 ## El orden del amor en las palabras desde la cruz
 

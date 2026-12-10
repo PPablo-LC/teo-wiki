@@ -55,7 +55,7 @@ La conclusión no es que el Pentateuco carezca de valor, sino que su formación 
 
 ## Relaciones doctrinales
 
-El Pentateuco se relaciona con la [[torá]], el [[antiguo_testamento]], la [[ley_moral_natural]], el [[decálogo]], la [[alianza]], el [[éxodo]], la [[creación]] y la [[historia_deuteronomista]].
+El Pentateuco se relaciona con la [[torá]], el [[antiguo_testamento]], la [[ley_natural|ley_moral_natural]], el [[decálogo]], la [[alianza]], el [[éxodo]], la [[creación]] y la [[historia_deuteronomista]].
 
 ## Ver también
 

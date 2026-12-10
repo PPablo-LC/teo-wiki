@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: "Carlomagno"
+aliases: ["carlos_magno"]
 description: "Emperador romano germánico (742-814), coronado por León III en Navidad 800. Creador del Sacro Imperio y promotor de la renovación intelectual carolingia."
 tags: ["historia_de_la_iglesia", "medieval", "política_eclesiástica", "renacimiento_carolingio"]
 timestamp: 2026-07-14

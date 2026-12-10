@@ -17,7 +17,7 @@ tags: ["resumen", "misiones", "universalidad_de_la_salvación", "fe", "cruz", "g
 - [[fe]] — la del centurión y la de la sirofenicia
 - [[cruz]] — el momento en que la misión se hace mundial
 - [[redención]] — universal en tiempo, lugar y poder
-- [[magos]] — los gentiles junto al pesebre
+- [[magos_de_oriente|magos]] — los gentiles junto al pesebre
 - [[humildad]] — «I am not worthy to receive Thee under my roof»
 - [[demonio]] — el endemoniado de Gerasa y el espíritu inmundo
 - [[juicio]] — Tiro, Sidón, Sodoma y Nínive frente a Israel

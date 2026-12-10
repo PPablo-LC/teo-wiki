@@ -13,7 +13,7 @@ timestamp: 2026-10-19
 
 ## Definición
 
-El **gobierno limitado** es el principio según el cual la autoridad política no es absoluta: encuentra límites que no establece ella misma. Esos límites son los derechos de la persona —reconocidos como dados por el Creador, no concedidos por el Estado—, la [[ley_moral_natural]], el [[bien_común]] y la existencia de instituciones sociales que no dependen del poder político. Su correlato es la convicción de que el poder tiende a corromperse y necesita controles y equilibrios.
+El **gobierno limitado** es el principio según el cual la autoridad política no es absoluta: encuentra límites que no establece ella misma. Esos límites son los derechos de la persona —reconocidos como dados por el Creador, no concedidos por el Estado—, la [[ley_natural|ley_moral_natural]], el [[bien_común]] y la existencia de instituciones sociales que no dependen del poder político. Su correlato es la convicción de que el poder tiende a corromperse y necesita controles y equilibrios.
 
 ## Desarrollo doctrinal
 
@@ -42,7 +42,7 @@ El principio se articula con la [[subsidiariedad]]: lo que puede hacer una comun
 
 ## Relaciones doctrinales
 
-- Se funda en la [[ley_moral_natural]], la [[dignidad_humana]] y los [[derecho_natural]]
+- Se funda en la [[ley_natural|ley_moral_natural]], la [[dignidad_humana]] y los [[derecho_natural]]
 - Se articula con [[subsidiariedad]], [[solidaridad]] y [[bien_común]]
 - Se opone al [[totalitarismo]] y a toda absolutización del poder
 - Se relaciona con [[democracia]], [[gobierno_representativo]], [[separación_de_poderes]], [[libertad_religiosa]] y [[virtud_cívica]]

@@ -14,7 +14,7 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "promesas", "votos", "liberta
 
 - [[promesas]] — Compromisos que afectan la vida espiritual
 - [[votos]] — Juramentos ante Dios
-- [[libertad-cristiana]] — Don que nos da la gracia
+- [[libertad_cristiana|libertad-cristiana]] — Don que nos da la gracia
 - [[obediencia]] — Sumisión a la autoridad espiritual
 - [[prudencia]] — Virtud para discernir los compromisos
 - [[abad-josé]] — Anciano que enseña sobre las promesas

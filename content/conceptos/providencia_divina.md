@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Providencia divina
+aliases: ["divina_providencia", "providencia_de_dios"]
 tags: ["dogmática"]
 
 timestamp: 2026-08-22

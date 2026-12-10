@@ -54,7 +54,7 @@ Destaca la recuperación del tomismo para el diálogo público, la distinción e
 
 ## Relación con el wiki
 
-- Vincula con [[fe_y_razón]], [[teología_natural]], [[preambula_fidei]], [[fideísmo]], [[cientificismo]], [[positivismo_lógico]], [[voluntarismo]], [[voluntarismo_teológico]], [[santo_tomás_de_aquino]], [[quaestio_disputata]], [[summa_theologiae]], [[demostración_de_la_existencia_de_dios]], [[idolatría]], [[elías]], [[moisés]], [[teofanía]], [[yo_soy]], [[dios_personal]], [[revelación]], [[vocación]], [[adoración]], [[creación]].
+- Vincula con [[fe_y_razón]], [[teología_natural]], [[preámbulos_de_la_fe]], [[fideísmo]], [[cientificismo]], [[positivismo_lógico]], [[voluntarismo]], [[voluntarismo_teológico]], [[santo_tomás_de_aquino]], [[quaestio_disputata]], [[summa_theologiae]], [[demostracion_de_la_existencia_de_dios]], [[idolatría]], [[elías]], [[moisés]], [[teofanía]], [[yo_soy]], [[dios_personal]], [[revelación]], [[vocación]], [[adoración]], [[creación]].
 - Se relaciona con el artículo [[love_god_not_his_benefits]] (también de Barron) por su énfasis en amar a Dios mismo.
 
 ## Referencias

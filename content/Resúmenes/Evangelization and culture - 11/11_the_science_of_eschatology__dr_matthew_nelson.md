@@ -12,7 +12,7 @@ tags: ["resumen", "evangelization and culture - 11"]
 
 ## Conceptos básicos referenciados en este capítulo
 
-- [[escatología_bíblica]] — la Biblia hace de la historia un drama hacia un punto
+- [[escatología|escatología bíblica]] — la Biblia hace de la historia un drama hacia un punto
 - [[nihilismo]] — el verdadero significado del eterno retorno
 - [[eterno_retorno]] — Nietzsche y el amor fati
 - [[imanentización_del_escatón]] — Voegelin: el marxismo como falsa imanentización

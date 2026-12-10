@@ -33,7 +33,7 @@ Su figura ilustra una convicción constante: la fe se transmite también por la 
 
 ## Ver también
 
-[[carlomagno]], [[renacimiento_carolingio]], [[escuela_palatina]], [[cultura_cristiana]], [[latín]], [[transmisión_de_la_fe]], [[monacato_occidental]], [[sacro_imperio_romano_germánico]], [[liturgia]], [[patrística]]
+[[carlomagno]], [[renacimiento_carolingio]], [[escuela_palatina]], [[cultura_cristiana]], [[latín]], [[transmision_de_la_fe]], [[monacato_occidental]], [[sacro_imperio_romano_germánico]], [[liturgia]], [[patrística]]
 
 ## Referencias
 

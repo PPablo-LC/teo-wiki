@@ -37,7 +37,7 @@ No se encontraron referencias doctrinales significativas sobre el Tiempo Ordinar
 
 ## Relaciones doctrinales
 
-Se relaciona con [[calendario_litúrgico]], [[tiempo_litúrgico]], [[año_litúrgico]], [[domingo]], [[vida_pública_de_cristo]].
+Se relaciona con [[calendario_litúrgico]], [[tiempo_litúrgico]], [[año_litúrgico]], [[domingo]], [[vida_publica_de_cristo]].
 
 ## Referencias
 

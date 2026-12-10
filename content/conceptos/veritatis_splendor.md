@@ -81,14 +81,14 @@ La conclusión de la obra es deliberadamente estética y doxológica: la belleza
 
 Se relaciona con [[teología_moral]], [[libertad]], [[verdad]], [[fe]],
 [[gracia]], [[moral_cristiana]], [[moral_autónoma]], [[extrinsecismo]],
-[[ley_moral_natural]], [[virtudes]], [[prudencia]], [[conciencia_moral]],
+[[ley_natural|ley_moral_natural]], [[virtud|virtudes]], [[prudencia]], [[conciencia_moral]],
 [[discernimiento]], [[santidad]], [[vocación]], [[cristo]].
 
 ## Ver también
 
 [[teología_moral]], [[libertad]], [[verdad]], [[fe]], [[gracia]],
 [[moral_cristiana]], [[moral_autónoma]], [[extrinsecismo]],
-[[ley_moral_natural]], [[virtudes]], [[santidad]], [[vocación]],
+[[ley_natural|ley_moral_natural]], [[virtud|virtudes]], [[santidad]], [[vocación]],
 [[cristo]], [[juan_pablo_ii]]
 
 ## Referencias

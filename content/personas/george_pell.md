@@ -57,7 +57,7 @@ el mismo ADN, sin saltos ni inversiones.
 ## Ver también
 
 - [[priests_what_lies_ahead]] [[sacerdocio]] [[sacerdocio_ministerial]]
-- [[paternidad_sacerdotal]] [[celibato_sacerdotal]] [[sacramentos]]
+- [[paternidad_sacerdotal]] [[celibato_sacerdotal]] [[sacramento|sacramentos]]
 - [[minorías_creativas]] [[nuevos_movimientos]] [[cultura_cristiana]]
 - [[secularización]] [[desarrollo_doctrinal]] [[juan_pablo_ii]]
 

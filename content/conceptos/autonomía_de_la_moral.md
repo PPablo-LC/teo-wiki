@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Autonomía de la moral
+aliases: ["autonomia_moral"]
 tags: ["moral"]
 timestamp: 2026-06-29
 description: "Tesis según la cual la moral posee fundamento y normas propias independientes de la Revelación y la fe, promovida por teólogos como J. Fuchs tras el Concilio Vaticano II."

@@ -92,7 +92,7 @@ La obra se ordena en torno a cuatro ejes.
 - [[pesebre]]
 - [[buey_y_asno]]
 - [[estrella_de_belen|Estrella de Belén]]
-- [[árbol_de_la_vida]]
+- [[árbol|árbol de la vida]]
 - [[silencio]]
 - [[gloria_de_dios]]
 - [[paz]]

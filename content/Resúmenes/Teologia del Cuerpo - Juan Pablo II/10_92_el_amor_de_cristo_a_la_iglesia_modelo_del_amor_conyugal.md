@@ -14,7 +14,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 
 - [[amor_conyugal]] — modelado sobre el amor de Cristo a la Iglesia (Ef 5,25)
 - [[teología_nupcial]] — la analogía nupcial Cristo-Iglesia / marido-mujer
-- [[cuerpo_místico_de_cristo]] — la Iglesia como Cuerpo del que Cristo es Cabeza
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la Iglesia como Cuerpo del que Cristo es Cabeza
 - [[cabeza_de_la_iglesia]] — Cristo Cabeza del Cuerpo-Esposa
 - [[eucaristía]] — posible alusión en «alimenta y abriga» (Ef 5,29)
 - [[carne]] — «una sola carne» (Ef 5,28-31)
@@ -35,7 +35,7 @@ Es significativo que la imagen de la Iglesia gloriosa se presente como una espos
 
 ### Alcance de la metáfora
 
-El ámbito de la metáfora es muy amplio: las expresiones que se refieren directamente al cuerpo humano en las relaciones entre esposo y esposa indican, al mismo tiempo, atributos y cualidades de orden moral, espiritual y sobrenatural —esto es esencial para la analogía—. El autor puede definir el estado «glorioso» de la Iglesia sencillamente como santidad y ausencia de pecado: «santa e intachable». Es obvio de qué belleza de la esposa se trata, en qué sentido la Iglesia es [[cuerpo_místico_de_cristo|Cuerpo de Cristo]] y en qué sentido ese Cuerpo-Esposa acoge el don del Esposo que «amó a la Iglesia y se entregó por ella». San Pablo explica esta realidad espiritual y sobrenatural por medio de la semejanza del cuerpo y del amor, en virtud de los cuales los esposos se hacen «una sola carne».
+El ámbito de la metáfora es muy amplio: las expresiones que se refieren directamente al cuerpo humano en las relaciones entre esposo y esposa indican, al mismo tiempo, atributos y cualidades de orden moral, espiritual y sobrenatural —esto es esencial para la analogía—. El autor puede definir el estado «glorioso» de la Iglesia sencillamente como santidad y ausencia de pecado: «santa e intachable». Es obvio de qué belleza de la esposa se trata, en qué sentido la Iglesia es [[cuerpo_místico|Cuerpo de Cristo]] y en qué sentido ese Cuerpo-Esposa acoge el don del Esposo que «amó a la Iglesia y se entregó por ella». San Pablo explica esta realidad espiritual y sobrenatural por medio de la semejanza del cuerpo y del amor, en virtud de los cuales los esposos se hacen «una sola carne».
 
 ### Bi-subjetividad y modelo del amor esponsal
 

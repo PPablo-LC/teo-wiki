@@ -46,7 +46,7 @@ La voz «Nacimiento nuevo» muestra que el nacimiento de Jesús es el punto de p
 
 ## Relaciones doctrinales
 
-La natividad presupone la [[encarnación]] y la [[concepción_virginal]]; se anuncia en el [[adviento]] y se celebra en la [[navidad]] y la [[epifanía]]; se comprende desde el [[pesebre]] y la [[genealogía_de_cristo]], y se ordena a la [[redención_de_cristo]] y a la [[recapitulación]]. Funda la [[infancia_espiritual]] y la [[novedad_de_vida]] del bautizado.
+La natividad presupone la [[encarnación]] y la [[concepción_virginal]]; se anuncia en el [[adviento]] y se celebra en la [[navidad]] y la [[epifanía]]; se comprende desde el [[pesebre]] y la [[genealogía_de_cristo]], y se ordena a la [[redencion_de_cristo]] y a la [[recapitulación]]. Funda la [[infancia_espiritual]] y la [[novedad_de_vida]] del bautizado.
 
 ## Ver también
 

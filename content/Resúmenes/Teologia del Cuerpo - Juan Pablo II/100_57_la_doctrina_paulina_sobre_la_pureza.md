@@ -21,7 +21,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[gloria]] — la pureza como gloria del cuerpo humano ante Dios
 -[[nacer_de_nuevo]] — la antropología del Espíritu Santo (Jn 3, 5)
 - [[sabiduría]] — la pureza como condición de la sabiduría (Sir 51, 20)
-- [[don_de_dios]] — la pureza como don de Dios (Sab 8, 21, Vulgata)
+- don de Dios — la pureza como don de Dios (Sab 8, 21, Vulgata)
 - [[amor]] — la conexión orgánica de la pureza con el amor
 - [[ethos_de_la_redención]] — la perspectiva de la resurrección
 - [[libertad_del_don]] — la experiencia plena del significado esponsalicio

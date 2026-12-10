@@ -38,7 +38,7 @@ El reinado de Cristo se extiende sobre toda la humanidad y es el fundamento de l
 
 ## Relaciones doctrinales
 
-[[realeza_de_cristo]], [[reinado_social_de_cristo]], [[jesucristo]], [[redención]], [[iglesia_cuerpo_místico]]
+[[realeza_de_cristo]], [[reinado_social_de_cristo]], [[jesucristo]], [[redención]], [[cuerpo_místico|iglesia_cuerpo_místico]]
 
 ## Referencias
 

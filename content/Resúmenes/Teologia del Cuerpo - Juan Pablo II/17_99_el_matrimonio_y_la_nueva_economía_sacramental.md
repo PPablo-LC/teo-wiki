@@ -14,7 +14,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 
 - [[sacramento_primordial]] — el matrimonio instituido «desde el principio»
 - [[sacramento_de_la_creación]] — la economía originaria de la salvación
-- [[sacramento_de_la_redención]] — la nueva economía sacramental que surge del «gran misterio»
+- [[eucaristía|sacramento_de_la_redención]] — la nueva economía sacramental que surge del «gran misterio»
 - [[matrimonio]] — figura y prototipo del orden sacramental de la Nueva Alianza
 - [[teología_nupcial]] — la gratificación nupcial de la Iglesia por parte de Cristo
 - [[pecado_original]] — el estado de pecaminosidad (status naturae lapsae)

@@ -37,17 +37,17 @@ El libro se lee, por tanto, como una defensa del «catolicismo postliberal» de 
 
 | # | Archivo | Contenido | Resumen |
 |---|---------|-----------|---------|
-| 0 | `00_frontmatter.md` | Portada, créditos, contenido | [[01_preliminares|Preliminares]] |
-| 1 | `01_acknowledgements.md` | Deudas y advertencia de método (Barron no revisó el texto) | [[02_agradecimientos|Agradecimientos]] |
-| 2 | `02_introduction.md` | Por qué el libro; diagnóstico sociológico; la objeción de Rahner; el plan | [[03_introduccion|Introducción]] |
-| 3 | `03_chapter_1_evangelization.md` | Cap. 1: evangelización, en diálogo con Andrew Greeley | [[04_evangelizacion|Cap. 1]] |
-| 4 | `04_chapter_2_theocentrism.md` | Cap. 2: teocentrismo, en diálogo con Michel Corbin | [[05_teocentrismo|Cap. 2]] |
-| 5 | `05_chapter_3_christocentrism.md` | Cap. 3: cristocentrismo, frente a Schillebeeckx, Brown y Meier | [[06_cristocentrismo|Cap. 3]] |
-| 6 | `06_chapter_4_the_catholic_tradition.md` | Cap. 4: la tradición católica, con MacIntyre, Lindbeck y las catedrales | [[07_tradicion_catolica|Cap. 4]] |
-| 7 | `07_chapter_5_the_moral_life.md` | Cap. 5: la vida moral, con Stanley Hauerwas | [[08_vida_moral|Cap. 5]] |
-| 8 | `08_chapter_6_the_spiritual_life.md` | Cap. 6: la vida espiritual, frente a Richard Rohr | [[09_vida_espiritual|Cap. 6]] |
-| 9 | `09_conclusion.md` | Síntesis: la crisis postconciliar y la esperanza de los santos | [[10_conclusion|Conclusión]] |
-| 10 | `10_bibliography.md` | Bibliografía (309 líneas): corpus de Barron e interlocutores | [[11_bibliografia|Bibliografía]] |
+| 0 | `00_frontmatter.md` | Portada, créditos, contenido | [[01_preliminares\|Preliminares]] |
+| 1 | `01_acknowledgements.md` | Deudas y advertencia de método (Barron no revisó el texto) | [[02_agradecimientos\|Agradecimientos]] |
+| 2 | `02_introduction.md` | Por qué el libro; diagnóstico sociológico; la objeción de Rahner; el plan | [[03_introduccion\|Introducción]] |
+| 3 | `03_chapter_1_evangelization.md` | Cap. 1: evangelización, en diálogo con Andrew Greeley | [[04_evangelizacion\|Cap. 1]] |
+| 4 | `04_chapter_2_theocentrism.md` | Cap. 2: teocentrismo, en diálogo con Michel Corbin | [[05_teocentrismo\|Cap. 2]] |
+| 5 | `05_chapter_3_christocentrism.md` | Cap. 3: cristocentrismo, frente a Schillebeeckx, Brown y Meier | [[06_cristocentrismo\|Cap. 3]] |
+| 6 | `06_chapter_4_the_catholic_tradition.md` | Cap. 4: la tradición católica, con MacIntyre, Lindbeck y las catedrales | [[07_tradicion_catolica\|Cap. 4]] |
+| 7 | `07_chapter_5_the_moral_life.md` | Cap. 5: la vida moral, con Stanley Hauerwas | [[08_vida_moral\|Cap. 5]] |
+| 8 | `08_chapter_6_the_spiritual_life.md` | Cap. 6: la vida espiritual, frente a Richard Rohr | [[09_vida_espiritual\|Cap. 6]] |
+| 9 | `09_conclusion.md` | Síntesis: la crisis postconciliar y la esperanza de los santos | [[10_conclusion\|Conclusión]] |
+| 10 | `10_bibliography.md` | Bibliografía (309 líneas): corpus de Barron e interlocutores | [[11_bibliografia\|Bibliografía]] |
 
 ## Aportaciones principales
 

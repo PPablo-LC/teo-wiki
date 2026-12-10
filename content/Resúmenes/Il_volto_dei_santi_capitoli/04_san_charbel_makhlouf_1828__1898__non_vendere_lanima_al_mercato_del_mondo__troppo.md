@@ -16,7 +16,7 @@ tags: ["resumen", "il volto dei santi capitoli"]
 ## Conceptos básicos referenciados
 
 - [[monaquismo]] — la Valle Santa (Qadisha) y la tradición eremítica maronita
-- [[oracion_continua]] — «la nostra vita diventa una preghiera continua»
+- [[oración_continua]] — «la nostra vita diventa una preghiera continua»
 - [[conformidad_con_cristo]] — «essere un altro Cristo... la strada del Calvario»; la serie «Come Gesù»
 - [[obediencia]] — el episodio de la leña en Ehmej
 - [[eucaristía]] — «vivere la sua Messa» como único propósito

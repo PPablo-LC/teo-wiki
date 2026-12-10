@@ -4,6 +4,7 @@ title: "Regla de San Benito"
 description: "Norma monástica escrita por san Benito de Nursia (c. 530-547): 'escuela del servicio del Señor' que articula oración, lectura y trabajo bajo la guía de un abad; matriz del monacato occidental."
 tags: [monacato, vida_consagrada, espiritualidad, historia_de_la_iglesia]
 timestamp: 2026-09-23
+aliases: ["disciplina monástica"]
 ---
 
 # Regla de San Benito

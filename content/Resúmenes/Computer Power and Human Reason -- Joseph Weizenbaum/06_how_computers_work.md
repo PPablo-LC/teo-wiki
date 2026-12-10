@@ -16,7 +16,7 @@ tags: ["resumen", "computer power and human reason -- joseph weizenbaum", "intel
 - [[razón_instrumental]] — la lógica formal que el computador encarna sin embargo es insuficiente para la comprensión
 - [[lógica]] — base algebraica de la representación de la información
 - [[alma]] — implícita en la advertencia final de que un programa puede dar la apariencia de entender sin entender nada
-- [[técnica]] — la técnica computacional realizada por la máquina obedece ciegamente lo que el programador le dice
+- técnica — la técnica computacional realizada por la máquina obedece ciegamente lo que el programador le dice
 - [[conciencia]] — la capacidad de buscar reglas aplicables se parece a una conducta inteligente
 - [[razón]] — el computador simula procesos racionales sin realizarlos realmente
 - [[computador]] — máquina universal descrita como sistema de flip-flops y puertas

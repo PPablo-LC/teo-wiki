@@ -20,7 +20,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[dinamismo_de_la_redención]] — la impronta del misterio de la redención del cuerpo
 - [[virginidad_escatológica]] — el absoluto significado esponsalicio del cuerpo glorificado
 - [[semejanza_con_cristo]] — un rasgo particular de semejanza con Cristo
-- [[cuerpo_glorificado]] — el cuerpo que tiende a la glorificación
+- [[cuerpo_glorioso|cuerpo_glorificado]] — el cuerpo que tiende a la glorificación
 - [[comunión_de_los_santos]] — la perfecta intersubjetividad
 - [[pobreza_mental]] — el apartamiento de la tradición veterotestamentaria
 - [[evangelio_de_la_infancia]] — el desvelamiento gradual

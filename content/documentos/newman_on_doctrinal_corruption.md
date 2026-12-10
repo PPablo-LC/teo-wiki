@@ -39,14 +39,14 @@ La conclusión examina la actualidad del problema: la lectura liberal de Newman 
 | # | Archivo | Contenido | Resumen |
 |---|---------|-----------|---------|
 | 0 | `00_preliminares.md` | Portada, índices y presentación editorial | incluido en la introducción |
-| 1 | `01_introduccion.md` | El problema: desarrollo o corrupción; los cinco desafíos; el plan | [[01_introduccion|Introducción]] |
-| 2 | `02_capitulo_1.md` | Gibbon: el cristianismo como corrupción del Evangelio; respuesta del *Essay* | [[03_capitulo_1|Cap. 1]] |
-| 3 | `03_capitulo_2.md` | Froude, el erastianismo y el fracaso de la *Via Media* | [[04_capitulo_2|Cap. 2]] |
-| 4 | `04_capitulo_3.md` | Francis Newman y las *Phases of Faith*; el principio dogmático y el sacramental | [[05_capitulo_3|Cap. 3]] |
-| 5 | `05_capitulo_4.md` | Pusey, la Inmaculada y la Asunción; la *Letter* de 1866 | [[06_capitulo_4|Cap. 4]] |
-| 6 | `06_capitulo_5.md` | Döllinger, el Vaticano I y la *Letter to the Duke of Norfolk* | [[07_capitulo_5|Cap. 5]] |
-| 7 | `07_conclusion.md` | Balance: liberalismo y tradicionalismo religiosos; dogma sin dogmatismo | [[08_conclusion|Conclusión]] |
-| 8 | `08_bibliografia.md` | Lista alfabética de obras citadas | [[09_bibliografia|Bibliografía]] |
+| 1 | `01_introduccion.md` | El problema: desarrollo o corrupción; los cinco desafíos; el plan | [[01_introduccion\|Introducción]] |
+| 2 | `02_capitulo_1.md` | Gibbon: el cristianismo como corrupción del Evangelio; respuesta del *Essay* | [[03_capitulo_1\|Cap. 1]] |
+| 3 | `03_capitulo_2.md` | Froude, el erastianismo y el fracaso de la *Via Media* | [[04_capitulo_2\|Cap. 2]] |
+| 4 | `04_capitulo_3.md` | Francis Newman y las *Phases of Faith*; el principio dogmático y el sacramental | [[05_capitulo_3\|Cap. 3]] |
+| 5 | `05_capitulo_4.md` | Pusey, la Inmaculada y la Asunción; la *Letter* de 1866 | [[06_capitulo_4\|Cap. 4]] |
+| 6 | `06_capitulo_5.md` | Döllinger, el Vaticano I y la *Letter to the Duke of Norfolk* | [[07_capitulo_5\|Cap. 5]] |
+| 7 | `07_conclusion.md` | Balance: liberalismo y tradicionalismo religiosos; dogma sin dogmatismo | [[08_conclusion\|Conclusión]] |
+| 8 | `08_bibliografia.md` | Lista alfabética de obras citadas | [[09_bibliografia\|Bibliografía]] |
 
 ## Aportaciones principales
 
@@ -59,7 +59,7 @@ La conclusión examina la actualidad del problema: la lectura liberal de Newman 
 
 ## Conceptos tratados
 
-[[desarrollo_doctrinal]] · [[tradición]] · [[depósito_de_la_fe]] · [[dogma]] · [[herejía]] · [[infalibilidad_papal]] · [[papado]] · [[primado_de_pedro]] · [[colegio_episcopal]] · [[concilio_vaticano_i]] · [[magisterio_de_la_iglesia]] · [[consenso_de_los_fieles]] · [[mariología]] · [[inmaculada_concepción]] · [[asunción]] · [[eucaristía]] · [[principio_sacramental]] · [[revelación]] · [[escritura]] · [[padres_de_la_iglesia]] · [[razón_y_fe]] · [[juicio_privado]] · [[antiguarismo]] · [[liberalismo_religioso]] · [[modernismo]] · [[ultramontanismo]] · [[iglesia_y_estado]] · [[providencia]] · [[método_histórico]]
+[[desarrollo_doctrinal]] · [[tradición]] · [[depósito_de_la_fe]] · [[dogma]] · [[herejía]] · [[infalibilidad_papal]] · [[papado]] · [[primado_de_pedro]] · [[colegio_episcopal]] · [[concilio_vaticano_i]] · [[magisterio_de_la_iglesia]] · [[consenso_de_los_fieles]] · [[mariología]] · [[inmaculada_concepción]] · [[asunción]] · [[eucaristía]] · [[principio_sacramental]] · [[revelación]] · [[escritura]] · [[padres_de_la_iglesia]] · [[fe_y_razón|razón_y_fe]] · [[juicio_privado]] · [[antiguarismo]] · [[liberalismo_religioso]] · [[modernismo]] · [[ultramontanismo]] · [[iglesia_y_estado]] · [[providencia]] · [[método_histórico]]
 
 ## Distinciones importantes
 

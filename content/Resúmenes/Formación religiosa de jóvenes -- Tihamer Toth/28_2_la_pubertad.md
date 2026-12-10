@@ -32,7 +32,7 @@ tags: ["resumen", "formación religiosa de jóvenes -- tihamer toth", "educació
 - [[concilio_vaticano_ii]] — la conciencia moral como «núcleo más secreto y sagrario del hombre»
 - [[castidad]] — los padres deben mostrar el gran valor de la castidad
 - [[oración]] — la oración y los sacramentos para vivir la castidad
-- [[sacramentos]] — la recepción fructuosa de los sacramentos, especialmente la confesión
+- [[sacramento|sacramentos]] — la recepción fructuosa de los sacramentos, especialmente la confesión
 - [[confesión]] — especialmente la confesión personal
 - [[matrimonio]] — la orientación estructural de la sexualidad al matrimonio
 - [[ley_natural]] — los actos homosexuales contrarios a la ley natural
@@ -57,7 +57,7 @@ Al responder a las preguntas de sus hijos, los padres deben dar argumentos bien 
 
 ### La adolescencia en el proyecto de vida
 
-Los padres deben prepararse para dar, con la propia vida, el ejemplo y el testimonio de la fidelidad a Dios y de la fidelidad de uno al otro en la alianza conyugal. Su ejemplo es particularmente decisivo en la adolescencia, período en el cual los jóvenes buscan modelos de conducta reales y atrayentes. Como en este tiempo los problemas sexuales se tornan con frecuencia más evidentes, los padres han de ayudarles a amar la belleza y la fuerza de la castidad con consejos prudentes, poniendo en evidencia el valor inestimable que, para vivir esta virtud, poseen la [[oración]] y la recepción fructuosa de los [[sacramentos]], especialmente la [[confesión]] personal. [n. 102]
+Los padres deben prepararse para dar, con la propia vida, el ejemplo y el testimonio de la fidelidad a Dios y de la fidelidad de uno al otro en la alianza conyugal. Su ejemplo es particularmente decisivo en la adolescencia, período en el cual los jóvenes buscan modelos de conducta reales y atrayentes. Como en este tiempo los problemas sexuales se tornan con frecuencia más evidentes, los padres han de ayudarles a amar la belleza y la fuerza de la castidad con consejos prudentes, poniendo en evidencia el valor inestimable que, para vivir esta virtud, poseen la [[oración]] y la recepción fructuosa de los [[sacramento|sacramentos]], especialmente la [[confesión]] personal. [n. 102]
 
 ### Masturbación
 

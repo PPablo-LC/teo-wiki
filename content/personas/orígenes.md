@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: Orígenes
+aliases: ["orígenes_de_alejandría"]
 tags: ["historia_—_padres_de_la_iglesia", "herejías"]
 
 timestamp: 2026-08-09

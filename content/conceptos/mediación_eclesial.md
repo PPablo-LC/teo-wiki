@@ -38,11 +38,11 @@ La ley eclesiástica, incluso cuando tiene una finalidad exclusivamente discipli
 
 ## Relaciones doctrinales
 
-Se relaciona con [[iglesia_como_sacramento_universal_de_salvación]], [[constitución_divina_de_la_iglesia_como_sociedad_visible]], [[ley_eclesiástica]], [[mediación_de_cristo]], [[mediación_participada]], [[bautismo]], [[sacramentos]], [[seguimiento_de_cristo]] y [[magisterio_de_la_iglesia]].
+Se relaciona con [[iglesia_como_sacramento_universal_de_salvación]], [[constitución_divina_de_la_iglesia_como_sociedad_visible]], [[ley_eclesiástica]], [[mediación_de_cristo]], [[mediación_participada]], [[bautismo]], [[sacramento|sacramentos]], [[seguimiento_de_cristo]] y [[magisterio_de_la_iglesia]].
 
 ## Ver también
 
-[[iglesia_como_sacramento_universal_de_salvación]], [[mediación_de_cristo]], [[ley_eclesiástica]], [[sacramentos]]
+[[iglesia_como_sacramento_universal_de_salvación]], [[mediación_de_cristo]], [[ley_eclesiástica]], [[sacramento|sacramentos]]
 
 ## Referencias
 

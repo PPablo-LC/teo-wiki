@@ -17,7 +17,7 @@ tags: ["resumen", "recopilacion de mensajes a las mujeres - juan pablo ii"]
 - [[depósito_de_la_fe]] — doctrina que pertenece a la fe de la Iglesia
 - [[magisterio_ordinario_y_universal]] — propuesta infalible (cfr *Lumen gentium*, 25)
 - [[asentimiento_definitivo]] — deber de los fieles de prestar su asentimiento
-- [[magisterio]] — ministerio de confirmar en la fe a los hermanos (Lc 22, 32)
+- [[magisterio_de_la_iglesia|magisterio]] — ministerio de confirmar en la fe a los hermanos (Lc 22, 32)
 
 ## Contenido
 

@@ -21,7 +21,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[confirmación]] — reservada al obispo; solo el Pontífice puede encomendarla a presbíteros
 - [[crisma]] — consagración reservada al obispo
 - [[teología|certeza y evidencia]] — condena de los errores de Nicolás de Autrécourt sobre la evidencia
-- [[escritura_sagrada]] — el Nuevo y el Antiguo Testamento contienen la verdad indubitable
+- [[sagrada_escritura]] — el Nuevo y el Antiguo Testamento contienen la verdad indubitable
 
 
 ## Contenido

@@ -73,7 +73,7 @@ La revista sitúa el Cantar en el origen de la tradición poética católica: «
 - Con la [[alianza]]: expresa la Alianza en clave esponsal.
 - Con el [[matrimonio]]: la liturgia lo lee en las bodas como figura del amor de Cristo y de la Iglesia.
 - Con el [[amor_humano]]: afirma la bondad del cuerpo y de la unidad de la persona.
-- Con la [[vida_mística]] y la [[divinización]]: ofrece el lenguaje de la unión transformante.
+- Con la [[vida_mistica]] y la [[divinización]]: ofrece el lenguaje de la unión transformante.
 - Con la [[iglesia]]: la Esposa del Cantar es figura de la comunidad de los creyentes.
 - Con la [[caridad]]: el amor gratuito de Bernardo («amo porque amo») es su fruto espiritual.
 - Con la [[poesía]] y la [[fe_y_belleza]]: inaugura la tradición poética católica.
@@ -83,7 +83,7 @@ La revista sitúa el Cantar en el origen de la tradición poética católica: «
 - [[teología_nupcial]]
 - [[amor_humano]]
 - [[matrimonio]]
-- [[vida_mística]]
+- [[vida_mistica]]
 - [[san_bernardo]]
 - [[san_juan_de_la_cruz]]
 - [[alianza]]

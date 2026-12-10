@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Apelación canónica
+aliases: ["apelación"]
 tags: ["derecho_canónico"]
 
 timestamp: 2026-05-25

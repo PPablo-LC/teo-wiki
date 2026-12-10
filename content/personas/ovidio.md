@@ -29,7 +29,7 @@ Don [[luigi_giussani]] cita a Ovidio en *Realtà e giovinezza. La sfida*
   [[libertad]]: el verso «*Video meliora proboque, / deteriora sequor*»
   (veo lo mejor y lo apruebo, pero sigo lo peor) expresa que la libertad
   está herida por una contradicción que el hombre no puede reabsorber por
-  sí mismo, y que solo [[Cristo]] ha reabsorbido en la Cruz perdonando los
+  sí mismo, y que solo [[cristo]] ha reabsorbido en la Cruz perdonando los
   pecados;
 - **REG 08** — junto a *Rm* 7,24 («¡Infeliz de mí! ¿Quién me librará de
   este cuerpo de muerte?»), para describir el **[[pecado_original]]** como

@@ -17,7 +17,7 @@ tags: ["resumen", "liturgia", "cristología", "mariología", "escatología", "fu
 - [[juicio_particular]] · [[cielo]] · [[infierno]] · [[talentos]] — cuentas de la vida
 - [[muerte_de_cristo]] · [[madre_de_dios]] · [[san_juan_evangelista]] · [[santa_maría_magdalena]]
 - [[sacerdocio_de_cristo]] · [[madre_de_la_iglesia]] · [[vestiduras_litúrgicas]] — María, sacristana del Sumo Sacerdote
-- [[siete_palabras_de_cristo]] · [[misa]] · [[altar]] · [[cuerpo_místico_de_cristo]]
+- [[siete_palabras_de_cristo]] · [[misa]] · [[altar]] · [[cuerpo_místico|cuerpo_místico_de_cristo]]
 - [[isabel_cheney]] — poema final
 
 ## «Padre, en tus manos encomiendo mi espíritu» (Lc 23,46)

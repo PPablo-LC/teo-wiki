@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Símbolo Niceno-Constantinopolitano"
+aliases: ["simbolo niceno constantinopolitano"]
 description: "Credo aprobado en Nicea (325) y Constantinopla (381), fórmula de fe trinitaria y cristológica, norma común de la Iglesia."
 tags: ["dogmática", "trinidad", "cristología", "credos", "concilios"]
 timestamp: 2026-10-20

@@ -14,7 +14,7 @@ tags: ["resumen", "doctrina_social", "evangelización", "magisterio", "misión_e
 
 - [[doctrina_social_de_la_iglesia]] — Enseñanza social del Magisterio
 - [[evangelización]] — Anuncio del Evangelio que transforma la sociedad
-- [[magisterio]] — Ministerio de enseñanza de la Iglesia
+- [[magisterio_de_la_iglesia|magisterio]] — Ministerio de enseñanza de la Iglesia
 - [[bien_común]] — Bienestar de la comunidad social
 - [[justicia_social]] — Orden social conforme a la dignidad humana
 - [[solidaridad]] — Virtud que une a los hombres como hermanos

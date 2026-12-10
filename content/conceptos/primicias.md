@@ -42,7 +42,7 @@ En segundo lugar, los primogénitos: aplicación particular de la ley. El códig
 
 ## Ver también
 
-[[pascua]], [[pentecostés]], [[redención]], [[diezmo]], [[abraham]], [[primogénito]]
+[[pascua]], [[pentecostés]], [[redención]], [[diezmos|diezmo]], [[abraham]], [[primogénito]]
 
 ## Referencias
 

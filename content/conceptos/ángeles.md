@@ -118,7 +118,7 @@ Loring explica que «además de este mundo visible, hay también un mundo invisi
 
 ## Ver también
 
-[[creación]], [[hombre]], [[pecado_original]], [[lucha_contra_el_demonio]], [[iglesia_cuerpo_místico]], [[jorge_loring]], [[naturaleza_angélica]], [[conocimiento_angélico]], [[voluntad_angélica]], [[jerarquía_angélica]], [[perfección_angélica_en_gracia_y_gloria]], [[pecado_de_los_ángeles]], [[pena_de_los_demonios]], [[cielo_empíreo]], [[ángel_custodio]], [[milagro]], [[gobierno_divino]]
+[[creación]], [[hombre]], [[pecado_original]], [[lucha_contra_el_demonio]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[jorge_loring]], [[naturaleza_angélica]], [[conocimiento_angélico]], [[voluntad_angélica]], [[jerarquía_angélica]], [[perfección_angélica_en_gracia_y_gloria]], [[pecado_de_los_ángeles]], [[pena_de_los_demonios]], [[cielo_empíreo]], [[ángel_custodio]], [[milagro]], [[gobierno_divino]]
 
 ## Referencias
 

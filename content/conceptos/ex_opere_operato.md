@@ -1,4 +1,5 @@
 ---
+aliases: ["validez de los sacramentos", "validez_de_los_sacramentos"]
 type: Concepto Teológico
 title: Ex opere operato
 tags: ["dogmática_—_sacramentos"]
@@ -41,7 +42,7 @@ El principio *ex opere operato* se opone al [[donatismo]] y a toda doctrina que 
 
 ## Ver también
 
-[[sacramento]], [[gracia_sacramental]], [[donatismo]], [[eficacia_sacramental]], [[validez_de_los_sacramentos]]
+[[sacramento]], [[gracia_sacramental]], [[donatismo]], [[eficacia_sacramental]], [[ex_opere_operato]]
 
 ## Referencias
 

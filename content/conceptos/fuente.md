@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Fuente
+aliases: ["fuentes"]
 tags: ["teología_bíblica", "teología_fundamental"]
 timestamp: 2026-07-02
 description: "Principio originario del que brota la revelación divina, designando tanto a Dios mismo como a los depósitos escritos y orales que transmiten la Palabra revelada."

@@ -56,7 +56,7 @@ Tóth enseña que la [[gracia]] no destruye la naturaleza sino que la perfeccion
 
 ## Relaciones doctrinales
 
-La vida sobrenatural se funda en la [[gracia_santificante]], se expresa en las [[virtudes_infusas]] y los [[dones_del_espíritu_santo]], se nutre por los [[sacramentos]], especialmente la [[eucaristía]], crece en la [[perfección_cristiana]] y culmina en la [[visión_beatífica]]. Se recibe en el [[bautismo]] y se desarrolla en la [[iglesia_cuerpo_místico]] como ámbito vital de la vida sobrenatural.
+La vida sobrenatural se funda en la [[gracia_santificante]], se expresa en las [[virtudes_infusas]] y los [[dones_del_espíritu_santo]], se nutre por los [[sacramento|sacramentos]], especialmente la [[eucaristía]], crece en la [[perfección_cristiana]] y culmina en la [[visión_beatífica]]. Se recibe en el [[bautismo]] y se desarrolla en la [[cuerpo_místico|iglesia_cuerpo_místico]] como ámbito vital de la vida sobrenatural.
 
 
 ## Analizado para

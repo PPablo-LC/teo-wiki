@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Derechos de la familia
+aliases: ["derechos_familia"]
 tags: ["doctrina_social"]
 
 timestamp: 2026-06-20

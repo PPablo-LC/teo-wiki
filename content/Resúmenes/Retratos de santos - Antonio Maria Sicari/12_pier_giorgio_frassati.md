@@ -29,7 +29,7 @@ tags: ["resumen", "vocación_laical", "eucaristía", "caridad", "política", "ju
 - [[santos_sociales]] — tradición piamontesa: Don Bosco, Cottolengo, Faà di Bruno, Murialdo, Orione.
 - [[juventud]] — modelo de frescura, pureza, alegría, vigor, generosidad, compromiso social; pero con pasión y crucifixión en trasfondo.
 - [[comunión_diaria]] — «todo tenía un mismo centro: la comunión diaria»; generaba interés apasionado por toda la realidad.
-- [[adversidad]] — burlas masónico-liberales, fascistas, social-comunistas: «¿Eres un beatorro?» → «No, sencillamente yo he 'permanecido' cristiano».
+- adversidad — burlas masónico-liberales, fascistas, social-comunistas: «¿Eres un beatorro?» → «No, sencillamente yo he 'permanecido' cristiano».
 - [[progresismo]] — en su época era «progresista» (radical, aplicaba Evangelio al pie de la letra, no admitía comodidades); hoy sería tachado de «reaccionario, integrista».
 - [[asociacionismo]] — tomó dirección círculo Cesare Balbo para regenerarlo; FUCI: propuso disolución para confluir en «juventud católica» amplia.
 - [[testimonio]] — Filippo Turati (socialista): «era realmente un hombre… joven y rico eligió trabajo y bien… creyente convencido… acto como cree, habla como siente, obra como predica».

@@ -13,7 +13,7 @@ tags: ["resumen", "a que jesus seguimos"]
 ## Conceptos básicos referenciados
 
 - [[evangelios]] — testimonios de fe, no biografías; retratos con luz pospascual
-- [[jesús_histórico]] — los contextos históricos hacen brillar su novedad
+- [[jesus_historico]] — los contextos históricos hacen brillar su novedad
 - [[reino_de_dios]] — «¡Venga tu Reino!»: pasión de la vida de Jesús
 - [[opción_preferencial_por_los_pobres]] — «¡Tus pobres y excluidos!»
 - [[cruz]] — «¡El conflicto y la cruz!»; fidelidad hasta la muerte

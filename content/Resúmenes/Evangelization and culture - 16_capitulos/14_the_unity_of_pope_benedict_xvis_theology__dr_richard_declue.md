@@ -20,7 +20,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 - [[cristología]] — Cristo, punto de inflexión de la historia y restaurador de la comunión
 - [[encarnación]] — la unión hipostática como mayor instancia de comunión entre Dios y el hombre
 - [[eclesiología]] — la Iglesia como efecto de la obra salvadora de Cristo
-- [[sacramentos]] / [[bautismo]] / [[eucaristía]] — la inserción en Cristo y la Iglesia como Cuerpo de Cristo
+- [[sacramento|sacramentos]] / [[bautismo]] / [[eucaristía]] — la inserción en Cristo y la Iglesia como Cuerpo de Cristo
 - [[soteriología]] / [[redención]] — la restauración de la comunión rota por el pecado
 - [[teología_moral]] — los dos grandes mandamientos del amor; el culto y la ética entrelazados
 - [[escatología]] / [[comunión_de_los_santos]] — el cielo como comunión; la salvación es comunitaria

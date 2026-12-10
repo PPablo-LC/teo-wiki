@@ -16,7 +16,7 @@ En el capítulo V de *Cristo y los Fariseos*, una secta es «una asociación que
 
 ## Desarrollo doctrinal
 
-El autor enumera como síntomas del mal la casuística, el ritualismo fanático, el mesianismo político y la política entendida como instrumento ([[fariseísmo]], [[mesianismo_político]]). La dinámica es la de un organismo que «crece para adentro» y se convierte en «el cáncer del cuerpo social»: la unión de los miembros ya no se funda en la finalidad común sino en la identidad de grupo y en la oposición a los demás.
+El autor enumera como síntomas del mal la casuística, el ritualismo fanático, el mesianismo político y la política entendida como instrumento ([[fariseísmo]], [[mesianismo_politico]]). La dinámica es la de un organismo que «crece para adentro» y se convierte en «el cáncer del cuerpo social»: la unión de los miembros ya no se funda en la finalidad común sino en la identidad de grupo y en la oposición a los demás.
 
 La comparación con la Iglesia es explícita y delicada. El capítulo V invoca a Comte y el discurso sobre la «unión de los españoles» para mostrar que la unión no basta: lo decisivo es **sobre qué** se una una comunidad. En el apéndice V se recuerda que la Iglesia se distingue de las sectas por sus cuatro notas —una, santa, católica y apostólica— y que «ni los faros se ven bien en tiempo de niebla» ([[cátedra_de_moisés]], [[gran_apostasía]]). Una agrupación puede tener doctrina verdadera y, sin embargo, haberse vuelto sectaria en su modo de vivirla.
 
@@ -45,7 +45,7 @@ Se vincula con [[fariseísmo]], [[cuerpo_social]], [[gran_apostasía]], [[cáted
 
 ## Ver también
 
-[[fariseos]] · [[mesianismo_político]] · [[cátedra_de_moisés]] · [[caballería_ligera]]
+[[fariseos]] · [[mesianismo_politico]] · [[cátedra_de_moisés]] · [[caballería_ligera]]
 
 ## Referencias
 

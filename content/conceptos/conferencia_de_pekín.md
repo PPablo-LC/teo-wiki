@@ -30,11 +30,11 @@ Denominada **IV Conferencia Mundial sobre la Mujer** (ONU, Pekín, 1995), reuni�
 
 ## Relaciones doctrinales
 
-[[ideología_de_género]], [[familia]], [[feminidad]], [[mujer]], [[dignidad_humana]], [[aborto]], [[doctrina_social_de_la_iglesia]], [[subsidiariedad]], [[ONU]], [[biopolítica]]
+[[ideología_de_género]], [[familia]], [[feminidad]], [[mujer]], [[dignidad_humana]], [[aborto]], [[doctrina_social_de_la_iglesia]], [[subsidiariedad]], [[onu]], [[biopolítica]]
 
 ## Ver también
 
-[[ideología_de_género]], [[familia]], [[feminidad]], [[mujer]], [[aborto]], [[doctrina_social_de_la_iglesia]], [[dignidad_humana]], [[demografía]], [[Evangelium_vitae]]
+[[ideología_de_género]], [[familia]], [[feminidad]], [[mujer]], [[aborto]], [[doctrina_social_de_la_iglesia]], [[dignidad_humana]], [[demografía]], [[evangelium_vitae]]
 
 ## Referencias
 

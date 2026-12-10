@@ -33,7 +33,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[comunión_de_personas]] — el clima interior de la comunión personal
 - [[verdad]] — la verdad del lenguaje del cuerpo y su conexión con el amor
 - [[amor]] — la conexión inseparable entre la «verdad» y el amor
-- [[amor_nupcial]] — el amor nupcial del Redentor
+- amor nupcial — el amor nupcial del Redentor
 - [[creación]] — el respeto a la obra de Dios creador
 - [[dios]] — el Creador, único y último depositario de la fuente de la vida
 - [[vida]] — la fuente de la vida

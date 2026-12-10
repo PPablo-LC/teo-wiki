@@ -18,11 +18,11 @@ tags:
 
 ## Conceptos básicos referenciados
 
-- [[oracion_continua]] — fin del monje y perfección más alta del corazón; relación recíproca con las virtudes
+- [[oración_continua]] — fin del monje y perfección más alta del corazón; relación recíproca con las virtudes
 - [[especies_de_oracion]] — petición, oración/voto, intercesión, acción de gracias (1 Tim 2,1)
 - [[padre_nuestro]] — comentario ascético línea a línea
 - [[oracion_ignea|oracion_de_fuego]] — inefable, sin palabras ni voz; hontanar inagotable de afectos
-- [[compuncion]] y don de lágrimas — señales de haber sido oídos
+- [[compunción]] y don de lágrimas — señales de haber sido oídos
 
 ## Contenido
 

@@ -79,7 +79,7 @@ La teología es, como indica la palabra, ante todo discurso sobre Dios (*sermo d
 
 ## Relaciones doctrinales
 
-[[fe]], [[razón_natural]], [[revelación]], [[magisterio]], [[dogmas]], [[sabiduría]], [[santo_tomás_de_aquino]]
+[[fe]], [[razón_natural]], [[revelación]], [[magisterio_de_la_iglesia|magisterio]], [[dogmas]], [[sabiduría]], [[santo_tomás_de_aquino]]
 
 ## Referencias
 

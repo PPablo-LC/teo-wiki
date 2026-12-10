@@ -13,7 +13,7 @@ tags: ["resumen", "liturgia", "mariología", "eclesiología", "fulton_sheen"]
 ## Conceptos básicos referenciados
 
 - [[sanctus]] — las tres veces «santo» de la Misa y la santidad de toda víctima
-- [[madre_de_la_iglesia]] · [[cuerpo_místico_de_cristo]] — María, Madre de todos los cristianos
+- [[madre_de_la_iglesia]] · [[cuerpo_místico|cuerpo_místico_de_cristo]] — María, Madre de todos los cristianos
 - [[madre_de_dios]] · [[nueva_eva]] · [[virginidad_de_maría]] · [[inmaculada_concepción]]
 - [[mediación_de_maría]] · [[intercesión]] · [[co_redentora]] — títulos devocionales del autor
 - [[veneración]] — culto a Dios, veneración a la Madre

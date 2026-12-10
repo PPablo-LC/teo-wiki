@@ -47,7 +47,7 @@ Se relaciona con el [[trabajo]], la [[humildad]], la [[obediencia_religiosa]], e
 
 ## Ver también
 
-[[trabajo]], [[labor_manual]], [[humildad]], [[oración]], [[vida_religiosa]], [[disciplina_monástica]]
+[[trabajo]], [[labor_manual]], [[humildad]], [[oración]], [[vida_religiosa]], [[regla_de_san_benito|disciplina monástica]]
 
 ## Referencias
 

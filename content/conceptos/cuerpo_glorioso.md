@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Cuerpo Glorioso
+aliases: ["cuerpo_glorificado"]
 tags: ["escatología"]
 
 timestamp: 2026-05-22
@@ -25,9 +26,9 @@ Las cuatro propiedades tradicionales del cuerpo glorioso, según Santo Tomás, s
 
 ### Según el Catecismo (CEC)
 
-El Catecismo enseña que «la resurrección de la carne es la elevación, después de la muerte, de un cuerpo inmortal a la vida inmortal de la gloria» (§997). La resurrección de los muertos está vinculada a la resurrección de Cristo: «Cristo resucitó de entre los muertos como primicias de los que durmieron» (1 Co 15,20). Así como en Adán todos mueren, así en Cristo todos serán vivificados (§1001).
+El Catecismo enseña que «en la muerte, separación del alma y el cuerpo, el cuerpo del hombre cae en la corrupción, mientras que su alma va al encuentro con Dios, en espera de reunirse con su cuerpo glorificado» (§997). La resurrección de los muertos está vinculada a la resurrección de Cristo: «Cristo resucitó de entre los muertos como primicias de los que durmieron» (1 Co 15,20). Así como en Adán todos mueren, así en Cristo todos serán vivificados (§1001).
 
-El Catecismo afirma que «en la muerte, alma y cuerpo se separan; pero en la resurrección, el alma se reunirá con su cuerpo glorioso para participar de la vida divina» (§990). «Creemos firmemente, y así lo esperamos, que del mismo modo que Cristo ha resucitado verdaderamente de entre los muertos y vive para siempre, así también los justos resucitarán después de su muerte» (§989).
+El Catecismo afirma que «Por la muerte, el alma se separa del cuerpo, pero en la resurrección Dios devolverá la vida incorruptible a nuestro cuerpo transformado reuniéndolo con nuestra alma» (§1016). Y confiesa: «Creemos firmemente, y así lo esperamos, que del mismo modo que Cristo ha resucitado verdaderamente de entre los muertos, y que vive para siempre, igualmente los justos después de su muerte vivirán para siempre con Cristo resucitado» (§989).
 
 ### Según Royo Marín (TPCr)
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Intrinsece malum"
+aliases: ["actos_intrínsecamente_malos"]
 description: "Actos intrínsecamente inmorales: malos siempre y por sí mismos por su objeto, independientemente de intenciones y circunstancias; prohibidos por normas válidas semper et pro semper."
 tags: ["teología_moral", "moral_fundamental"]
 timestamp: 2026-08-06

@@ -20,7 +20,7 @@ tags: ["resumen", "perdón", "hospitalidad", "matrimonio", "caridad"]
 - [[adopción]] — la obra que el Concilio da como primer ideal
 - [[matrimonio]] — indisolubilidad fundada en la razón de la virginidad
 - [[caridad]] — «la "misura" è la negazione della carità»
-- [[don_total_de_sí]] — la ospitalità como dar todo
+- [[don_de_sí|don total de sí]] — la ospitalità como dar todo
 - [[sindicato_de_las_familias]] — la obra que inviste todo el movimiento
 - [[acogida]] — «Noi accogliamo perché siamo accolti»
 - [[virgen_maría]] — la oración diaria a la Madonna

@@ -18,7 +18,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 - [[cristo]] / [[jesucristo]] — el mensaje de Jesús, su gracia, su misericordia y su retorno
 - [[eucaristía]] — mostrar la grandeza de la Santa Eucaristía
 - [[trinidad]] — el misterio de la Trinidad, tema de *God and the World*
-- [[sacramentos]] — su significado, tema de diálogo
+- [[sacramento|sacramentos]] — su significado, tema de diálogo
 - [[justificación]] / [[ética_cristiana]] — la ética resuelta como único modo de que el cristianismo siga siendo socio real
 - [[conversión]] / [[metanoia]] — la llamada a la conversión y a un cambio de conciencia
 - [[providencia]] — el encuentro como signo de providencia

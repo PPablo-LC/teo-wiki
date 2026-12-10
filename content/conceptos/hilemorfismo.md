@@ -64,11 +64,11 @@ El Catecismo enseña que "el alma espiritual e inmortal es la «forma» del ser 
 
 ## Relaciones doctrinales
 
-El hilemorfismo es el fundamento antropológico de la [[inmortalidad_del_alma]] y de la [[resurrección_de_la_carne]]. Se conecta con el [[acto_puro]] (Dios como acto puro sin materia) y con la distinción entre [[esencia_y_existencia]]. La subsistencia del alma fundamenta la [[vida_futura]] y la [[alma_separada]]. El concepto de *actus corporis* enlaza con la doctrina de la [[unión_sustancial]] y con la naturaleza del [[juicio_particular]], pues el alma subsistente es la que responde ante Dios tras la muerte. El hilemorfismo también fundamenta la [[libertad_humana]]: el ser humano es libre porque su forma (el alma) no está determinada por la materia, sino que obra por entendimiento y voluntad. La distinción entre materia y forma se relaciona con la [[composición_acto_potencia]] y con la [[composición_esencia_existencia]]. El hilemorfismo tiene también implicaciones para la teología sacramental: el cuerpo es el instrumento del alma, y los sacramentos obran a través de signos corporales para producir efectos espirituales.
+El hilemorfismo es el fundamento antropológico de la [[inmortalidad_del_alma]] y de la [[resurrección_de_la_carne]]. Se conecta con el [[acto_puro]] (Dios como acto puro sin materia) y con la distinción entre [[esencia_y_existencia]]. La subsistencia del alma fundamenta la [[vida_futura]] y la [[alma_separada]]. El concepto de *actus corporis* enlaza con la doctrina de la [[unidad_alma_cuerpo|unión alma-cuerpo]] y con la naturaleza del [[juicio_particular]], pues el alma subsistente es la que responde ante Dios tras la muerte. El hilemorfismo también fundamenta la [[libertad_humana]]: el ser humano es libre porque su forma (el alma) no está determinada por la materia, sino que obra por entendimiento y voluntad. La distinción entre materia y forma se relaciona con la [[composición_acto_potencia]] y con la [[composición_esencia_existencia]]. El hilemorfismo tiene también implicaciones para la teología sacramental: el cuerpo es el instrumento del alma, y los sacramentos obran a través de signos corporales para producir efectos espirituales.
 
 ## Ver también
 
-[[alma_separada]], [[inmortalidad_del_alma]], [[resurrección_de_la_carne]], [[esencia_y_existencia]], [[acto_puro]], [[unión_sustancial]], [[dualismo]], [[libertad_humana]], [[dignidad_humana]], [[unión_sustancial]], [[antropología_cristiana]], [[sustancia]]
+[[alma_separada]], [[inmortalidad_del_alma]], [[resurrección_de_la_carne]], [[esencia_y_existencia]], [[acto_puro]], [[unidad_alma_cuerpo|unión alma-cuerpo]], [[dualismo]], [[libertad_humana]], [[dignidad_humana]], [[antropología_cristiana]], [[sustancia]]
 
 ## Referencias
 

@@ -130,7 +130,7 @@ Este compañero de misal desarrolla la misma tesis de IFT con una arquitectura p
 
 ## Relaciones doctrinales
 
-[[eucaristía]], [[presencia_real]], [[sacerdocio]], [[liturgia]], [[sacramentos]]
+[[eucaristía]], [[presencia_real]], [[sacerdocio]], [[liturgia]], [[sacramento|sacramentos]]
 
 ## Ver también
 

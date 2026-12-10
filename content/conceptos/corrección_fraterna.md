@@ -101,7 +101,7 @@ Si la corrección ni siquiera con azotes produce efecto, la última *ratio* es e
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[virtud_de_la_caridad]] (que la impera), con la [[limosna]] (es limosna espiritual), con la [[beneficencia]] (especie de beneficencia), con la [[justicia]] (en su forma coactiva) y con el [[mandamiento_del_amor_al_projimo]]; en la vida consagrada, con la [[obediencia]], la [[excomunión]], la [[satisfacción]], la [[humildad]], la [[misericordia]], la [[soberbia]], la [[autoridad_religiosa]] y el [[perdón]].
+Se relaciona con la [[virtud_de_la_caridad]] (que la impera), con la [[limosna]] (es limosna espiritual), con la [[beneficencia]] (especie de beneficencia), con la [[justicia]] (en su forma coactiva) y con el [[mandamiento_del_amor|mandamiento del amor al prójimo]]; en la vida consagrada, con la [[obediencia]], la [[excomunión]], la [[satisfacción]], la [[humildad]], la [[misericordia]], la [[soberbia]], la [[autoridad_religiosa]] y el [[perdón]].
 
 ## Ver también
 

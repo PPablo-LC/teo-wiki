@@ -44,11 +44,11 @@ Stacy Trasancos dedica al scientismo un ensayo completo con la tesis del P. Stan
 
 ## Relaciones doctrinales
 
-Se relaciona con [[fe_y_razón]], [[idolatría]], [[alma_humana]], [[libre_albedrío]], [[creación]], [[paradigma_tecnocrático]]
+Se relaciona con [[fe_y_razón]], [[idolatría]], [[alma|alma humana]], [[libre_albedrío]], [[creación]], [[paradigma_tecnocrático]]
 
 ## Ver también
 
-[[idolatría]], [[fe_y_razón]], [[paradigma_tecnocrático]], [[alma_humana]]
+[[idolatría]], [[fe_y_razón]], [[paradigma_tecnocrático]], [[alma|alma humana]]
 
 ## Referencias
 

@@ -16,7 +16,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[gracia]] — don sobrenatural de Dios
 - [[bautismo]] — sacramento de iniciación cristiana
 - [[orden_sacerdotal]] — sacramento del ministerio
-- [[validez_de_los_sacramentos]] — eficacia de los sacramentos independiente del ministro
+- [[ex_opere_operato]] — eficacia de los sacramentos independiente del ministro
 - [[reconciliación]] — perdón de los pecados
 
 ## Contenido

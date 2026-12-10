@@ -51,11 +51,11 @@ Royo Marín trata la perfección cristiana en el estado sacerdotal, subrayando q
 
 ## Relaciones doctrinales
 
-El episcopado se conecta con el [[orden_sacerdotal]] (del que es el grado supremo), con el [[magisterio_de_la_iglesia]] (los obispos son maestros auténticos), con la [[iglesia_cuerpo_místico]] (cada obispo es principio de unidad en su Iglesia particular), con la [[tradición_apostólica]] (sucesión apostólica) y con el [[concilio_vaticano_ii]].
+El episcopado se conecta con el [[orden_sacerdotal]] (del que es el grado supremo), con el [[magisterio_de_la_iglesia]] (los obispos son maestros auténticos), con la [[cuerpo_místico|iglesia_cuerpo_místico]] (cada obispo es principio de unidad en su Iglesia particular), con la [[tradición_apostólica]] (sucesión apostólica) y con el [[concilio_vaticano_ii]].
 
 ## Ver también
 
-[[orden_sacerdotal]], [[magisterio_de_la_iglesia]], [[iglesia_cuerpo_místico]], [[tradición_apostólica]], [[estado_sacerdotal]], [[concilio_vaticano_ii]]
+[[orden_sacerdotal]], [[magisterio_de_la_iglesia]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[tradición_apostólica]], [[estado_sacerdotal]], [[concilio_vaticano_ii]]
 
 ## Referencias
 

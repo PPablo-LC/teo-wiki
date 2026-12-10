@@ -47,11 +47,11 @@ Los siervos de la gleba no eran esclavos (tenían derechos consuetudinarios, pod
 
 ## Relaciones doctrinales
 
-Se relaciona con el [[diezmo]], la [[autoridad_política]], el [[monacato]] (los monasterios eran grandes propietarios feudales), las [[universidades_medievales]], la [[burguesía]] y la [[doctrina_social_de_la_iglesia]] (precursores de la justicia social).
+Se relaciona con el [[diezmos|diezmo]], la [[autoridad_política]], el [[monacato]] (los monasterios eran grandes propietarios feudales), las [[universidades_medievales]], la [[burguesía]] y la [[doctrina_social_de_la_iglesia]] (precursores de la justicia social).
 
 ## Ver también
 
-[[monacato]], [[autoridad_política]], [[diezmo]], [[doctrina_social_de_la_iglesia]], [[universidades_medievales]]
+[[monacato]], [[autoridad_política]], [[diezmos|diezmo]], [[doctrina_social_de_la_iglesia]], [[universidades_medievales]]
 
 ## Referencias
 

@@ -13,7 +13,7 @@ tags: ["resumen", "cruzando el umbral de la esperanza"]
 ## Conceptos básicos referenciados
 
 - [[mediador_único|Cristo único mediador]] — Dios-hombre, único entre Dios y los hombres
-- [[concilios_cristológicos|concilios cristológicos]] — Nicea, Éfeso, Calcedonia: Cristo centro de la fe
+- [[concilios_cristologicos|concilios cristológicos]] — Nicea, Éfeso, Calcedonia: Cristo centro de la fe
 - [[símbolo_apostólico|Símbolo apostólico]] — expresión de la fe de Pedro y de toda la Iglesia
 - [[redemptor_hominis|Redemptor hominis]] — primera encíclica: himno al hombre redimido por Cristo
 

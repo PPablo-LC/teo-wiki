@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Árbol
+aliases: ["arboles", "árboles", "arbol de la vida", "árbol de la vida"]
 tags: ["teología_bíblica"]
 
 timestamp: 2026-06-02

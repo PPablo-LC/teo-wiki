@@ -36,7 +36,7 @@ Conviene también distinguir entre las «normas morales positivas», o sea, norm
 
 ## Relaciones doctrinales
 
-Se relaciona con [[normas_morales_positivas]], [[normas_legales_vs._normas_morales]], [[normas_morales]], [[actos_intrínsecamente_malos]], [[ley_moral]], [[conciencia_moral]].
+Se relaciona con [[normas_morales_positivas]], [[normas_legales_vs._normas_morales]], [[normas_morales]], [[intrinsece_malum|actos_intrínsecamente_malos]], [[ley_moral]], [[conciencia_moral]].
 
 ## Ver también
 

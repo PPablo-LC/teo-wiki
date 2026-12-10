@@ -19,7 +19,7 @@ tags: ["resumen", "capitulos 2014"]
 - [[espiritualidad_legionaria]]
 - [[evangelización]]
 - [[unidad_y_caridad]]
-- [[iglesia_cuerpo_místico]]
+- [[cuerpo_místico|iglesia_cuerpo_místico]]
 - [[comunidad]]
 - [[iglesia]]
 

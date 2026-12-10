@@ -19,7 +19,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 - [[dictadura_del_relativismo]] — uno de los problemas de la modernidad diagnosticados por Benedicto
 - [[nihilismo]] — la nada que «niega la existencia de Dios»
 - [[imagen_de_dios]] — cada uno lleva el aliento de Dios, cada uno es imagen de Dios
-- [[relación_con_dios]] — la capacidad de estar en relación inmediata con Dios constituye al hombre
+- relación con Dios — la capacidad de estar en relación inmediata con Dios constituye al hombre
 - [[fe_y_razón]] — la unidad de fe y razón; evolución y creación como realidades complementarias
 - [[antropología_cristiana]] — la comprensión católica de la persona humana
 - [[culto]] / [[adoración]] — el hombre está hecho para la adoración; la creación está orientada al culto

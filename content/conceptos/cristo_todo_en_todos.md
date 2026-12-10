@@ -54,7 +54,7 @@ El texto de san Máximo el Confesor (*Mistagogia* I) vuelve como su clave: Crist
 - [[unicidad_de_cristo]] — la persona única que reúne a todos
 - [[destino_del_hombre]] — el nexo entre Cristo y el destino de toda persona
 - [[teología_de_la_historia]] — «il senso della storia è Cristo»
-- [[iglesia_cuerpo_místico]] / [[cuerpo_tangible_de_cristo]] — Cristo como centro del cuerpo
+- [[cuerpo_místico|iglesia_cuerpo_místico]] / [[cuerpo_tangible_de_cristo]] — Cristo como centro del cuerpo
 - [[amistad_cristiana]] — el común lugar de amistad
 - [[nueva_creación]] / [[hombre_nuevo]] — en Cristo, todo es nuevo (Col 3,11)
 - [[gloria_de_cristo]] — Gv 17,1-3: la gloria como sentido

@@ -39,7 +39,7 @@ La exhortación afirma la [[corresponsabilidad_laical|corresponsabilidad]] de lo
 
 ## Relaciones doctrinales
 
-Se relaciona con el [[laicado]], los [[cristianos_laicos]], el [[apostolado_de_los_laicos]], la [[corresponsabilidad_laical]], los [[ministerios_laicales]], la [[vocación_laical]], la [[santidad_laical]], el [[carisma]], la [[comunión_eclesial]], los [[movimientos_eclesiales]], la [[iglesia]] y el [[magisterio]]; y, como destinatario de su enseñanza, con [[juan_pablo_ii]].
+Se relaciona con el [[laicado]], los [[cristianos_laicos]], el [[apostolado_de_los_laicos]], la [[corresponsabilidad_laical]], los [[ministerios_laicales]], la [[vocación_laical]], la [[santidad_laical]], el [[carisma]], la [[comunión_eclesial]], los [[movimientos_eclesiales]], la [[iglesia]] y el [[magisterio_de_la_iglesia|magisterio]]; y, como destinatario de su enseñanza, con [[juan_pablo_ii]].
 
 ## Ver también
 

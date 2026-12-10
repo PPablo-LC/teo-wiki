@@ -34,11 +34,11 @@ Perfeccionamientos estables de la mente y de la voluntad que ordenan los actos, 
 
 ## Relaciones doctrinales
 
-[[virtudes_teologales]], [[prudencia]], [[justicia]], [[fortaleza]], [[templanza]], [[acto_humano]], [[pasiones]], [[ley_moral_natural]], [[naturaleza_y_gracia]], [[formación_del_carácter]], [[santidad]]
+[[virtudes_teologales]], [[prudencia]], [[justicia]], [[fortaleza]], [[templanza]], [[acto_humano]], [[pasiones]], [[ley_natural|ley_moral_natural]], [[naturaleza_y_gracia]], [[formación_del_carácter]], [[santidad]]
 
 ## Ver también
 
-[[prudencia]], [[justicia]], [[fortaleza]], [[templanza]], [[virtudes_teologales]], [[acto_humano]], [[ley_moral_natural]], [[naturaleza_y_gracia]], [[formación_del_carácter]], [[clasificación_tomista_de_virtudes_morales]]
+[[prudencia]], [[justicia]], [[fortaleza]], [[templanza]], [[virtudes_teologales]], [[acto_humano]], [[ley_natural|ley_moral_natural]], [[naturaleza_y_gracia]], [[formación_del_carácter]], [[clasificación_tomista_de_virtudes_morales]]
 
 ## Referencias
 

@@ -42,12 +42,13 @@ Levering extrae también la consecuencia apologética: si la historia está atra
 
 ## Relaciones doctrinales
 
-Se articula con la [[revelación]], la [[escritura]], la [[tradición]] y la [[providencia]]; fundamenta la [[encarnación]] y la [[eucaristía]]; sostiene la inteligibilidad del [[desarrollo_doctrinal]] frente a la acusación de corrupción y se opone al [[racionalismo]] y al [[liberalismo_religioso]], que lo descartan como resto de mentalidad premoderna. Se distingue de la [[economía_de_la_salvación]], cuyo despliegue histórico presupone, y se relaciona con el [[simbolismo]] y con los [[sacramentos]].
+Se articula con la [[revelación]], la [[escritura]], la [[tradición]] y la [[providencia]]; fundamenta la [[encarnación]] y la [[eucaristía]]; sostiene la inteligibilidad del [[desarrollo_doctrinal]] frente a la acusación de corrupción y se opone al [[racionalismo]] y al [[liberalismo_religioso]], que lo descartan como resto de mentalidad premoderna. Se distingue de la [[economía_de_la_salvación]], cuyo despliegue histórico presupone, y se relaciona con el [[simbolismo]] y con los [[sacramento|sacramentos]].
 
 ## Ver también
 
 - [[desarrollo_doctrinal]]
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
+- [[teología_sacramental]]
 - [[economía_de_la_salvación]]
 - [[revelación]]
 - [[providencia]]

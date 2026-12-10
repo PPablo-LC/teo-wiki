@@ -25,7 +25,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 
 ## Contenido
 
-Catequesis del 10 de octubre de 1979 (redactada el 14-X-79). Tras la conclusión introductoria sobre la creación del hombre como varón y mujer —el «[[principio]]» al que se refirió Jesús en la conversación sobre la [[indisolubilidad_del_matrimonio]] (Mt 19,3-9; Mc 10,1-12)—, hace falta leer de nuevo Gn 1 y 2 en un contexto más amplio, para establecer una serie de significados del texto antiguo. El tema es el significado de la [[soledad_original|soledad originaria]] del hombre.
+Catequesis del 10 de octubre de 1979 (redactada el 14-X-79). Tras la conclusión introductoria sobre la creación del hombre como varón y mujer —el «[[principio]]» al que se refirió Jesús en la conversación sobre la [[indisolubilidad_del_matrimonio]] (Mt 19,3-9; Mc 10,1-12)—, hace falta leer de nuevo Gn 1 y 2 en un contexto más amplio, para establecer una serie de significados del texto antiguo. El tema es el significado de la [[soledad_originaria|soledad originaria]] del hombre.
 
 ### «No es bueno que el hombre esté solo» (Gn 2,18)
 

@@ -13,7 +13,7 @@ tags: ["resumen", "normae de delictis gravioribus"]
 ## Conceptos básicos referenciados
 
 - [[delitos_contra_la_fe]] — herejía, cisma y apostasía
-- [[delitos_contra_la_eucaristía]] — delitos contra la santidad de la Eucaristía
+- [[delitos_contra_la_eucaristia]] — delitos contra la santidad de la Eucaristía
 - [[delitos_contra_la_penitencia]] — delitos contra la santidad de la Penitencia
 - [[abuso_sexual_de_menores]] — delito contra la moral con menores
 - [[prescripción_canónica]] — prescripción de la acción criminal

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Ministerio
+aliases: ["ministerios"]
 tags: ["eclesiología", "teología_sacramental"]
 timestamp: 2026-06-30
 description: "Servicio eclesial instituido por Cristo para la edificación del Cuerpo de Cristo, ejercido tanto por ministros ordenados (ministerio apostólico) como por fieles laicos (ministerios instituidos), en orden a la santificación, enseñanza y gobierno de la Iglesia."

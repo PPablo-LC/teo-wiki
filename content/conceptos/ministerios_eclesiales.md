@@ -43,11 +43,11 @@ D-42 (Clemente I): en la Iglesia hay diversidad de ministerios —sumo sacerdote
 
 ## Relaciones doctrinales
 
-Se relaciona con [[orden_sacerdotal]], [[sacerdocio]], [[obispo]], [[iglesia_cuerpo_místico]], [[eucaristía]] y [[apostolado]].
+Se relaciona con [[orden_sacerdotal]], [[sacerdocio]], [[obispo]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[eucaristía]] y [[apostolado]].
 
 ## Ver también
 
-[[orden_sacerdotal]], [[sacerdocio]], [[obispo]], [[iglesia_cuerpo_místico]], [[eucaristía]]
+[[orden_sacerdotal]], [[sacerdocio]], [[obispo]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[eucaristía]]
 
 ## Referencias
 

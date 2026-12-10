@@ -40,4 +40,4 @@ Joás se mantuvo fiel mientras vivió Jehoyadá, pero después se dejó influir 
 
 ## Enlaces
 
-[[atalía]] · [[joás]] · [[jehoyadá]] · [[amazías]] · [[uzías]] · [[joatán]] · [[ajaz]] · [[reino_de_judá]]
+[[atalía]] · [[joás]] · [[jehoyadá]] · [[amasías|amazías]] · [[uzías]] · [[joatán]] · [[ajaz]] · [[reino_de_judá]]

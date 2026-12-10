@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Unidad de la Iglesia
+aliases: ["iglesia una", "Iglesia una"]
 tags: ["eclesiología"]
 
 timestamp: 2026-05-26
@@ -69,11 +70,11 @@ El **Papa Pelagio II** (585), en su carta a los obispos cismáticos de Istria (D
 
 ## Relaciones doctrinales
 
-[[iglesia]], [[iglesia_cuerpo_místico]], [[notas_de_la_iglesia]], [[papa]], [[obispo]], [[colegio_episcopal]], [[sucesión_apostólica]], [[ecumenismo]], [[catolicidad]], [[santidad_de_la_iglesia]], [[apostolicidad]], [[comunión_de_los_santos]]
+[[iglesia]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[notas_de_la_iglesia]], [[papa]], [[obispo]], [[colegio_episcopal]], [[sucesión_apostólica]], [[ecumenismo]], [[catolicidad]], [[santidad_de_la_iglesia]], [[apostolicidad]], [[comunión_de_los_santos]]
 
 ## Ver también
 
-[[iglesia]], [[iglesia_cuerpo_místico]], [[notas_de_la_iglesia]], [[ecumenismo]], [[comunión]], [[jorge_loring]]
+[[iglesia]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[notas_de_la_iglesia]], [[ecumenismo]], [[comunión]], [[jorge_loring]]
 
 ## Referencias
 

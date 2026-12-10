@@ -17,7 +17,7 @@ El cisma fociano (también llamado cisma de Focio) fue una ruptura de comunión 
 
 ## Ver también
 
-[[cisma]], [[cisma_de_oriente_y_occidente]], [[filioque]], [[primado_del_papa]], [[concilio_de_constantinopla_iv]]
+[[cisma]], [[cisma_de_oriente_y_occidente]], [[filioque]], [[primado_del_papa]], [[iv_concilio_de_constantinopla]]
 
 ## Referencias
 

@@ -17,7 +17,7 @@ tags: ["resumen", "veritatis splendor"]
 - [[conciencia_moral]] — lugar donde resuena la pregunta moral fundamental
 - [[ley_natural]] — doctrina tradicional cuya universalidad hoy se rechaza
 - [[teología_moral]] — fundamentos puestos en tela de juicio por tendencias actuales
-- [[magisterio]] — competencia doctrinal sobre las normas morales
+- [[magisterio_de_la_iglesia|magisterio]] — competencia doctrinal sobre las normas morales
 
 ## Contenido
 

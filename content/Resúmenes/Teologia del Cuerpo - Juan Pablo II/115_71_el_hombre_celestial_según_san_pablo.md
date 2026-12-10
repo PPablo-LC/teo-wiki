@@ -21,7 +21,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[cuerpo_glorioso]] — «incorruptible, glorioso, lleno de poder, espiritual»
 - [[tensión_entre_polos]] — el hombre puesto en tensión entre los polos de creación-redención
 - [[antropología_cósmica]] — cada hombre ha de llevar la imagen de Cristo
-- [[espíritu_y_cuerpo]] — el dualismo trascendido, no dualista
+- [[unidad_alma_cuerpo|espíritu y cuerpo]] — el dualismo trascendido, no dualista
 - [[deseo_interior_de_la_gloria]] — la tendencia humana hacia lo glorioso
 - [[realidad_injerada]] — la realidad injertada en el hombre de «este mundo»
 - [[dualismo]] — la advertencia contra el dualismo cuerpo-espíritu

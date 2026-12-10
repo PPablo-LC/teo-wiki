@@ -58,7 +58,7 @@ tags: ["resumen", "elegidos en cristo para ser santos", "teología moral", "peca
 - [[infierno]] — pena eterna merecida por el pecado mortal
 - [[vida_eterna]] — el pecado mortal causa la exclusión del Reino de Cristo
 - [[iglesia_como_sacramento_universal_de_salvación]] — la reconciliación se realiza a través de la Iglesia
-- [[cuerpo_místico_de_cristo]] — el pecado debilita el vínculo de la caridad
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — el pecado debilita el vínculo de la caridad
 - [[comunión_de_los_santos]] — el actuar moral de cada uno influye sobre los demás
 - [[mundo]] — el mundo pervertido por el pecado como tentador
 - [[demonio]] — el tentador por antonomasia

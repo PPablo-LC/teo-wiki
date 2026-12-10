@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Jesús histórico"
+aliases: ["jesús_histórico_y_cristo_de_la_fe"]
 description: "La cuestión del acceso histórico al Jesús de Nazaret y su relación con el Cristo de la fe: la historicidad de los Evangelios frente a la separación ilustrada entre ambos."
 tags: ["cristología", "teología_bíblica", "método_histórico", "exégesis"]
 timestamp: 2026-12-01

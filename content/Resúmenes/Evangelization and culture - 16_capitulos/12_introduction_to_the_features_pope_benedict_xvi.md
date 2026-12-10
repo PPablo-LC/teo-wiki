@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 ## Conceptos básicos referenciados
 
 - [[benedicto_xvi]] — el papa, el hombre y el teólogo presentados en la introducción
-- [[sacramentos]] — las gracias transcendentales de los sacramentos en su infancia
+- [[sacramento|sacramentos]] — las gracias transcendentales de los sacramentos en su infancia
 - [[año_litúrgico]] / [[calendario_litúrgico]] — los ciclos consoladores del calendario litúrgico
 - [[concilio_vaticano_ii]] — Ratzinger como perito conciliar
 - [[teología_devocional]] — las corrientes teológicas de su pensamiento

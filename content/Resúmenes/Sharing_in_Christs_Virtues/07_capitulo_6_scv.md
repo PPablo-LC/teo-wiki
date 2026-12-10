@@ -17,7 +17,7 @@ tags: ["resumen", "eclesiología", "liturgia", "santidad"]
 - [[iglesia]] — sujeto de la moral
 - [[comunión]] — principio arquitectónico
 - [[eucaristía]] y [[liturgia]]
-- [[magisterio]] y [[obediencia]]
+- [[magisterio_de_la_iglesia|magisterio]] y [[obediencia]]
 - [[consejos_evangélicos]], [[vocación_a_la_santidad]]
 - [[maría]]
 

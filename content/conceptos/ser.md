@@ -40,7 +40,7 @@ En *Fides et ratio*, Juan Pablo II retoma la importancia de la metafísica del s
 
 ## Relaciones doctrinales
 
-Se relaciona con [[existencia_de_dios]], [[analogía_del_ser]], [[creación]], [[esencia_y_existencia]], [[ipsum_esse_subsistens]], [[metafísica]], [[tomismo]].
+Se relaciona con [[existencia_de_dios]], [[analogía_del_ser]], [[creación]], [[esencia_y_existencia]], [[ipsum_esse]], [[metafísica]], [[tomismo]].
 
 ## Ver también
 

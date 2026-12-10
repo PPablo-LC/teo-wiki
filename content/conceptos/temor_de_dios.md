@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Temor de Dios
+aliases: ["temor-de-dios"]
 tags: ["ascética", "mística"]
 
 timestamp: 2026-09-15

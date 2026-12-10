@@ -53,7 +53,7 @@ Loring resume la prueba en la santidad: «La finalidad de la Iglesia es hacer sa
 
 ## Relaciones doctrinales
 
-El catolicismo se comprende desde la [[iglesia]] como [[cuerpo_místico_de_cristo]] y desde las [[notas_de_la_iglesia]]. Se relaciona con la [[catolicidad]], la [[sucesión_apostólica]] y el [[primado_petrino]], y se ordena a la [[salvación]] universal y a la [[evangelización]].
+El catolicismo se comprende desde la [[iglesia]] como [[cuerpo_místico|cuerpo_místico_de_cristo]] y desde las [[notas_de_la_iglesia]]. Se relaciona con la [[catolicidad]], la [[sucesión_apostólica]] y el [[primado_petrino]], y se ordena a la [[salvación]] universal y a la [[evangelización]].
 
 ## Ver también
 

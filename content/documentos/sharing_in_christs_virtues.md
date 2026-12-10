@@ -83,7 +83,7 @@ La obra tiene dos partes. La primera, *Toward a Christocentrism of the Virtues: 
 - **Con [[ley_natural]] y [[ley_nueva]]:** la ley natural como participación de la Sabiduría; la ley nueva como gracia del Espíritu.
 - **Con [[bienaventuranzas]] y [[decálogo]]:** las bienaventuranzas como «autorretrato» de Cristo entre los principios y las normas.
 - **Con [[hans_urs_von_balthasar|Balthasar]] y [[san_buenaventura|Buenaventura]]:** los dos interlocutores del capítulo cristológico.
-- **Con [[The Epiphany of Love|the_epiphany_of_love]]:** obra posterior del mismo autor, que desarrolla la teología de la acción cristiana.
+- **Con [[the_epiphany_of_love|the_epiphany_of_love]]:** obra posterior del mismo autor, que desarrolla la teología de la acción cristiana.
 
 ## Ver también
 

@@ -73,7 +73,7 @@ PLDC precisa la relación entre Pentecostés y la comunidad: el don del Espírit
 
 ## Relaciones doctrinales
 
-[[espíritu_santo]], [[confirmación]], [[iglesia_cuerpo_místico]], [[dones_del_espíritu_santo]], [[apostolado]]
+[[espíritu_santo]], [[confirmación]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[dones_del_espíritu_santo]], [[apostolado]]
 
 ## Analizado para
 

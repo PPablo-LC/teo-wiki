@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Cultura
+aliases: ["culturas"]
 tags: ["doctrina_social"]
 
 timestamp: 2026-11-24

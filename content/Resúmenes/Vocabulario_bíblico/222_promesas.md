@@ -45,7 +45,7 @@ tags: ["resumen", "vocabulario bíblico"]
 - [[esperanza]] — la esperanza venida de fuera
 - [[bienaventuranza]] — la bienaventuranza que promete la sabiduría
 - [[reino_de_dios]] — el reino prometido
-- [[Pedro]] — la promesa a Pedro
+- [[pedro]] — la promesa a Pedro
 - [[iglesia]] — la Iglesia
 - [[cumplir]] — las promesas cumplidas
 - [[verdad]] — la verdad que es Jesús

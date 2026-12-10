@@ -294,7 +294,7 @@ Giussani dedica a este tema la Tischrede 126 (sobre *Perché la Chiesa*, pp. 242
 
 ## Relaciones doctrinales
 
-- Es fundamento de todos los demás [[sacramentos]]
+- Es fundamento de todos los demás [[sacramento|sacramentos]]
 - Imprime el primer grado del [[carácter_sacramental]]
 - Confiere la [[gracia_santificante]] y todas las [[virtudes_infusas]]
 - Incorpora al hombre a la [[iglesia]] mística de Cristo
@@ -307,7 +307,7 @@ Giussani dedica a este tema la Tischrede 126 (sobre *Perché la Chiesa*, pp. 242
 - [[curso_alpha_análisis]] — convergencia: mención del bautismo como marca de membresía; tensión: presentado como símbolo, no como sacramento que confiere gracia real
 
 ## Ver también
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
 - [[carácter_sacramental]]
 - [[gracia_santificante]]
 - [[virtudes_infusas]]

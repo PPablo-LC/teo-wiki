@@ -15,7 +15,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[purgatorio]] — existencia y sufragios por las almas
 - [[invocación_de_los_santos]] — intercesión de los Santos
 - [[veneración_de_las_reliquias]] — culto de las reliquias
-- [[sagradas_imágenes]] — honor y veneración de las imágenes
+- [[imágenes_sagradas]] — honor y veneración de las imágenes
 - [[indulgencias]] — potestad de concederlas
 - [[matrimonio]] — clandestinidad que invalida el matrimonio
 - [[trinidad]] — contra los unitarios

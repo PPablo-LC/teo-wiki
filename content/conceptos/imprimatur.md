@@ -27,11 +27,11 @@ La licencia (imprimatur) se distingue de la aprobación como conceptos diferente
 
 ## Relaciones doctrinales
 
-El imprimatur presupone el *nihil obstat* del [[censor_de_libros]] y se distingue de la aprobación, que tiene carácter más amplio. Se relaciona con la función de [[magisterio_eclesiástico]] de velar por la integridad de la fe.
+El imprimatur presupone el *nihil obstat* del [[censor_de_libros]] y se distingue de la aprobación, que tiene carácter más amplio. Se relaciona con la función de [[magisterio_de_la_iglesia|magisterio_eclesiástico]] de velar por la integridad de la fe.
 
 ## Ver también
 
-[[censor_de_libros]], [[magisterio_eclesiástico]], [[educación_católica]]
+[[censor_de_libros]], [[magisterio_de_la_iglesia|magisterio_eclesiástico]], [[educación_católica]]
 
 ## Referencias
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Liturgia celestial
+aliases: ["liturgia_celeste"]
 tags: ["liturgia", "escatología"]
 timestamp: 2026-10-17
 description: "La liturgia terrestre participa de la liturgia celestial que se celebra en el cielo ante el trono de Dios (SC 8)."

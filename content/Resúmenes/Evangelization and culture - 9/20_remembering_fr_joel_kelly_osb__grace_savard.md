@@ -15,7 +15,7 @@ tags: ["resumen", "evangelization and culture - 9"]
 - [[persona_humana]] — contingencia verdadera, fragilidad delicada y hermosa vulnerabilidad
 - [[sufrimiento_cristiano]] — «en medio de la vida todos morimos»: capítulo transformante del relato vital
 - [[caridad]] — acompañar a los que viven en la periferia; nadie olvidado ni no amado
-- [[cuerpo_místico_de_cristo]] — abrazar a todos como son para un Cuerpo sostenible y diverso
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — abrazar a todos como son para un Cuerpo sostenible y diverso
 
 ## Contenido
 

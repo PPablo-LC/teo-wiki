@@ -13,7 +13,7 @@ tags: ["resumen", "león xiv-viaje españa-2026"]
 ## Conceptos básicos referenciados
 
 - [[eucaristía]] — la familia alimentada por la propia vida del Señor en la Eucaristía
-- [[iglesia_cuerpo_místico]] — templo constituido como familia amada por el Señor
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — templo constituido como familia amada por el Señor
 - [[cruz]] — la cruz de Cristo, de los últimos que se vuelven primeros, signo de esperanza
 - [[templo_del_espíritu_santo]] — somos templo del Espíritu Santo, obra de Dios
 - [[esperanza_cristiana]] — la cruz transforma un instrumento de muerte en signo de esperanza

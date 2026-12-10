@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Niño
+aliases: ["ninos", "niños"]
 tags: ["moral"]
 
 timestamp: 2026-08-29

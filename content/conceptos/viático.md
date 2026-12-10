@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Viático
+aliases: ["santo viático"]
 description: "Viático: la Eucaristía como pan para el viaje hacia la muerte y la vida eterna; contiene la meta misma del camino — comunión con Dios (Aquino, CEC 1020, 1524)."
 tags: ["eucaristía", "escatología", "sacramentos"]
 
@@ -55,7 +56,7 @@ El santo viático es «medicina de la inmortalidad» para el último viaje: «vi
 
 ## Relaciones doctrinales
 
-[[eucaristía]], [[visión_beatífica]], [[novísimos]], [[muerte]], [[resurrección_de_los_muertos]], [[cuerpo_místico_de_cristo]], [[benedicto_xii]]
+[[eucaristía]], [[visión_beatífica]], [[novísimos]], [[muerte]], [[resurrección_de_los_muertos]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[benedicto_xii]]
 
 ## Ver también
 

@@ -12,7 +12,7 @@ tags: ["resumen", "evangelization and culture - 23"]
 
 ## Conceptos básicos referenciados
 
-[[oración]], [[padres_del_desierto]], [[san_antonio_abad]], [[silencio]], [[soledad]], [[purificación_del_corazón]], [[pobreza_de_espíritu]], [[san_bernardo_de_la_clarvaux]], [[san_benito]], [[agustín_de_hipona]], [[papa_francisco]], [[dilexit_nos]], [[bienaventuranzas]], [[paz_interior]], [[unión_transformante]]
+[[oración]], [[padres_del_desierto]], [[san_antonio_abad]], [[silencio]], [[soledad]], [[pureza_de_corazón|purificación_del_corazón]], [[pobreza_de_espíritu]], [[san_bernardo_de_la_clarvaux]], [[san_benito]], [[agustín_de_hipona]], [[papa_francisco]], [[dilexit_nos]], [[bienaventuranzas]], [[paz_interior]], [[unión_transformante]]
 
 ## Contenido
 

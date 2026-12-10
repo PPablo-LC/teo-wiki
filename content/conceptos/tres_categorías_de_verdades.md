@@ -46,13 +46,13 @@ El autor presenta las tres categorías como:
 
 ## Relaciones doctrinales
 
-- [[magisterio]] — El magisterio como fuente de autoridad
+- [[magisterio_de_la_iglesia|magisterio]] — El magisterio como fuente de autoridad
 - [[infalibilidad]] — La infalibilidad limitada a las verdades reveladas
 - [[conciencia_moral]] — La conciencia debe formarse con las enseñanzas del magisterio
 
 ## Ver también
 
-- [[magisterio]]
+- [[magisterio_de_la_iglesia|magisterio]]
 - [[infalibilidad]]
 - [[conciencia_moral]]
 

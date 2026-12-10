@@ -15,7 +15,7 @@ tags: ["resumen", "universidad", "pastoral_universitaria", "fe_y_razón", "cienc
 - [[universidad]] — comunidad universitaria que debe ser acompañada por la pastoral universitaria
 - [[fe_y_razón]] — "Fe y razón son dos alas por las cuales el espíritu humano se eleva en la contemplación de la verdad"
 - [[ciencia_y_fe]] — diálogo entre la fe, la razón y las ciencias
-- [[magisterio]] — el Evangelio y el Magisterio de la Iglesia iluminan la vida y la familia
+- [[magisterio_de_la_iglesia|magisterio]] — el Evangelio y el Magisterio de la Iglesia iluminan la vida y la familia
 - [[vida]] — prioridad por la vida y la familia
 - [[familia]] — problemáticas que se debaten en las cuestiones éticas y en la bioética
 - [[evangelización]] — presencia cercana y dialogante con universidades públicas

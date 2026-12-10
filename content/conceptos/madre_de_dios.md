@@ -60,7 +60,7 @@ Scott Hahn (BMV, lecciones 6-7) fundamenta la maternidad divina en la realeza da
 
 ## Relaciones doctrinales
 
-La maternidad divina es el fundamento de la [[virgen_maría]], la [[inmaculada_concepción]], la [[asunción]], la [[corredención]], la [[mediación_mariana]] y la [[maternidad_espiritual]]. Se relaciona también con la [[encarnación]], el [[verbo_divino]], la [[misericordia]] y el [[admirabile_commercium]].
+La maternidad divina es el fundamento de la [[virgen_maría]], la [[inmaculada_concepción]], la [[asunción]], la [[corredención]], la [[mediación_de_maría|mediación_mariana]] y la [[maternidad_espiritual]]. Se relaciona también con la [[encarnación]], el [[verbo_divino]], la [[misericordia]] y el [[admirabile_commercium]].
 
 ## Ver también
 

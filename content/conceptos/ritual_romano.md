@@ -37,7 +37,7 @@ Royo Marín cita repetidamente el Ritual Romano en el tratado sobre la posesión
 
 ## Relaciones doctrinales
 
-Se relaciona con [[liturgia]], [[sacramentos]], [[sacramentales]], [[exorcismo]], [[pontifical_romano]], [[misal_romano]].
+Se relaciona con [[liturgia]], [[sacramento|sacramentos]], [[sacramentales]], [[exorcismo]], [[pontifical_romano]], [[misal_romano]].
 
 ## Ver también
 

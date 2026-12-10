@@ -80,7 +80,7 @@ El poder de las llaves es la autoridad para perdonar pecados, recibida de Cristo
 
 ## Relaciones doctrinales
 
-[[sacramento_de_la_reconciliación]], [[perdón]], [[orden_sacerdotal]], [[primado_petrino]], [[iglesia_cuerpo_místico]], [[sacramentos]]
+[[sacramento_de_la_reconciliación]], [[perdón]], [[orden_sacerdotal]], [[primado_petrino]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[sacramento|sacramentos]]
 
 ## Referencias
 

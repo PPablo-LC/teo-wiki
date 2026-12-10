@@ -49,11 +49,11 @@ La verdad moral es el orden objetivo del bien y del mal, conocido por la razón 
 
 ## Relaciones doctrinales
 
-La verdad moral se funda en la [[ley_moral_natural]] y en la [[conciencia_moral]], y se concreta en los [[absolutos_morales]] y en la doctrina del [[objeto_moral]]. Se ordena a la [[libertad]] auténtica y a la [[bienaventuranza]], y se ilumina desde [[cristo]] «camino, verdad y vida».
+La verdad moral se funda en la [[ley_natural|ley_moral_natural]] y en la [[conciencia_moral]], y se concreta en los [[absolutos_morales]] y en la doctrina del [[objeto_moral]]. Se ordena a la [[libertad]] auténtica y a la [[bienaventuranza]], y se ilumina desde [[cristo]] «camino, verdad y vida».
 
 ## Ver también
 
-[[ley_moral_natural]], [[conciencia_moral]], [[absolutos_morales]], [[objeto_moral]], [[libertad]], [[bienaventuranza]], [[veritatis_splendor]]
+[[ley_natural|ley_moral_natural]], [[conciencia_moral]], [[absolutos_morales]], [[objeto_moral]], [[libertad]], [[bienaventuranza]], [[veritatis_splendor]]
 
 ## Referencias
 

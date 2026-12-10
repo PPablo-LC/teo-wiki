@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Misterio Pascual
 tags: ["dogmática", "soteriología"]
 
-timestamp: 2026-09-13
+timestamp: 2026-12-09
 description: "El Misterio Pascual es el acontecimiento central de la economía de la salvación."
 ---
 # Misterio Pascual
 
 > Área: Dogmática / Soteriología
-> Última actualización: 2026-09-13
+> Última actualización: 2026-12-09
 
 ## Definición
 
@@ -37,7 +37,7 @@ La sección completa sobre el Misterio Pascual (CEC §571-664) abarca:
 
 ### Según el Concilio Vaticano II (ConcVatII)
 
-*Sacrosanctum Concilium* 5-6 presenta el misterio pascual como el centro de la obra de Cristo: «Cristo la realizó principalmente por el misterio pascual de su bienaventurada pasión, resurrección de entre los muertos y gloriosa Ascensión» (SC 5). Por este misterio, «con su Muerte destruyó nuestra muerte y con su Resurrección restauró nuestra vida» (SC 5). Del costado de Cristo dormido en la cruz nació el sacramento admirable de la Iglesia entera (SC 5). Los Apóstoles fueron enviados a realizar la obra de salvación mediante el sacrificio y los sacramentos (SC 6). Por el bautismo, los hombres son injertados en el misterio pascual (SC 6). La Iglesia nunca ha dejado de reunirse para celebrar el misterio pascual (SC 6). SC 47 llama al sacrificio eucarístico «Memorial de su Muerte y Resurrección». SC 61 afirma que la gracia divina emana del misterio pascual. SC 104 subraya que las fiestas de los santos proclaman el misterio pascual cumplido en ellos. SC 106 establece el domingo como el día en que la Iglesia celebra el misterio pascual cada ocho días.
+*Sacrosanctum Concilium* 5-6 presenta el misterio pascual como el centro de la obra de Cristo: «Cristo la realizó principalmente por el misterio pascual de su bienaventurada pasión» (SC 5). Por este misterio, «con su Muerte destruyó nuestra muerte y con su Resurrección restauró nuestra vida» (SC 5). Del costado de Cristo dormido en la cruz nació el sacramento admirable de la Iglesia entera (SC 5). Los Apóstoles fueron enviados a realizar la obra de salvación mediante el sacrificio y los sacramentos (SC 6). Por el bautismo, los hombres son injertados en el misterio pascual (SC 6). La Iglesia nunca ha dejado de reunirse para celebrar el misterio pascual (SC 6). SC 47 llama al sacrificio eucarístico «Memorial de su Muerte y Resurrección». SC 61 afirma que la gracia divina emana del misterio pascual. SC 104 subraya que las fiestas de los santos proclaman el misterio pascual cumplido en ellos. SC 106 establece el domingo como el día en que la Iglesia celebra el misterio pascual cada ocho días.
 
 ### Según Royo Marín (TPCr)
 
@@ -47,15 +47,15 @@ Cristo, como Cabeza de la Iglesia, mereció la redención por su pasión y muert
 
 ### Según la Dives in Misericordia (DM)
 
-*Dives in Misericordia* presenta el misterio pascual como «el culmen de la revelación y actuación de la misericordia» [DM §7]. La cruz «emerge del núcleo mismo de aquel amor, del que el hombre, creado a imagen y semejanza de Dios, ha sido gratificado según el eterno designio divino» [DM §7].
+*Dives in Misericordia* presenta el misterio pascual como «el culmen de esta revelación y actuación de la misericordia» [DM §7]. La cruz «emerge del núcleo mismo de aquel amor, del que el hombre, creado a imagen y semejanza de Dios, ha sido gratificado según el eterno designio divino» [DM §7].
 
 En la pasión y muerte de Cristo «se expresa la justicia absoluta, porque Cristo sufre la pasión y la cruz a causa de los pecados de la humanidad. Esto es incluso una "sobreabundancia" de la justicia, ya que los pecados del hombre son "compensados" por el sacrificio del Hombre-Dios» [DM §7]. Esta justicia «nace toda ella del amor: del amor del Padre y del Hijo, y fructifica toda ella en el amor» [DM §7].
 
-La cruz es «la inclinación más profunda de la Divinidad hacia el hombre» [DM §8], y la resurrección revela que «el amor es más fuerte que la muerte y más fuerte que el pecado» [DM §8]. Cristo resucitado es «la encarnación definitiva de la misericordia, su signo viviente: histórico-salvífico y a la vez escatológico» [DM §8]. El misterio pascual es «Cristo en el culmen de la revelación del inescrutable misterio de Dios» [DM §8].
+La cruz es «la inclinación más profunda de la Divinidad hacia el hombre» [DM §8], y la resurrección revela que el amor del Padre es «más fuerte que la muerte» y «más fuerte que el pecado» [DM §8]. Cristo resucitado es «la encarnación definitiva de la misericordia, su signo viviente: histórico-salvífico y a la vez escatológico» [DM §8]. El misterio pascual es «Cristo en el culmen de la revelación del inescrutable misterio de Dios» [DM §8].
 
 ### Según Memoria e Identidad (MI)
 
-El misterio pascual es presentado como «el culmen de la revelación y actuación de la misericordia» [MI, cap. 4]. La cruz y la resurrección son las «palabras clave» del Concilio Vaticano II en *Gaudium et spes*: «si alguien pregunta cómo se puede superar aquella miseria, los cristianos proclamarán que todas las actividades del hombre… deben ser purificadas y llevadas a la perfección por la cruz y la Resurrección de Cristo» [MI, cap. 4, citando GS §38].
+El misterio pascual es presentado como «el culmen de esta revelación y actuación de la misericordia» [MI, cap. 4]. La cruz y la resurrección son las «palabras clave» del Concilio Vaticano II en *Gaudium et spes*: «si alguien pregunta cómo se puede superar aquella miseria, los cristianos proclamarán que todas las actividades del hombre… deben ser purificadas y llevadas a la perfección por la cruz y la Resurrección de Cristo» [MI, cap. 4, citando GS §38].
 
 La Redención como «límite divino impuesto al mal» se realiza en el misterio pascual: «el mal es vencido radicalmente por el bien, el odio por el amor, la muerte por la Resurrección» [MI, cap. 4]. El Concilio concibe la Redención como «el momento del misterio pascual que culmina en la Resurrección», reflejando una «dimensión ecuménica» que acentúa la espiritualidad de los Padres de Oriente [MI, cap. 4].
 
@@ -65,31 +65,31 @@ La Resurrección pone de relieve que «sólo la medida del bien instaurado por D
 
 **El Misterio Pascual como clave del sufrimiento (Robert Barron).** El crucificado es Dios: Dios toma sobre sí todo el dolor humano; «el dolor no tiene la última palabra»; es la misericordia divina, no el dolor, lo metafísicamente básico; la paz que «sobrepasa todo entendimiento» (Flp 4,7) se halla en él, confiando en su providencia [EAC-15, 01].
 
-**La Reversión pascual (Raniero Cantalamessa).** La Pascua (*pasqa* = paso) es la fiesta de la Reversión: la víctima se ha convertido en vencedora y el condenado en juez (Hch 4,11: la piedra rechazada se hace piedra angular); la muerte de Cristo «llevó el amor de Dios al lugar más distante y oscuro...: la muerte» y la ha revertido; la cruz restauró la esperanza de los desheredados [EAC-15, 19].
+**La Reversión pascual (Raniero Cantalamessa).** La Pascua (*pasqa* = paso) es la fiesta de la Reversión: la víctima se ha convertido en vencedora y el condenado en juez (Hch 4,11: la piedra rechazada se hace piedra angular); la muerte de Cristo llevó el amor de Dios al lugar más distante y oscuro...: la muerte y la ha revertido; la cruz restauró la esperanza de los desheredados [EAC-15, 19].
 
-**La mixity y el Misterio Pascual (Michael Casey).** La «mixity» de Qoheleth —la combinación de contrarios en el tiempo— puede verse «como expresión de la vigencia del Misterio Pascual: la vida surge por la muerte» [EAC-15, 15].
+**La mixity y el Misterio Pascual (Michael Casey).** La «mixity» de Qoheleth —la combinación de contrarios en el tiempo— puede verse como expresión de la vigencia del Misterio Pascual: la vida surge por la muerte [EAC-15, 15].
 
-**La cruz, árbol de vida (Matthew Becklo, sobre *The Tree of Life*).** Cristo, Amor encarnado, sufre con nosotros y abre un camino de sufrimiento más fuerte que la muerte; la cruz cambia el sentido de la vida humana y es «nuestra respuesta última al sufrimiento, nuestra única esperanza, nuestro árbol de vida» [EAC-15, 08].
+**La cruz, árbol de vida (Matthew Becklo, sobre *The Tree of Life*).** Cristo, Amor encarnado, sufre con nosotros y abre un camino de sufrimiento más fuerte que la muerte; la cruz cambia el sentido de la vida humana y es nuestra respuesta última al sufrimiento, nuestra única esperanza, nuestro árbol de vida [EAC-15, 08].
 
 ### Según God Is Near Us — Joseph Ratzinger (GINU)
 
 Ratzinger lee el misterio pascual a la luz de la Eucaristía, que lo hace presente y lo prolonga sacramentalmente (archivos 02 y 03):
 
-**Pascua litúrgica pascual (archivo 02):** La Pascua judía es el paradigma: la casa era un símbolo del mundo, la sangre del cordero mapeaba la realidad trágica del mundo sin esperanza. Cuando Jesús transformó el pan y el vino en su Cuerpo y Sangre «desencadenó la redención del mundo»: el accidente passover (venida de la muerte) se transformó en experiencia permanente de la revelación de Cristo. «No fue el paso del ángel el que trajo la redención, sino la muerte de Cristo... Cristo habla de sí mismo en la Última Cena: derramada por muchos, hecha una vez en la cruz, pero eternamente disponible».
+**Pascua litúrgica pascual (archivo 02):** La Pascua judía es el paradigma: la casa era un símbolo del mundo, la sangre del cordero mapeaba la realidad trágica del mundo sin esperanza. Cuando Jesús transformó el pan y el vino en su Cuerpo y Sangre desencadenó la redención del mundo: el accidente passover (venida de la muerte) se transformó en experiencia permanente de la revelación de Cristo. No fue el paso del ángel el que trajo la redención, sino la muerte de Cristo... Cristo habla de sí mismo en la Última Cena: derramada por muchos, hecha una vez en la cruz, pero eternamente disponible.
 
-**Los tres «yes» de la Cena (archivo 02):** Las palabras de la institución son «una anticipación de su muerte; es la experiencia de una muerte espiritual... en estas palabras Jesús transforma la muerte en el acto espiritual de la afirmación, en el acto del amor que se entrega; en el acto de adoración que se ofrece a Dios, y desde Dios se hace disponible a los hombres». Palabras y muerte se necesitan: «palabras sin ejecución serían una palabra sin respuesta... moneda sin respaldo; pero una ejecución sin palabra sería una realización sin sentido».
+**Los tres «yes» de la Cena (archivo 02):** Las palabras de la institución son una anticipación de su muerte; es la experiencia de una muerte espiritual... en estas palabras Jesús transforma la muerte en el acto espiritual de la afirmación, en el acto del amor que se entrega; en el acto de adoración que se ofrece a Dios, y desde Dios se hace disponible a los hombres. Palabras y muerte se necesitan: palabras sin ejecución serían una palabra sin respuesta... moneda sin respaldo; pero una ejecución sin palabra sería una realización sin sentido.
 
-**El sacrificio de Cristo supera el lenguaje sacrificial del AT (archivo 02):** «Esto es mi Cuerpo, esta es mi Sangre» son «expresiones del lenguaje sacrificial de Israel» que designaban los dones ofrecidos al Dios del Templo. Jesús se designa a sí mismo como «el verdadero y último sacrificio», en quien se cumplen las aspiraciones de los sacrificios del AT: «Dios no desea el sacrificio de animales; todo le pertenece... Dios desea el amor, que transforma al hombre». En las palabras de la Cena se funde la teología del Templo con la del Siervo sufriente (Is 53).
+**El sacrificio de Cristo supera el lenguaje sacrificial del AT (archivo 02):** «Esto es mi Cuerpo, esta es mi Sangre» son expresiones del lenguaje sacrificial de Israel que designaban los dones ofrecidos al Dios del Templo. Jesús se designa a sí mismo como el verdadero y último sacrificio, en quien se cumplen las aspiraciones de los sacrificios del AT: Dios no desea el sacrificio de animales; todo le pertenece... Dios desea el amor, que transforma al hombre. En las palabras de la Cena se funde la teología del Templo con la del Siervo sufriente (Is 53).
 
-**Muerte transformada en oración (archivo 03):** «Cristo transformó su muerte en forma verbal — en una oración — y, al hacerlo, cambió el mundo». El Canon eucarístico, descendiente de la Haggadá pascual, hace del sacrificio un *rationabile obsequium*, una ofrenda en forma verbal.
+**Muerte transformada en oración (archivo 03):** Cristo transformó su muerte en forma verbal — en una oración — y, al hacerlo, cambió el mundo. El Canon eucarístico, descendiente de la Haggadá pascual, hace del sacrificio un *rationabile obsequium*, una ofrenda en forma verbal.
 
-**Divina iniciativa (archivo 03):** «La iniciativa en el sacrificio de Jesucristo viene de Dios. En primer lugar es Él mismo quien desciende hasta nosotros: "Tanto amó Dios al mundo que dio a su Hijo único" (Jn 3,16)». El misterio pascual no es ante todo un don *nuestro* a un Dios airado, sino la condescendencia del amor misericordioso que ha recorrido el camino de Mt 5,23s.
+**Divina iniciativa (archivo 03):** La iniciativa en el sacrificio de Jesucristo viene de Dios. En primer lugar es Él mismo quien desciende hasta nosotros: «Tanto amó Dios al mundo que dio a su Hijo único» (Jn 3,16). El misterio pascual no es ante todo un don *nuestro* a un Dios airado, sino la condescendencia del amor misericordioso que ha recorrido el camino de Mt 5,23s.
 
 ### Giussani — Affezione e dimora (AED)
 
-Para Giussani, el misterio pascual es la victoria definitiva de la afirmación amorosa del ser sobre la nada. La única imagen dramática de la vida es la cristiana: la alternativa radical entre «la victoria de la afirmación de una Presencia» —afirmación del ser, de la que proceden la luz y la vida— y «la afirmación de la nada», contradicción en los términos (AED, 17, 141-147). Hay, en el origen, una afirmación amorosa o una hostilidad al ser; quien es hostil parece positivo cuando sugiere «come de todo, no hagas ningún sacrificio», pero su desenlace es la muerte. La afirmación amorosa del ser, en cambio, ordena toda la existencia como diseño de amor (AED, 17, 149).
+Para Giussani, el misterio pascual es la victoria definitiva de la afirmación amorosa del ser sobre la nada. La única imagen dramática de la vida es la cristiana: la alternativa radical entre la victoria de la afirmación de una Presencia —afirmación del ser, de la que proceden la luz y la vida— y «la afirmación de la nada», contradicción en los términos (AED, 17, 141-147). Hay, en el origen, una afirmación amorosa o una hostilidad al ser; quien es hostil parece positivo cuando sugiere come de todo, no hagas ningún sacrificio, pero su desenlace es la muerte. La afirmación amorosa del ser, en cambio, ordena toda la existencia como diseño de amor (AED, 17, 149).
 
-La cruz es precisamente el abrazo del presente cuyo horizonte no es medible por la propia razón: «Mis caminos no son vuestros caminos, ni vuestros pensamientos los míos» (Is 55,8). «Abrazar esto es la cruz. Y abrazar esto, que es la cruz, es el origen de la resurrección: la vida resurge, se vuelve grande»; así la *letizia* brota como fuente en el corazón (AED, 17, 227). Jesús y María abrazaban el momento: nada acontece en vano, porque «todo depende del misterio del ser, y el misterio del ser es positividad»; el misterio pascual revela, además, que la resurrección comenzó en el instante mismo de la muerte (AED, 17, 241-243).
+La cruz es precisamente el abrazo del presente cuyo horizonte no es medible por la propia razón: Mis caminos no son vuestros caminos, ni vuestros pensamientos los míos (Is 55,8). Abrazar esto es la cruz. Y abrazar esto, que es la cruz, es el origen de la resurrección: la vida resurge, se vuelve grande; así la *letizia* brota como fuente en el corazón (AED, 17, 227). Jesús y María abrazaban el momento: nada acontece en vano, porque todo depende del misterio del ser, y el misterio del ser es positividad; el misterio pascual revela, además, que la resurrección comenzó en el instante mismo de la muerte (AED, 17, 241-243).
 
 ## Distinciones importantes
 
@@ -100,7 +100,7 @@ La cruz es precisamente el abrazo del presente cuyo horizonte no es medible por 
 
 ## Relaciones doctrinales
 
-El Misterio Pascual es el núcleo de la [[redención]] y se relaciona con la [[pasión_de_cristo]], la [[resurrección_de_cristo]], la [[ascensión]], la [[eucaristía]] como su memorial, el [[sacerdocio_de_cristo]] y la [[iglesia_cuerpo_místico]] que nace del costado abierto de Cristo. Se celebra en el [[triduo_pascual]] y en cada [[eucaristía]].
+El Misterio Pascual es el núcleo de la [[redención]] y se relaciona con la [[pasión_de_cristo]], la [[resurrección_de_cristo]], la [[ascensión]], la [[eucaristía]] como su memorial, el [[sacerdocio_de_cristo]] y la [[cuerpo_místico|iglesia_cuerpo_místico]] que nace del costado abierto de Cristo. Se celebra en el [[triduo_pascual]] y en cada [[eucaristía]].
 
 
 ## Analizado para

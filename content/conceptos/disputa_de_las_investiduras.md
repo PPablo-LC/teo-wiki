@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Disputa de las Investiduras
+aliases: ["querella_de_las_investiduras"]
 description: "Conflicto entre el papado y el Imperio por el derecho de nombrar obispos, que marcó el apogeo de la teocracia medieval."
 tags: [historia_de_la_iglesia, medieval, papado, poder_político]
 timestamp: 2026-07-14

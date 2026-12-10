@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Perfección cristiana"
+aliases: ["perfeccion-cristiana"]
 description: "Plenitud de la vida sobrenatural que consiste esencialmente en la caridad: el amor perfecto a Dios y al prójimo por Dios, meta de todo cristiano."
 tags: ["ascética", "mística"]
 timestamp: 2026-11-01

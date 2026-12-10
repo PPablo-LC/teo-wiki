@@ -16,7 +16,7 @@ tags: ["resumen", "semana_santa", "jueves_santo", "espíritu_santo", "pobreza", 
 - [[espíritu_santo]] — el Espíritu que ungió a Jesús
 - [[buena_noticia_a_los_pobres]] — la misión profética de Jesús
 - [[libertad]] — «libertad a los cautivos»
-- [[curación]] — «recuperación de la vista a los ciegos»
+- [[sanación|curación]] — «recuperación de la vista a los ciegos»
 - [[misión]] — los discípulos son asociados a la misma misión
 - [[israel]] — «hoy se cumple esta Escritura»
 

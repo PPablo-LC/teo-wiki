@@ -17,7 +17,7 @@ Encíclica del Papa Pío XII publicada el 30 de septiembre de 1943, considerada 
 
 ## Ver también
 
-[[dei_verbum]], [[exégesis]], [[hermenéutica_bíblica]], [[inspiración_bíblica]], [[magisterio]]
+[[dei_verbum]], [[exégesis]], [[hermenéutica_bíblica]], [[inspiración_bíblica]], [[magisterio_de_la_iglesia|magisterio]]
 
 ## Referencias
 

@@ -79,11 +79,11 @@ El obispo es centro de la celebración litúrgica por excelencia: donde está el
 
 ## Relaciones doctrinales
 
-Se relaciona con [[orden_sacerdotal]], [[sacerdocio]], [[ministerios_eclesiales]], [[iglesia_cuerpo_místico]], [[presbítero]], [[diácono]], [[magisterio_de_la_iglesia]] y [[estado_sacerdotal]].
+Se relaciona con [[orden_sacerdotal]], [[sacerdocio]], [[ministerios_eclesiales]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[presbítero]], [[diácono]], [[magisterio_de_la_iglesia]] y [[estado_sacerdotal]].
 
 ## Ver también
 
-[[orden_sacerdotal]], [[sacerdocio]], [[ministerios_eclesiales]], [[iglesia_cuerpo_místico]]
+[[orden_sacerdotal]], [[sacerdocio]], [[ministerios_eclesiales]], [[cuerpo_místico|iglesia_cuerpo_místico]]
 
 ## Referencias
 

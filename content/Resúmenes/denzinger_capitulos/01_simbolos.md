@@ -13,7 +13,7 @@ tags: ["resumen", "denzinger capitulos"]
 ## Conceptos básicos referenciados
 
 - [[símbolo_apostólico]] — credo que resume la fe cristiana
-- [[símbolo_niceno]] — credo definido en el Primer Concilio de Nicea (325)
+- [[simbolo_niceno]] — credo definido en el Primer Concilio de Nicea (325)
 - [[regla_de_fe]] — fórmula de profesión de fe de la Iglesia primitiva
 - [[cisma]] — división en la Iglesia
 - [[herejía]] — enseñanza contraria a la fe ortodoxa

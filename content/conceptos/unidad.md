@@ -49,7 +49,7 @@ Giussani aborda la unidad en el capítulo 2 (*Realidad de salvación*) y en la i
 
 ## Relaciones doctrinales
 
-[[unidad_de_la_iglesia]], [[notas_de_la_iglesia]], [[iglesia]], [[iglesia_cuerpo_místico]], [[papa]], [[colegio_episcopal]], [[ecumenismo]], [[comunión]]
+[[unidad_de_la_iglesia]], [[notas_de_la_iglesia]], [[iglesia]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[papa]], [[colegio_episcopal]], [[ecumenismo]], [[comunión]]
 
 ## Referencias
 

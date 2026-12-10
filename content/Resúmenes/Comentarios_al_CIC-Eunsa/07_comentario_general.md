@@ -13,9 +13,9 @@ tags: ["resumen", "derecho_canónico", "cic_1983", "derecho_penal_canónico", "p
 ## Conceptos básicos referenciados
 
 - [[derecho_penal_canónico]] — Sistema de sanciones penales de la Iglesia
-- [[penas]] — Privación de bienes impuesta por autoridad legítima
+- [[pena]] — Privación de bienes impuesta por autoridad legítima
 - [[censuras]] — Penas que implican ruptura de comunión jurídica
-- [[delitos]] — Violación de normas penales eclesiásticas
+- [[delito]] — Violación de normas penales eclesiásticas
 - [[latae_sententiae]] — Penas que se incurren ipso facto por la comisión del delito
 - [[ferendae_sententiae]] — Penas que deben ser impuestas por autoridad competente
 - [[imputabilidad]] — Capacidad de ser responsable de las propias acciones

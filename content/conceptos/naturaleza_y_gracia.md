@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Naturaleza y gracia
+aliases: ["gracia_y_naturaleza"]
 tags: ["dogmática", "teología_fundamental"]
 
 timestamp: 2026-05-22

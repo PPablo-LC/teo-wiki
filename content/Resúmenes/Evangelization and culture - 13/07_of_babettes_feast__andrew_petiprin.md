@@ -17,7 +17,7 @@ tags: ["resumen", "evangelization and culture - 13"]
 - [[sacrificio]] — Babette se vacía a sí misma para permitir que fluya la gracia
 - [[comunión]] — la reconciliación y el perdón en torno a la mesa
 - [[misericordia]] — «la misericordia es infinita; solo debemos esperarla con confianza y recibirla con gratitud»
-- [[sacramentos]] — la perspectiva sacramental del mundo que Babette vive
+- [[sacramento|sacramentos]] — la perspectiva sacramental del mundo que Babette vive
 
 ## Contenido
 

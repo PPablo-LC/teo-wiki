@@ -33,7 +33,7 @@ San Pablo presenta a Cristo como el nuevo Adán: «Así como por la desobedienci
 - [[encarnación]]
 - [[nuevo_adán]]
 - [[reconciliación]]
-- [[gracia_de_adopción]]
+- [[gracia_de_adopcion]]
 - [[imagen_de_dios]]
 - [[antropología_cristiana]]
 

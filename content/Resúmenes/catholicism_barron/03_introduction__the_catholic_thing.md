@@ -14,7 +14,7 @@ tags: ["resumen", "catholicism barron"]
 
 - [[encarnación]] — el principio católico por antonomasia (Newman)
 - [[divinización]] — *Deus fit homo ut homo fieret Deus*
-- [[sacramentos]] — prolongación espacio-temporal de la Encarnación
+- [[sacramento|sacramentos]] — prolongación espacio-temporal de la Encarnación
 - [[liturgia]] — gestos, cantos y espacios donde Dios sigue encarnándose
 - [[iglesia]] — la «casa de mil puertas» (Chesterton)
 - [[misterio]] — la idea compleja que solo se despliega en el tiempo

@@ -72,7 +72,7 @@ validados), con conceptos referenciados por capítulo.
 
 - [[eucaristía]] · [[presencia_real]] · [[transustanciación]]
 - [[sacrificio_eucarístico]] · [[sagrada_comunión]] · [[adoración_eucarística]]
-- [[comunión_frecuente]] · [[comunión_espiritual]] · [[santo viático]]
+- [[comunión_frecuente]] · [[comunión_espiritual]] · [[viático|santo viático]]
 - [[ecclesia_de_eucharistia]] · [[santo_tomás_de_aquino]] · [[misterio_eucarístico]]
 
 ## Referencias

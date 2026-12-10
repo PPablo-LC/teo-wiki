@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Sanacion
+aliases: ["curación"]
 description: "La acción divina mediante la cual Dios restaura la salud corporal, psíquica o espiritual del ser humano."
 ---
 # Sanacion

@@ -39,7 +39,7 @@ León XIV recoge implícitamente esta noción al afirmar que «el don, como sabe
 
 ## Relaciones doctrinales
 
-Se relaciona con [[tradición]], [[teología]], [[revelación]], [[magisterio]], [[escritura]], [[padres_de_la_iglesia]], [[ressourcement]].
+Se relaciona con [[tradición]], [[teología]], [[revelación]], [[magisterio_de_la_iglesia|magisterio]], [[escritura]], [[padres_de_la_iglesia]], [[ressourcement]].
 
 ## Referencias
 

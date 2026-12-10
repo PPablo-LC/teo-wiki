@@ -18,7 +18,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[purgatorio]] — purgación de las almas con penas purificatorias
 - [[novísimos]] — destino inmediato de las almas tras la muerte
 - [[primado_del_papa]] — primado de la Sede Apostólica sobre todo el orbe
-- [[sacramentos]] — los siete sacramentos de la Nueva Ley
+- [[sacramento|sacramentos]] — los siete sacramentos de la Nueva Ley
 - [[bautismo]] — puerta de la vida espiritual
 - [[confirmación]] — aumenta la gracia y fortalece en la fe
 - [[penitencia]] — contrición, confesión y satisfacción
@@ -45,7 +45,7 @@ tags: ["resumen", "denzinger capitulos"]
 
 ## Decreto para los armenios (1) [De la Bula Exultate Deo, de 22 de noviembre de 1439]
 
-- D-695: Reduce a una breve fórmula la verdad sobre los [[sacramentos]]. Siete son los sacramentos de la Nueva Ley: [[bautismo]], [[confirmación]], [[eucaristía]], [[penitencia]], [[extremaunción]], [[orden_sacerdotal|orden]] y [[matrimonio]]. A diferencia de los de la Antigua Ley (que no producían la gracia, solo la figuraban), los nuestros contienen y confieren la gracia a los que dignamente los reciben. Se realizan por tres elementos: materia (cosas), forma (palabras) y ministro con intención de hacer lo que hace la Iglesia. Tres imprimen carácter indeleble en el alma: bautismo, confirmación y orden, por lo que no se repiten.
+- D-695: Reduce a una breve fórmula la verdad sobre los [[sacramento|sacramentos]]. Siete son los sacramentos de la Nueva Ley: [[bautismo]], [[confirmación]], [[eucaristía]], [[penitencia]], [[extremaunción]], [[orden_sacerdotal|orden]] y [[matrimonio]]. A diferencia de los de la Antigua Ley (que no producían la gracia, solo la figuraban), los nuestros contienen y confieren la gracia a los que dignamente los reciben. Se realizan por tres elementos: materia (cosas), forma (palabras) y ministro con intención de hacer lo que hace la Iglesia. Tres imprimen carácter indeleble en el alma: bautismo, confirmación y orden, por lo que no se repiten.
 - D-696: Bautismo: puerta de la vida espiritual; materia, el agua verdadera y natural; forma, «Yo te bautizo en el nombre del Padre y del Hijo y del Espíritu Santo»; ministro ordinario, el sacerdote, pero en caso de necesidad pueden bautizar también el diácono, un laico, una mujer, un pagano o un hereje con la forma y la intención de la Iglesia; efecto, la remisión de toda culpa original y actual y de toda la pena.
 - D-697: Confirmación: materia, el crisma bendecido por el obispo; el ministro ordinario es el obispo; efecto, dar el Espíritu Santo para fortalecer, de modo que el cristiano confiese valerosamente el nombre de Cristo.
 - D-698: Eucaristía: materia, pan de trigo y vino de vid con un poco de agua (por la representación de la pasión y la significación de la unión del pueblo con Cristo); la forma son las palabras con que el Salvador consagró; por ellas se convierte la sustancia del pan en el cuerpo y la del vino en la sangre de Cristo, conteniéndose todo Cristo bajo cada especie.

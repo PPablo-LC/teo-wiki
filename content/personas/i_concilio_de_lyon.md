@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: I Concilio de Lyon
+aliases: ["concilio_de_lyon_i"]
 tags: ["historia_—_concilios_ecuménicos"]
 
 timestamp: 2026-06-25

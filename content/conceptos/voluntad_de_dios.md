@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Voluntad de Dios
+aliases: ["voluntad_divina"]
 tags: ["dogmática", "moral", "ascética"]
 
 timestamp: 2026-11-01

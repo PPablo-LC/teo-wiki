@@ -31,7 +31,7 @@ El dictamen del censor es presupuesto necesario para el [[imprimatur]]. Su funci
 
 ## Ver también
 
-[[imprimatur]], [[magisterio_eclesiástico]]
+[[imprimatur]], [[magisterio_de_la_iglesia|magisterio_eclesiástico]]
 
 ## Referencias
 

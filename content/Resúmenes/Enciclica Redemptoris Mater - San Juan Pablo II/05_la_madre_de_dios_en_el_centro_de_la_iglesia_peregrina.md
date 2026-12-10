@@ -18,7 +18,7 @@ tags: ["resumen", "redemptoris mater"]
 - [[theotokos|Theotókos]] — vínculo profundo con las Iglesias orientales; iconos marianos
 - [[magníficat|Magníficat]] — cántico de la Iglesia en camino (§35-37)
 - [[opción_preferencial_por_los_pobres|amor preferencial por los pobres]] — inscrito en el Magníficat
-- [[libertad_y_liberación|libertad y liberación]] — María, imagen más perfecta de la libertad de la humanidad
+- [[liberación_y_libertad|libertad y liberación]] — María, imagen más perfecta de la libertad de la humanidad
 
 ## Contenido
 

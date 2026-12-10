@@ -64,7 +64,7 @@ San Benito establece que la vida cenobítica es el camino seguro y estable para 
 
 ## Relaciones doctrinales
 
-Se relaciona con el [[voto_de_obediencia]], la [[voto_castidad]], el [[voto_pobreza]], la [[estabilidad_religiosa]], la [[regla_religiosa]], el [[oficio_divino]], la [[humildad]], la [[obediencia]] y el [[cenobita_y_ermitaño]].
+Se relaciona con el [[voto_de_obediencia]], la [[voto_de_castidad|castidad]], el [[voto_de_pobreza|pobreza]], la [[estabilidad_religiosa]], la [[regla_religiosa]], el [[oficio_divino]], la [[humildad]], la [[obediencia]] y el [[cenobita_y_ermitaño]].
 
 ## Ver también
 

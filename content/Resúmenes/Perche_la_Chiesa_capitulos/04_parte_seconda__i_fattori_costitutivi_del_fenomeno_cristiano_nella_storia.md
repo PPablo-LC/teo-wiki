@@ -12,7 +12,7 @@ tags: ["resumen", "perche_la_chiesa_capitulos", "eclesiología", "nt", "iglesia_
 
 ## Conceptos básicos referenciados
 
-[[iglesia_primitiva]], [[iglesia_pueblo_de_dios]], [[cuerpo_místico_de_cristo]], [[comunión_eclesial]], [[pentecostés]], [[espíritu_santo]], [[elección]], [[testimonio_cristiano]], [[santo]], [[misión]], [[eucaristía]], [[episcopado]], [[sucesión_apostólica]], [[comunión_de_los_bienes]], [[perché_la_chiesa]]
+[[iglesia_primitiva]], [[iglesia_pueblo_de_dios]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[comunión_eclesial]], [[pentecostés]], [[espíritu_santo]], [[elección]], [[testimonio_cristiano]], [[santo]], [[misión]], [[eucaristía]], [[episcopado]], [[sucesión_apostólica]], [[comunión_de_los_bienes]], [[perché_la_chiesa]]
 
 ## Contenido
 

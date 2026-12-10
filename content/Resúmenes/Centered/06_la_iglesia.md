@@ -11,7 +11,7 @@ tags: ["eclesiología", "eucaristía", "sacramentos"]
 
 ## Conceptos básicos referenciados
 
-[[cuerpo_místico_de_cristo]], [[iglesia]], [[eucaristía]], [[sacramentos]], [[bautismo]], [[confirmación]]
+[[cuerpo_místico|cuerpo_místico_de_cristo]], [[iglesia]], [[eucaristía]], [[sacramento|sacramentos]], [[bautismo]], [[confirmación]]
 
 ## Contenido
 

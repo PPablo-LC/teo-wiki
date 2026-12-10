@@ -41,11 +41,11 @@ La falibilidad de la conciencia humana subraya que su formación es una de las t
 
 ## Relaciones doctrinales
 
-Se relaciona con [[conciencia_moral]], [[ley_moral]], [[virtud_de_la_prudencia]], [[virtudes_infusas]], [[magisterio]], [[iglesia]], [[conciencia_errónea]], [[conciencia_errónea_culpable]].
+Se relaciona con [[conciencia_moral]], [[ley_moral]], [[virtud_de_la_prudencia]], [[virtudes_infusas]], [[magisterio_de_la_iglesia|magisterio]], [[iglesia]], [[conciencia_errónea]], [[conciencia_errónea_culpable]].
 
 ## Ver también
 
-[[conciencia_moral]], [[virtud_de_la_prudencia]], [[virtudes_infusas]], [[magisterio]]
+[[conciencia_moral]], [[virtud_de_la_prudencia]], [[virtudes_infusas]], [[magisterio_de_la_iglesia|magisterio]]
 
 ## Referencias
 

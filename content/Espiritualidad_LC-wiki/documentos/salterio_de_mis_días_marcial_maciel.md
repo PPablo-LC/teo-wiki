@@ -28,7 +28,7 @@ La obra se abre con una referencia explícita al célebre poema *Los heraldos ne
 
 ### Salmo de gratitud: «¡Qué bueno eres, Señor!»
 
-El primer poema funde la gratitud con el reconocimiento de la misericordia divina. La oración despliega un sentido profundo de la [[entrega_total]], reconociendo en la bondad de Dios la razón última de la existencia. El tono es de asombro agradecido, en el que la conciencia de la pequeñez propia se encuentra con la grandeza del amor divino. Este poema refleja la espiritualidad de la [[santa_indiferencia]] en su vertiente más luminosa: la disponibilidad alegre ante todo lo que Dios quiera.
+El primer poema funde la gratitud con el reconocimiento de la misericordia divina. La oración despliega un sentido profundo de la [[entrega]], reconociendo en la bondad de Dios la razón última de la existencia. El tono es de asombro agradecido, en el que la conciencia de la pequeñez propia se encuentra con la grandeza del amor divino. Este poema refleja la espiritualidad de la [[santa_indiferencia]] en su vertiente más luminosa: la disponibilidad alegre ante todo lo que Dios quiera.
 
 ### Salmo de fe
 
@@ -52,7 +52,7 @@ El *Salterio de mis Días* constituye un documento singular dentro del corpus le
 
 ## Ver también
 
-[[desapego]], [[santa_indiferencia]], [[fe_en_la_oscuridad]], [[entrega_total]], [[voluntad_de_dios]], [[consejos_evangélicos]], [[oración]], [[marcial_maciel]]
+[[desapego]], [[santa_indiferencia]], [[fe_en_la_oscuridad]], [[entrega]], [[voluntad_de_dios]], [[consejos_evangélicos]], [[oración]], [[marcial_maciel]]
 
 ## Referencias
 

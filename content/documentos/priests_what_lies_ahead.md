@@ -69,7 +69,7 @@ sacerdotal: «Me hice vuestro padre en Cristo Jesús por el Evangelio»
 
 ## Relación con el wiki
 
-- Enriquece [[sacerdocio]], [[sacerdocio_ministerial]], [[paternidad_sacerdotal]], [[cura_de_almas]], [[confesión]], [[predicación]], [[celibato_sacerdotal]], [[formación_sacerdotal]], [[teología_moral]], [[conciencia_moral]], [[discernimiento]], [[divorciados_vueltos_a_casar]], [[homosexualidad]], [[castidad]], [[teología_del_cuerpo]], [[ex_opere_operato]], [[eucaristía]], [[gracia]], [[gnosticismo]], [[pelagianismo]], [[misericordia]], [[laicado]], [[familia]], [[matrimonio]], [[sacramentos]], [[iglesia]], [[esperanza]].
+- Enriquece [[sacerdocio]], [[sacerdocio_ministerial]], [[paternidad_sacerdotal]], [[cura_de_almas]], [[confesión]], [[predicación]], [[celibato_sacerdotal]], [[formación_sacerdotal]], [[teología_moral]], [[conciencia_moral]], [[discernimiento]], [[divorciados_vueltos_a_casar]], [[homosexualidad]], [[castidad]], [[teología_del_cuerpo]], [[ex_opere_operato]], [[eucaristía]], [[gracia]], [[gnosticismo]], [[pelagianismo]], [[misericordia]], [[laicado]], [[familia]], [[matrimonio]], [[sacramento|sacramentos]], [[iglesia]], [[esperanza]].
 - Conceptos propios que reciben artículo: [[desarrollo_doctrinal]], [[minorías_creativas]], [[mistagogía]], [[cristo_medico]], [[oración_sacerdotal]], [[esponsalidad_sacerdotal]].
 - Conecta con [[sacramentalidad]], [[configuración_con_cristo]], [[vocación_sacerdotal]], [[pastoral_familiar]], [[ecología_humana]], [[casuística]], [[cristo_maestro]], [[catolicidad]].
 

@@ -15,7 +15,7 @@ tags: ["resumen", "the_pivotal_players", "evangelización", "santidad"]
 - [[robert_barron]] — Método teológico-narrativo
 - [[evangelización]] — Presentar la fe por encarnación en vidas
 - [[santidad]] — Ejemplares concretos del ideal católico
-- [[balthasar_hans_urs_von]] — «Los mejores teólogos encarnan el hecho cristiano»
+- [[hans_urs_von_balthasar]] — «Los mejores teólogos encarnan el hecho cristiano»
 
 ## Contenido
 

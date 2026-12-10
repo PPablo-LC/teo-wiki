@@ -15,7 +15,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[bautismo]] — «purificándola mediante el lavado del agua con la palabra» (Ef 5,26)
 - [[eucaristía]] — Cristo nutre a la Iglesia con su Cuerpo
 - [[sacramento_primordial]] — el matrimonio, signo primordial de la Alianza y de la gracia
-- [[sacramento_de_la_redención]] — la Iglesia como «gran sacramento» que hunde sus raíces en él
+- [[eucaristía|sacramento_de_la_redención]] — la Iglesia como «gran sacramento» que hunde sus raíces en él
 - [[iglesia]] — el gran sacramento, nuevo signo de la Alianza y de la gracia
 - [[redención_del_cuerpo]] — la esperanza de los que poseen las primicias del Espíritu (Rom 8,23)
 - [[matrimonio]] — la unión de varón y mujer en «una sola carne» (Gén 2,24)

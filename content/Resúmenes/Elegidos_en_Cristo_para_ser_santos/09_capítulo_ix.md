@@ -39,10 +39,10 @@ tags: ["resumen", "elegidos en cristo para ser santos", "teología moral", "ley 
 - [[dignidad_de_la_persona]] — fundamento de los derechos fundamentales
 - [[iglesia]] — sociedad visible y jerárquicamente ordenada; depositaria de la ley de Cristo
 - [[iglesia_como_sacramento_universal_de_salvación]] — signo e instrumento de la unión íntima con Dios
-- [[cuerpo_místico_de_cristo]] — la Iglesia, sociedad visible y comunidad espiritual
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la Iglesia, sociedad visible y comunidad espiritual
 - [[comunión_eclesial]] — fin de la disciplina eclesial
 - [[bautismo]] — nos hace miembros de Cristo y de la Iglesia
-- [[sacramentos]] — medios custodiados por la Iglesia para la vida moral cristiana
+- [[sacramento|sacramentos]] — medios custodiados por la Iglesia para la vida moral cristiana
 - [[apóstoles]] — enviados por Cristo con el oficio de enseñar, santificar y gobernar
 - [[sucesión_apostólica]] — los sucesores de los Apóstoles promulgan leyes
 - [[tradición_apostólica]] — fundamento de la potestad legislativa de la Iglesia

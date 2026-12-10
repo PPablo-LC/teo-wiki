@@ -83,7 +83,7 @@ de Giussani con Juan Pablo II en la víspera del 4 de abril de 1986 (02, 17).
 
 ### Según A. M. Sicari — *Breve catechesi sul matrimonio*
 
-**La teología del cuerpo.** Su obra decisiva es la serie de catequesis sobre «El cuerpo humano en la teología» (1978-1984) y la carta *Intelligenza umana, amore Divino e Matrimonio* (1994). En ella explica el sentido del «lenguaje del cuerpo»: la corporalidad es «el modo de existir propio del ser racional», no un simple recipiente de un alma, y la donación mutua de los cónyuges es el signo de la entrega total de Dios ([[teología_del_cuerpo]], [[lenguaje_del_cuerpo]], [[donación_mutua]]).
+**La teología del cuerpo.** Su obra decisiva es la serie de catequesis sobre «El cuerpo humano en la teología» (1978-1984) y la carta *Intelligenza umana, amore Divino e Matrimonio* (1994). En ella explica el sentido del «lenguaje del cuerpo»: la corporalidad es «el modo de existir propio del ser racional», no un simple recipiente de un alma, y la donación mutua de los cónyuges es el signo de la entrega total de Dios ([[teología_del_cuerpo]], [[lenguaje_del_cuerpo]], [[donacion_mutua]]).
 
 El texto del juicio sobre la anticoncepción del 17 de septiembre de 1983, citado por Sicari, se apoya en la idea de que la capacidad generativa es «una co-operazione con la potenza creativa de Dio» y de que quien la obstaculiza se atribuye «un potere che appartiene solo a Dio: il potere di decidere in ultima istanza la venuta all'esistenza di una persona umana» ([[anticoncepción]], [[procreación]]).
 
@@ -95,7 +95,7 @@ Sicari usa esta imagen para ilustrar que la indisolubilidad no es un principio j
 
 ## Ver también
 
-[[teología_del_cuerpo]], [[lenguaje_del_cuerpo]], [[donación_mutua]], [[anticoncepción]], [[procreación]], [[indisolubilidad_del_matrimonio]], [[redemptor_hominis]], [[humanae_vitae]], [[breve_catechesi_sul_matrimonio]], [[benedicto_xvi]], [[papa_francisco]], [[león_xiv]], [[papa]], [[catecismo_de_la_iglesia_católica]], [[nueva_evangelización]], [[movimientos_eclesiales]], [[regnum_christi]], [[inteligencia_artificial]]
+[[teología_del_cuerpo]], [[lenguaje_del_cuerpo]], [[donacion_mutua]], [[anticoncepción]], [[procreación]], [[indisolubilidad_del_matrimonio]], [[redemptor_hominis]], [[humanae_vitae]], [[breve_catechesi_sul_matrimonio]], [[benedicto_xvi]], [[papa_francisco]], [[león_xiv]], [[papa]], [[catecismo_de_la_iglesia_católica]], [[nueva_evangelización]], [[movimientos_eclesiales]], [[regnum_christi]], [[inteligencia_artificial]]
 
 ## Referencias
 

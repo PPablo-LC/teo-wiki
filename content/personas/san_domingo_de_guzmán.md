@@ -43,7 +43,7 @@ había conseguido alcanzar».
 [[paul_murray]]
 [[oración_contemplativa]]
 [[rosario]]
-[[orden_de_los_predicadores]]
+[[orden_de_predicadores]]
 
 ## Referencias
 - EAC-23 raw files (07_dominican_tradition.md)

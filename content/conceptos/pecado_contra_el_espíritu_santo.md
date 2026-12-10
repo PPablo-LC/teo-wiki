@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Pecado contra el Espíritu Santo
+aliases: ["blasfemia_contra_el_espíritu_santo"]
 tags: ["dogmática", "moral"]
 
 timestamp: 2026-05-22

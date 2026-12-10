@@ -16,7 +16,7 @@ tags: ["resumen", "constutuciones de los legionarios de cristo-2020"]
 - [[salud]]
 - [[difuntos]]
 - [[sufragios]]
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
 
 ## Contenido
 

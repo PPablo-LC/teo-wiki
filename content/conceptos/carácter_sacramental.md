@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Carácter sacramental"
+aliases: ["carácter_bautismal"]
 description: "La vida cristiana posee una índole sacramental; la mediación salvífica se realiza a través de signos sensibles instituidos por Cristo"
 tags:
   - teología_moral
@@ -68,14 +69,14 @@ El autor subraya que:
 
 - [[bautismo]] — El sacramento que confiere el carácter sacramental
 - [[iglesia_como_sacramento_universal_de_salvación]] — La Iglesia como sacramento universal de salvación
-- [[sacramentos]] — Los canales de la gracia divina
+- [[sacramento|sacramentos]] — Los canales de la gracia divina
 - [[comunión_eclesial]] — El carácter sacramental fundamenta la comunión eclesial
 
 ## Ver también
 
 - [[bautismo]]
 - [[iglesia_como_sacramento_universal_de_salvación]]
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
 - [[comunión_eclesial]]
 
 ## Referencias

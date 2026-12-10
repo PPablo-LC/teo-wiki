@@ -37,7 +37,7 @@ La salmódia es mencionada como ejercicio de la vía purgativa y parte de la ora
 
 ## Relaciones doctrinales
 
-Se relaciona con [[liturgia_de_las_horas]], [[salmo]], [[canto_litúrgico]], [[liturgia_de_la_palabra]], [[oración_vocal]].
+Se relaciona con [[liturgia_de_las_horas]], [[salmos|salmo]], [[canto_litúrgico]], [[liturgia_de_la_palabra]], [[oración_vocal]].
 
 ## Referencias
 

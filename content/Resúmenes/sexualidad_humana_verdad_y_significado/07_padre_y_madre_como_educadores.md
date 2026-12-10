@@ -12,7 +12,7 @@ tags: ["resumen", "sexualidad humana verdad y significado"]
 
 ## Conceptos básicos referenciados
 
-- [[gracia_de_estado]] — Dios concede la gracia para la misión educativa
+- [[estado_de_gracia]] — Dios concede la gracia para la misión educativa
 - [[educación_de_los_hijos]] — derecho-deber esencial, original y primario, insustituible e inalienable
 - [[educación_sexual]] — derecho y deber fundamental de los padres
 - [[pornografía]] — prevención y denuncia

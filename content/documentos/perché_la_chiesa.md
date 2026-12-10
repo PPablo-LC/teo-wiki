@@ -63,7 +63,7 @@ timestamp: 2026-09-17
 ## Relaciones doctrinales
 
 - [[iglesia]] — el concepto central; PLDC ofrece su justificación teológico-fundamental como método de certeza
-- [[cuerpo_místico_de_cristo]] / [[iglesia_pueblo_de_dios]] — las dos fisonomías ontológica y sociológica del único fenómeno
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] / [[iglesia_pueblo_de_dios]] — las dos fisonomías ontológica y sociológica del único fenómeno
 - [[comunión_eclesial]] — la *koinonia* como factor constitutivo
 - [[pentecostés]] — la Fuerza de lo alto que clarifica la comunidad
 - [[magisterio_de_la_iglesia]] / [[tradición]] / [[dogma]] — la comunicación del divino como verdad
@@ -74,7 +74,7 @@ timestamp: 2026-09-17
 
 ## Ver también
 
-[[iglesia]], [[convivenza]], [[encuentro_personal_con_cristo]], [[pueblo_de_dios]], [[comunión_eclesial]], [[magisterio]], [[tradición]], [[gracia_santificante]], [[sacramentos]], [[milagro]], [[catolicidad]], [[apostolicidad]], [[fiat]], [[luigi_giussani]], [[il_senso_religioso]], [[allorigine_della_pretesa_cristiana]], [[pretesa_cristiana]], [[sentido_religioso]]
+[[iglesia]], [[convivenza]], [[encuentro_personal_con_cristo]], [[pueblo_de_dios]], [[comunión_eclesial]], [[magisterio_de_la_iglesia|magisterio]], [[tradición]], [[gracia_santificante]], [[sacramento|sacramentos]], [[milagro]], [[catolicidad]], [[apostolicidad]], [[fiat]], [[luigi_giussani]], [[il_senso_religioso]], [[allorigine_della_pretesa_cristiana]], [[pretesa_cristiana]], [[sentido_religioso]]
 
 ## Resúmenes
 

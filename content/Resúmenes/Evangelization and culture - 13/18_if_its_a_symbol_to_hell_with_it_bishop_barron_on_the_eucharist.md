@@ -19,7 +19,7 @@ tags: ["resumen", "evangelization and culture - 13"]
 - [[sacrificio_eucarístico]] — el entrelazamiento de comida y sacrificio sostenido por la presencia real
 - [[escatología]] — la transubstanciación como signo proléptico de lo que Cristo quiere para el universo
 - [[santo_tomás_de_aquino]] — el «doctor común» cuya teología eucarística summa (SmTh 3,73-83) es piedra de toque
-- [[sacramentos]] — signos que no solo señalan la gracia sino que la causan instrumentalmente («causan lo que significan»)
+- [[sacramento|sacramentos]] — signos que no solo señalan la gracia sino que la causan instrumentalmente («causan lo que significan»)
 - [[dimensión_eucarística]] — efecto de la Eucaristía: gracia, remisión de pecados veniales
 
 ## Contenido

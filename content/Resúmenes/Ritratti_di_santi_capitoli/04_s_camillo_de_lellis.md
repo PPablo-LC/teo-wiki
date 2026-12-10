@@ -20,7 +20,7 @@ tags: ["resumen", "ritratti di santi capitoli"]
 - [[cristo_en_los_pequeños]] — «I poveri infermi sono pupilla et cuore di Dio»
 - [[obras_de_caridad]] — la revolución institucional de los hospitales
 - [[cultura_de_la_muerte]] — el paralelo con el aborto y la eutanasia actuales
-- [[muerte_a_sí_mismo]] — «morire a se stessi per vivere a Gesù Cristo crocifisso nei malati»
+- [[muerte_a_si_mismo]] — «morire a se stessi per vivere a Gesù Cristo crocifisso nei malati»
 - [[san_camilo_de_lelis]] — retrato completo
 
 ## Contenido

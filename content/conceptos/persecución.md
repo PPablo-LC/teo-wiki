@@ -38,7 +38,7 @@ Es mejor la pobreza, la mansedumbre y el padecer persecución que las riquezas y
 
 ## Relaciones doctrinales
 
-[[bienaventuranzas]], [[cruz]], [[martirio]], [[iglesia_cuerpo_místico]], [[fortaleza]], [[paciencia]]
+[[bienaventuranzas]], [[cruz]], [[martirio]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[fortaleza]], [[paciencia]]
 
 ## Referencias
 

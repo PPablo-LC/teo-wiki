@@ -38,7 +38,7 @@ tags: ["resumen", "aparecida", "santidad", "seguimiento_de_cristo", "discipulado
 - [[confirmación]] — junto al Bautismo, nos llama a la misión
 - [[eucaristía]] — cumbre de la iniciación cristiana y centro de toda la vida sacramental
 - [[iniciación_cristiana]] — llevada a plenitud por la Eucaristía
-- [[sacramentos]] — vías por las que el Espíritu nos ilumina y vivifica
+- [[sacramento|sacramentos]] — vías por las que el Espíritu nos ilumina y vivifica
 - [[oración]] — escucha orante de la Palabra y camino de configuración con el Señor
 - [[palabra_de_dios]] — roca sobre la que se fundamenta el discípulo
 - [[virgen_maría]] — imagen de configuración al proyecto trinitario

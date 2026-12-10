@@ -22,7 +22,7 @@ tags: ["resumen", "aparecida", "espiritualidad", "formación", "catequesis", "in
 - [[kerygma]] — anuncio fundamental, hilo conductor de todo el proceso de formación
 - [[iniciación_cristiana]] — modalidad operativa de poner en contacto con Jesucristo e iniciar en el discipulado
 - [[catequesis]] — itinerario catequético permanente, orgánico y progresivo
-- [[catequesis_mistagógica]] — catequesis que introduce en la celebración de los sacramentos
+- [[mistagogía|catequesis mistagógica]] — catequesis que introduce en la celebración de los sacramentos
 - [[catecumenado]] — forma bautismal y postbautismal de la iniciación en los misterios de la fe
 - [[bautismo]] — experiencia inicial de toda espiritualidad cristiana; redención de Cristo actualizada
 - [[confirmación]] — sacramento de la iniciación cristiana con el bautismo y la eucaristía

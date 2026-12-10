@@ -16,7 +16,7 @@ tags: ["resumen", "liturgia", "eucaristía", "sacrificio", "expiación", "fulton
 - [[pecado]] · [[expiación]] — el pecado como abandono de Dios y su reparación
 - [[sangre_de_cristo]] · [[cuerpo_de_cristo]] — separados en la cruz y en la consagración
 - [[misa]] · [[sacrificio_de_la_misa]] — Acto divino, único sacrificio multiplicado
-- [[cuerpo_místico_de_cristo]] — donde Cristo puede seguir sufriendo
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — donde Cristo puede seguir sufriendo
 - [[transubstanciación]] · [[eucaristía]] · [[cruz]] · [[mortificación]]
 - [[deicidio]] · [[noche_oscura|noche oscura del alma]]
 

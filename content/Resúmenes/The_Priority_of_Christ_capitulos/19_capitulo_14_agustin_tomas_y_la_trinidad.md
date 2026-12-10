@@ -16,7 +16,7 @@ tags: ["resumen", "teología", "trinidad", "agustín_de_hipona", "tomás_de_aqui
 - [[agustín_de_hipona]] — *De Trinitate* y la respuesta a los arrianos
 - [[santo_tomás_de_aquino]] — *Summa contra gentiles* IV y la emanación interior
 - [[relaciones_subsistentes]] — (*huérfano sembrado*) ni accidentes ni sustancias separadas
-- [[simplicidad_de_dios]] — (*huérfano sembrado*) esencia y existencia coinciden
+- [[simplicidad_divina|simplicidad de Dios]] — (*huérfano sembrado*) esencia y existencia coinciden
 - [[coinherencia]] — (*huérfano sembrado*) la Trinidad, fondo de la coinherencia creada
 - [[arrianismo]] — (*huérfano sembrado*) engendrado y no engendrado, dos esencias
 - [[concilio_de_nicea]] — (*huérfano sembrado*) 325 y la determinación del lenguaje trinitario

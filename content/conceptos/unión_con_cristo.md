@@ -31,7 +31,7 @@ El Catecismo presenta la unión con Cristo como el fruto del Bautismo: «El Baut
 
 El I Capítulo General de 1980 establece la centralidad de la unión con Cristo en la identidad legionaria. El Capítulo recoge el mandato de Nuestro Padre de internalizar la espiritualidad de la Legión hasta el punto de que cada legionario «ame y estime la Legión, conozca su carisma, viva su espíritu y la haga parte esencial de su propia felicidad» (cf. I-CapGen-1980, nn. 177-179). Esta pertenencia no es meramente externa: se exige que el Legionario llegue a «sentirse plenamente realizado en ella», lo que supone una identificación personal con Cristo servidor y mendigo, pobre, casto y obediente, imagen misma que el Espíritu Santo plasma en el corazón del legionario.
 
-I-CapGen-1980, n. 183 enlaza directamente esta identificación con la edificación del [[cuerpo_místico_de_cristo]]: la unión auténtica con Cristo se convierte en el instrumento apostólico.
+I-CapGen-1980, n. 183 enlaza directamente esta identificación con la edificación del [[cuerpo_místico|cuerpo_místico_de_cristo]]: la unión auténtica con Cristo se convierte en el instrumento apostólico.
 
 ### Según el Segundo Capítulo General de la Legión de Cristo (II-CapGen-1992)
 
@@ -70,13 +70,13 @@ En el Cap. III, §4 se precisa que el aspecto positivo de la conducta moral tien
 ## Relaciones doctrinales
 
 - La unión con Cristo es el fruto de la [[gracia]] santificante infundida en la [[trinidad|Trinidad]]; sin don de Dios no hay unión posible
-- Se despliega ontológicamente en el [[cuerpo_místico_de_cristo]]: cada creyente es miembro de Cristo por incorporación bautismal
+- Se despliega ontológicamente en el [[cuerpo_místico|cuerpo_místico_de_cristo]]: cada creyente es miembro de Cristo por incorporación bautismal
 - La [[eucaristía]] es el sacramento que actualiza y profundiza más esta unión hasta la identificación (CEC §1382-1384)
 - La disposición ascética necesaria es el fruto de la [[vida_espiritual]] como ejercicio deliberado de las virtudes infusas
 - La configuración con Cristo pobre, casto, obediente es una de las vías de la [[unión_transformante]] mística
 
 ## Ver también
-[[gracia_santificante]], [[gracia_actual]], [[unión_transformante]], [[cuerpo_místico_de_cristo]], [[eucaristía]], [[caridad]], [[bautismo]], [[vida_espiritual]], [[santidad]]
+[[gracia_santificante]], [[gracia_actual]], [[unión_transformante]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[eucaristía]], [[caridad]], [[bautismo]], [[vida_espiritual]], [[santidad]]
 
 ## Referencias
 

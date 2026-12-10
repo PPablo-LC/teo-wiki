@@ -17,7 +17,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[teología_nupcial]] — la analogía entre la unidad de los esposos y la de Cristo con la Iglesia
 - [[misterio]] — el «gran misterio» oculto en Dios y revelado en la historia (Ef 5,32)
 - [[sacramento]] — signo visible y eficaz de la gracia; no sinónimo de misterio
-- [[plan_salvífico]] — el designio de Dios como Creador y Padre respecto de la humanidad
+- [[economía_de_la_salvación|plan_salvífico]] — el designio de Dios como Creador y Padre respecto de la humanidad
 - [[alianza]] — continuidad entre la alianza antigua y la definitiva en Cristo
 - [[iglesia]] — «como un sacramento» de la unión íntima con Dios (Lumen gentium, 1)
 - [[amor_conyugal]] — figura del amor nupcial y redentor de Cristo
@@ -30,7 +30,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 
 Tras «Nadie aborrece jamás su propia carne, sino que la alimenta y la abriga como Cristo a la Iglesia, porque somos miembros de su cuerpo» (Ef 5,29-30), el autor de la Carta a los Efesios cita el texto fundamental sobre el matrimonio de toda la Biblia: «Por esto dejará el hombre a su padre y a su madre y se unirá a su mujer, y serán dos en una carne» (Ef 5,31: [[una_sola_carne|Gén 2,24]]).
 
-La cita del Génesis no es necesaria tanto para recordar la unidad de los esposos definida «desde el principio» en la creación, cuanto para presentar el [[misterio]] de Cristo con la Iglesia, de donde el autor deduce la verdad sobre la unidad de los cónyuges. Este es el punto más importante de todo el texto, su clave angular: encierra todo lo dicho anteriormente al trazar la analogía entre la unidad de los esposos y la unidad de Cristo con la Iglesia. Dentro del [[plan_salvífico]] de Dios, el [[matrimonio]], como la más antigua revelación («manifestación») de ese plan en el mundo creado, se une con su revelación definitiva: «Cristo amó a la Iglesia y se entregó por ella» (Ef 5,25), dando a su amor redentor un carácter y sentido nupcial.
+La cita del Génesis no es necesaria tanto para recordar la unidad de los esposos definida «desde el principio» en la creación, cuanto para presentar el [[misterio]] de Cristo con la Iglesia, de donde el autor deduce la verdad sobre la unidad de los cónyuges. Este es el punto más importante de todo el texto, su clave angular: encierra todo lo dicho anteriormente al trazar la analogía entre la unidad de los esposos y la unidad de Cristo con la Iglesia. Dentro del [[economía_de_la_salvación|plan_salvífico]] de Dios, el [[matrimonio]], como la más antigua revelación («manifestación») de ese plan en el mundo creado, se une con su revelación definitiva: «Cristo amó a la Iglesia y se entregó por ella» (Ef 5,25), dando a su amor redentor un carácter y sentido nupcial.
 
 ### El «gran misterio» y el plan salvífico de Dios
 

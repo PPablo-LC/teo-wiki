@@ -48,11 +48,11 @@ Al distinguir civilización y cultura —la primera pragmática y artificial, la
 
 ## Relaciones doctrinales
 
-El ambiente cristiano se comprende en relación con la [[cultura_cristiana]], las [[minorías_creativas]], los [[nuevos_movimientos]], la [[familia_cristiana]], la [[parroquia]], la [[educación_cristiana]], la [[transmisión_de_la_fe]] y la [[secularización]] que lo vuelve necesario. Es el lugar concreto donde se realiza la [[evangelización_de_la_cultura]] y donde se prueba la [[nueva_evangelización]]; su ausencia explica buena parte de la [[crisis_de_fe]] y del alelamiento de los jóvenes, y su creación es condición del [[discipulado]] y de la [[vocación]].
+El ambiente cristiano se comprende en relación con la [[cultura_cristiana]], las [[minorías_creativas]], los [[nuevos_movimientos]], la [[familia_cristiana]], la [[parroquia]], la [[educación_cristiana]], la [[transmision_de_la_fe]] y la [[secularización]] que lo vuelve necesario. Es el lugar concreto donde se realiza la [[evangelización_de_la_cultura]] y donde se prueba la [[nueva_evangelización]]; su ausencia explica buena parte de la [[crisis_de_fe]] y del alelamiento de los jóvenes, y su creación es condición del [[discipulado]] y de la [[vocación]].
 
 ## Ver también
 
-[[cultura_cristiana]], [[minorías_creativas]], [[nuevos_movimientos]], [[familia_cristiana]], [[transmisión_de_la_fe]], [[secularización]], [[evangelización_de_la_cultura]], [[nueva_evangelización]], [[educación_cristiana]], [[comunidad_cristiana]], [[sacerdocio_ministerial]]
+[[cultura_cristiana]], [[minorías_creativas]], [[nuevos_movimientos]], [[familia_cristiana]], [[transmision_de_la_fe]], [[secularización]], [[evangelización_de_la_cultura]], [[nueva_evangelización]], [[educación_cristiana]], [[comunidad_cristiana]], [[sacerdocio_ministerial]]
 
 ## Referencias
 

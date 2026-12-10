@@ -14,7 +14,7 @@ tags: ["resumen", apologética, teología_natural, contingencia]
 
 ## Conceptos básicos referenciados en este capítulo
 
-- [[demostración_de_la_existencia_de_dios]] — las *viae* y su valor apologético
+- [[demostracion_de_la_existencia_de_dios]] — las *viae* y su valor apologético
 - [[contingencia]] — lo que existe sin necesidad de existir
 - [[teología_natural]] — conocimiento racional de Dios desde las criaturas
 - [[santo_tomás_de_aquino]] — las «vías», no «pruebas»; *manuductio*

@@ -13,7 +13,7 @@ tags: ["resumen", "veritatis splendor"]
 ## Conceptos básicos referenciados
 
 - [[concilio_vaticano_ii]] — fuente citada con mayor frecuencia: *Gaudium et spes*, *Lumen gentium*, *Dignitatis humanae*, *Optatam totius*, *Dei Verbum*
-- [[magisterio]] — documentos pontificios y de la Congregación para la Doctrina de la Fe invocados
+- [[magisterio_de_la_iglesia|magisterio]] — documentos pontificios y de la Congregación para la Doctrina de la Fe invocados
 - [[ley_natural]] — apoyada en Santo Tomás (STh I-II, q. 91, a. 2; q. 93) y León XIII
 - [[patrística|Padres de la Iglesia]] — Agustín, Ambrosio, Gregorio Niseno, Juan Crisóstomo, Buenaventura, Cirilo de Alejandría, Ignacio de Antioquía
 

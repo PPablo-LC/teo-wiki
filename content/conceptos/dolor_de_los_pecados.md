@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Dolor de los pecados"
+aliases: ["dolor_del_pecado"]
 description: "Contrición: dolor del alma y detestación del pecado cometido con el propósito de no volver a pecar; perfecta si nace del amor, imperfecta o atrición si nace del temor."
 tags: [moral, sacramental, ascética]
 timestamp: 2026-11-22
@@ -60,11 +61,11 @@ Royo Marín explica la necesidad del dolor desde la reparación: la balanza de l
 
 ## Relaciones doctrinales
 
-El dolor de los pecados se ordena al [[sacramento_de_la_reconciliación]] y se une a la [[confesión_de_los_pecados]] y a la [[satisfacción]]; presupone la [[conversión]] y la [[gracia_actual]]; se funda en la [[misericordia]] y en la [[redención_de_cristo]], y culmina en el [[perdón_de_pecados]]. Se distingue de la [[compunción]] como disposición habitual y del simple [[remordimiento]].
+El dolor de los pecados se ordena al [[sacramento_de_la_reconciliación]] y se une a la [[confesion_de_los_pecados]] y a la [[satisfacción]]; presupone la [[conversión]] y la [[gracia_actual]]; se funda en la [[misericordia]] y en la [[redencion_de_cristo]], y culmina en el [[perdón_de_pecados]]. Se distingue de la [[compunción]] como disposición habitual y del simple [[remordimiento]].
 
 ## Ver también
 
-[[contrición]], [[atrición]], [[conversión]], [[penitencia]], [[sacramento_de_la_reconciliación]], [[confesión_de_los_pecados]], [[satisfacción]], [[compunción]], [[misericordia]], [[perdón_de_pecados]]
+[[contrición]], [[atrición]], [[conversión]], [[penitencia]], [[sacramento_de_la_reconciliación]], [[confesion_de_los_pecados]], [[satisfacción]], [[compunción]], [[misericordia]], [[perdón_de_pecados]]
 
 ## Referencias
 

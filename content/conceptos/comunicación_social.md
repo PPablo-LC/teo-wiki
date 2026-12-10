@@ -37,7 +37,7 @@ Los cc. 822-832 regulan los instrumentos de comunicación social y especialmente
 
 ## Relaciones doctrinales
 
-[[censura_eclesiástica]], [[comunicación]], [[magisterio]], [[profesión_de_fe]], [[predicación]], [[catequesis]], [[misión]], [[verdad]], [[bien_común]]
+[[censura_eclesiástica]], [[comunicación]], [[magisterio_de_la_iglesia|magisterio]], [[profesión_de_fe]], [[predicación]], [[catequesis]], [[misión]], [[verdad]], [[bien_común]]
 
 ## Referencias
 

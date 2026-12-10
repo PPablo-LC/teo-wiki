@@ -78,7 +78,7 @@ Esta fuente aporta una visión teológica, espiritual, cultural y pastoral del p
 - [[dictadura_del_relativismo]] y [[relativismo]] — la fe adulta frente al relativismo
 - [[liturgia]], [[sagrada_liturgia]], [[oración]] — la oración y la liturgia como actos fundamentales
 - [[encarnación]] y [[revelación]] — la cumbre de la comunión en la Encarnación; Dei Verbum
-- [[cuerpo_místico]] y [[iglesia_cuerpo_místico]] — la Iglesia como Cuerpo de Cristo; la inclusión
+- [[cuerpo_místico]] y [[cuerpo_místico|iglesia_cuerpo_místico]] — la Iglesia como Cuerpo de Cristo; la inclusión
 - [[fe_en_cristo]] y [[cristocentrismo]] — la fe como relación personal con Cristo
 
 ## Resúmenes

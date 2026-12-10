@@ -45,9 +45,9 @@ La confianza en Dios se opone a la [[desesperación]] y a la presunción. «Cont
 
 Juan Pablo I describe la [[esperanza]] como un «clima de confianza y abandono» en que el cristiano viaja, pudiendo decir con el salmista: «Señor, tú eres mi roca, mi escudo, mi fortaleza, mi refugio». Esta confianza se funda en tres certezas: «Dios es omnipotente, Dios me ama inmensamente, Dios es fiel a las promesas». Es el Dios de la misericordia quien personalmente enciende la confianza en el alma [7_Lamps, JPI La esperanza — Audiencia general, 20-IX-1978].
 
-El modelo de esta confianza es [[Abraham]], «que creyó esperando contra toda esperanza» (Rom 4,18). Aun en la adversidad —cuando el justo puede sentirse tentado a preguntar «¿Por qué duermes, Señor?»— la confianza permanece, porque Dios no abandona a quien espera en Él [7_Lamps].
+El modelo de esta confianza es [[abraham]], «que creyó esperando contra toda esperanza» (Rom 4,18). Aun en la adversidad —cuando el justo puede sentirse tentado a preguntar «¿Por qué duermes, Señor?»— la confianza permanece, porque Dios no abandona a quien espera en Él [7_Lamps].
 
-La confianza filial se extiende incluso al pecador arrepentido. A una mujer desalentada por su pasado, el Papa le aconsejó, citando a [[San_Francisco_de_Sales]], que viera sus faltas como «nuestras queridas imperfecciones»: «Dios detesta las faltas, porque son faltas. Pero, por otra parte, ama, en cierto sentido, las faltas en cuanto le dan ocasión a Él de mostrar su misericordia y a nosotros de permanecer humildes» [7_Lamps].
+La confianza filial se extiende incluso al pecador arrepentido. A una mujer desalentada por su pasado, el Papa le aconsejó, citando a [[san_francisco_de_sales]], que viera sus faltas como «nuestras queridas imperfecciones»: «Dios detesta las faltas, porque son faltas. Pero, por otra parte, ama, en cierto sentido, las faltas en cuanto le dan ocasión a Él de mostrar su misericordia y a nosotros de permanecer humildes» [7_Lamps].
 
 ### Según Evangelization & Culture n.º 22 «Courage» (EAC-22)
 
@@ -65,7 +65,7 @@ Giussani fórmula la confianza como una «ipotesi positiva» que debe presidir t
 
 Perder esta confianza es, para Giussani, un pecado diabólico: «uno dei più grandi peccati... è perdere la fiducia in Dio. Dio, come misericordia, tutto vince» (TACDC, 04, 79). Frente al propio pecado y a la propia debilidad, la certeza no se apoya en las propias fuerzas sino en la fidelidad de Dios: como Kristin, el creyente puede decir «Io ci sono stata! Ho voluto starci!» (TACDC, 04, 79), y descubrir que «la vocazione è la stella che illumina la notte oscura delle circostanze» (TACDC, 04, 81).
 
-El modelo de este abandono es [[Abraham]], a quien Dios no elige por «ispirazione diretta» sino mediante un «abbandono oggettivo», según «l'ideale del bambino abbandonato in braccio alla madre» (TACDC, 02, 205; Gen 15,5-6). La confianza no brota de argumentos —«nessun discorso... ha di per sé la forza di attrarre il centro dell'io» (TACDC, 01, 19)— sino del encuentro con una Presencia que corresponde al corazón, «una grazia» (TACDC, 03, 159).
+El modelo de este abandono es [[abraham]], a quien Dios no elige por «ispirazione diretta» sino mediante un «abbandono oggettivo», según «l'ideale del bambino abbandonato in braccio alla madre» (TACDC, 02, 205; Gen 15,5-6). La confianza no brota de argumentos —«nessun discorso... ha di per sé la forza di attrarre il centro dell'io» (TACDC, 01, 19)— sino del encuentro con una Presencia que corresponde al corazón, «una grazia» (TACDC, 03, 159).
 
 ### Según *The Cries of Jesus from the Cross* (CJC)
 

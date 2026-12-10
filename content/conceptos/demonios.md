@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Demonios
+aliases: ["angeles_caidos", "ángeles_caídos"]
 tags: ["dogmática"]
 timestamp: 2026-06-28
 description: "Los demonios son ángeles caídos que, por su pecado de soberbia, perdieron la gracia divina y fueron condenados al infierno, constituyéndose en adversarios de Dios y de los hombres."
@@ -33,7 +34,7 @@ CEC §391-395: Los demonios son ángeles caídos que se rebelaron contra Dios. �
 
 ## Relaciones doctrinales
 
-Se relaciona con [[satanás]], [[ángeles_caídos]], [[anticristo]], [[tentación]], [[pecado_original]], [[lucha_espiritual]], [[infierno]], [[redención]], [[victoria_de_cristo]]
+Se relaciona con [[satanás]], [[anticristo]], [[tentación]], [[pecado_original]], [[lucha_espiritual]], [[infierno]], [[redención]], [[victoria_de_cristo]]
 
 ## Ver también
 

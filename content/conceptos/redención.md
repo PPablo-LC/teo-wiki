@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Redención"
+aliases: ["redencion_de_la_humanidad"]
 description: "Liberación de la humanidad del pecado y de la muerte por la pasión, muerte y resurrección de Jesucristo."
 tags: ["soteriología", "cristología", "pasión", "gracia"]
 timestamp: 2026-10-20
@@ -25,10 +26,10 @@ San Anselmo (*Cur Deus Homo*), Santo Tomás y toda la tradición han desarrollad
 ## Perspectivas por fuente
 
 ### Según el Catecismo de la Iglesia Católica
-El CEC (§§601-618) explica que Cristo «se entregó por nuestros pecados» (Gal 1,4), que su pasión es el precio de nuestra redención y que «Dios no ha querido salvarnos sin nosotros». Destaca que la redención es universal: «Cristo murió por todos» (2 Cor 5,14-15), aunque no todos se salvan por su propia culpa.
+El CEC (§§601-618) explica que Cristo «fue entregado por nuestros pecados» (Rm 4,25), que su pasión es el precio de nuestra redención y que Dios no nos salva sin nuestra libre respuesta. Destaca que la redención es universal: «Cristo murió por todos» (2 Cor 5,14-15), aunque no todos se salvan por su propia culpa.
 
 ### Según San Pablo
-Pablo desarrolla magistralmente la teología de la redención: «Cristo nos redimió de la maldición de la ley, hecho maldición por nosotros» (Gal 3,13); «siendo ricos, se hizo pobre por vosotros, para que vosotros os enriquecieseis con su pobreza» (2 Cor 8,9); «Dios estaba en Cristo reconciliando el mundo consigo» (2 Cor 5,19).
+Pablo desarrolla magistralmente la teología de la redención: «Cristo nos redimió de la maldición de la ley, hecho maldición por nosotros» (Gal 3,13); «siendo rico, se hizo pobre por vosotros a fin de enriqueceros con su pobreza» (2 Cor 8,9); «Dios estaba en Cristo reconciliando el mundo consigo» (2 Cor 5,19).
 
 ## Distinciones importantes
 
@@ -39,7 +40,7 @@ Pablo desarrolla magistralmente la teología de la redención: «Cristo nos redi
 
 ## Relaciones doctrinales
 
-Se relaciona con [[cruz]], [[pasión_de_cristo]], [[resurrección_de_cristo]], [[expiración_y_redención]], [[satisfacción_vicaria]], [[gracia_redentora]], [[filiación_divina]], [[salvación]].
+Se relaciona con [[cruz]], [[pasión_de_cristo]], [[resurrección_de_cristo]], [[expiración_y_redención]], [[satisfacción]], [[gracia_redentora]], [[filiación_divina]], [[salvación]].
 
 ## Ver también
 

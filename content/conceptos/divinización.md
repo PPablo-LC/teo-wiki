@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Divinización
+aliases: ["deificación"]
 tags: ["soterología", "gracia", "mística", "patrística"]
 timestamp: 2026-11-23
 description: "La divinización (*theosis*) es la participación real del hombre en la naturaleza divina por la gracia: el Verbo se hizo hombre para hacernos dioses; se consuma en la unión transformante y en la gloria."

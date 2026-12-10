@@ -18,7 +18,7 @@ tags: ["resumen", "siete_palabras_de_cristo", "envidia", "comunismo", "juicio_te
 - [[juicio_temerario]] — la envidia como fuente de juicios falsos
 - [[misericordia]] — la piedad como remedio
 - [[detracción]] — la maledicencia nacida de la envidia
-- [[cuerpo_místico_de_cristo]] — la compasión por los miembros que sufren
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la compasión por los miembros que sufren
 - [[esperanza]] — la fe en la justicia futura como dique de la envidia
 - [[providencia]] — «God knows best what to do with His power»
 

@@ -16,7 +16,7 @@ tags: ["resumen", "cuaresma", "liderazgo", "sacramentos", "san_agustín", "donat
 - [[hipocresía]] — predicar sin practicar
 - [[agustín_de_hipona]] — respuesta a los donatistas
 - [[donatismo]] — la pureza del ministro y la validez
-- [[validez_de_los_sacramentos]] — no depende de la santidad personal
+- [[ex_opere_operato]] — no depende de la santidad personal
 - [[humildad]] — «el mayor entre vosotros sea vuestro siervo»
 
 ## Contenido

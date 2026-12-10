@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Vicio
+aliases: ["vicios"]
 tags: ["moral"]
 
 timestamp: 2026-05-22

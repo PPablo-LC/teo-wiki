@@ -28,7 +28,7 @@ libertad; su crisis moderna es la ideología de la autoinvención.
   ([[trinidad]]): el yo no se cierra sino que se encuentra en la donación;
   la identidad cristiana es bautismal: «ya no vivo yo, es Cristo quien vive
   en mí» (Gal 2,20): la identidad se define por la pertenencia a Cristo.
-- **Crisis contemporánea**: la [[cultura_de_la_autoinvención]] — «yo quiero,
+- **Crisis contemporánea**: la [[cultura_de_la_autoinvencion]] — «yo quiero,
   yo elijo» — sustituye el dato por el proyecto; el cuerpo se vuelve
   materia moldeable; la [[ideología_de_género]] separa sexo e identidad. La
   respuesta cristiana no es esencialismo estático sino verdad amorosa:
@@ -47,13 +47,13 @@ libertad; su crisis moderna es la ideología de la autoinvención.
 ## Relaciones doctrinales
 
 [[persona_humana]], [[imagen_de_dios]], [[filiación_divina]],
-[[creacionismo_alma|creación del alma]], [[dignidad_humana]], [[cultura_de_la_autoinvención]],
+[[creacionismo_alma|creación del alma]], [[dignidad_humana]], [[cultura_de_la_autoinvencion]],
 [[ideología_de_género]], [[vocación]], [[identidad_cristiana]], [[trinidad]]
 
 ## Ver también
 
 [[persona_humana]], [[imagen_de_dios]], [[filiación_divina]],
-[[dignidad_humana]], [[cultura_de_la_autoinvención]], [[identidad_cristiana]],
+[[dignidad_humana]], [[cultura_de_la_autoinvencion]], [[identidad_cristiana]],
 [[vocación]], [[trinidad]]
 
 ## Perspectivas por fuente

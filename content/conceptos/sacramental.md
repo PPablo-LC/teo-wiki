@@ -36,11 +36,11 @@ No se encuentra un tratamiento específico de los sacramentales en las secciones
 
 ## Relaciones doctrinales
 
-Se relaciona con [[sacramentos]], [[liturgia]], [[sacerdocio_bautismal]], [[bendición]], [[piedad_popular]], [[agua_bendita]]
+Se relaciona con [[sacramento|sacramentos]], [[liturgia]], [[sacerdocio_bautismal]], [[bendición]], [[piedad_popular]], [[agua_bendita]]
 
 ## Ver también
 
-[[sacramentos]], [[sacramental]], [[piedad_popular]]
+[[sacramento|sacramentos]], [[sacramental]], [[piedad_popular]]
 
 ## Referencias
 

@@ -15,7 +15,7 @@ tags: ["resumen", "evangelization and culture - 21"]
 - [[democracia]] — sistema de gobierno basado en la tensión entre libertad, deberes y virtud ciudadana
 - [[derechos_inalienables]] — derechos concedidos por el Creador, no por el gobierno
 - [[bien_común]] — fin de la sociedad que requiere virtud y autodisciplina ciudadana
-- [[ley_moral_natural]] — fundamento de los derechos y de la autoregulación ciudadana
+- [[ley_natural|ley_moral_natural]] — fundamento de los derechos y de la autoregulación ciudadana
 - [[justicia]] — virtud que la democracia debe promover y que requiere ciudadanos virtuosos
 - [[iglesia_y_estado]] — la Iglesia no gobierna, pero sí proporciona el contexto moral para la actividad política
 - [[dignidad_humana]] — base de la democracia, otorgada por el Creador

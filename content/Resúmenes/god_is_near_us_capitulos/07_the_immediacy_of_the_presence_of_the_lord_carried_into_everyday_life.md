@@ -22,7 +22,7 @@ tags: ["resumen", "god is near us capitulos"]
 - [[conciencia_moral]] — la adoración educa para la sensibilidad de la conciencia
 - [[santo]] — el carácter sagrado de la Eucaristía
 - [[iglesia]] — unidad de todos los obispos, cadena de imposición de manos
-- [[cuerpo_místico_de_cristo]] — los sacramentos nos incorporan
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — los sacramentos nos incorporan
 - [[oración]] — adoración como oración de doble dirección
 - [[caridad]] — la adoración es educación en el amor activo al prójimo
 - [[liturgia]] — la misa crismal

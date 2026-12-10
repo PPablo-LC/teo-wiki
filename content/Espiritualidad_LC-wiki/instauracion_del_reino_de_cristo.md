@@ -73,7 +73,7 @@ La insistencia en «permitir» es teológicamente exacta: la instauración no es
 
 ## Relaciones doctrinales
 
-La instauración del Reino de Cristo se funda en el [[senorio_de_cristo]] y en [[cristo_rey]], y se ordena al [[reino_de_dios]]. Se vincula con la [[evangelización]], el [[apostolado_seglar]] y la [[evangelización_de_la_cultura]], y con la [[doctrina_social_de_la_iglesia]] y la [[santificación_del_mundo]]. Supone el [[cristocentrismo]] legionario y la [[formación_integral]], y se verifica en la [[configuración_con_cristo]] y la [[caridad_apostólica]].
+La instauración del Reino de Cristo se funda en el [[senorio_de_cristo]] y en [[cristo_rey]], y se ordena al [[reino_de_dios]]. Se vincula con la [[evangelización]], el [[apostolado_seglar]] y la [[evangelización_de_la_cultura]], y con la [[doctrina_social_de_la_iglesia]] y la [[santificación_del_mundo]]. Supone el [[cristocentrismo]] legionario y la [[formación_integral]], y se verifica en la [[configuración_con_cristo]] y la [[caridad_apostolica]].
 
 ## Ver también
 

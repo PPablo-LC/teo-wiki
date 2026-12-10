@@ -52,11 +52,11 @@ Cristo, como Cabeza de la Iglesia, es el Nuevo Adán que restaura todo el géner
 
 ## Relaciones doctrinales
 
-El Nuevo Adán se relaciona con [[adán]] como tipo y antitipo, con la [[redención]] como obra restauradora, con la [[iglesia_cuerpo_místico]] como Cabeza de la humanidad redimida, con [[virgen_maría]] como nueva Eva, con el [[bautismo]] como incorporación al Nuevo Adán, y con la [[encarnación]] que hace posible esta nueva cabeza de la humanidad.
+El Nuevo Adán se relaciona con [[adán]] como tipo y antitipo, con la [[redención]] como obra restauradora, con la [[cuerpo_místico|iglesia_cuerpo_místico]] como Cabeza de la humanidad redimida, con [[virgen_maría]] como nueva Eva, con el [[bautismo]] como incorporación al Nuevo Adán, y con la [[encarnación]] que hace posible esta nueva cabeza de la humanidad.
 
 ## Ver también
 
-[[adán]], [[redención]], [[iglesia_cuerpo_místico]], [[encarnación]], [[virgen_maría]], [[pecado_original]], [[justificación]], [[hombre]]
+[[adán]], [[redención]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[encarnación]], [[virgen_maría]], [[pecado_original]], [[justificación]], [[hombre]]
 
 ## Referencias
 

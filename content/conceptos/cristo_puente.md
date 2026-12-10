@@ -73,7 +73,7 @@ Los artículos sobre la oración de *Evangelization & Culture* n.º 23 presentan
 
 ## Relaciones doctrinales
 
-La imagen se apoya en la [[cristología]] y en la [[encarnación]], y expresa la [[mediación_de_cristo]] y el [[misterio_pascual]]. Se vincula con la [[sangre_de_cristo]], el [[cuerpo_místico_de_cristo]] y la [[caridad]], y con las vías de la vida espiritual: [[vía_purgativa]], [[vía_iluminativa]] y [[vía_unitiva]]. Tiene afinidad con la [[noche_oscura|noche oscura del alma]] —la purificación del amor interesado— y con la [[epektasis]] de Gregorio de Nisa. En el orden práctico, se ordena al [[servicio_al_prójimo]] y a la [[caridad_bien_ordenada]].
+La imagen se apoya en la [[cristología]] y en la [[encarnación]], y expresa la [[mediación_de_cristo]] y el [[misterio_pascual]]. Se vincula con la [[sangre_de_cristo]], el [[cuerpo_místico|cuerpo_místico_de_cristo]] y la [[caridad]], y con las vías de la vida espiritual: [[vía_purgativa]], [[vía_iluminativa]] y [[vía_unitiva]]. Tiene afinidad con la [[noche_oscura|noche oscura del alma]] —la purificación del amor interesado— y con la [[epektasis]] de Gregorio de Nisa. En el orden práctico, se ordena al [[servicio_al_prójimo]] y a la [[caridad_bien_ordenada]].
 
 ## Ver también
 

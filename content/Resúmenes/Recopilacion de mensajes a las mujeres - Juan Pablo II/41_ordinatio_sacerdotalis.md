@@ -16,7 +16,7 @@ tags: ["resumen", "recopilacion de mensajes a las mujeres - juan pablo ii"]
 - [[ordenación_sacerdotal]] — no admisión de las mujeres, doctrina *definitive tenenda*
 - [[depósito_de_la_fe]] — doctrina propuesta infaliblemente por el Magisterio ordinario universal
 - [[constitución_divina_de_la_Iglesia]] — doctrina que atañe a la constitución misma de la Iglesia
-- [[magisterio]] — ministerio de confirmar en la fe (Lc 22, 32)
+- [[magisterio_de_la_iglesia|magisterio]] — ministerio de confirmar en la fe (Lc 22, 32)
 - [[sagrada_Escritura_y_Tradición]] — interdependencia esencial en la transmisión del Evangelio
 - [[Inter_insigniores]] — Declaración de la Congregación para la Doctrina de la Fe (1976)
 - [[sacerdocio_común_y_ministerial]] — servicio y sacrificio unido a Cristo

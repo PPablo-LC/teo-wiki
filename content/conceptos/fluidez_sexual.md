@@ -192,7 +192,7 @@ fluidez del deseo autoriza a leer el cuerpo como materia indiferente.
 
 Se relaciona con la **[[identidad_sexual]]**, la **[[atracción_por_el_mismo_sexo]]**,
 el **[[apego]]** y la **[[identidad]]**; su lectura correcta depende de la
-**[[antropología_cristiana]]**, la **[[ley_moral_natural]]** y la
+**[[antropología_cristiana]]**, la **[[ley_natural|ley_moral_natural]]** y la
 **[[libertad_humana]]**; se ordena a la **[[castidad]]**, a la
 **[[templanza]]** y al **[[acompañamiento_pastoral]]**; su contexto cultural
 es la **[[revolución_sexual]]** y su forma ideológica, la
@@ -202,7 +202,7 @@ es la **[[revolución_sexual]]** y su forma ideológica, la
 
 [[identidad_sexual]] [[atracción_por_el_mismo_sexo]] [[apego]]
 [[castidad]] [[templanza]] [[concupiscencia]] [[libertad_humana]]
-[[ley_moral_natural]] [[antropología_cristiana]] [[ideología_de_género]]
+[[ley_natural|ley_moral_natural]] [[antropología_cristiana]] [[ideología_de_género]]
 [[significado_esponsal_del_cuerpo]] [[teología_del_cuerpo]]
 [[acompañamiento_pastoral]] [[timothy_g_lock]] [[desorden_objetivo]]
 [[homosexualidad]]

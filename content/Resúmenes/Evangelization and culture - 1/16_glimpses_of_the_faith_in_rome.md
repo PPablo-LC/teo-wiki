@@ -14,7 +14,7 @@ tags: ["resumen", "evangelization_and_culture", "arte"]
 
 - [[arte]] — el arte cristiano primitivo como lenguaje de traducción del Verbo
 - [[encarnación]] — la encarnación como modelo del arte que hace perceptible lo divino
-- [[misticismoCristiano]] — la Iglesia como Cuerpo Místico de Cristo
+- [[cuerpo_místico|misticismo cristiano]] — la Iglesia como Cuerpo Místico de Cristo
 
 ## Contenido
 

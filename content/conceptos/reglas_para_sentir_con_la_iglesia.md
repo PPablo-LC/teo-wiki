@@ -51,11 +51,11 @@ Las **Reglas para sentir con la Iglesia** son el conjunto de reglas con que se c
 
 ## Relaciones doctrinales
 
-Se comprende en relación con los [[ejercicios_espirituales]], [[san_ignacio_de_loyola]], el [[discernimiento_espiritual]], la [[exterioridad_religiosa]], la [[contrarreforma]], la [[iglesia]], el [[magisterio]] y la [[obediencia]]. Se vincula también con la [[fidelidad]] y con la formación de la [[conciencia]]; el artículo sobre la [[escrupulosidad]] las cita como lectura recomendada.
+Se comprende en relación con los [[ejercicios_espirituales]], [[san_ignacio_de_loyola]], el [[discernimiento_espiritual]], la [[exterioridad_religiosa]], la [[contrarreforma]], la [[iglesia]], el [[magisterio_de_la_iglesia|magisterio]] y la [[obediencia]]. Se vincula también con la [[fidelidad]] y con la formación de la [[conciencia]]; el artículo sobre la [[escrupulosidad]] las cita como lectura recomendada.
 
 ## Ver también
 
-[[ejercicios_espirituales]], [[san_ignacio_de_loyola]], [[discernimiento_espiritual]], [[exterioridad_religiosa]], [[contrarreforma]], [[magisterio]], [[obediencia]]
+[[ejercicios_espirituales]], [[san_ignacio_de_loyola]], [[discernimiento_espiritual]], [[exterioridad_religiosa]], [[contrarreforma]], [[magisterio_de_la_iglesia|magisterio]], [[obediencia]]
 
 ## Referencias
 

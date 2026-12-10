@@ -55,7 +55,7 @@ Sobre el conflicto posterior, explica que los cristianos «estaban muy divididos
 
 ## Relaciones doctrinales
 
-Los concilios cristológicos definen la [[unión_hipostática]], la [[encarnación]] y la [[comunicación_de_idiomas]]; sostienen la [[redención_de_cristo]] (solo un Salvador verdadero hombre puede redimir) y el título de [[theotokos]]; se ordenan a la [[cristología]] y a la [[soteriología]], y se reciben en la [[tradición]] y en el [[magisterio]].
+Los concilios cristológicos definen la [[unión_hipostática]], la [[encarnación]] y la [[comunicación_de_idiomas]]; sostienen la [[redencion_de_cristo]] (solo un Salvador verdadero hombre puede redimir) y el título de [[theotokos]]; se ordenan a la [[cristología]] y a la [[soteriología]], y se reciben en la [[tradición]] y en el [[magisterio_de_la_iglesia|magisterio]].
 
 ## Ver también
 

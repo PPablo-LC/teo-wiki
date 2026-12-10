@@ -17,7 +17,7 @@ tags: ["resumen", "cuaresma", "ley", "moisés", "bienaventuranza", "felicidad"]
 - [[nuevo_moisés]] — Jesús promulga la Ley definitiva (forward reference)
 - [[bienaventuranza]] — «Bienaventurados», la primera palabra del Legislador
 - [[felicidad]] — la Ley como modelo de vida que hace feliz
-- [[mandamiento]] — «no pasará una sola letra de la Ley»
+- [[mandamientos]] — «no pasará una sola letra de la Ley»
 
 ## Contenido
 

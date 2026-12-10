@@ -41,13 +41,13 @@ Santo Tomás indica que la facilidad para obrar puede entenderse de dos maneras:
 - [[gracia_santificante]] — Cuyo aumento es seguido por el de las virtudes infusas
 - [[obras_buenas]] — Fortalecen el hábito ya existente
 - [[oración]] — La Escritura enseña a pedir las virtudes
-- [[sacramentos]] — Alimentan, fortalecen y expresan la fe
+- [[sacramento|sacramentos]] — Alimentan, fortalecen y expresan la fe
 - [[caridad]] — A cuyo ejercicio disponen los sacramentos
 - [[complementariedad_de_virtudes_infusas_y_adquiridas]] — Relación con la virtud adquirida en el crecimiento
 
 ## Ver también
 
-[[virtudes_infusas]], [[virtudes_morales_infusas]], [[gracia_santificante]], [[obras_buenas]], [[oración]], [[sacramentos]], [[caridad]], [[complementariedad_de_virtudes_infusas_y_adquiridas]]
+[[virtudes_infusas]], [[virtudes_morales_infusas]], [[gracia_santificante]], [[obras_buenas]], [[oración]], [[sacramento|sacramentos]], [[caridad]], [[complementariedad_de_virtudes_infusas_y_adquiridas]]
 
 ## Referencias
 

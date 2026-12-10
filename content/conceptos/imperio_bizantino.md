@@ -48,13 +48,13 @@ tentación permanente de la intromisión imperial en lo eclesiástico: el
 
 ## Relaciones doctrinales
 
-[[cesaropapismo]], [[justiniano_i]], [[iconos]], [[cisma_de_1054]],
+[[cesaropapismo]], [[justiniano_i]], [[iconos]], [[cisma_de_oriente|cisma_de_1054]],
 [[concilio_ecuménico]], [[cristología]], [[iglesia_y_estado]],
 [[cristianos_de_oriente]]
 
 ## Ver también
 
-[[cesaropapismo]], [[justiniano_i]], [[iconos]], [[cisma_de_1054]],
+[[cesaropapismo]], [[justiniano_i]], [[iconos]], [[cisma_de_oriente|cisma_de_1054]],
 [[concilio_ecuménico]], [[cristianos_de_oriente]], [[iglesia_y_estado]]
 
 ## Referencias

@@ -17,7 +17,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[esperanza]] — «en la esperanza hemos sido salvados» (Rom 8, 24)
 - [[vanidad]] — la creación sujeta a la vanidad (Rom 8, 20)
 - [[gemido_de_la_creación]] — los dolores de parto del cosmos (Rom 8, 22)
--[[libertad_de_los_hijos_de_dios]] — la libertad de gloria (Rom 8, 19-21)
+-[[libertad_cristiana]] — la libertad de gloria (Rom 8, 19-21)
 - [[antropología_cristiana]] — la dimensión antropológica de la redención
 - [[dimensión_cósmica]] — la redención del mundo
 - [[salvación]] — la salvación ya realizada en Cristo
@@ -25,7 +25,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[resurrección]] — la redención del aleyard expresada en la resurrección
 - [[victoria_sobre_el_pecado]] — la esperanza de «cada día»
 - [[venzaer_el_mal_con_el_bien]] — la vida cristiana cotidiana (Rom 12, 21)
-- [[dignidad]] — la dignidad del ser humano y el significado nupcial
+- [[dignidad_humana|dignidad]] — la dignidad del ser humano y el significado nupcial
 - [[vocación]] — la altísima vocación del hombre (GS 22)
 - [[misterio_de_la_redención]] — el fundamento definitivo
 

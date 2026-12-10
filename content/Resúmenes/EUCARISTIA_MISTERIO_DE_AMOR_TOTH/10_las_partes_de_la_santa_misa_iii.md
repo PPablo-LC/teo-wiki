@@ -13,11 +13,11 @@ tags: ["resumen", "eucaristia misterio de amor toth"]
 ## Conceptos básicos referenciados
 
 - [[consagración]] — «en este momento se cifra toda la misa»
-- [[elevación]] — la Hostia alzada como súplica «por amor a tu Hijo»
+- [[elevacion]] — la Hostia alzada como súplica «por amor a tu Hijo»
 - [[transubstanciación]] — la Hostia transformada y el hombre viejo transformado
 - [[memento de los difuntos]] — «los que se durmieron en la esperanza de tu resurrección»
 - [[padre_nuestro]] — bendición de mesa cristiana
-- [[rito de la paz]] · [[fracción del pan]] · [[ite missa est]] — comunión y envío
+- [[rito de la paz]] · [[fraccion_del_pan]] · [[ite_missa_est]] — comunión y envío
 
 ## Contenido
 

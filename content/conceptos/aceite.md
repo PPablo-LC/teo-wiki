@@ -32,7 +32,7 @@ El olivo reverdeciente es símbolo del justo bendecido y de la sabiduría divina
 [[unción]], [[unción_de_los_enfermos]], [[espíritu_santo]], [[vino]], [[confirmación]]
 
 ## Ver también
-[[gracia]], [[sacramentos]], [[mesías]]
+[[gracia]], [[sacramento|sacramentos]], [[mesías]]
 
 ## Referencias
 - [VocTeoBib, «Aceite»]

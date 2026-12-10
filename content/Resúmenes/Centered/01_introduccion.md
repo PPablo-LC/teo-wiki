@@ -11,7 +11,7 @@ tags: ["espiritualidad", "evangelización", "word_on_fire"]
 
 ## Conceptos básicos referenciados
 
-[[robert_barron]], [[evangelización]], [[catecumenado]], [[espiritualidad]], [[cuerpo_místico_de_cristo]]
+[[robert_barron]], [[evangelización]], [[catecumenado]], [[espiritualidad]], [[cuerpo_místico|cuerpo_místico_de_cristo]]
 
 ## Contenido
 

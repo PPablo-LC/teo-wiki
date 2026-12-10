@@ -13,7 +13,7 @@ tags: ["resumen", "cristologia", "catequesis", "juan_pablo_ii", "ley", "autorida
 ## Conceptos básicos referenciados
 
 - [[ley_divina]] — Autoridad de Jesús sobre la Ley
-- [[sermón_montaña]] — Perfeccionamiento de la Ley
+- [[sermón_de_la_montaña]] — Perfeccionamiento de la Ley
 - [[justicia_superior]] — Más allá de escribas y fariseos
 - [[mandamiento_del_amor]] — Síntesis de la nueva Ley
 

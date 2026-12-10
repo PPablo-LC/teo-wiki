@@ -1,6 +1,7 @@
 ---
 type: Concepto
 title: "Límite"
+aliases: ["limites", "límites"]
 description: "El límite de la condición humana: lugar donde emerge la pregunta por el sentido. La ironía que lo reconoce, la aceptación de la distancia y la esperanza ante la insuficiencia."
 tags:
   - antropología_cristiana

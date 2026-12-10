@@ -37,7 +37,7 @@ En Tenerife (12 de junio), en el encuentro con migrantes del centro Las Raíces 
 
 ## Relaciones doctrinales
 
-Se relaciona con [[migrantes]], [[refugiados]], [[dignidad_humana]], [[justicia_social]], [[desarrollo_integral]], [[bien_común]], [[acogida]], [[integración]], [[tráfico_de_personas]]
+Se relaciona con [[migrantes]], [[refugiados]], [[dignidad_humana]], [[justicia_social]], [[desarrollo_integral]], [[bien_común]], [[acogida]], [[migrantes|integración]], [[tráfico_de_personas]]
 
 ## Ver también
 

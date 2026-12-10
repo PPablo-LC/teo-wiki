@@ -24,7 +24,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[procreación]] — la renovación de la existencia mediante la procreación
 - [[vergüenza]] — el nacimiento de la vergüenza tras la pérdida de la inocencia
 - [[don]] — el don desinteresado del uno al otro
-- [[hermanos]] — varón y mujer como hermano y hermana en la misma humanidad
+- [[hermano]] — varón y mujer como hermano y hermana en la misma humanidad
 - [[subjetividad]] — el hombre y la mujer que crecen como personas-sujetos
 - [[soledad_originaria]] — la soledad penetrada y ampliada por el don del otro
 - [[teología_del_cuerpo]] — la teología del cuerpo construida «desde el principio»

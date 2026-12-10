@@ -15,7 +15,7 @@ tags: ["resumen", "evangelization and culture - 14"]
 - [[liturgia]] — el estudio de la liturgia como clave del arte y la arquitectura sagrada
 - [[belleza]] — la belleza como revelación del ser de Dios, «el esplendor de la verdad» (Juan Pablo II)
 - [[vía_de_la_belleza]] — el camino de la belleza formulado por Benedicto XVI
-- [[sacramentos]] — la economía sacramental: encuentro con Cristo en los sacramentos
+- [[sacramento|sacramentos]] — la economía sacramental: encuentro con Cristo en los sacramentos
 - [[cuerpo_místico]] — la iglesia-edificio como signo principal del Cuerpo Místico
 - [[renovación_litúrgica]] — la renovación de la Iglesia conforme al Concilio Vaticano II
 - [[tradición]] — la doble realidad de la tradición: estable y a la vez viva y en progreso
@@ -31,7 +31,7 @@ Conversación entre Robert Mixa, Fellow de Word on Fire para la Educación Cató
 
 ### Del porqué al qué: el estudio de la teología litúrgica
 
-Raia, arquitecto de formación, quiso descubrir «el porqué detrás del qué»: la responsabilidad de hacer bien la obra le llevó a comprender que la clave de una renovación exitosa de las artes sagradas era la aprehensión de la tradición y de los principios teológicos subyacentes, no la copia de elementos estilísticos. Estudió en el Liturgical Institute de la Universidad de St. Mary of the Lake / Mundelein Seminary, el único lugar que ofrecía un estudio práctico, basado en los ritos, de la teología sacramental con un componente estético integral. Allí se cruzó con las ideas de Mons. Barron (entonces rector) y con el «camino de la belleza» de Benedicto XVI. Distingue el estudio de la liturgia como encuentro con Cristo en los [[sacramentos]] de la mera «liturgiología», es decir, del acercamiento por la mecánica o la historia del culto.
+Raia, arquitecto de formación, quiso descubrir «el porqué detrás del qué»: la responsabilidad de hacer bien la obra le llevó a comprender que la clave de una renovación exitosa de las artes sagradas era la aprehensión de la tradición y de los principios teológicos subyacentes, no la copia de elementos estilísticos. Estudió en el Liturgical Institute de la Universidad de St. Mary of the Lake / Mundelein Seminary, el único lugar que ofrecía un estudio práctico, basado en los ritos, de la teología sacramental con un componente estético integral. Allí se cruzó con las ideas de Mons. Barron (entonces rector) y con el «camino de la belleza» de Benedicto XVI. Distingue el estudio de la liturgia como encuentro con Cristo en los [[sacramento|sacramentos]] de la mera «liturgiología», es decir, del acercamiento por la mecánica o la historia del culto.
 
 ### Principios aprendidos
 

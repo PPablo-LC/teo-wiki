@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Protección de menores"
+aliases: ["política_de_ambientes_seguros", "politica_de_ambientes_seguros"]
 description: "Deber eclesial integral de tutela de menores y personas vulnerables: prevención, formación, normas de conducta, denuncia y sanación de las víctimas."
 tags: [protección_de_menores, derecho_canónico, moral, abuso_sexual_de_menores]
 timestamp: 2026-09-23
@@ -34,7 +35,7 @@ Conjunto de deberes jurídicos, formativos y pastorales por los que la Iglesia g
 
 ## Ver también
 
-[[abuso_sexual_de_menores]], [[ambientes_seguros]], [[abuso_de_autoridad]], [[justicia_restaurativa]], [[proteger_y_sanar]], [[servicio_de_acompañamiento]], [[derechos_de_la_víctima]], [[Vos_estis_lux_mundi]], [[como_una_madre_amorosa]]
+[[abuso_sexual_de_menores]], [[ambientes_seguros]], [[abuso_de_autoridad]], [[justicia_restaurativa]], [[proteger_y_sanar]], [[servicio_de_acompañamiento]], [[derechos_de_la_víctima]], [[vos_estis_lux_mundi]], [[como_una_madre_amorosa]]
 
 ## Referencias
 

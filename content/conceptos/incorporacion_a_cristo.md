@@ -69,7 +69,7 @@ La doctrina de la incorporación se convierte así en principio de oración: no 
 
 ## Distinciones importantes
 
-- **Incorporación y adopción filial.** La incorporación a Cristo es el modo concreto de la filiación divina: no somos hijos por naturaleza, sino hijos en el Hijo ([[gracia_de_adopción]]). Ambas realidades son inseparables, pero no idénticas.
+- **Incorporación y adopción filial.** La incorporación a Cristo es el modo concreto de la filiación divina: no somos hijos por naturaleza, sino hijos en el Hijo ([[gracia_de_adopcion]]). Ambas realidades son inseparables, pero no idénticas.
 - **Incorporación e inhabitación trinitaria.** Por la gracia, el alma es templo de la Trinidad; por la incorporación, es miembro de Cristo. La primera nombra la presencia; la segunda, la pertenencia vital.
 - **Incorporación y unión mística.** La incorporación es el fundamento común de todo bautizado; la unión mística es su desarrollo extraordinario en la vía unitiva. Confundirlas llevaría a exigir a todos la experiencia mística o a negar su realidad.
 - **Realidad ontológica y crecimiento moral.** La incorporación es real desde el bautismo, pero crece en intensidad por la gracia y los sacramentos, y puede perderse por el pecado grave.
@@ -77,14 +77,14 @@ La doctrina de la incorporación se convierte así en principio de oración: no 
 
 ## Relaciones doctrinales
 
-La incorporación a Cristo se realiza por el [[bautismo]] y se alimenta en la [[eucaristía]]; supone la [[gracia_santificante]] y la [[inhabitación_trinitaria]], y se despliega en las [[virtudes_infusas]] y los [[dones_del_espíritu_santo]]. Constituye el [[cuerpo_místico_de_cristo]] y realiza el [[cristo_total]]. Se ordena a la [[configuración_con_cristo]], a la [[imitación_de_cristo]] y al [[seguimiento_de_cristo]], y culmina en la [[visión_beatífica]]. En el orden apostólico, funda la [[santificación_del_mundo]] y el [[apostolado_seglar]].
+La incorporación a Cristo se realiza por el [[bautismo]] y se alimenta en la [[eucaristía]]; supone la [[gracia_santificante]] y la [[inhabitación_trinitaria]], y se despliega en las [[virtudes_infusas]] y los [[dones_del_espíritu_santo]]. Constituye el [[cuerpo_místico|cuerpo_místico_de_cristo]] y realiza el [[cristo_total]]. Se ordena a la [[configuración_con_cristo]], a la [[imitación_de_cristo]] y al [[seguimiento_de_cristo]], y culmina en la [[visión_beatífica]]. En el orden apostólico, funda la [[santificación_del_mundo]] y el [[apostolado_seglar]].
 
 ## Ver también
 
 - [[bautismo]]
 - [[gracia_santificante]]
 - [[inhabitación_trinitaria]]
-- [[cuerpo_místico_de_cristo]]
+- [[cuerpo_místico|cuerpo_místico_de_cristo]]
 - [[cristo_total]]
 - [[configuración_con_cristo]]
 - [[eucaristía]]

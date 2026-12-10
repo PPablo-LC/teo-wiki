@@ -321,7 +321,7 @@ abstenerse con dolor humilde —cultivando el deseo de la Eucaristía— que
 ## Ver también
 
 - [[penitencia]]
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
 - [[gracia_santificante]]
 - [[pecado_mortal]]
 - [[pecado_venial]]

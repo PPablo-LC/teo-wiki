@@ -12,7 +12,7 @@ tags: ["resumen", "perche_la_chiesa_capitulos", "eclesiología", "historia_de_la
 
 ## Conceptos básicos referenciados
 
-[[iglesia]], [[comunión_eclesial]], [[concilio]], [[magisterio_de_la_iglesia]], [[unidad_de_la_iglesia]], [[santidad_de_la_iglesia]], [[catolicidad]], [[apostolicidad_de_la_iglesia]], [[tradición]], [[iglesia_pueblo_de_dios]], [[cuerpo_místico_de_cristo]], [[libertad_religiosa]], [[libertad_humana]], [[perché_la_chiesa]]
+[[iglesia]], [[comunión_eclesial]], [[concilio]], [[magisterio_de_la_iglesia]], [[unidad_de_la_iglesia]], [[santidad_de_la_iglesia]], [[catolicidad]], [[apostolicidad_de_la_iglesia]], [[tradición]], [[iglesia_pueblo_de_dios]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[libertad_religiosa]], [[libertad_humana]], [[perché_la_chiesa]]
 
 ## Contenido
 

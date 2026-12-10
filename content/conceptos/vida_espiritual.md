@@ -27,7 +27,7 @@ Toda la obra Teología de la Perfección Cristiana es un tratado completo de la 
 
 ## Relaciones doctrinales
 
-La vida espiritual supone la [[vida_sobrenatural]], se alimenta de la [[gracia]] y los [[sacramentos]], se perfecciona por la [[ascética]] y culmina en la [[mística]].
+La vida espiritual supone la [[vida_sobrenatural]], se alimenta de la [[gracia]] y los [[sacramento|sacramentos]], se perfecciona por la [[ascética]] y culmina en la [[mística]].
 
 
 ## Analizado para

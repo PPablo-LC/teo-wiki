@@ -34,11 +34,11 @@ El texto describe a Cummings como un hombre de fe católica importante para él.
 
 ## Relaciones doctrinales
 
-Su vida ilustra la acción de la [[providencia_divina]] en las circunstancias ordinarias y la importancia de los [[sacramentos]] (específicamente la [[eucaristía]]) como fuente de fortaleza. Se relaciona con la [[perseverancia]] ante la [[adversidad]] y la idea de que la gracia opera a través de los talentos naturales.
+Su vida ilustra la acción de la [[providencia_divina]] en las circunstancias ordinarias y la importancia de los [[sacramento|sacramentos]] (específicamente la [[eucaristía]]) como fuente de fortaleza. Se relaciona con la [[perseverancia]] ante la [[sufrimiento]] y la idea de que la gracia opera a través de los talentos naturales.
 
 ## Ver también
 
-[[providencia_divina]], [[sacramentos]], [[eucaristía]], [[perseverancia]], [[adversidad]]
+[[providencia_divina]], [[sacramento|sacramentos]], [[eucaristía]], [[perseverancia]], [[sufrimiento]]
 
 ## Referencias
 

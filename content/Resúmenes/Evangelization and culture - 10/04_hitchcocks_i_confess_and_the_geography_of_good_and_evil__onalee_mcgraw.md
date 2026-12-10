@@ -14,7 +14,7 @@ tags: ["resumen", "evangelization and culture - 10"]
 
 - [[alfred_hitchcock]] — director, educado por jesuitas
 - [[sello_de_la_confesión]] — el P. Logan no puede defenderse
-- [[ley_moral_natural]] — «escrita en sus corazones» (Rm 2,15)
+- [[ley_natural|ley_moral_natural]] — «escrita en sus corazones» (Rm 2,15)
 - [[conciencia_moral]] — geografía del bien y del mal
 - [[martirio]] — inocencia que no se defiende
 

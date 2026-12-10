@@ -55,7 +55,7 @@ ha elegido es infinitamente grande y misericordioso».
 
 ## Relaciones doctrinales
 
-[[mujer]], [[paz]], [[judaísmo]], [[martirio]], [[cruz]], [[feminidad]], [[razón_y_fe]], [[conversión]], [[adoración_eucarística]], [[coraje]], [[fortaleza]]
+[[mujer]], [[paz]], [[judaísmo]], [[martirio]], [[cruz]], [[feminidad]], [[fe_y_razón|razón_y_fe]], [[conversión]], [[adoración_eucarística]], [[coraje]], [[fortaleza]]
 
 ## Referencias
 

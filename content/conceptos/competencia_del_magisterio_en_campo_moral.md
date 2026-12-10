@@ -47,13 +47,13 @@ El autor presenta la competencia del magisterio como:
 
 ## Relaciones doctrinales
 
-- [[magisterio]] — El magisterio como autoridad en materia moral
+- [[magisterio_de_la_iglesia|magisterio]] — El magisterio como autoridad en materia moral
 - [[infalibilidad]] — Los límites de la infalibilidad
 - [[conciencia_moral]] — La conciencia debe formarse con el magisterio
 
 ## Ver también
 
-- [[magisterio]]
+- [[magisterio_de_la_iglesia|magisterio]]
 - [[infalibilidad]]
 - [[conciencia_moral]]
 

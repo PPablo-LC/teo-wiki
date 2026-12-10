@@ -20,7 +20,7 @@ tags: ["resumen", "historia de la iglesia - p. antonio rivero l.c", "siglo_xviii
 - [[josefismo]] — Intervencionismo del emperador José II de Austria en la vida de la Iglesia.
 - [[supresión_de_la_compañía_de_jesús]] — Extinción decretada por Clemente XIV en 1773 por presiones borbónicas.
 - [[revolución_francesa]] — Hija legítima de la Ilustración; representó la subida del «tercer estado» y desató una sangrienta persecución contra la Iglesia.
-- [[napoleón_bonaparte]] — General que en 1799 derribó el directorio y arrestó al papa Pío VI.
+- [[napoleón|napoleón bonaparte]] — General que en 1799 derribó el directorio y arrestó al papa Pío VI.
 
 ## INTRODUCCIÓN
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Pruebas de la existencia de Dios
+aliases: ["cinco_vías"]
 tags: ["teología_fundamental", "teología_natural"]
 
 timestamp: 2026-06-21

@@ -16,7 +16,7 @@ tags: ["resumen", "evangelization and culture - 11"]
 - [[infierno]] — la inscripción del Inferno de Dante
 - [[cielo]] — «la tierra no tiene pena que el cielo no pueda curar»
 - [[santa_teresa_de_lisieux]], [[tomás_moro]], [[dante_alighieri]] — voces del número
-- [[sacramentos]] — purificarán; las gracias abrumarán
+- [[sacramento|sacramentos]] — purificarán; las gracias abrumarán
 
 ## Contenido
 

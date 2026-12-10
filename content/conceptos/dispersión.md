@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Dispersión
+aliases: ["diáspora", "diaspora"]
 tags: ["eclesiología"]
 
 timestamp: 2026-06-02
@@ -40,7 +41,7 @@ La dispersión se relaciona con el [[exilio]], la [[misión]] universal de la Ig
 
 ## Ver también
 
-[[exilio]], [[misión]], [[pentecostés]], [[catolicidad]], [[unidad_de_la_iglesia]], [[diáspora]]
+[[exilio]], [[misión]], [[pentecostés]], [[catolicidad]], [[unidad_de_la_iglesia]]
 
 ## Referencias
 

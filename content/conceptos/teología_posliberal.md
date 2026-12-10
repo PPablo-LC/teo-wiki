@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Teología posliberal"
+aliases: ["teología_postliberal"]
 description: "Orientación teológica que, frente al liberalismo experiencial-expresivo, parte de la narración bíblica y de las prácticas de la Iglesia como cultura propia, sin buscar un fundamento universal neutro."
 tags: ["teología_fundamental", "método_teológico", "posliberalismo", "robert_barron"]
 timestamp: "2026-11-30"

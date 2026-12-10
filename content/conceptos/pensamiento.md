@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Pensamiento
+aliases: ["pensamientos"]
 tags: ["ascética", "filosofía"]
 
 timestamp: 2026-06-19

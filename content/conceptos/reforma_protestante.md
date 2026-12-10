@@ -58,7 +58,7 @@ La Reforma produjo la fragmentación permanente de la cristiandad occidental, la
 
 ## Relaciones doctrinales
 
-La Reforma se relaciona estrechamente con la [[contrarreforma]], el [[humanismo]], el [[concilio_de_trento]], la [[justificación]], los [[sacramentos]], el [[papado]] y la [[autoridad_del_magisterio]]. Las guerras de religión son consecuencia directa de la ruptura de la unidad cristiana.
+La Reforma se relaciona estrechamente con la [[contrarreforma]], el [[humanismo]], el [[concilio_de_trento]], la [[justificación]], los [[sacramento|sacramentos]], el [[papado]] y la [[autoridad_del_magisterio]]. Las guerras de religión son consecuencia directa de la ruptura de la unidad cristiana.
 
 ## Ver también
 

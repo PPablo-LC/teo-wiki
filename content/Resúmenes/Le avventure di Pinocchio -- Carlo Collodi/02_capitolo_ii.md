@@ -12,7 +12,7 @@ tags: ["resumen", "pinocchio", "geppetto", "creación"]
 
 ## Conceptos básicos referenciados en esta obra
 
-- [[pinocchio]] — Geppetto fabricará el marioneta a partir de esta madera.
+- [[pinocho|pinocchio]] — Geppetto fabricará el marioneta a partir de esta madera.
 - [[geppetto]] — El viejo carpintero que será el padre de Pinocho.
 
 ## Contenido

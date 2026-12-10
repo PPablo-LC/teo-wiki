@@ -19,7 +19,7 @@ No se trata de una denominación honorífica, sino de una realidad ontológica: 
 
 ## Desarrollo doctrinal
 
-La filiación divina es el don más excelente de la gracia, por el cual el hombre es elevado al orden sobrenatural y constituido hijo de Dios en Cristo. No es una filiación natural como la del Verbo, sino adoptiva, aunque real y verdadera. Por ella el cristiano participa de la naturaleza divina (2 Pe 1,4) y puede llamar a Dios «[[abba|Abba]], Padre» (Rm 8,15). Esta condición filial es el fundamento de toda la vida moral y espiritual del creyente, que debe vivir como hijo de Dios en todo momento.
+La filiación divina es el don más excelente de la gracia, por el cual el hombre es elevado al orden sobrenatural y constituido hijo de Dios en Cristo. No es una filiación natural como la del Verbo, sino adoptiva, aunque real y verdadera. Por ella el cristiano participa de la naturaleza divina (2 Pe 1,4) y puede llamar a Dios «[[abbá|Abba]], Padre» (Rm 8,15). Esta condición filial es el fundamento de toda la vida moral y espiritual del creyente, que debe vivir como hijo de Dios en todo momento.
 
 La filiación divina no es simplemente una denominación honorífica, sino una realidad ontológica que transforma la naturaleza del bautizado. Mediante la gracia santificante, el cristiano participa realmente de la naturaleza divina (cf. 2 P 1,4) y se convierte en coheredero con Cristo.
 

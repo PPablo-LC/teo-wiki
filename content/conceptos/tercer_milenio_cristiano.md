@@ -39,7 +39,7 @@ En el Capítulo XXXV, el libro concluye con una exhortación a entrar en la espe
 
 ## Relaciones doctrinales
 
-[[nueva_evangelización]], [[concilio_vaticano_ii]], [[esperanza_cristiana]], [[magisterio]], [[iglesia]], [[tercer_milenio]]
+[[nueva_evangelización]], [[concilio_vaticano_ii]], [[esperanza_cristiana]], [[magisterio_de_la_iglesia|magisterio]], [[iglesia]], [[tercer_milenio]]
 
 ## Referencias
 

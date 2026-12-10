@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Vida eremítica
+aliases: ["anacorétismo"]
 tags: ["vida_consagrada", "espiritualidad"]
 timestamp: 2026-06-28
 description: "La vida eremítica es una forma de vida consagrada en la que el fiel, separado del mundo, se dedica a la oración, la penitencia y la búsqueda exclusiva de Dios en la soledad."

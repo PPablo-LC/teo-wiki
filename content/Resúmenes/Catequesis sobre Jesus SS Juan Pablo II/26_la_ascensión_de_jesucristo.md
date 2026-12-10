@@ -13,7 +13,7 @@ tags: ["resumen", "catequesis sobre jesus ss juan pablo ii"]
 ## Conceptos básicos referenciados
 
 - [[ascensión_de_cristo]] — retorno al Padre que completa la misión terrena del Hijo de Dios
-- [[señorío_de_cristo]] — el ascendido «se sentó a la diestra de Dios», participando de su poder real
+- [[senorio_de_cristo]] — el ascendido «se sentó a la diestra de Dios», participando de su poder real
 - [[salvación]] — la ascensión culmina la economía de la salvación y abre al hombre la casa del Padre
 - [[revelación]] — anuncio profético de la ascensión y manifestación del misterio trinitario
 - [[resurrección_de_jesucristo]] — presupuesto y punto de partida del misterio de la ascensión

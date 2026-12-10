@@ -94,11 +94,11 @@ Juan Pablo II expresa el esfuerzo por la reunificación según la oración de Cr
 
 ## Relaciones doctrinales
 
-El ecumenismo se conecta con la [[iglesia_cuerpo_místico]] (unidad del Cuerpo de Cristo), con la [[eucaristía]] (sacramento de la unidad), con la [[oración]] (oración por la unidad), con el [[concilio_vaticano_ii]] (que impulsó el movimiento ecuménico) y con el [[magisterio_de_la_iglesia]].
+El ecumenismo se conecta con la [[cuerpo_místico|iglesia_cuerpo_místico]] (unidad del Cuerpo de Cristo), con la [[eucaristía]] (sacramento de la unidad), con la [[oración]] (oración por la unidad), con el [[concilio_vaticano_ii]] (que impulsó el movimiento ecuménico) y con el [[magisterio_de_la_iglesia]].
 
 ## Ver también
 
-[[iglesia_cuerpo_místico]], [[eucaristía]], [[concilio_vaticano_ii]], [[magisterio_de_la_iglesia]], [[oración]]
+[[cuerpo_místico|iglesia_cuerpo_místico]], [[eucaristía]], [[concilio_vaticano_ii]], [[magisterio_de_la_iglesia]], [[oración]]
 
 ## Referencias
 

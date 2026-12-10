@@ -12,7 +12,7 @@ tags: ["resumen", "saint thomas aquinas capitulos"]
 
 ## Conceptos básicos referenciados
 
-- [[sacramentos]] — signos que santifican; causalidad instrumental
+- [[sacramento|sacramentos]] — signos que santifican; causalidad instrumental
 - [[signo]] — palabra y símbolo
 - [[justificación]] — remisión del pecado y vida nueva
 - [[eucaristía]] — el sacramento principal

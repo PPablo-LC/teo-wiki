@@ -16,7 +16,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[impecabilidad]] — nadie puede alcanzar en esta vida un grado tal de perfección que sea absolutamente impecable
 - [[gracia]] — el alma necesita la luz de gloria para ver a Dios
 - [[visión_beatífica]] — no se puede alcanzar la beatitud final en esta vida
-- [[virtudes]] — no son licenciadas las virtudes en el alma perfecta
+- [[virtud|virtudes]] — no son licenciadas las virtudes en el alma perfecta
 - [[obediencia]] — los perfectos no están exentos de la obediencia humana y de los preceptos de la Iglesia
 - [[ayuno]] — los perfectos no quedan dispensados del ayuno y la oración
 - [[eucaristía]] — reverencia debida al cuerpo de Jesucristo en la elevación

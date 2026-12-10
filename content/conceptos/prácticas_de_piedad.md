@@ -22,7 +22,7 @@ Para mantener la continua intimidad con Dios es conveniente dedicar ratos concre
 
 ### Según Elegidos en Cristo para ser santos (Ele_Xto_Stos)
 
-Las prácticas de piedad recomendadas por los distintos autores coinciden en algunos elementos esenciales: 1) la [[oración]] litúrgica y los [[sacramentos]]; 2) la lectura y la [[meditación]] de la Sagrada Escritura, de libros espirituales y de la vida de los santos; 3) la práctica metódica de la meditación y de la oración mental (Santa Teresa de Jesús: «No es otra cosa oración mental, a mi parecer, sino tratar de amistad, estando muchas veces tratando a solas con quien sabemos nos ama», *Libro de la Vida*, cap. 8, 5); 4) la oración vocal; 5) los exámenes de conciencia (Ele_Xto_Stos, Cap. III, §4c).
+Las prácticas de piedad recomendadas por los distintos autores coinciden en algunos elementos esenciales: 1) la [[oración]] litúrgica y los [[sacramento|sacramentos]]; 2) la lectura y la [[meditación]] de la Sagrada Escritura, de libros espirituales y de la vida de los santos; 3) la práctica metódica de la meditación y de la oración mental (Santa Teresa de Jesús: «No es otra cosa oración mental, a mi parecer, sino tratar de amistad, estando muchas veces tratando a solas con quien sabemos nos ama», *Libro de la Vida*, cap. 8, 5); 4) la oración vocal; 5) los exámenes de conciencia (Ele_Xto_Stos, Cap. III, §4c).
 
 Estas prácticas no son un fin en sí mismas ni han de ser vividas de modo inconexo; se trata de adquirir una síntesis vital que ayude a descubrir la presencia divina en cada situación de la propia vida: «Los ayunos, las vigilias, la meditación de las Escrituras, la desnudez y la privación de toda riqueza no constituyen por sí mismas la perfección, sino los instrumentos de la perfección, pues el fin del esfuerzo no consiste en estas cosas, que son, en cambio, medios para llegar al fin» (San Juan de la Cruz) (Ele_Xto_Stos, Cap. III, §4c).
 
@@ -33,11 +33,11 @@ Estas prácticas no son un fin en sí mismas ni han de ser vividas de modo incon
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[oración]], la [[meditación]], la [[contemplación]], los [[sacramentos]], la [[santificación]] y la [[unión_con_cristo]].
+Se relaciona con la [[oración]], la [[meditación]], la [[contemplación]], los [[sacramento|sacramentos]], la [[santificación]] y la [[unión_con_cristo]].
 
 ## Ver también
 
-[[oración]], [[meditación]], [[contemplación]], [[sacramentos]], [[santificación]], [[unión_con_cristo]]
+[[oración]], [[meditación]], [[contemplación]], [[sacramento|sacramentos]], [[santificación]], [[unión_con_cristo]]
 
 ## Referencias
 

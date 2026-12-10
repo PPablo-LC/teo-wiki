@@ -14,7 +14,7 @@ tags: ["resumen", "derecho_canónico", "cic_1983", "liturgia", "sacramentos", "c
 
 - [[munus_sanctificandi]] — Función santificadora de la Iglesia
 - [[liturgia]] — Culto público tributado por el Cuerpo místico de Cristo
-- [[sacramentos]] — Signos eficaces de la gracia instituidos por Cristo
+- [[sacramento|sacramentos]] — Signos eficaces de la gracia instituidos por Cristo
 - [[sacerdocio_común]] — Participación de todos los fieles en el sacerdocio de Cristo
 - [[jerarquía_eclesiástica]] — Estructura de gobierno de la Iglesia
 - [[iniciación_cristiana]] — Proceso de incorporación a la comunidad eclesial

@@ -373,7 +373,7 @@ El secreto 2 define la esencia masculina como iniciativa en el amor que se entre
 
 ## Ver también
 
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
 - [[gracia_santificante]]
 - [[caridad]]
 - [[iglesia]]

@@ -138,7 +138,7 @@ Su misión se despliega en tres acusaciones, como un proceso inverso al de Crist
 
 ## Relaciones doctrinales
 
-[[trinidad]], [[dones_del_espíritu_santo]], [[frutos_del_espíritu_santo]], [[gracia]], [[pentecostés]], [[iglesia_cuerpo_místico]], [[misiones_divinas]]
+[[trinidad]], [[dones_del_espíritu_santo]], [[frutos_del_espíritu_santo]], [[gracia]], [[pentecostés]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[misiones_divinas]]
 
 ## Referencias
 

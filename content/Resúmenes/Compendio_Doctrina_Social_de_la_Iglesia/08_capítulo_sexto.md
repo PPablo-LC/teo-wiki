@@ -15,10 +15,10 @@ tags: ["resumen", "doctrina_social", "trabajo", "derechos_laborales", "sindicato
 - [[trabajo]] — Participación en la obra de la creación y la redención
 - [[derecho_al_trabajo]] — Derecho fundamental y bien para el hombre
 - [[salario_justo]] — Fruto legítimo del trabajo
-- [[sindicato]] — Instrumento de solidaridad y justicia laboral
+- [[sindicatos]] — Instrumento de solidaridad y justicia laboral
 - [[destino_universal_de_los_bienes]] — Aplicado al trabajo
 - [[subsidiariedad]] — En la organización del trabajo
-- [[dignidad_trabajo]] — Dimensión subjetiva preeminente sobre la objetiva
+- [[dignidad_del_trabajo]] — Dimensión subjetiva preeminente sobre la objetiva
 
 ## I. ASPECTOS BÍBLICOS
 

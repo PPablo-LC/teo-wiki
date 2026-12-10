@@ -37,11 +37,11 @@ La reforma buscaba devolver a la Iglesia su independencia para cumplir su misió
 
 ## Relaciones doctrinales
 
-Se relaciona con [[gregorio_vii]], [[querella_de_las_investiduras]], [[simonía]], [[nicolaísmo]], [[libertas_ecclesiae]], [[celibato_clerical]], [[derecho_canónico]], [[monacato_benedictino]].
+Se relaciona con [[gregorio_vii]], [[disputa_de_las_investiduras|querella_de_las_investiduras]], [[simonía]], [[nicolaísmo]], [[libertas_ecclesiae]], [[celibato_sacerdotal|celibato_clerical]], [[derecho_canónico]], [[monacato_benedictino]].
 
 ## Ver también
 
-[[gregorio_vii]], [[querella_de_las_investiduras]], [[cluny]], [[celibato_clerical]]
+[[gregorio_vii]], [[disputa_de_las_investiduras|querella_de_las_investiduras]], [[cluny]], [[celibato_sacerdotal|celibato_clerical]]
 
 ## Referencias
 

@@ -17,7 +17,7 @@ tags: ["resumen", "análisis_cultural", "experiencias_cercanas_a_la_muerte", "mu
 - [[cuerpo]] — el cuerpo como cárcel del que la afectada quiere escapar y al que debe reingresar.
 - [[inmortalidad_del_alma]] — la convicción de la narradora de que "la mente y el cuerpo son cosas separadas y que hay vida después de la muerte".
 - [[vida_eterna]] — la experiencia de un "paraíso celestial" de paz, luz y amor incondicional.
-- [[amor_incondicional]] — sentimiento central de la experiencia (forward reference).
+- amor incondicional — sentimiento central de la experiencia (forward reference).
 - [[escatología]] — la convicción de que la muerte no es el final, adquirida por la propia experiencia.
 
 ## Contenido

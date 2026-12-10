@@ -44,7 +44,7 @@ El **cuerpo tangible de Cristo** es, en Luigi Giussani, la **Iglesia** en cuanto
 
 ## Relaciones doctrinales
 
-- [[iglesia_cuerpo_místico]] — la consideración mística de la misma realidad
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — la consideración mística de la misma realidad
 - [[cuerpo_místico]] — la plenitud de Cristo comunicada a la Iglesia
 - [[iglesia]] — el fenómeno humano-histórico que es el cuerpo de Cristo
 - [[bautismo]] — la asimilación de los elegidos al cuerpo (DLV 14)
@@ -56,7 +56,7 @@ El **cuerpo tangible de Cristo** es, en Luigi Giussani, la **Iglesia** en cuanto
 
 ## Ver también
 
-[[iglesia_cuerpo_místico]], [[cuerpo_místico]], [[iglesia]], [[bautismo]], [[nueva_alianza]], [[memoria]], [[pertenencia]], [[dare_la_vita_per_lopera_di_un_altro]]
+[[cuerpo_místico|iglesia_cuerpo_místico]], [[cuerpo_místico]], [[iglesia]], [[bautismo]], [[nueva_alianza]], [[memoria]], [[pertenencia]], [[dare_la_vita_per_lopera_di_un_altro]]
 
 ## Referencias
 

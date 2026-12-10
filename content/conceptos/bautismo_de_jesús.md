@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Bautismo de Jesús
+aliases: ["bautismo de Cristo", "bautismo en el Jordán"]
 tags: ["cristología"]
 
 timestamp: 2026-06-22
@@ -39,11 +40,11 @@ Es en el momento del bautismo en el Jordán cuando los Evangelios hablan mucho m
 
 ## Relaciones doctrinales
 
-Se relaciona con el [[espíritu_santo_en_cristo]] (el Espíritu desciende sobre Jesús), la [[unción_del_espíritu]] (Jesús es ungido para su misión), la [[teofanía_bautismo]] (manifestación trinitaria), y [[jesucristo]] (identidad del que es bautizado).
+Se relaciona con el [[espíritu_santo_en_cristo]] (el Espíritu desciende sobre Jesús), la [[unción_del_espíritu]] (Jesús es ungido para su misión), la [[teofanía|teofanía del bautismo]] (manifestación trinitaria), y [[jesucristo]] (identidad del que es bautizado).
 
 ## Ver también
 
-[[espíritu_santo_en_cristo]], [[unción_del_espíritu]], [[teofanía_bautismo]]
+[[espíritu_santo_en_cristo]], [[unción_del_espíritu]], [[teofanía|teofanía del bautismo]]
 
 ## Referencias
 

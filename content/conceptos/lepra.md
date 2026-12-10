@@ -40,7 +40,7 @@ Se relaciona con [[enfermedad]], [[pureza]], [[pecado]], [[milagro]], [[reino_de
 
 ## Ver también
 
-[[pureza]], [[enfermedad]], [[milagro_de_jesús]], [[siervo_de_yahvé]], [[impureza]]
+[[pureza]], [[enfermedad]], [[milagros_de_jesus|milagro_de_jesús]], [[siervo_de_yahvé]], [[impureza]]
 
 ## Referencias
 

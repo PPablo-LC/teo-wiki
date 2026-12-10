@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Cuidados Paliativos"
+aliases: ["cuidado_paliativo"]
 description: "Atención integral (médica, psicológica y espiritual) del enfermo terminal para aliviar su sufrimiento sin abreviar ni prolongar artificialmente la vida."
 tags: ["moral", "bioética", "quinto_mandamiento", "eutanasia"]
 timestamp: 2026-07-01

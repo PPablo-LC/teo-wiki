@@ -14,7 +14,7 @@ tags: ["resumen", "the_pivotal_players", "san_benito", "regla_de_san_benito", "v
 
 - [[san_benito]] — El monje de Nursia y padre del monaquismo occidental
 - [[regla_de_san_benito]] — *Obsculta*, estabilidad, humildad
-- [[vida_monástica]] — Retirada, preservación, reafirmación
+- [[vida_monastica]] — Retirada, preservación, reafirmación
 - [[humildad]] — Los doce grados
 - [[obediencia]] — Frente a la voluntad propia
 

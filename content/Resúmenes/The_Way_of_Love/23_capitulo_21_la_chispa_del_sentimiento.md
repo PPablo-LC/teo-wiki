@@ -14,7 +14,7 @@ tags: ["resumen", "afectividad", "amor", "virtud", "conocimiento"]
 
 - [[afectividad]] — el sentimiento como chispa inicial y promesa de plenitud
 - [[amor]] — realidad unitaria: sentimiento, inteligencia y voluntad
-- [[unidad_de_cuerpo_y_alma]] — fundamento ontológico del valor humano del sentimiento (DCE 5)
+- [[unidad_alma_cuerpo]] — fundamento ontológico del valor humano del sentimiento (DCE 5)
 - [[virtud]] — el «ordo amoris» agustiniano como forma madura del amor
 - [[castidad]] — la maduración que abre el deseo del placer a la felicidad auténtica
 - [[conocimiento]] — «si ves la caridad, ves la Trinidad»: el amor como camino de conocimiento

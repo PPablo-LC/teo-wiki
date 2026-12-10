@@ -18,7 +18,7 @@ tags: ["resumen", "león xiv-viaje españa-2026"]
 - [[vocación]] — vocación y camino que Dios ha pensado para cada uno
 - [[perdón]] — perdonar siempre, hasta setenta veces siete
 - [[opción_por_los_pobres]] — acercarse a las heridas de los más pequeños y vulnerables
-- [[cuerpo_místico_de_cristo]] — unión real con el destino de los que Dios ama
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — unión real con el destino de los que Dios ama
 - [[gracia]] — ser cristiano es ante todo un regalo, una gracia
 - [[agustín_de_hipona]] — el santo Obispo de Hipona y la experiencia cristiana como gracia
 - [[amor_al_prójimo]] — amar sin interés y buscar el bien de los demás

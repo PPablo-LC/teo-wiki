@@ -15,7 +15,7 @@ tags: ["resumen", "evangelization and culture - 11"]
 - [[cuatro_postrimerías]] — muerte, juicio, cielo, infierno
 - [[dignidad_humana]] — inviolable
 - [[libre_albedrío]] — don de Dios que hace consequential la vida
-- [[sacramentos]] — purificarán
+- [[sacramento|sacramentos]] — purificarán
 - [[cuerpo_de_cristo]] — «amblando a casa hacia la Tierra Prometida»
 
 ## Contenido

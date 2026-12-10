@@ -232,7 +232,7 @@ Tóth recoge de Aparecida la figura de María como «discípula y misionera»: p
 
 ## Relaciones doctrinales
 
-María es modelo de [[configuración_con_cristo]], ayuda para alcanzar la [[perfección_cristiana]], Madre de la [[iglesia_cuerpo_místico]] y ejemplo perfecto de la vida de [[gracia_santificante]]. Su inhabitación del Espíritu Santo en la Anunciación es el prototipo de la [[inhabitación_trinitaria]] en el alma justa.
+María es modelo de [[configuración_con_cristo]], ayuda para alcanzar la [[perfección_cristiana]], Madre de la [[cuerpo_místico|iglesia_cuerpo_místico]] y ejemplo perfecto de la vida de [[gracia_santificante]]. Su inhabitación del Espíritu Santo en la Anunciación es el prototipo de la [[inhabitación_trinitaria]] en el alma justa.
 
 ## Analizado para
 
@@ -241,7 +241,7 @@ María es modelo de [[configuración_con_cristo]], ayuda para alcanzar la [[perf
 
 ## Ver también
 
-[[configuración_con_cristo]], [[perfección_cristiana]], [[iglesia_cuerpo_místico]], [[gracia_santificante]], [[jorge_loring]]
+[[configuración_con_cristo]], [[perfección_cristiana]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[gracia_santificante]], [[jorge_loring]]
 
 ## Referencias
 

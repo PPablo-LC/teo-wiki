@@ -13,7 +13,7 @@ tags: ["resumen", "defensa_de_cristo", "buen_samaritano", "autoridad_religiosa",
 ## Conceptos básicos referenciados en este capítulo
 
 - [[defensa_de_cristo]] — la acción antifarisaica «aunque parece agresiva, fue una defensa»
-- [[expulsión_de_los_tratantes_del_templo]] — afirmación mesiánica «con el fragor indisimulable de una bomba»
+- [[expulsion_de_los_tratantes_del_templo]] — afirmación mesiánica «con el fragor indisimulable de una bomba»
 - [[falsificaciones_del_cristo]] — refutación de la teoría de Renan del moralista galileo
 - [[san_juan_bautista]] — su bautismo, clave de la respuesta sobre la autoridad
 - [[buen_samaritano]] — la misericordia regula la proximidad entre los hombres

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Desierto
+aliases: ["desiertos"]
 tags: ["bíblica"]
 
 timestamp: 2026-06-02

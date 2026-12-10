@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 ## Conceptos básicos referenciados
 
 - [[benedicto_xvi]] — los escritos y discursos de Benedicto XVI como legado
-- [[magisterio]] — el Magisterio y la función de la CDF
+- [[magisterio_de_la_iglesia|magisterio]] — el Magisterio y la función de la CDF
 - [[libertad_interior]] — la gran libertad interior del papa
 - [[esperanza]] — la defensa esperanzada (1 Pe 3,15-16)
 - [[providencia]] — el corazón abierto a la providencia de Dios

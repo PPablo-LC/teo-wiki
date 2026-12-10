@@ -83,7 +83,7 @@ el pueblo «se tambaleaba por todos lados como un borracho».
   vida de la gracia.
 - **La imagen no exime de la ley.** El camino tiene indicaciones concretas: el
   Decálogo ([[decálogo]]), que explicita lo que el Creador ya pone en el
-  corazón ([[ley_moral_natural]]).
+  corazón ([[ley_natural|ley_moral_natural]]).
 
 ## Relaciones doctrinales
 

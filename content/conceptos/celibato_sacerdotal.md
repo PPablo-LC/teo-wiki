@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Celibato sacerdotal
+aliases: ["celibato_clerical"]
 tags: ["ascética", "derecho_canónico"]
 
 timestamp: 2026-11-02
@@ -33,7 +34,7 @@ Los cc. 277 y 1037 establecen la disciplina del celibato. El c. 277 §1 ordena q
 
 *Optatam Totius* §10 dirige a los seminaristas una enseñanza específica sobre el celibato: «los alumnos que, según las leyes santas y firmes de su propio rito, siguen la venerable tradición del celibato sacerdotal, han de ser educados cuidadosamente para este estado, en que, renunciando a la sociedad conyugal por el reino de los cielos, se unen al Señor con amor indiviso y, muy de acuerdo con el Nuevo Testamento, dan testimonio de la resurrección en el siglo futuro, y consiguen de este modo una ayuda aptísima para ejercitar constantemente la perfecta caridad». El Concilio pide que los seminaristas «sientan íntimamente con cuanta gratitud han de abrazar ese estado no sólo como precepto de la ley eclesiástica, sino como un don precioso de Dios que han de alcanzar humildemente, al que han de esforzarse en corresponder libre y generosamente con el estímulo y la ayuda de la gracia del Espíritu Santo» (OT §10). Los seminaristas deben conocer «las obligaciones y la dignidad del matrimonio cristiano que simboliza el amor entre Cristo y la Iglesia», convenciéndose «sin embargo, de la mayor excelencia de la virginidad consagrada a Cristo» (OT §10). El Concilio avisa también de «los peligros que acechan su castidad, sobre todo en la sociedad de estos tiempos», y exhorta a integrar la renuncia del matrimonio de modo que el celibato procure «un dominio más profundo del alma y del cuerpo y una madurez más completa» (OT §10).
 
-*Presbyterorum Ordinis* §16 completa este cuadro: el celibato es «signo del amor pastoral» con el que los presbíteros se unen íntimamente a Cristo y a su Iglesia, y «la Iglesia latina y algunos ritos orientales [...] exigen este estado de vida» para quienes reciben la ordenación, mientras se reconoce que «el celibato [...] no es exigido por la naturaleza misma del sacerdocio» (PO §16).
+*Presbyterorum Ordinis* §16 completa este cuadro: el celibato es «emblema y estímulo de la caridad pastoral» y fuente peculiar de fecundidad espiritual; la Iglesia latina lo impuso por ley a quienes se destinan al presbiterado, mientras que las Iglesias orientales conservan presbíteros casados. El Concilio reconoce que «no es exigida ciertamente por la naturaleza misma del sacerdocio» (PO §16).
 
 ### Según Royo Marín (TPCr)
 
@@ -45,7 +46,7 @@ Royo Marín trata la castidad sacerdotal en TPCr Parte I (Ascética), dentro del
 
 La motivación teológica del celibato se funda en la relación que tiene con la ordenación sagrada, que configura al sacerdote con Jesucristo, Cabeza y Esposo de la Iglesia (PDV 29). «La Iglesia, como Esposa de Jesucristo, desea ser amada por el sacerdote de modo total y exclusivo como Jesucristo, Cabeza y Esposo, la ha amado» (PDV 29). Por esto el celibato es un don de sí mismo «en y con Cristo a su Iglesia» (PDV 29).
 
-El celibato debe ser considerado y vivido como un aspecto de una orientación positiva: él, dejando padre y madre, sigue a Jesús, buen Pastor, en una comunión apostólica al servicio del Pueblo de Dios. «El celibato ha de ser acogido con libre y amorosa decisión, que debe ser continuamente renovada, como don inestimable de Dios, como estímulo de la caridad pastoral, como participación singular en la paternidad de Dios y en la fecundidad de la Iglesia, como testimonio ante el mundo del Reino escatológico» (PDV 29). Para vivirlo es absolutamente necesaria la oración humilde y confiada, unida a los sacramentos y al esfuerzo ascético (PDV 29).
+El celibato debe ser considerado y vivido como un aspecto de una orientación positiva: él, dejando padre y madre, sigue a Jesús, buen Pastor, en una comunión apostólica al servicio del Pueblo de Dios. «el celibato ha de ser acogido con libre y amorosa decisión, que debe ser continuamente renovada, como don inestimable de Dios» (PDV 29); es estímulo de la caridad pastoral, participación singular en la paternidad de Dios y en la fecundidad de la Iglesia, y testimonio ante el mundo del Reino escatológico (PDV 29). Para vivirlo es absolutamente necesaria la oración humilde y confiada, unida a los sacramentos y al esfuerzo ascético (PDV 29).
 
 ### Según la CapGral-2026
 
@@ -61,7 +62,7 @@ León XIV sitúa el celibato, junto con la pobreza y la obediencia, en el umbral
 
 ### Según la conferencia «La catedral interior del sacerdote» (CIS)
 
-Mons. Munilla subraya que la carta de León XIV sitúa el celibato en el umbral, junto a la pobreza y la obediencia, porque los tres suponen un despojamiento del yo: la obediencia despoja de la voluntad propia, la pobreza de las seguridades materiales y el celibato purifica los afectos «para que sean plenamente esponsales en Cristo». El celibato no es negación de la vida sino una forma concreta de pertenecer enteramente a Dios sin dejar de caminar entre los hombres. «Ser de Dios requiere desposeerse de uno mismo», recuerda Munilla con la frase de San Agustín: «Yo soy yo, pero no soy mío, soy de Jesús». El umbral es así «criterio de purificación»: se trata de la progresiva desmundanización que permite entrar en el templo [CIS, 2026].
+Mons. Munilla subraya que la carta de León XIV sitúa el celibato en el umbral, junto a la pobreza y la obediencia, porque los tres suponen un despojamiento del yo: la obediencia despoja de la voluntad propia, la pobreza de las seguridades materiales y el celibato purifica los afectos «para que sean plenamente esponsales en Cristo». El celibato no es negación de la vida sino una forma concreta de pertenecer enteramente a Dios sin dejar de caminar entre los hombres. Munilla repite que ser de Dios requiere desposeerse de uno mismo, y lo une a la frase de San Agustín: «Yo soy yo, pero no soy mío, soy de Jesús». El umbral es así «criterio de purificación»: se trata de la progresiva desmundanización que permite entrar en el templo [CIS, 2026].
 
 ### Según Don y Misterio (DyM)
 

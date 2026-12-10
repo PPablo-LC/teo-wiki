@@ -115,7 +115,7 @@ PLDC presenta la grazia santificante como la comunicación del divino *como real
 
 ## Relaciones doctrinales
 
-La gracia santificante es el alma de todo el [[organismo_sobrenatural]], del que proceden las [[virtudes_infusas]] y los [[dones_del_espíritu_santo]]. Es el fundamento de la [[inhabitación_trinitaria]], la raíz de la [[configuración_con_cristo]] y la semilla de la [[perfección_cristiana]]. Se recibe en la [[iglesia_cuerpo_místico]] por los sacramentos.
+La gracia santificante es el alma de todo el [[organismo_sobrenatural]], del que proceden las [[virtudes_infusas]] y los [[dones_del_espíritu_santo]]. Es el fundamento de la [[inhabitación_trinitaria]], la raíz de la [[configuración_con_cristo]] y la semilla de la [[perfección_cristiana]]. Se recibe en la [[cuerpo_místico|iglesia_cuerpo_místico]] por los sacramentos.
 
 ## Analizado para
 

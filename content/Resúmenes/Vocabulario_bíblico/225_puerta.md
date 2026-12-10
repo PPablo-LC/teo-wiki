@@ -27,7 +27,7 @@ tags: ["resumen", "vocabulario bíblico"]
 - [[infierno]] — las puertas del Hades
 - [[reino_de_dios]] — el reino cuyas llaves ha recibido Pedro
 - [[iglesia]] — la Iglesia
-- [[Pedro]] — la llave de Pedro
+- [[pedro]] — la llave de Pedro
 - [[fe]] — la apertura por la fe
 
 ## Contenido

@@ -15,7 +15,7 @@ tags: ["resumen", "evangelization and culture - 11"]
 - [[visión_beatífica]] — definida por Benedictus Deus (1336)
 - [[benedicto_xii]] — autor de la bula
 - [[henri_de_lubac]] — lectura de Orígenes en *Catholicism*
-- [[orígenes_de_alejandría]] — la espera social de la bienaventuranza
+- [[orígenes|orígenes_de_alejandría]] — la espera social de la bienaventuranza
 - [[cristo_viator_y_comprehensor]] — simultáneamente peregrino y contemplador
 - [[viático]] — el pan del camino que contiene la meta
 - [[eucaristía]] — anticipo del banquete final

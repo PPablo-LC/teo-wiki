@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 23"]
 ## Conceptos básicos referenciados
 
 - [[oración]] — eje central: conversión personal con Dios y camino hacia la santidad
-- [[sacramentos]] — fuente de [[gracia]] y transformsión de los apegos desordenados
+- [[sacramento|sacramentos]] — fuente de [[gracia]] y transformsión de los apegos desordenados
 - [[caridad]] — virtud teológica que une al hombre con Dios como amigo
 - [[castidad]] — virtud moral que sana y eleva la capacidad de amor
 - [[encarnación]] — misterio que permite enfrentar el mundo sin huir de él

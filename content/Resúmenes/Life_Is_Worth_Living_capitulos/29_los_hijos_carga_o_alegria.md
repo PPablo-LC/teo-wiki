@@ -12,7 +12,7 @@ tags: ["resumen", "matrimonio", "familia", "hijos", "paternidad", "maternidad"]
 
 ## Conceptos básicos referenciados
 
-- [[hijos]] — bendición y cuidado
+- [[hijo]] — bendición y cuidado
 - [[matrimonio]] — amor que da fruto
 - [[paternidad]] — reflejo de la paternidad divina
 - [[maternidad]] — cooperación con Dios

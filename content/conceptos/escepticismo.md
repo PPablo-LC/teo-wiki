@@ -48,12 +48,12 @@ presupone y la [[razón]] defiende.
 ## Relaciones doctrinales
 
 [[razón]], [[fe]], [[fe_y_razón]], [[verdad]], [[relativismo]], [[ateísmo]],
-[[positivismo_lógico]], [[incredulidad]], [[apologetica]], [[verdad_subjetiva]]
+[[positivismo_lógico]], [[incredulidad]], [[apologética]], [[verdad_subjetiva]]
 
 ## Ver también
 
 [[razón]], [[fe_y_razón]], [[verdad]], [[relativismo]], [[ateísmo]],
-[[incredulidad]], [[apologetica]], [[positivismo_lógico]]
+[[incredulidad]], [[apologética]], [[positivismo_lógico]]
 
 ## Perspectivas por fuente
 

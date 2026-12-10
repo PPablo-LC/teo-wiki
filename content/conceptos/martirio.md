@@ -2,6 +2,7 @@
 type: Concepto Teológico
 title: Martirio
 tags: ["moral", "ascética"]
+aliases: ["martirio incruento", "martirio_incruento"]
 timestamp: 2026-09-10
 description: "El martirio (del griego *martyria*, «testimonio») es la muerte voluntariamente aceptada por dar testimonio de la fe cristiana o de una verdad moral inseparable de ella; el coraje del mártir es don recibido del amor de Cristo."
 ---

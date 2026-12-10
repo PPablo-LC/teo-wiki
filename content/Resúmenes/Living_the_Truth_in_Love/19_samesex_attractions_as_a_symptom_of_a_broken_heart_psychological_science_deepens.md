@@ -16,7 +16,7 @@ tags: ["resumen", "psicología", "teología_pastoral", "sanación_interior"]
 
 - [[atracción_por_el_mismo_sexo]] — el fenómeno descrito
 - [[trauma]] — el abuso y las heridas tempranas
-- [[desarrollo_psicológico]] — las etapas y sus tareas
+- [[madurez|desarrollo psicológico]] — las etapas y sus tareas
 - [[fluidez_sexual]] — la inestabilidad de la atracción
 - [[acompañamiento_pastoral]] — el cuidado informado
 
@@ -67,5 +67,5 @@ sobre el respeto debido a la persona.
 ## Ver también
 
 [[living_the_truth_in_love]] [[timothy_g_lock]] [[atracción_por_el_mismo_sexo]]
-[[trauma]] [[desarrollo_psicológico]] [[fluidez_sexual]] [[apego]]
+[[trauma]] [[madurez|desarrollo psicológico]] [[fluidez_sexual]] [[apego]]
 [[acompañamiento_pastoral]] [[sanación_interior]]

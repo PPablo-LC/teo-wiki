@@ -39,11 +39,11 @@ El capítulo 7 presenta la fidelidad de don Bosco con sus expresiones célebres:
 
 ## Relaciones doctrinales
 
-[[iglesia]], [[primado_del_papa]], [[magisterio]], [[comunión_eclesial]], [[iglesia_y_estado]], [[eucaristía]]
+[[iglesia]], [[primado_del_papa]], [[magisterio_de_la_iglesia|magisterio]], [[comunión_eclesial]], [[iglesia_y_estado]], [[eucaristía]]
 
 ## Ver también
 
-[[san_juan_bosco]], [[san_francisco_de_asís]], [[iglesia_y_estado]], [[magisterio]]
+[[san_juan_bosco]], [[san_francisco_de_asís]], [[iglesia_y_estado]], [[magisterio_de_la_iglesia|magisterio]]
 
 ## Referencias
 

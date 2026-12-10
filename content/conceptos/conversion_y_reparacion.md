@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Conversión y reparación"
+aliases: ["conversion_reparacion"]
 description: "Retorno del corazón a Dios y reparación del daño causado por el pecado: la conversión interior precede y vivifica las obras penitenciales, que satisfacen y restauran la comunión herida."
 tags: [moral, penitencia, espiritualidad]
 timestamp: 2026-11-23

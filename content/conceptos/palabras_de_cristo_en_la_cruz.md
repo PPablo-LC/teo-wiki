@@ -49,11 +49,11 @@ Y la Cruz, como sacrificio único del único mediador, asocia a ella a los que s
 
 ## Relaciones doctrinales
 
-Las palabras de la cruz se comprenden desde la [[pasión_de_cristo]] y el [[misterio_pascual]]; expresan la [[obediencia]] filial, la [[misericordia]] y la [[expiación]]; se relacionan con el [[abandono_en_dios]] y la [[confianza]] de la oración de Jesús (§ 2605), con la [[mediación_de_maría]] y la [[maternidad_espiritual_de_maría]], y con el [[buen_ladrón]].
+Las palabras de la cruz se comprenden desde la [[pasión_de_cristo]] y el [[misterio_pascual]]; expresan la [[obediencia]] filial, la [[misericordia]] y la [[expiación]]; se relacionan con el [[abandono_en_dios]] y la [[confianza]] de la oración de Jesús (§ 2605), con la [[mediación_de_maría]] y la [[maternidad_espiritual|maternidad espiritual de María]], y con el [[buen_ladrón]].
 
 ## Ver también
 
-[[pasión_de_cristo]], [[misterio_pascual]], [[obediencia]], [[expiación]], [[misericordia]], [[buen_ladrón]], [[maternidad_espiritual_de_maría]], [[abandono_en_dios]], [[oración_de_cristo]], [[cruz]]
+[[pasión_de_cristo]], [[misterio_pascual]], [[obediencia]], [[expiación]], [[misericordia]], [[buen_ladrón]], [[maternidad_espiritual|maternidad espiritual de María]], [[abandono_en_dios]], [[oración_de_cristo]], [[cruz]]
 
 ## Referencias
 

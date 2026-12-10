@@ -15,7 +15,7 @@ tags: ["resumen", "cristologia", "catequesis", "juan_pablo_ii", "verbo_eterno", 
 - [[verbo_eterno]] — «Al principio era el Verbo»
 - [[preexistencia]] — Existencia eterna del Hijo en el Padre
 - [[encarnación]] — «El Verbo se hizo carne»
-- [[emmanuel]] — Dios con nosotros
+- [[dios_con_nosotros|Emmanuel]] — Dios con nosotros
 
 ## Contenido
 

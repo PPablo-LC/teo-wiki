@@ -52,7 +52,7 @@ Se relaciona con [[creación]], [[tiempo]], [[luz]], [[firmamento]], [[cielo_emp
 
 ## Ver también
 
-[[creación]], [[providencia_divina]], [[gloria_de_Dios]], [[ángeles]], [[cosmología]]
+[[creación]], [[providencia_divina]], [[gloria_de_dios]], [[ángeles]], [[cosmología]]
 
 ## Referencias
 

@@ -16,10 +16,10 @@ tags: ["resumen", "summa theologiae"]
 - [[actos_humanos]], [[voluntario_y_lo_involuntario]], [[consejo]], [[elección]]
 - [[pasiones]], [[amor]], [[odio]], [[concupiscencia]], [[delectación]], [[dolor]]
 - [[temor]], [[esperanza]], [[ira]]
-- [[hábito|hábitos]], [[virtudes]], [[virtudes_teologales]], [[virtudes_cardinales]]
+- [[hábito|hábitos]], [[virtud|virtudes]], [[virtudes_teologales]], [[virtudes_cardinales]]
 - [[dones_del_espíritu_santo]], [[bienaventuranzas]], [[frutos_del_espíritu_santo]]
 - [[pecado]], [[pecado_original]], [[pecado_mortal]], [[pecado_venial]]
-- [[ley_moral_natural]], [[ley_eterna]], [[ley_humana]], [[ley_antigua]], [[ley_nueva]]
+- [[ley_natural|ley_moral_natural]], [[ley_eterna]], [[ley_humana]], [[ley_antigua]], [[ley_nueva]]
 - [[gracia]], [[gracia_santificante]], [[gracia_actual]], [[justificación]]
 - [[mérito]], [[libre_albedrío]]
 
@@ -96,7 +96,7 @@ Cuando decimos que el [[hombre]] ha sido hecho a imagen de [[dios]], entendemos 
 
 #### La ley en general
 
-- **Q.90 — Esencia de la ley** (4 a.): La [[ley_moral_natural|ley]] es ordinance de la razón para el bien común, promulgada por quien tiene autoridad.
+- **Q.90 — Esencia de la ley** (4 a.): La [[ley_natural|ley]] es ordinance de la razón para el bien común, promulgada por quien tiene autoridad.
 - **Q.91 — Distintas clases de leyes** (6 a.): Hay [[ley_eterna|ley eterna]] (ordenación divina), [[ley_natural|ley natural]] (participación de la eterna en el hombre), [[ley_antigua|ley antigua]] (mosaica), [[ley_nueva|ley nueva]] (evangélica), y [[ley_humana|ley humana]].
 - **Q.92–97 — Efectos y mutabilidad**: La ley obliga, produce costumbre, puede cambiar según las circunstancias.
 

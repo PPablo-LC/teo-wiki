@@ -81,7 +81,7 @@ DLV profundiza la libertad en clave de pertenencia y de destino:
 - [[computer_power_and_human_reason]] — convergencia en la defensa de la libertad humana frente a la tiranía de los sistemas tecnológicos y en la distinción entre *decidir* y *elegir*; el análisis permanece en el plano filosófico sin alcanzar la dimensión sobrenatural de la libertad (CEC §1741-1742).
 
 ## Ver también
-[[actos_humanos]], [[conciencia_moral]], [[ley_natural]], [[gracia_santificante]], [[pecado]], [[virtudes]], [[libre_albedrío]], [[libertad-de]], [[libertad-para]]
+[[actos_humanos]], [[conciencia_moral]], [[ley_natural]], [[gracia_santificante]], [[pecado]], [[virtud|virtudes]], [[libre_albedrío]], [[libertad-de]], [[libertad-para]]
 
 ## Referencias
 

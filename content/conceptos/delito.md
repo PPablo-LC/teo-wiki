@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Delito
+aliases: ["delitos"]
 tags: ["derecho_canónico"]
 
 timestamp: 2026-05-29

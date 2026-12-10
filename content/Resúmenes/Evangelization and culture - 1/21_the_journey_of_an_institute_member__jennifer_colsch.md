@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization_and_culture", "testimonio"]
 ## Conceptos básicos referenciados
 
 - [[fe]] — la conversión y la crisis de fe como camino hacia Dios
-- [[sacramentos]] — la Eucaristía y la Reconciliación como anclas
+- [[sacramento|sacramentos]] — la Eucaristía y la Reconciliación como anclas
 - [[evangelización]] — la invitación de Bishop Barron a la evangelización
 
 ## Contenido

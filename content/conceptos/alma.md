@@ -2,6 +2,7 @@
 type: Concepto Teológico
 title: Alma
 tags: ["antropología_teológica"]
+aliases: ["alma humana"]
 
 timestamp: 2026-09-15
 description: "El alma es el principio espiritual e inmortal en el hombre, creado directamente por Dios, que informa el cuerpo como su forma substancial y constituye con él una única naturaleza humana; 'anima est quodammodo omnia' según Giussani."
@@ -121,7 +122,7 @@ Selman recoge la posición tomista sobre la unidad psico-física: contra Platón
 
 ## Relaciones doctrinales
 
-[[alma_espiritual]], [[hombre]], [[cuerpo]], [[espíritu]], [[inmortalidad]], [[resurrección_de_la_carne]], [[imagen_de_dios]], [[inhabitación_trinitaria]], [[unión_alma-cuerpo]], [[entendimiento_agente]], [[conocimiento_intelectual]], [[abstracción]], [[especies_inteligibles]]
+[[alma_espiritual]], [[hombre]], [[cuerpo]], [[espíritu]], [[inmortalidad]], [[resurrección_de_la_carne]], [[imagen_de_dios]], [[inhabitación_trinitaria]], [[unidad_alma_cuerpo|unión alma-cuerpo]], [[entendimiento_agente]], [[conocimiento_intelectual]], [[abstracción]], [[especies_inteligibles]]
 
 ## Analizado para
 

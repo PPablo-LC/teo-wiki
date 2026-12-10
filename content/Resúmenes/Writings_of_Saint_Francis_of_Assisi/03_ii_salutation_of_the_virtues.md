@@ -12,7 +12,7 @@ tags: ["resumen", "writings of saint francis of assisi"]
 
 ## Conceptos básicos referenciados
 
-- [[virtudes]] — Sabiduría, simplicidad, pobreza, humildad, caridad y obediencia
+- [[virtud|virtudes]] — Sabiduría, simplicidad, pobreza, humildad, caridad y obediencia
 - [[sabiduría]] — Reina de las virtudes; confunde a Satanás y su maldad
 - [[simplicidad_pura]] — Confunde toda la sabiduría del mundo y de la carne
 - [[pobreza_de_espíritu]] — Confunde la codicia, la avaricia y las preocupaciones del mundo

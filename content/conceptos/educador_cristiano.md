@@ -12,7 +12,7 @@ timestamp: 2026-11-14
 
 ## Definición
 
-El educador cristiano es el que participa de la tarea educativa que corresponde primariamente a los padres, como colaborador suyo y no como su sustituto, y que ejerce esa tarea como misión recibida de Dios: educa más con su vida que con sus palabras, responde ante Dios de los que le son confiados y ordena toda su actuación al fin de la formación integral del alumno. Se distingue del simple docente (que transmite una materia) y del funcionario (que cumple un horario), y no debe confundirse con el [[magisterio]] de la Iglesia, que es el oficio de enseñar la fe confiado a los Apóstoles y a sus sucesores.
+El educador cristiano es el que participa de la tarea educativa que corresponde primariamente a los padres, como colaborador suyo y no como su sustituto, y que ejerce esa tarea como misión recibida de Dios: educa más con su vida que con sus palabras, responde ante Dios de los que le son confiados y ordena toda su actuación al fin de la formación integral del alumno. Se distingue del simple docente (que transmite una materia) y del funcionario (que cumple un horario), y no debe confundirse con el [[magisterio_de_la_iglesia|magisterio]] de la Iglesia, que es el oficio de enseñar la fe confiado a los Apóstoles y a sus sucesores.
 
 ## Desarrollo doctrinal
 
@@ -46,7 +46,7 @@ La tradición espiritual añade que la eficacia del educador no depende principa
 
 - **Educador ≠ funcionario**: el funcionario cumple; el educador responde de personas.
 - **Educador ≠ dueño del alumno**: su autoridad es participada y colabora con un derecho paterno que no le pertenece.
-- **Magisterio escolar ≠ [[magisterio]] de la Iglesia**: el primero es la tarea docente en una institución educativa; el segundo, el oficio de enseñar la fe con autoridad divina.
+- **Magisterio escolar ≠ [[magisterio_de_la_iglesia|magisterio]] de la Iglesia**: el primero es la tarea docente en una institución educativa; el segundo, el oficio de enseñar la fe con autoridad divina.
 - **Influjo ≠ protagonismo**: buscar el propio lucimiento —el acto público para conservar el puesto— es una deformación del oficio (13:61-63).
 - **Celos ≠ celo**: el celo por el bien del chico se prueba en la disposición a ceder el protagonismo a otro educador.
 

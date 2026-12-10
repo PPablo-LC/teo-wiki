@@ -68,7 +68,7 @@ En el *Spotlight* sobre el Congreso Eucarístico Nacional 2024 (09_spotlight_bar
 - **Crítica de la espiritualidad de dos niveles**: recogiendo la crítica de [[dorothy_day]] —a quien cita como «la voz de la conciencia católica»—, rechaza la separación entre una santidad «de élite» reservada a los religiosos y una vida cristiana «mediocre» para el resto. Todos los bautizados están llamados a la [[vocación_universal_a_la_santidad|santidad heroica]].
 - **Pobreza y desapego (primer consejo)**: «rodear la rueda de la fortuna» —identificarse con los bienes externos— es fuente de ansiedad y adicción; el centro es Cristo; todo lo superfluo pertenece a los pobres (Rerum Novarum §22, León XIII).
 - **Castidad (segundo consejo)**: la sexualidad bajo el yugo del amor: «amar es querer el bien del otro» (Santo Tomás); contra la instrumentalización de la persona (Humanae Vitae §17, Pablo VI; Juan Pablo II: nunca tratar a la persona como medio).
-- **Obediencia (tercer consejo)**: *obedire* = escuchar; los cuatro sustitutos de Dios (riqueza, placer, poder, honor) frente a la voz de Dios; la obediencia es la salida de la [[cultura_de_la_autoinvención]] moderna.
+- **Obediencia (tercer consejo)**: *obedire* = escuchar; los cuatro sustitutos de Dios (riqueza, placer, poder, honor) frente a la voz de Dios; la obediencia es la salida de la [[cultura_de_la_autoinvencion]] moderna.
 - **Teo-drama vs. ego-drama** (Hans Urs von Balthasar): Dios escribe la obra y ofrece un papel; aceptar el papel es el primer acto de obediencia valiente.
 
 **Convergencia**: coincide con el CEC §915 (los consejos «están propuestos en su multiplicidad a todos los discípulos») y con la tradición tomista que Pinckaers recupera (los consejos no son exclusivos de los religiosos).

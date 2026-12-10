@@ -13,7 +13,7 @@ timestamp: 2026-11-05
 
 ## Definición
 
-La **universalidad de la salvación** es la condición de la obra salvadora de Cristo por la cual su oferta alcanza a todos los pueblos, razas, lenguas y culturas, sin quedar vinculada a una nación, un templo, una lengua sagrada ni una forma cultural determinada. No designa primariamente la suficiencia objetiva del sacrificio de Cristo —eso es la [[redención_universal]]— ni el decreto salvífico de Dios —la [[voluntad_salvífica_universal]]—, sino la apertura real, histórica y sacramental de la salvación a todo hombre y a toda cultura, y la consiguiente transnacionalidad del [[cuerpo_místico_de_cristo]].
+La **universalidad de la salvación** es la condición de la obra salvadora de Cristo por la cual su oferta alcanza a todos los pueblos, razas, lenguas y culturas, sin quedar vinculada a una nación, un templo, una lengua sagrada ni una forma cultural determinada. No designa primariamente la suficiencia objetiva del sacrificio de Cristo —eso es la [[redención_universal]]— ni el decreto salvífico de Dios —la [[voluntad_salvífica_universal]]—, sino la apertura real, histórica y sacramental de la salvación a todo hombre y a toda cultura, y la consiguiente transnacionalidad del [[cuerpo_místico|cuerpo_místico_de_cristo]].
 
 ## Desarrollo doctrinal
 
@@ -53,7 +53,7 @@ Se funda en la [[redención_universal]] y en la [[voluntad_salvífica_universal]
 
 ## Ver también
 
-[[redención_universal]], [[voluntad_salvífica_universal]], [[catolicidad]], [[iglesia_como_sacramento_universal_de_salvación]], [[cuerpo_místico_de_cristo]], [[misión]], [[evangelización]], [[epifanía]], [[pentecostés]], [[universalismo]], [[salvación_de_los_no_cristianos]]
+[[redención_universal]], [[voluntad_salvífica_universal]], [[catolicidad]], [[iglesia_como_sacramento_universal_de_salvación]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[misión]], [[evangelización]], [[epifanía]], [[pentecostés]], [[universalismo]], [[salvación_de_los_no_cristianos]]
 
 ## Referencias
 

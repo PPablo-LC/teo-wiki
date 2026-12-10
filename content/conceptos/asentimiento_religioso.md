@@ -51,7 +51,7 @@ El Concilio Vaticano II precisó que la verdad debe buscarse «mediante una libr
 ## Relaciones doctrinales
 
 - Se relaciona con la [[fe]] y con la [[gracia]].
-- Se articula con el [[magisterio]] y con la [[confesión]].
+- Se articula con el [[magisterio_de_la_iglesia|magisterio]] y con la [[confesión]].
 - Se conecta con la [[obediencia]] y con la [[caridad]].
 - Se relaciona con la [[conciencia]] moral.
 
@@ -59,7 +59,7 @@ El Concilio Vaticano II precisó que la verdad debe buscarse «mediante una libr
 
 - [[fe]]
 - [[asentimiento_real_y_notional]]
-- [[magisterio]]
+- [[magisterio_de_la_iglesia|magisterio]]
 - [[confesión]]
 
 ## Referencias

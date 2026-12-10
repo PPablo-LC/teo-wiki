@@ -51,11 +51,11 @@ La lección 10 del curso (BMV) presenta las apariciones marianas como eco vivo d
 - [[madre_de_la_iglesia]] — La maternidad de María en la historia.
 - [[medalla_milagrosa]] — Sacramental surgido de las apariciones.
 - [[santuarios]] — Lugares de peregrinación (Lourdes, Fátima, Guadalupe).
-- [[devoción_a_maría]] — La piedad mariana popular.
+- [[devociones_marianas]] — La piedad mariana popular.
 
 ## Ver también
 
-[[inmaculada_concepción]], [[inmaculado_corazón_de_maría]], [[santo_rosario]], [[intercesión_de_maría]], [[medalla_milagrosa]], [[santuarios]], [[madre_de_la_iglesia]], [[advocaciones_marianas]], [[devoción_a_maría]], [[juan_diego]], [[catalina_labouré]], [[bernadette_soubirous]], [[lucía_dos_santos]]
+[[inmaculada_concepción]], [[inmaculado_corazón_de_maría]], [[santo_rosario]], [[intercesión_de_maría]], [[medalla_milagrosa]], [[santuarios]], [[madre_de_la_iglesia]], [[advocaciones_marianas]], [[devociones_marianas]], [[juan_diego]], [[catalina_labouré]], [[bernadette_soubirous]], [[lucía_dos_santos]]
 
 ## Referencias
 

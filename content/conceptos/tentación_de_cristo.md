@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Tentación de Cristo"
+aliases: ["tentaciones_de_cristo"]
 description: "Las tres tentaciones de Jesús en el desierto (Mt 4,1-11; Mc 1,12-13; Lc 4,1-13) como prueba de su obediencia filial y victoria sobre Satanás."
 tags: ["cristología", "pasión_y_muerte_de_cristo", "ascética", "desierto"]
 timestamp: 2026-10-20

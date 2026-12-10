@@ -26,7 +26,7 @@ tags: ["resumen", "para salvarte-p jorge loring sj"]
 - [[mandamientos]] — los diez mandamientos de la Ley de Dios
 - [[contrición]] y [[atrición]] — clases de arrepentimiento
 - [[examen_de_conciencia]] — necesario para una buena confesión
-- [[sacramentos]] — Bautismo, Confirmación, Matrimonio, etc.
+- [[sacramento|sacramentos]] — Bautismo, Confirmación, Matrimonio, etc.
 - [[pecado_original]] — se perdona en el Bautismo
 - [[infierno]], [[cielo]], [[purgatorio]] — realidades del más allá
 - [[fe]] — necesaria para salvarse

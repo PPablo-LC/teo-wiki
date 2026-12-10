@@ -12,7 +12,7 @@ tags: ["resumen", "recopilacion de mensajes a las mujeres - juan pablo ii"]
 
 ## Conceptos básicos referenciados
 
-- [[Conferencia_de_Pekin]] — IV Conferencia Mundial de la ONU sobre la Mujer
+- [[conferencia_de_pekín]] — IV Conferencia Mundial de la ONU sobre la Mujer
 - [[igualdad_desarrollo_y_paz]] — temas centrales de la Conferencia sobre la mujer
 - [[santa_sede]] — participación activa en las reuniones preparatorias
 - [[dignidad_de_la_mujer]] — dignidad, papel y derechos de la mujer

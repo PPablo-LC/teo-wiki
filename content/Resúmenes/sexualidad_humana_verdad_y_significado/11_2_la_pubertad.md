@@ -14,7 +14,7 @@ tags: ["resumen", "sexualidad humana verdad y significado"]
 
 - [[pubertad]] — fase inicial de la adolescencia
 - [[educación_sexual]] — explicaciones detalladas en contexto
-- [[contracepción]] — evitar la «mentalidad contraceptiva»
+- [[anticoncepción|contracepción]] — evitar la «mentalidad contraceptiva»
 - [[formación_de_la_conciencia]] — el sagrario del hombre
 - [[fecundidad]] — fruto y signo del amor conyugal
 

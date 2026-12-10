@@ -15,7 +15,7 @@ tags: ["resumen", "evangelization and culture - 22 capitulos"]
 - [[fortaleza]] — virtud necesaria para perseverar en el bien frente a la presión del vicio
 - [[justicia]] — virtud que exige firmeza y coraje para administrar derecho conforme a la verdad
 - [[virtudes_cardinales]] — las cuatro virtudes de las que depende toda vida moral buena
-- [[beatitud]] — la cuarta bienaventuranza (hambre y sed de justicia) como florecimiento de la fortaleza
+- [[bienaventuranza|beatitud]] — la cuarta bienaventuranza (hambre y sed de justicia) como florecimiento de la fortaleza
 - [[conciencia_moral]] — facultad del jurado para discernir la culpabilidad o inocencia del acusado
 - [[dignidad_humana]] — la persona real de carne y hueso que está en juego en cada acto de justicia
 

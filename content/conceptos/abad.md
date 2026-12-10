@@ -69,7 +69,7 @@ El abad no debe amar a uno más que a otro por motivos terrenos, sino por las bu
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[humildad]] pastoral, la [[obediencia]] religiosa, la [[autoridad_religiosa]], la [[corrección_fraterna]], el [[gobierno_religioso]], el [[buen_pastor]] y la [[responsabilidad_pastoral]].
+Se relaciona con la [[humildad]] pastoral, la [[obediencia]] religiosa, la [[autoridad_religiosa]], la [[corrección_fraterna]], el [[gobierno_religioso]], el [[buen_pastor]] y la [[cuidado_pastoral|responsabilidad pastoral]].
 
 ## Ver también
 

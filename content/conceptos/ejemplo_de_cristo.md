@@ -77,13 +77,13 @@ El texto presenta el ejemplo en clave de sufrimiento: Cristo «padeció por voso
 
 ## Relaciones doctrinales
 
-El ejemplo de Cristo se ordena a la [[imitación_de_cristo]] y al [[seguimiento_de_cristo]], y se apoya en la [[incorporación_a_cristo]] y la [[gracia_santificante]]. Se vincula con la [[configuración_con_cristo]], la [[humildad_de_cristo]], la [[pobreza_evangélica]], la [[obediencia_de_cristo]] y la [[caridad_de_cristo]]. En la cruz encuentra su forma definitiva, y por eso se une al [[sufrimiento_cristiano]] y al [[siervo_de_yahvé]]. En el orden del conocimiento, se une a la [[verdad_de_cristo]] y a la [[mente_de_cristo]].
+El ejemplo de Cristo se ordena a la [[imitación_de_cristo]] y al [[seguimiento_de_cristo]], y se apoya en la [[incorporacion_a_cristo]] y la [[gracia_santificante]]. Se vincula con la [[configuración_con_cristo]], la [[humildad_de_cristo]], la [[pobreza_evangélica]], la [[obediencia_de_cristo]] y la [[caridad_de_cristo]]. En la cruz encuentra su forma definitiva, y por eso se une al [[sufrimiento_cristiano]] y al [[siervo_de_yahvé]]. En el orden del conocimiento, se une a la [[cristo_verdad]] y a la [[mente_de_cristo]].
 
 ## Ver también
 
 - [[imitación_de_cristo]]
 - [[seguimiento_de_cristo]]
-- [[incorporación_a_cristo]]
+- [[incorporacion_a_cristo]]
 - [[configuración_con_cristo]]
 - [[humildad_de_cristo]]
 - [[pobreza_evangélica]]

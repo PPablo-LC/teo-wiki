@@ -16,7 +16,7 @@ tags: ["resumen", "normae_de_gravioribus_delictis", "derecho_canónico", "proces
 - [[proceso_penal_canónico]] — Procedimiento para juzgar delitos reservados
 - [[secreto_pontificio]] — Obligación de reserva en causas penales
 - [[prescripción_de_la_acción_criminal]] — Plazos de extinción de la acción criminal
-- [[derecho_a_la_defensa]] — Garantía del acusado en el proceso
+- derecho a la defensa — Garantía del acusado en el proceso
 
 ## Contenido
 

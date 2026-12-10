@@ -13,7 +13,7 @@ tags: ["resumen", "denzinger capitulos"]
 ## Conceptos básicos referenciados
 
 - [[primado_del_romano_pontífice]] — autoridad del papa como sucesor de Pedro
-- [[magisterio]] — autoridad de enseñar de la Iglesia
+- [[magisterio_de_la_iglesia|magisterio]] — autoridad de enseñar de la Iglesia
 - [[concilios_ecuménicos]] — asambleas de obispos con autoridad doctrinal
 - [[tradición]] — transmisión de la fe de los Apóstoles
 

@@ -49,11 +49,11 @@ La encíclica recuerda finalmente la base antropológica: la ley natural «se re
 
 ## Relaciones doctrinales
 
-Los absolutos morales se fundan en la [[ley_moral_natural]], el [[bien]] y la [[dignidad_de_la_persona]]; se conocen por la [[conciencia]] y se custodian por el [[magisterio]]; se relacionan con los [[intrinsece_malum|actos intrínsecamente malos]], el teleologismo moral y el [[proporcionalismo]], y se ordenan a la [[verdad_moral]] y a la [[libertad]].
+Los absolutos morales se fundan en la [[ley_natural|ley_moral_natural]], el [[bien]] y la [[dignidad_de_la_persona]]; se conocen por la [[conciencia]] y se custodian por el [[magisterio_de_la_iglesia|magisterio]]; se relacionan con los [[intrinsece_malum|actos intrínsecamente malos]], el teleologismo moral y el [[proporcionalismo]], y se ordenan a la [[verdad_moral]] y a la [[libertad]].
 
 ## Ver también
 
-[[intrinsece_malum|actos intrínsecamente malos]], [[ley_moral_natural]], [[verdad_moral]], [[conciencia]], [[libertad]], [[proporcionalismo]], [[consecuencialismo]], [[opción_fundamental]], [[magisterio]], [[bien]]
+[[intrinsece_malum|actos intrínsecamente malos]], [[ley_natural|ley_moral_natural]], [[verdad_moral]], [[conciencia]], [[libertad]], [[proporcionalismo]], [[consecuencialismo]], [[opción_fundamental]], [[magisterio_de_la_iglesia|magisterio]], [[bien]]
 
 ## Referencias
 

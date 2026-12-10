@@ -19,7 +19,7 @@ tags: ["resumen", "teología_moral", "teología_del_sacerdocio", "familia", "sac
 - [[teología_moral]] — felicidad, virtudes, gracia y libertad
 - [[conciencia_moral]] — apertura a la verdad, no opinión propia
 - [[discernimiento]] — *discretio*, reglas ignacianas, verificación
-- [[ley_moral_natural]] — absolutos morales y «docetismo moral»
+- [[ley_natural|ley_moral_natural]] — absolutos morales y «docetismo moral»
 - [[confesión]] — lugar de verdad y misericordia
 - [[divorciados_vueltos_a_casar]] — *Familiaris consortio* 84 y *Amoris laetitia*
 - [[homosexualidad]] — actos, inclinación y acompañamiento
@@ -82,6 +82,6 @@ Celibato profético: elección libre y don carismático; «eunucos por el Reino�
 
 [[priests_what_lies_ahead]] [[livio_melina]] [[cristo_medico]]
 [[cura_de_almas]] [[teología_moral]] [[conciencia_moral]]
-[[discernimiento]] [[ley_moral_natural]] [[confesión]]
+[[discernimiento]] [[ley_natural|ley_moral_natural]] [[confesión]]
 [[divorciados_vueltos_a_casar]] [[homosexualidad]] [[castidad]]
 [[humanae_vitae]] [[teología_del_cuerpo]] [[familia]]

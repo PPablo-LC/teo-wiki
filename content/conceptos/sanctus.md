@@ -43,7 +43,7 @@ El capítulo precisa también la distinción decisiva: «we venerate our Mother,
 
 ## Relaciones doctrinales
 
-[[misa]], [[santidad]], [[madre_de_la_iglesia]], [[madre_de_dios]], [[cuerpo_místico_de_cristo]], [[nueva_eva]], [[intercesión]], [[siete_palabras_de_cristo]], [[liturgia]]
+[[misa]], [[santidad]], [[madre_de_la_iglesia]], [[madre_de_dios]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[nueva_eva]], [[intercesión]], [[siete_palabras_de_cristo]], [[liturgia]]
 
 ## Ver también
 

@@ -44,7 +44,7 @@ La entrada «Pueblo» del VocTeoBib es una de las más extensas. Israel fue eleg
 
 Lumen Gentium dedica el capítulo II al [[pueblo_de_dios]]. Cristo convocó un pueblo de judíos y gentiles, unificado no según la carne sino en el Espíritu, constituyendo el nuevo Pueblo de Dios [ConcVatII, LG §9]. Este pueblo mesiánico tiene por cabeza a Cristo, su condición es la dignidad y libertad de los hijos de Dios, su ley el mandato del amor, y su fin dilatar el [[reino_de_dios]] [ConcVatII, LG §9].
 
-Los bautizados son consagrados como casa espiritual y [[sacerdocio_común]], para ofrecer sacrificios espirituales [ConcVatII, LG §10]. El carácter orgánico de la comunidad sacerdotal se actualiza por los [[sacramentos]] y las virtudes [ConcVatII, LG §11]. Todo el Pueblo de Dios participa de la función profética de Cristo, y la totalidad de los fieles posee el [[sensus_fidei]] que no puede equivocarse cuando cree [ConcVatII, LG §12].
+Los bautizados son consagrados como casa espiritual y [[sacerdocio_común]], para ofrecer sacrificios espirituales [ConcVatII, LG §10]. El carácter orgánico de la comunidad sacerdotal se actualiza por los [[sacramento|sacramentos]] y las virtudes [ConcVatII, LG §11]. Todo el Pueblo de Dios participa de la función profética de Cristo, y la totalidad de los fieles posee el [[sensus_fidei]] que no puede equivocarse cuando cree [ConcVatII, LG §12].
 
 El Pueblo de Dios está presente en todas las razas, y su catolicidad hace que cada parte colabore con las demás y con toda la Iglesia [ConcVatII, LG §13]. La Iglesia peregrinante es necesaria para la salvación [ConcVatII, LG §14].
 
@@ -104,7 +104,7 @@ En el elemento tercero de la catedral, la nave, León XIV describe a la Iglesia 
 
 ## Relaciones doctrinales
 
-[[iglesia_cuerpo_místico]], [[cristo]], [[sacerdocio_bautismal]], [[sacerdocio]], [[reinado_de_cristo]]
+[[cuerpo_místico|iglesia_cuerpo_místico]], [[cristo]], [[sacerdocio_bautismal]], [[sacerdocio]], [[reinado_de_cristo]]
 
 ## Referencias
 

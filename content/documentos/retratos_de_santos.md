@@ -118,7 +118,7 @@ Los doce resúmenes generados a partir de la fuente están en
 ## Ver también
 
 [[antonio_maria_sicari]], [[santidad]], [[santidad_laical]],
-[[hagiografía]], [[misticismo]], [[caridad]],
+[[hagiografía]], [[mística]], [[caridad]],
 [[vocación]], [[entrega]],
 [[santa_catalina_de_siena]], [[santa_teresa_de_jesús]],
 [[san_juan_de_la_cruz]], [[san_luis_gonzaga]],

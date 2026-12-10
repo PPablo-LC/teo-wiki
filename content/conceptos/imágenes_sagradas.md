@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Imágenes sagradas
+aliases: ["sagradas_imagenes"]
 tags: ["dogmática", "liturgia"]
 
 timestamp: 2026-05-22

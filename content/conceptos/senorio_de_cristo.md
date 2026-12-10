@@ -79,7 +79,7 @@ La consecuencia apostólica es explícita: «"Instaurar el Reino de Cristo", por
 
 ## Relaciones doctrinales
 
-El señorío de Cristo se funda en la [[resurrección_de_cristo]] y en la [[ascensión]], y se confiesa en la [[confesión_de_fe]] y en el [[bautismo]]. Se vincula con el [[reino_de_dios]] y con [[cristo_rey]]; con la [[iglesia]] como su Cuerpo, de la que es [[cristo_cabeza]]; con el [[nombre_de_jesús]], que es «el nombre sobre todo nombre» (Flp 2,9); con el [[marana_tha]] de la liturgia y con la [[parusía]], cuando el señorío se manifieste en plenitud. En el orden social, sostiene la [[doctrina_social_de_la_iglesia]], la [[instauración_del_reino_de_cristo]] y la [[evangelización_de_la_cultura]]. Se opone a toda [[ideología]] que divinice el poder, y su forma extrema es el [[martirio]].
+El señorío de Cristo se funda en la [[resurrección_de_cristo]] y en la [[ascensión]], y se confiesa en la [[confesión_de_fe]] y en el [[bautismo]]. Se vincula con el [[reino_de_dios]] y con [[cristo_rey]]; con la [[iglesia]] como su Cuerpo, de la que es [[cristo_cabeza]]; con el [[nombre_de_jesus]], que es «el nombre sobre todo nombre» (Flp 2,9); con el [[marana_tha]] de la liturgia y con la [[parusía]], cuando el señorío se manifieste en plenitud. En el orden social, sostiene la [[doctrina_social_de_la_iglesia]], la [[instauracion_del_reino_de_cristo]] y la [[evangelización_de_la_cultura]]. Se opone a toda [[ideología]] que divinice el poder, y su forma extrema es el [[martirio]].
 
 ## Ver también
 
@@ -88,7 +88,7 @@ El señorío de Cristo se funda en la [[resurrección_de_cristo]] y en la [[asce
 - [[resurrección_de_cristo]]
 - [[confesión_de_fe]]
 - [[marana_tha]]
-- [[instauración_del_reino_de_cristo]]
+- [[instauracion_del_reino_de_cristo]]
 - [[iglesia]]
 - [[martirio]]
 

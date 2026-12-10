@@ -13,7 +13,7 @@ tags: ["resumen", "gracia", "fiesta", "experiencia", "ofrenda"]
 ## Conceptos básicos referenciados
 
 - [[gracia]] — don gratuito que hace partícipe del obrar divino
-- [[fiesta]] — la gracia reconocida y aceptada
+- [[fiestas|fiesta]] — la gracia reconocida y aceptada
 - [[experiencia]] — impacto con la realidad que hace crecer el yo
 - [[ofrenda]] — reconocimiento de ser rehecho y petición de que se manifieste
 - [[trabajo]] — lo más noble que hace el hombre

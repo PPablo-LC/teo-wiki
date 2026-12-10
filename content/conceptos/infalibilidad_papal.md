@@ -54,7 +54,7 @@ La infalibilidad papal es consecuencia del [[primado_papal]] y de la [[sucesión
 
 ## Ver también
 
-[[primado_papal]], [[sucesión_apostólica]], [[sede_apostólica]], [[magisterio]], [[iglesia]], [[concilio_vaticano_i]], [[definición_ex_cathedra]]
+[[primado_papal]], [[sucesión_apostólica]], [[sede_apostólica]], [[magisterio_de_la_iglesia|magisterio]], [[iglesia]], [[concilio_vaticano_i]], [[definición_ex_cathedra]]
 
 ## Referencias
 

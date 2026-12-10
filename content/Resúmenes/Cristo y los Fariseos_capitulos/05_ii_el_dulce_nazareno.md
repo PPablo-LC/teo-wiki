@@ -17,7 +17,7 @@ tags: ["resumen", "falsificaciones_del_cristo", "indignación_viril", "autoridad
 - [[indignación_viril]] — «suprimidla en Cristo y suprimís su virilidad... es una virtud»
 - [[gazmoñería]] — «típico signo farisaico», desprecio de lo carnal
 - [[autoridad_religiosa]] — «Trabajad para la Ley de Dios... y nada más»
-- [[dad_al_césar]] — el tributo verdadero fue la sangre
+- [[dad_al_cesar]] — el tributo verdadero fue la sangre
 - [[verdad]] — *Quid est Veritas? Est vir qui adest* (anagrama de Boecio)
 
 ## Las falsificaciones del Cristo

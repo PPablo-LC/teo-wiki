@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Unción de los enfermos
+aliases: ["sacramento_de_la_unción_de_los_enfermos"]
 tags: ["sacramental"]
 
 timestamp: 2026-08-09
@@ -69,7 +70,7 @@ La infografía de la carta de Santiago del PdB señala que es el único lugar de
 - [[curso_alpha_análisis]] — tensión: Alpha presenta sanación como carisma pentecostal, sin mencionar el sacramento de la Unción de los Enfermos
 
 ## Ver también
-[[sacramento_de_la_reconciliación]], [[sacramentos]], [[eucaristía]]
+[[sacramento_de_la_reconciliación]], [[sacramento|sacramentos]], [[eucaristía]]
 
 ## Referencias
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Diezmos
+aliases: ["diezmo"]
 tags: ["moral"]
 
 timestamp: 2026-06-09

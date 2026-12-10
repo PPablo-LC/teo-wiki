@@ -15,7 +15,7 @@ tags: ["resumen", "evangelization_and_culture", "arte", "belleza"]
 - [[arte]] — teología del arte cristiano como revelación de Cristo
 - [[belleza]] — la belleza como revelación ontológica
 - [[evangelización]] — el arte como herramienta de evangelización
-- [[sacramentos]] — visión sacramental del arte
+- [[sacramento|sacramentos]] — visión sacramental del arte
 
 ## Contenido
 

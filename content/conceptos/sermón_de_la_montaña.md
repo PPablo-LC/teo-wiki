@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Sermón de la montaña
+aliases: ["sermon_montana"]
 tags: ["moral", "dogmática"]
 
 timestamp: 2026-08-06

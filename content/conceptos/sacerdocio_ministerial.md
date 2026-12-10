@@ -81,7 +81,7 @@ Ladaria subraya que el sacerdote «es» antes de «hacer»: el sacerdocio config
 
 **Instrumento y personalidad.** En los sacramentos el ministro actúa *ex opere operato* —«un Judas bautiza tan válidamente como un Pedro»—, pero las tareas que reclaman su propia entrega (predicar, confesar, consolar, fomentar vocaciones) dependen del *ex opere operantis*. La humanidad de Cristo era *instrumentum conjunctum divinitatis*; por analogía, el sacerdote debe dejar que la Persona de Cristo ocupe el lugar de su ego. La herejía nestoriana reaparece aquí como diagnóstico: dos personas en un mismo sacerdote, el que quiere ser rico y el Cristo que no tenía dónde reclinar la cabeza (cap. 2).
 
-**El poder viene del altar.** El sacerdote puede enseñar, regir y santificar porque consagra el Cuerpo físico de Cristo: su poder sobre el [[cuerpo_místico_de_cristo]] deriva de su poder sobre el *corpus physicum* (cap. 14, con santo Tomás). De ahí que confesonario, púlpito, catequesis y curia fluyan del sagrario, y se debiliten en la medida en que se toman atajos desde el altar a los demás deberes.
+**El poder viene del altar.** El sacerdote puede enseñar, regir y santificar porque consagra el Cuerpo físico de Cristo: su poder sobre el [[cuerpo_místico|cuerpo_místico_de_cristo]] deriva de su poder sobre el *corpus physicum* (cap. 14, con santo Tomás). De ahí que confesonario, púlpito, catequesis y curia fluyan del sagrario, y se debiliten en la medida en que se toman atajos desde el altar a los demás deberes.
 
 ## Distinciones importantes
 

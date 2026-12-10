@@ -21,7 +21,7 @@ tags: ["resumen", "catecismo iglesia católica"]
 - [[sacramento]] — sacramentos de la fe, segundo «pilar».
 - [[mandamientos]] — vida de fe, tercer «pilar».
 - [[padre_nuestro]] — oración del creyente, cuarto «pilar».
-- [[magisterio]] — fuente y garantía de la transmisión de la fe.
+- [[magisterio_de_la_iglesia|magisterio]] — fuente y garantía de la transmisión de la fe.
 
 ## Contenido
 

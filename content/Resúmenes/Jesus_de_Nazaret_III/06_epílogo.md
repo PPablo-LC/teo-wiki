@@ -12,7 +12,7 @@ tags: ["resumen", "jesús de nazaret iii"]
 
 ## Conceptos básicos referenciados
 
-- [[libertad_de_los_hijos_de_dios|libertad del Hijo]] — no liberal ni revolucionario: unido totalmente a la voluntad del Padre
+- [[libertad_cristiana|libertad del Hijo]] — no liberal ni revolucionario: unido totalmente a la voluntad del Padre
 - [[filiación_divina|«¿No sabíais que debo estar...?»]] — mi padre no es José sino Dios mismo; el *dei* teológico
 - [[fe|fe en camino]] — la fe de María madura atravesando la oscuridad, conservando las palabras en su corazón
 

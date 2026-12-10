@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: "Napoleón Bonaparte"
+aliases: ["napoleon bonaparte"]
 tags: ["personas", "historia_moderna", "virtudes"]
 timestamp: 2026-11-07
 description: "Napoleón Bonaparte (1769-1821), emperador de los franceses, ejemplo de voluntad poderosa y de la vanidad que la pierde."

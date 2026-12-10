@@ -28,7 +28,7 @@ tags: ["resumen", "formación religiosa de jóvenes -- tihamer toth", "castidad"
 - [[castidad_conyugal]] — la forma de vivir la castidad de las personas casadas
 - [[fecundidad]] — la generosa fecundidad que distingue el amor divino
 - [[procreación]] — el misterio de la procreación respetado por los padres
-- [[contracepción]] — separación de la dimensión unitiva y procreativa del acto conyugal
+- [[anticoncepción|contracepción]] — separación de la dimensión unitiva y procreativa del acto conyugal
 - [[esterilización]] — consecuencia grave de la separación entre sexualidad y procreación
 - [[aborto]] — consecuencia grave de la separación entre sexualidad y procreación
 - [[paternidad]] — preparación a la paternidad y maternidad responsables

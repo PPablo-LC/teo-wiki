@@ -44,7 +44,7 @@ El capítulo 3 (Benedetta Bianchi Porro) desarrolla el concepto en cuatro movimi
 
 ## Ver también
 
-[[cristo_en_los_pequeños]], [[gracia_santificante]], [[conformidad_con_cristo]], [[cristo_presente_en_la_iglesia]], [[noche_oscura]], [[sufrimiento]], [[benedetta_bianchi_porro]], [[cuerpo_místico_de_cristo]]
+[[cristo_en_los_pequeños]], [[gracia_santificante]], [[conformidad_con_cristo]], [[cristo_presente_en_la_iglesia]], [[noche_oscura]], [[sufrimiento]], [[benedetta_bianchi_porro]], [[cuerpo_místico|cuerpo_místico_de_cristo]]
 
 ## Referencias
 

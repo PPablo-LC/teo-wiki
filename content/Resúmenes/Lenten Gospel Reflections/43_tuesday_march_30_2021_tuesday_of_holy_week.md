@@ -12,10 +12,10 @@ tags: ["resumen", "semana_santa", "judas", "eucaristía", "mysterium_iniquitatis
 
 ## Conceptos básicos referenciados
 
-- [[judas]] — el traidor que comparte la mesa
+- [[judas_iscariote|Judas]] — el traidor que comparte la mesa
 - [[eucaristía]] — banquete sagrado, intimidad con Cristo
 - [[mysterium_iniquitatis]] — el misterio del mal, sin razón racional
-- [[misterio_del_mal]] — parásito del bien que intenta destruir
+- [[mysterium_iniquitatis|misterio del mal]] — parásito del bien que intenta destruir
 - [[traición]] — interrumpir la coinherencia de la Cena
 - [[discernimiento]] — vernos reflejados en el traidor
 

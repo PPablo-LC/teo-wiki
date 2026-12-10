@@ -12,7 +12,7 @@ tags: ["resumen", "historia de la iglesia - p. antonio rivero l.c", "siglo_xix"]
 
 ## Conceptos básicos referenciados
 
-- [[napoleón_bonaparte]] — Emperador francés que ejerció un poder absoluto y reorganizó centralizadamente la política y la administración.
+- [[napoleón|napoleón bonaparte]] — Emperador francés que ejerció un poder absoluto y reorganizó centralizadamente la política y la administración.
 - [[concordato_de_1801]] — Acuerdo entre la Santa Sede y Napoleón que trajo la paz religiosa y restableció los vínculos con Roma.
 - [[revolución_industrial]] — Tránsito de la sociedad agraria a la urbana en el que el poder económico pasa de la tierra al capital.
 - [[liberalismo]] — Exaltación de la libertad individual, aplicación práctica de las ideas de la Ilustración.

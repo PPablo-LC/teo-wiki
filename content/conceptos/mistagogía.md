@@ -94,11 +94,11 @@ La Confirmación no es un «grado académico» ni una graduación tras la cual n
 
 ## Relaciones doctrinales
 
-La mistagogia es la catequesis propia de la [[liturgia]] y se relaciona con la [[educación_litúrgica]] como su culminación natural. Forma parte del proceso de [[iniciación_cristiana]] en su etapa posbautismal. Se vincula con la [[catequesis_litúrgica]], la [[catequesis]] y la [[participación_activa]] de los fieles en los [[sacramentos]] ([[bautismo]], [[confirmación]], [[primera_comunión]], [[eucaristía]]), y requiere [[acompañamiento_pastoral]] y [[pastoral_familiar]].
+La mistagogia es la catequesis propia de la [[liturgia]] y se relaciona con la [[educación_litúrgica]] como su culminación natural. Forma parte del proceso de [[iniciación_cristiana]] en su etapa posbautismal. Se vincula con la [[catequesis_litúrgica]], la [[catequesis]] y la [[participación_activa]] de los fieles en los [[sacramento|sacramentos]] ([[bautismo]], [[confirmación]], [[primera_comunión]], [[eucaristía]]), y requiere [[acompañamiento_pastoral]] y [[pastoral_familiar]].
 
 ## Ver también
 
-[[catecumenado]], [[iniciación_cristiana]], [[neófito]], [[catequesis_litúrgica]], [[educación_litúrgica]], [[liturgia]], [[sacramento]], [[sacramentos]], [[catequesis]], [[bautismo]], [[confirmación]], [[primera_comunión]], [[eucaristía]], [[acompañamiento_pastoral]], [[pastoral_familiar]], [[padres_de_la_iglesia]]
+[[catecumenado]], [[iniciación_cristiana]], [[neófito]], [[catequesis_litúrgica]], [[educación_litúrgica]], [[liturgia]], [[sacramento]], [[sacramento|sacramentos]], [[catequesis]], [[bautismo]], [[confirmación]], [[primera_comunión]], [[eucaristía]], [[acompañamiento_pastoral]], [[pastoral_familiar]], [[padres_de_la_iglesia]]
 
 ## Referencias
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Ciencia espiritual"
+aliases: ["ciencia-espiritual"]
 tags: ["ascética", "exégesis", "epistemología_espiritual"]
 timestamp: 2026-07-13
 description: "Conocimiento de las cosas divinas que se adquiere mediante la purificación del alma y la meditación asidua de las Sagradas Escrituras, distinto de la erudición profana."

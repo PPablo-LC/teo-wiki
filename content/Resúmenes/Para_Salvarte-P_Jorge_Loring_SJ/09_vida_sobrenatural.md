@@ -15,7 +15,7 @@ tags: ["resumen", "para salvarte-p jorge loring sj"]
 - [[gracia_santificante]] — don sobrenatural, interior y permanente que nos hace hijos de Dios y participantes de la vida divina
 - [[gracia_actual]] — auxilios sobrenaturales transitorios dados en cada caso para evitar el mal y hacer el bien
 - [[gracia_suficiente]] — la que Dios da a todos los hombres para poder alcanzar la vida eterna
-- [[cuerpo_místico_de_cristo]] — la Iglesia en cuanto unión vital de los fieles con Cristo, su Cabeza
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la Iglesia en cuanto unión vital de los fieles con Cristo, su Cabeza
 - [[virtudes_teologales]] — fe, esperanza y caridad, concedidas por la gracia
 - [[virtudes_morales]] — prudencia, justicia, fortaleza y templanza
 - [[pecado_original]] — primer pecado de desobediencia de nuestros primeros padres, que perdimos la gracia para sus descendientes

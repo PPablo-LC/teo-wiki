@@ -12,7 +12,7 @@ tags: ["resumen", "perche_la_chiesa_capitulos", "eclesiología", "cristología",
 
 ## Conceptos básicos referenciados
 
-[[iglesia]], [[cuerpo_místico_de_cristo]], [[iglesia_pueblo_de_dios]], [[comunión_eclesial]], [[espíritu_santo]], [[salvación]], [[escándalo]], [[pretesa_cristiana]], [[cristo_metodo]], [[perché_la_chiesa]]
+[[iglesia]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[iglesia_pueblo_de_dios]], [[comunión_eclesial]], [[espíritu_santo]], [[salvación]], [[escándalo]], [[pretesa_cristiana]], [[cristo_metodo]], [[perché_la_chiesa]]
 
 ## Contenido
 

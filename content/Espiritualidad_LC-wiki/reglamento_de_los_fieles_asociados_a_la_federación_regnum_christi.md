@@ -12,7 +12,7 @@ timestamp: 2026-10-20
 
 ## Definición
 
-El **Reglamento de los fieles asociados a la Federación Regnum Christi** es el texto normativo que regula la vida de los fieles asociados al Movimiento [[regnum_christi]]. Desarrolla lo establecido en los [[estatutos_del_movimiento_regnum_christi]] respecto a este sector, precisando su incorporación, formación, derechos, deberes, gobierno y relación con las demás instituciones de la Federación.
+El **Reglamento de los fieles asociados a la Federación Regnum Christi** es el texto normativo que regula la vida de los fieles asociados al Movimiento [[regnum_christi]]. Desarrolla lo establecido en los [[estatutos_regnum_christi|estatutos del movimiento regnum christi]] respecto a este sector, precisando su incorporación, formación, derechos, deberes, gobierno y relación con las demás instituciones de la Federación.
 
 ## Desarrollo doctrinal
 
@@ -41,7 +41,7 @@ Se relaciona con [[regnum_christi]], [[federación_regnum_christi]], [[fieles_as
 
 ## Ver también
 
-[[regnum_christi]], [[federación_regnum_christi]], [[estatutos_del_movimiento_regnum_christi]], [[acción_celular]]
+[[regnum_christi]], [[federación_regnum_christi]], [[estatutos_regnum_christi|estatutos del movimiento regnum christi]], [[acción_celular]]
 
 ## Referencias
 

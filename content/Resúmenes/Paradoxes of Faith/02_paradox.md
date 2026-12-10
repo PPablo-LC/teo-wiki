@@ -25,7 +25,7 @@ tags: ["resumen", "paradoxes of faith"]
 
 La paradoja es el reverso de lo que, percibido adecuadamente, sería síntesis. Pero la visión plena siempre se nos escapa. Cada uno contribuye con su existencia al tejido de un tapiz maravilloso que aún no podemos abarcar. La paradoja es la búsqueda o espera de la síntesis, la expresión provisional de una visión incompleta orientada siempre hacia la plenitud.
 
-La paradoja tiene más encanto que la [[dialéctica]]; es más realista y modesta. Su función es recordar al dialéctico que, aunque el movimiento hacia adelante es necesario, no se ha logrado ningún progreso real. La paradoja existe en la realidad antes que en el pensamiento, y está en todas partes de modo permanente. Cuanto más se eleva la vida y más interior se vuelve, más terreno gana la paradoja. La [[vida_mística]] es su triunfo.
+La paradoja tiene más encanto que la [[dialéctica]]; es más realista y modesta. Su función es recordar al dialéctico que, aunque el movimiento hacia adelante es necesario, no se ha logrado ningún progreso real. La paradoja existe en la realidad antes que en el pensamiento, y está en todas partes de modo permanente. Cuanto más se eleva la vida y más interior se vuelve, más terreno gana la paradoja. La [[vida_mistica]] es su triunfo.
 
 Hay paradojas de mera expresión y paradojas reales. Estas suponen una antinomia: una verdad nos descoloca, otra verdad la equilibra. La segunda verdad no restringe a la primera, sino que la sitúa en su perspectiva adecuada. Ni [[cristo]] ni [[san_pablo]] explicaban una paradoja: temían más una interpretación necia que una que rebajara la verdad y la privara de su heroísmo.
 

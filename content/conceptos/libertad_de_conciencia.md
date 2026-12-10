@@ -57,11 +57,11 @@ Frente a ello, «la verdadera autonomía moral del hombre no significa en absolu
 
 ## Relaciones doctrinales
 
-La libertad de conciencia se funda en la [[dignidad_de_la_persona]] y en la [[libertad]]; supone la [[conciencia]] y su [[formación_de_la_conciencia]]; se relaciona con la [[libertad_religiosa]], la [[objeción_de_conciencia]] y la [[ley_moral_natural]], y se distingue de la [[autonomía_moral]] mal entendida y del [[subjetivismo_moral]].
+La libertad de conciencia se funda en la [[dignidad_de_la_persona]] y en la [[libertad]]; supone la [[conciencia]] y su [[formación_de_la_conciencia]]; se relaciona con la [[libertad_religiosa]], la [[objeción_de_conciencia]] y la [[ley_natural|ley_moral_natural]], y se distingue de la [[autonomía_de_la_moral]] mal entendida y del [[subjetivismo_moral]].
 
 ## Ver también
 
-[[conciencia]], [[libertad]], [[libertad_religiosa]], [[objeción_de_conciencia]], [[formación_de_la_conciencia]], [[ley_moral_natural]], [[dignidad_de_la_persona]], [[conciencia_errónea]], [[autonomía_moral]], [[verdad_moral]]
+[[conciencia]], [[libertad]], [[libertad_religiosa]], [[objeción_de_conciencia]], [[formación_de_la_conciencia]], [[ley_natural|ley_moral_natural]], [[dignidad_de_la_persona]], [[conciencia_errónea]], [[autonomía_de_la_moral]], [[verdad_moral]]
 
 ## Referencias
 

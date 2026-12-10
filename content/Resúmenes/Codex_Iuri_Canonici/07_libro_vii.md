@@ -16,8 +16,8 @@ tags: ["resumen", "codex iuri canonici"]
 - [[tribunal_eclesiástico]], [[rota_romana]], [[signatura_apostólica]]
 - [[vicario_judicial]], [[promotor_de_justicia]], [[defensor_del_vínculo]], [[ponente_o_relator]]
 - [[competencia_judicial]], [[citación_judicial]], [[litiscontestación]], [[caducidad_de_la_instancia]]
-- [[prueba_documental]], [[prueba_testifical]], [[confesión_judicial]], [[peritos_judiciales]], [[presunción]]
-- [[sentencia_definitiva]], [[sentencia_interlocutoria]], [[querella_de_nulidad]], [[apelación]]
+- [[prueba_documental]], [[prueba_testifical]], [[pruebas_canónicas|confesión judicial]], [[peritos_judiciales]], [[presunción]]
+- [[sentencia_definitiva]], [[sentencia_interlocutoria]], [[querella_de_nulidad]], [[apelación_canónica|apelación]]
 - [[cosa_juzgada]], [[restitución_in_integrum]], [[ejecución_de_la_sentencia]], [[costas_judiciales]], [[patrocinio_gratuito]]
 - [[nulidad_matrimonial]], [[separación_de_cónyuges]], [[matrimonio_rato_y_no_consumado]], [[muerte_presunta_del_cónyuge]]
 - [[nulidad_de_la_sagrada_ordenación]], [[transacción]], [[juicio_arbitral]]
@@ -44,7 +44,7 @@ tags: ["resumen", "codex iuri canonici"]
 
 **Contestación e instancia (cc. 1513–1525).** La [[litiscontestación]] fija por decreto los límites de la controversia (c. 1513) e interrumpe la buena fe del poseedor (c. 1515). La instancia comienza por la citación y concluye por la sentencia definitiva u otros modos legales (c. 1517); caduca ipso iure tras seis meses sin acto procesal ([[caducidad_de_la_instancia]], cc. 1520–1523); cabe renuncia escrita admitida por el juez (cc. 1524–1525).
 
-**Pruebas (cc. 1526–1586).** La carga de la prueba incumbe al que afirma (c. 1526). Se regulan las declaraciones de las partes y la [[confesión_judicial]] (cc. 1530–1538); la prueba documental, con fe privilegiada de los documentos públicos (cc. 1539–1546); la prueba testifical (cc. 1547–1573): son incapaces quienes conocieron por confesión sacramental, ni siquiera como indicio; un solo testigo no hace prueba plena (c. 1573); los peritos (cc. 1574–1581), el reconocimiento judicial (cc. 1582–1583) y las presunciones, de derecho o de hombre (cc. 1584–1586).
+**Pruebas (cc. 1526–1586).** La carga de la prueba incumbe al que afirma (c. 1526). Se regulan las declaraciones de las partes y la [[pruebas_canónicas|confesión judicial]] (cc. 1530–1538); la prueba documental, con fe privilegiada de los documentos públicos (cc. 1539–1546); la prueba testifical (cc. 1547–1573): son incapaces quienes conocieron por confesión sacramental, ni siquiera como indicio; un solo testigo no hace prueba plena (c. 1573); los peritos (cc. 1574–1581), el reconocimiento judicial (cc. 1582–1583) y las presunciones, de derecho o de hombre (cc. 1584–1586).
 
 **Incidentales y no comparecencia (cc. 1587–1597).** La cuestión incidental conexa se resuelve antes que la principal por sentencia interlocutoria o decreto (cc. 1587–1591); el demandado ausente se declara tal y la causa prosigue hasta sentencia y ejecución (cc. 1592–1595); el tercero interesado puede intervenir (cc. 1596–1597).
 
@@ -52,7 +52,7 @@ tags: ["resumen", "codex iuri canonici"]
 
 **Pronunciamientos (cc. 1607–1618).** Se requiere certeza moral de lo alegado y probado; sin ella, absolución del demandado salvo favor del derecho (c. 1608). Deliberación colegial secreta (c. 1609); redacta el ponente dentro de un mes (c. 1610). La sentencia responde a cada duda, expone motivos y regula costas (c. 1611); sólo produce efectos tras su publicación (c. 1614); errores materiales corregibles por decreto (c. 1616).
 
-**Impugnación (cc. 1619–1640).** La [[querella_de_nulidad]] insanable procede por incompetencia absoluta, coacción, falta de petición procesal o denegación del derecho de defensa, entre otros casos (c. 1620): perpetua como excepción, diez años como acción (c. 1621); la sanable, en tres meses (cc. 1622–1623). Cabe [[apelación]] contra la sentencia perjudicial (c. 1628), pero no contra las del Sumo Pontífice o la Signatura Apostólica ni las firmes (c. 1629); quince días útiles ante el juez a quo (c. 1630); si decae queda desierta (c. 1635); aprovecha a ambas partes y suspende la ejecución (cc. 1637–1638); sin nuevos motivos de demanda (c. 1639).
+**Impugnación (cc. 1619–1640).** La [[querella_de_nulidad]] insanable procede por incompetencia absoluta, coacción, falta de petición procesal o denegación del derecho de defensa, entre otros casos (c. 1620): perpetua como excepción, diez años como acción (c. 1621); la sanable, en tres meses (cc. 1622–1623). Cabe [[apelación_canónica|apelación]] contra la sentencia perjudicial (c. 1628), pero no contra las del Sumo Pontífice o la Signatura Apostólica ni las firmes (c. 1629); quince días útiles ante el juez a quo (c. 1630); si decae queda desierta (c. 1635); aprovecha a ambas partes y suspende la ejecución (cc. 1637–1638); sin nuevos motivos de demanda (c. 1639).
 
 **Cosa juzgada y restitución in integrum (cc. 1641–1648).** Hay cosa juzgada con dos sentencias conformes o por no apelar (c. 1641); hace ley entre las partes (c. 1642); nunca en causas sobre el estado de las personas (c. 1643), renovables con nuevas y graves pruebas (c. 1644). La [[restitución_in_integrum]] exige injusticia manifiesta en cinco supuestos tasados (c. 1645), plazo de tres meses (c. 1646) y suspende la ejecución (c. 1647).
 

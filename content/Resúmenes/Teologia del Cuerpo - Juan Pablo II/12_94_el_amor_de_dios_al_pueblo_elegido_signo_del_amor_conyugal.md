@@ -15,7 +15,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[misterio]] — el misterio «escondido desde los siglos» en Dios (Ef 1,3-10)
 - [[elección]] — la elección eterna del hombre «antes de la constitución del mundo» (Ef 1,4)
 - [[adopción_divina]] — la predestinación a la adopción de hijos por Jesucristo (Ef 1,5)
-- [[plan_salvífico]] — la recapitulación de todas las cosas en Cristo en la plenitud de los tiempos (Ef 1,10)
+- [[economía_de_la_salvación|plan_salvífico]] — la recapitulación de todas las cosas en Cristo en la plenitud de los tiempos (Ef 1,10)
 - [[matrimonio]] — signo del amor de Dios al pueblo elegido y de Cristo a la Iglesia
 - [[teología_nupcial]] — la analogía del amor conyugal en Ef 5 y en los profetas
 - [[redención]] — «en quien tenemos la redención por la virtud de su sangre» (Ef 1,7)

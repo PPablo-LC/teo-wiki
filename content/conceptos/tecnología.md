@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Tecnología"
+aliases: ["técnica"]
 description: "Conjunto de medios técnicos al servicio del hombre; la fe cristiana juzga su uso por el fin, la dignidad de la persona y el bien común."
 tags: ["antropología", "moral", "ética_social", "nuevo_evangelismo"]
 timestamp: 2026-10-20

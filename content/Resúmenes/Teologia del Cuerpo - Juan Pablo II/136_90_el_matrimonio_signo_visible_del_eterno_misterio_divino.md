@@ -20,7 +20,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[cuerpo_místico]] — la analogía del Cuerpo místico, complementaria de la analogía nupcial
 - [[cuerpo_de_cristo]] — la Iglesia como cuerpo que recibe de Cristo la plenitud de la salvación
 - [[amor]] — el amor redentor que se transforma en amor nupcial
-- [[amor_nupcial]] — el rasgo particular del amor nupcial en la relación de Cristo con la Iglesia
+- amor nupcial — el rasgo particular del amor nupcial en la relación de Cristo con la Iglesia
 - [[elección]] — la elección de amor «escondida» desde la eternidad en Dios (Ef 1,4)
 - [[eternidad]] — el misterio del amor eterno de Dios al hombre
 - [[misterio]] — el misterio de la salvación revelado y realizado en el matrimonio

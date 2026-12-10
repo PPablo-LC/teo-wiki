@@ -18,7 +18,7 @@ tags: ["resumen", "instituciones capitulos", "liturgia"]
 - [[pentecostés]] — Tercia como hora de la venida del Espíritu Santo sobre los Apóstoles (Act 2, 14-18)
 - [[pasión_de_cristo]] — Sexta como hora de la inmolación en la cruz y de la vocación de los gentiles (visión de Pedro en Jope)
 - [[descenso_a_los_infiernos]] — Nona como hora del descendimiento y liberación de los santos padres (Eph 4, 8)
-- [[salmodia]] — tres salmos por oficio diurno; siete veces al día alabar (Ps 118, 164); salmos de Laudes
+- [[salmódia]] — tres salmos por oficio diurno; siete veces al día alabar (Ps 118, 164); salmos de Laudes
 - [[oración_cristiana]] — ofrenda ininterrumpida preferible a la intermitente; sacrificios de la mañana y de la tarde
 - [[eucaristía]] — reunión de sábado y domingo a Tercia para recibir la sagrada Comunión
 - [[discreción]] — medida en las vigilias y el descanso: «dar una parte al séptimo y también al octavo» (Eccl 12, 2)

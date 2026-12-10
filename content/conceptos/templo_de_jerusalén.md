@@ -44,7 +44,7 @@ Benedicto XVI dedica los capítulos 2 y 3 de *Jesús de Nazaret II* a la purific
 
 ## Relaciones doctrinales
 
-Se relaciona con [[sacrificio]], [[presencia_de_dios]], [[antigua_alianza]], [[jerusalén]], [[cristo]], [[iglesia_cuerpo_místico]], [[eucaristía]].
+Se relaciona con [[sacrificio]], [[presencia_de_dios]], [[antigua_alianza]], [[jerusalén]], [[cristo]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[eucaristía]].
 
 ## Ver también
 

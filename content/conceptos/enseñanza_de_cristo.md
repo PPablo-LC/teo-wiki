@@ -37,11 +37,11 @@ Cristo no excluyó totalmente a los gentiles, sino que reservó su predicación 
 
 ## Relaciones doctrinales
 
-La enseñanza de Cristo se relaciona con la [[predicación]] del Reino, la autoridad de su [[magisterio]] y la [[revelación]] divina. Su transmisión a los apóstoles constituye la [[tradición_apostólica]] y la [[escritura]] del [[nuevo_testamento]]. Las [[parábola|parábolas]] son el género característico de su enseñanza. La predicación a los judíos primero anticipa la [[misión]] universal de la Iglesia.
+La enseñanza de Cristo se relaciona con la [[predicación]] del Reino, la autoridad de su [[magisterio_de_la_iglesia|magisterio]] y la [[revelación]] divina. Su transmisión a los apóstoles constituye la [[tradición_apostólica]] y la [[escritura]] del [[nuevo_testamento]]. Las [[parábola|parábolas]] son el género característico de su enseñanza. La predicación a los judíos primero anticipa la [[misión]] universal de la Iglesia.
 
 ## Ver también
 
-[[predicación]], [[parábola]], [[milagros]], [[revelación]], [[magisterio]], [[tradición_apostólica]], [[nuevo_testamento]], [[escritura]], [[judío]], [[gentil]], [[misión]], [[apóstoles]], [[encarnación]], [[cristo_maestro]]
+[[predicación]], [[parábola]], [[milagros]], [[revelación]], [[magisterio_de_la_iglesia|magisterio]], [[tradición_apostólica]], [[nuevo_testamento]], [[escritura]], [[judío]], [[gentil]], [[misión]], [[apóstoles]], [[encarnación]], [[cristo_maestro]]
 
 ## Referencias
 

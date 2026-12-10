@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Cisma de Oriente
+aliases: ["cisma_de_1054"]
 description: "Separación formal entre la Iglesia latina y la Iglesia griega en 1054, agravada por divergencias dogmáticas, culturales y políticas, superada parcialmente por el levantamiento de excomuniones en 1965."
 tags: [historia_de_la_iglesia, eclesiología, medieval]
 timestamp: 2026-07-14

@@ -49,7 +49,7 @@ De ahí la conclusión que enlaza este rito con el [[sacrificio_vivo]]: «No unb
 - [[sacrificio_de_la_misa]]: la inmolación incruenta que la fracción significa.
 - [[sacrificio_vivo]]: la prolongación de la fracción en el cuerpo del sacerdote.
 - [[pan_de_la_presencia]]: la figura veterotestamentaria del pan ofrecido a Dios.
-- [[cuerpo_místico_de_cristo]]: la unidad de los fieles significada por el pan único.
+- [[cuerpo_místico|cuerpo_místico_de_cristo]]: la unidad de los fieles significada por el pan único.
 
 ## Ver también
 

@@ -26,7 +26,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[catócristo_revelado]] — la perenne llamada a la comunión de personas
 - [[platón]] — la aspiración a lo trascendente y el amor egocéntrico
 - [[esponsalicio_del_cuerpo]] — la dimensión del significado esponsalicio
-- [[la_Literatura]] — Lewis, The Four Loves; Chauchard
+- [[literatura]] — Lewis, The Four Loves; Chauchard
 - [[concupiscencia]] — la concupiscencia en su significado sexológico
 -[[intensidad_subjetiva]] — la tendencia y su atracción específica
 

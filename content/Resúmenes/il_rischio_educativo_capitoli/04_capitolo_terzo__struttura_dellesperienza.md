@@ -19,7 +19,7 @@ tags: ["resumen", "il rischio educativo capitoli"]
 - [[error]] — fuerzas de división que aíslan los rapporti y tienden a absolutizarlos
 - [[religiosidad_natural]] — dimensión inevitable de una experiencia auténtica y exhaustiva
 - [[cristo]] / [[encarnación]] — su acontecimiento es la presencia física del significado último de la historia
-- [[iglesia]] / [[cuerpo_místico_de_cristo]] — lugar «sobrenatural» del rapporto objetivo que incrementa a la persona
+- [[iglesia]] / [[cuerpo_místico|cuerpo_místico_de_cristo]] — lugar «sobrenatural» del rapporto objetivo que incrementa a la persona
 - [[experiencia_cristiana]] — unidad de acto vital de triple factor: encuentro, [[gracia_de_la_fe]], conciencia de la correspondencia
 - [[autoridad]] — voz humana que constituye criterio y forma del encuentro comunitario
 - [[fe]] — *grazia della fede*: gesto de Dios que exalta la capacidad cognoscitiva de la conciencia

@@ -51,7 +51,7 @@ Se relaciona con la vida religiosa, el [[oficio_divino]], la liturgia, las vigil
 
 ## Ver también
 
-[[vida_religiosa]], [[oficio_divino]], [[vigilias]], [[comedor_comunitario]], [[ayuno]], [[administración_eclesiástica]]
+[[vida_religiosa]], [[oficio_divino]], [[vigilia]], [[comedor_comunitario]], [[ayuno]], [[administración_eclesiástica]]
 
 ## Referencias
 

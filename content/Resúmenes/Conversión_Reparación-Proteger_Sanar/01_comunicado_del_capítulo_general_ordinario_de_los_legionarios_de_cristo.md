@@ -17,8 +17,8 @@ tags: ["resumen", "conversión_reparación-proteger_sanar"]
 - [[examen_de_conciencia]] — proceso reflexivo individual e institucional sobre las actitudes y omisiones
 - [[abuso_sexual_de_menores]] — denuncia de los delitos y crímenes cometidos por miembros de la Congregación
 - [[ambientes_seguros]] — medidas y normas para protección de menores y adultos vulnerables
-- [[visita_apostolica_2009-2010]] — intervención de la Santa Sede para renovación de la Congregación
-- [[prescripcion_de_delitos_canonicos]] — solicitud de levantamiento de prescripción para juzgar abusos del pasado
+- [[visita_apostolica_2009_2010|visita apostolica 2009-2010]] — intervención de la Santa Sede para renovación de la Congregación
+- [[prescripción_canónica]] — solicitud de levantamiento de prescripción para juzgar abusos del pasado
 - [[justicia_restaurativa]] — procesos de escucha, encuentro restaurativo y sanación con las víctimas
 - [[capítulo_general_2020_legionarios_de_cristo]] — máxima autoridad de gobierno que aprobó el documento "Proteger y sanar"
 - [[legionarios_de_cristo]] — Congregación de la que proviene este documento capitular

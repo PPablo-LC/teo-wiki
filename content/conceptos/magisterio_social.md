@@ -47,11 +47,11 @@ El magisterio social no se identifica con la competencia técnica en materia eco
 
 ## Relaciones doctrinales
 
-Se relaciona con [[magisterio]], [[doctrina_social_de_la_iglesia]], [[doctrina_social_naturaleza]], [[evangelización]], [[profecía_social]], [[verdad_moral]].
+Se relaciona con [[magisterio_de_la_iglesia|magisterio]], [[doctrina_social_de_la_iglesia]], [[doctrina_social_naturaleza]], [[evangelización]], [[profecía_social]], [[verdad_moral]].
 
 ## Ver también
 
-[[magisterio_de_la_iglesia]], [[magisterio_eclesiástico]], [[magisterio_petrino]], [[doctrina_social_de_la_iglesia]], [[evangelización]], [[canon_747]]
+[[magisterio_de_la_iglesia]], [[magisterio_de_la_iglesia|magisterio_eclesiástico]], [[magisterio_petrino]], [[doctrina_social_de_la_iglesia]], [[evangelización]], [[canon_747]]
 
 ## Referencias
 

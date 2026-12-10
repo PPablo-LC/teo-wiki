@@ -4,7 +4,7 @@ title: Vida cristiana
 tags: ["moral", "dogmática"]
 
 timestamp: 2026-05-26
-description: "La vida cristiana es la vida nueva en Jesucristo, comunicada por el [[bautismo]] y alimentada por los [[sacramentos]]."
+description: "La vida cristiana es la vida nueva en Jesucristo, comunicada por el [[bautismo]] y alimentada por los [[sacramento|sacramentos]]."
 ---
 # Vida cristiana
 
@@ -13,7 +13,7 @@ description: "La vida cristiana es la vida nueva en Jesucristo, comunicada por e
 
 ## Definición
 
-La vida cristiana es la vida nueva en Jesucristo, comunicada por el [[bautismo]] y alimentada por los [[sacramentos]], que hace al hombre participar de la naturaleza divina mediante la [[gracia_santificante]] y lo capacita para vivir según el Evangelio, en la fe, la esperanza y la caridad.
+La vida cristiana es la vida nueva en Jesucristo, comunicada por el [[bautismo]] y alimentada por los [[sacramento|sacramentos]], que hace al hombre participar de la naturaleza divina mediante la [[gracia_santificante]] y lo capacita para vivir según el Evangelio, en la fe, la esperanza y la caridad.
 
 ## Perspectivas por fuente
 
@@ -31,7 +31,7 @@ La vida cristiana es «la vida del hombre como hijo de Dios en Cristo por medio 
 
 ## Relaciones doctrinales
 
-Se fundamenta en la inhabitación trinitaria y la [[gracia_santificante]], se expresa en las [[virtudes]], la [[oración]] y los [[sacramentos]], y tiende a la [[perfección_cristiana]] como plenitud.
+Se fundamenta en la inhabitación trinitaria y la [[gracia_santificante]], se expresa en las [[virtud|virtudes]], la [[oración]] y los [[sacramento|sacramentos]], y tiende a la [[perfección_cristiana]] como plenitud.
 
 
 ## Analizado para
@@ -40,7 +40,7 @@ Se fundamenta en la inhabitación trinitaria y la [[gracia_santificante]], se ex
 - [[primeros_pasos_en_la_vida_espiritual]]
 
 ## Ver también
-[[gracia_santificante]], [[virtud]], [[oración]], [[sacramentos]], [[vida_sobrenatural]]
+[[gracia_santificante]], [[virtud]], [[oración]], [[sacramento|sacramentos]], [[vida_sobrenatural]]
 
 ## Referencias
 

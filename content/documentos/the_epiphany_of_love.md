@@ -72,7 +72,7 @@ la pregunta por «quién soy llamado a ser».
 
 ## Relación con el wiki
 
-- Enriquece [[teología_moral]], [[veritatis_splendor]], [[libertad]], [[fe]], [[cristo]], [[vocación]], [[iglesia]], [[eclesiología]], [[reino_de_dios]], [[esperanza]], [[espíritu_santo]], [[caridad]], [[amor]], [[deseo]], [[verdad]], [[gloria_de_dios]], [[comunión]], [[razón_práctica]], [[moral_autónoma]], [[moral_cristiana]], [[gracia]], [[virtudes]], [[prudencia]], [[ley_moral_natural]], [[ley_natural]], [[persona]], [[identidad]], [[dignidad_humana]], [[sexualidad]], [[matrimonio]], [[familia]], [[sacramentos]], [[eucaristía]].
+- Enriquece [[teología_moral]], [[veritatis_splendor]], [[libertad]], [[fe]], [[cristo]], [[vocación]], [[iglesia]], [[eclesiología]], [[reino_de_dios]], [[esperanza]], [[espíritu_santo]], [[caridad]], [[amor]], [[deseo]], [[verdad]], [[gloria_de_dios]], [[comunión]], [[razón_práctica]], [[moral_autónoma]], [[moral_cristiana]], [[gracia]], [[virtud|virtudes]], [[prudencia]], [[ley_natural|ley_moral_natural]], [[ley_natural]], [[persona]], [[identidad]], [[dignidad_humana]], [[sexualidad]], [[matrimonio]], [[familia]], [[sacramento|sacramentos]], [[eucaristía]].
 - Conceptos propios que reciben artículo: [[acción]], [[extrinsecismo]], [[bien]].
 - Conecta con [[livio_melina]], [[veritatis_splendor]] (nuevo), [[moral_cristiana]].
 

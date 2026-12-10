@@ -11,7 +11,7 @@ timestamp: 2026-07-02
 > Área: Patrística / Papado
 > Última actualización: 2026-07-02
 
-**Inocencio I** (m. 417), papa del 22 de diciembre de 401 al 12 de marzo de 417. Su pontificado se distinguió por la firme afirmación del [[primado_romano]] y por su intervención en las controversias teológicas de su tiempo, especialmente el [[pelagianismo]] y el [[donatismo]].
+**Inocencio I** (m. 417), papa del 22 de diciembre de 401 al 12 de marzo de 417. Su pontificado se distinguió por la firme afirmación del [[primado_petrino|primado_romano]] y por su intervención en las controversias teológicas de su tiempo, especialmente el [[pelagianismo]] y el [[donatismo]].
 
 ## Contexto histórico y pontificado
 
@@ -25,11 +25,11 @@ Sucedió a San Anastasio I en un período particularmente difícil para Roma: el
 
 ## Relaciones
 
-[[agustín_de_hipona]], [[pelagio]], [[pelagianismo]], [[donatismo]], [[primado_romano]], [[gracia]], [[celestio]], [[patrística]]
+[[agustín_de_hipona]], [[pelagio]], [[pelagianismo]], [[donatismo]], [[primado_petrino|primado_romano]], [[gracia]], [[celestio]], [[patrística]]
 
 ## Ver también
 
-[[primado_romano]], [[pelagianismo]], [[donatismo]], [[agustín_de_hipona]], [[gracia]], [[padres_de_la_iglesia]], [[patrística]]
+[[primado_petrino|primado_romano]], [[pelagianismo]], [[donatismo]], [[agustín_de_hipona]], [[gracia]], [[padres_de_la_iglesia]], [[patrística]]
 
 ## Referencias
 

@@ -18,7 +18,7 @@ tags: ["resumen", "catecismo_de_la_iglesia_católica", "santidad", "teología_mo
 - [[vocación_a_la_santidad]] y [[santidad]]
 - [[gracia_santificante]] e [[inhabitación_trinitaria]]
 - [[bienaventuranzas]] y [[decálogo]]
-- [[conciencia_moral]] y [[magisterio]]
+- [[conciencia_moral]] y [[magisterio_de_la_iglesia|magisterio]]
 
 ## Contenido
 

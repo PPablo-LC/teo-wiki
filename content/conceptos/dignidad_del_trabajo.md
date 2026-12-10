@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Dignidad del trabajo
+aliases: ["dignidad_trabajo"]
 tags: ["doctrina_social"]
 
 timestamp: 2026-08-24

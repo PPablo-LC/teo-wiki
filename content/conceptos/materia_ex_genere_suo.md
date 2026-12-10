@@ -34,11 +34,11 @@ Materia ex genere suo leve es una materia que de por sí comporta una modesta en
 
 ## Relaciones doctrinales
 
-Se relaciona con [[pecado_mortal]], [[materia_ex_toto_genere_suo]], [[condiciones_del_pecado_grave]], [[pecado_venial]], [[robo]], [[injuria]].
+Se relaciona con [[pecado_mortal]], [[materia_ex_toto_genere_suo]], [[condiciones_del_pecado_grave]], [[pecado_venial]], [[hurto|robo]], [[injuria]].
 
 ## Ver también
 
-[[pecado_mortal]], [[materia_ex_toto_genere_suo]], [[pecado_venial]], [[robo]]
+[[pecado_mortal]], [[materia_ex_toto_genere_suo]], [[pecado_venial]], [[hurto|robo]]
 
 ## Referencias
 

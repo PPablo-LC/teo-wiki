@@ -14,9 +14,9 @@ tags: ["resumen", "denzinger capitulos"]
 
 - [[eucaristía]] — sacramento del cuerpo y de la sangre de Cristo
 - [[bautismo]] — sacramento del bautismo
-- [[confesión_de_los_pecados]] — sacramento de la penitencia
+- [[confesion_de_los_pecados]] — sacramento de la penitencia
 - [[matrimonio]] — sacramento del matrimonio
-- [[sacramentos]] — doctrina de los sacramentos de la Iglesia
+- [[sacramento|sacramentos]] — doctrina de los sacramentos de la Iglesia
 - [[herejía]] — juicio de herejía de la Iglesia Romana y de los obispos
 - [[excomunión|anatema]] — vínculo de perpetuo anatema a los herejes
 
@@ -34,4 +34,4 @@ tags: ["resumen", "denzinger capitulos"]
 
 ## III CONCILIO DE LETRAN, 1179 LUCIO III, 1181-1185 CONCILIO DE VERONA, 1184
 
-Decreto *Ad abolendum* (Concilio de Verona, 1184): anatema contra quienes sientan diversamente sobre la [[eucaristía]], el [[bautismo]], la confesión, el [[matrimonio]] y los demás [[sacramentos]], y contra los juzgados como herejes (D-402).
+Decreto *Ad abolendum* (Concilio de Verona, 1184): anatema contra quienes sientan diversamente sobre la [[eucaristía]], el [[bautismo]], la confesión, el [[matrimonio]] y los demás [[sacramento|sacramentos]], y contra los juzgados como herejes (D-402).

@@ -13,10 +13,10 @@ tags: ["resumen", "letter suffering church"]
 ## Conceptos básicos referenciados
 
 - [[iglesia]] — organismo, no organización; el Cuerpo Místico de Cristo
-- [[cuerpo_místico_de_cristo]] — los miembros por los que Cristo sigue actuando
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — los miembros por los que Cristo sigue actuando
 - [[eucaristía]] — el tesoro que solo la Iglesia puede dar
 - [[trinidad]] — el Dios que *es* amor
-- [[sacramentos]] — cauces de la vida de Cristo
+- [[sacramento|sacramentos]] — cauces de la vida de Cristo
 - [[santidad]] — el fin de la Iglesia y su mejor prueba
 - [[gracia]] — el tesoro que permanece pese a la indignidad de los ministros
 - [[secularismo]] — el desierto cultural en que la Iglesia sigue hablando de Dios

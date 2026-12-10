@@ -34,7 +34,7 @@ Principio de ordenamiento jurídico y político que distingue la **sociedad ecle
 
 ## Ver también
 
-[[laicismo]], [[libertad_religiosa]], [[doctrina_social_de_la_iglesia]], [[laicos|laico]], [[compromiso_social]], [[libertad_de_la_iglesia]], [[cristianismo_y_política]], [[derecho_canónico]], [[Gaudium_et_spes]]
+[[laicismo]], [[libertad_religiosa]], [[doctrina_social_de_la_iglesia]], [[laicos|laico]], [[compromiso_social]], [[libertad_de_la_iglesia]], [[cristianismo_y_política]], [[derecho_canónico]], [[gaudium_et_spes]]
 
 ## Referencias
 

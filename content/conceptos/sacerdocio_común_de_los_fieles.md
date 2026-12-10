@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Sacerdocio común de los fieles
+aliases: ["sacerdocio real"]
 tags: ["dogmática", "eclesiología"]
 
 timestamp: 2026-05-29
@@ -19,7 +20,7 @@ El sacerdocio común de los fieles (también llamado sacerdocio bautismal o sace
 
 Cristo, sumo sacerdote y único mediador entre Dios y los hombres, ha hecho de la Iglesia «un reino de sacerdotes para su Dios y Padre» (Ap 1,6). Esta dignidad sacerdotal se comunica a todos los fieles por el bautismo, que imprime un carácter sacramental que los consagra al culto de la religión cristiana y los configura con Cristo sacerdote.
 
-El Concilio Vaticano II enseña que el sacerdocio común de los fieles y el sacerdocio ministerial o jerárquico «difieren esencialmente y no solo en grado» (LG §10). Ambos participan, cada uno a su manera, del único sacerdocio de Cristo. El sacerdocio común capacita para ofrecer sacrificios espirituales —la propia vida, el trabajo, la oración, las alegrías y sufrimientos— unidos al sacrificio eucarístico. El sacerdocio ministerial, en cambio, actúa *in persona Christi Capitis* para confeccionar el sacrificio eucarístico, perdonar los pecados y ejercer la potestad de enseñar y gobernar.
+El Concilio Vaticano II enseña que el sacerdocio común de los fieles y el sacerdocio ministerial o jerárquico «aunque diferentes esencialmente y no sólo en grado» (LG §10). Ambos participan, cada uno a su manera, del único sacerdocio de Cristo. El sacerdocio común capacita para ofrecer sacrificios espirituales —la propia vida, el trabajo, la oración, las alegrías y sufrimientos— unidos al sacrificio eucarístico. El sacerdocio ministerial, en cambio, actúa *in persona Christi Capitis* para confeccionar el sacrificio eucarístico, perdonar los pecados y ejercer la potestad de enseñar y gobernar.
 
 ## Perspectivas por fuente
 
@@ -31,9 +32,9 @@ El CEC §897-913 desarrolla la vocación de los laicos como partícipes de la fu
 
 ### Según el Concilio Vaticano II (ConcVatII)
 
-**Lumen Gentium §10:** «Cristo Señor, Pontífice tomado de entre los hombres, de su nuevo pueblo hizo un reino y sacerdotes para Dios, su Padre». Los bautizados, por la regeneración y la unción del Espíritu Santo, son consagrados como casa espiritual y sacerdocio santo para ofrecer sacrificios espirituales y anunciar el poder de Dios. «El sacerdocio común de los fieles y el sacerdocio ministerial o jerárquico, aunque diferentes esencialmente y no sólo en grado, se ordenan, sin embargo, el uno al otro, pues ambos participan a su manera del único sacerdocio de Cristo.»
+**Lumen Gentium §10:** «Cristo Señor, Pontífice tomado de entre los hombres», de su nuevo pueblo hizo «un reino y sacerdotes para Dios, su Padre» (Ap 1,6). Los bautizados, por la regeneración y la unción del Espíritu Santo, son consagrados como casa espiritual y sacerdocio santo para ofrecer sacrificios espirituales y anunciar el poder de Dios. «El sacerdocio común de los fieles y el sacerdocio ministerial o jerárquico, aunque diferentes esencialmente y no sólo en grado, se ordenan, sin embargo, el uno al otro, pues ambos participan a su manera del único sacerdocio de Cristo» (LG §10).
 
-**Lumen Gentium §11:** El carácter sacramental del bautismo «destina a los fieles al culto de la religión cristiana». Por la confirmación «se vinculan más estrechamente a la Iglesia» y por la eucaristía «ofrecen el sacrificio perfecto» y son instruidos por la palabra de Dios.
+**Lumen Gentium §11:** Por el bautismo los fieles «quedan destinados por el carácter al culto de la religión cristiana». Por la confirmación «se vinculan más estrechamente a la Iglesia» y quedan obligados a difundir y defender la fe. Participando del sacrificio eucarístico, ofrecen a Dios la Víctima divina y se ofrecen a sí mismos con ella.
 
 **Lumen Gentium §34:** Los laicos, en cuanto consagrados a Cristo y ungidos por el Espíritu Santo, son partícipes del oficio sacerdotal de Cristo. Todas sus obras, oraciones, vida familiar, trabajo y pruebas se convierten en «sacrificios espirituales, aceptables a Dios por Jesucristo», que en la Eucaristía se ofrecen al Padre junto con la oblación del Cuerpo del Señor.
 
@@ -41,7 +42,7 @@ El CEC §897-913 desarrolla la vocación de los laicos como partícipes de la fu
 
 ### Según Royo Marín (TPCr)
 
-Los simples fieles participan del sacerdocio de Cristo a través del bautismo y la confirmación. El carácter sacramental es «una participación del sacerdocio de Jesucristo» (TPCr, Tercera Parte, Libro II, Cap. I). El carácter bautismal «nos configura con Cristo, nos distingue de los que no tienen la fe cristiana, y nos habilita para recibir y defender las cosas de Dios y de la religión» (TPCr). El carácter de la confirmación completa y perfecciona esta participación.
+Los simples fieles participan del sacerdocio de Cristo a través del bautismo y la confirmación. El carácter sacramental es «una participación del sacerdocio de Jesucristo» (TPCr, Tercera Parte, Libro II, Cap. I). El carácter bautismal configura con Cristo, distingue de los que no tienen la fe cristiana y habilita para recibir y defender las cosas de Dios y de la religión (TPCr). El carácter de la confirmación completa y perfecciona esta participación.
 
 ## Distinciones importantes
 

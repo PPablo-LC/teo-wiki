@@ -51,7 +51,7 @@ La **ley de la autoperfección** introduce la ascesis. Contra el prejuicio de qu
 
 ## Relaciones doctrinales
 
-El carácter se relaciona con los [[sacramentos]] (Bautismo, Confirmación, Orden), el [[sacerdocio]] de Cristo, la [[gracia_santificante]] y la [[configuración_con_cristo]].
+El carácter se relaciona con los [[sacramento|sacramentos]] (Bautismo, Confirmación, Orden), el [[sacerdocio]] de Cristo, la [[gracia_santificante]] y la [[configuración_con_cristo]].
 
 
 ## Analizado para
@@ -59,7 +59,7 @@ El carácter se relaciona con los [[sacramentos]] (Bautismo, Confirmación, Orde
 - [[alan_baker_perseverance]]
 
 ## Ver también
-[[bautismo]], [[confirmación]], [[orden_sacerdotal]], [[sacramentos]], [[sacerdocio]], [[configuración_con_cristo]]
+[[bautismo]], [[confirmación]], [[orden_sacerdotal]], [[sacramento|sacramentos]], [[sacerdocio]], [[configuración_con_cristo]]
 
 ## Referencias
 

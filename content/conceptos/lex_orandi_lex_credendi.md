@@ -25,16 +25,16 @@ Principio teológico clásico —formulado por Próspero de Aquitania (*legem cr
 ## Distinciones importantes
 
 - *Lex orandi* ≠ piedad subjetiva: la ley de la oración es la oración **de la Iglesia**, regulada por la autoridad (SC 22), no la espiritualidad privada.
-- La liturgia no **produce** dogma: lo **expresa y custodia**; la interpretación auténtica corresponde al [[magisterio]].
+- La liturgia no **produce** dogma: lo **expresa y custodia**; la interpretación auténtica corresponde al [[magisterio_de_la_iglesia|magisterio]].
 - También *lex orandi, lex vivendi*: la liturgia engendra una forma de vida (CEC §1124-1126).
 
 ## Relaciones doctrinales
 
-[[liturgia]], [[sacramentos]], [[teología_del_cuerpo]], [[naturaleza_y_gracia]], [[nueva_evangelización]], [[misterio_eucarístico]], [[música_sacra]], [[lengua_litúrgica]], [[magisterio]]
+[[liturgia]], [[sacramento|sacramentos]], [[teología_del_cuerpo]], [[naturaleza_y_gracia]], [[nueva_evangelización]], [[misterio_eucarístico]], [[música_sacra]], [[lengua_litúrgica]], [[magisterio_de_la_iglesia|magisterio]]
 
 ## Ver también
 
-[[liturgia]], [[sacramentos]], [[misterio_eucarístico]], [[música_sacra]], [[teología_del_cuerpo]], [[magisterio]], [[concelebración]], [[arte_sacro]]
+[[liturgia]], [[sacramento|sacramentos]], [[misterio_eucarístico]], [[música_sacra]], [[teología_del_cuerpo]], [[magisterio_de_la_iglesia|magisterio]], [[concelebración]], [[arte_sacro]]
 
 ## Referencias
 

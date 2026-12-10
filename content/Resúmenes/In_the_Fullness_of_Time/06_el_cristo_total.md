@@ -14,7 +14,7 @@ tags: ["resumen", "cristo_total", "iglesia_cuerpo_místico", "fulton_sheen"]
 
 - [[cristo]] — Verdad, Camino y Vida
 - [[cristo_total]] — vida terrena, glorificada y mística
-- [[iglesia_cuerpo_místico]] — prolongación de la vida de Cristo
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — prolongación de la vida de Cristo
 - [[imitación_de_cristo]] — el ejemplo, insuficiente por sí solo
 
 ## IV. El Cristo total

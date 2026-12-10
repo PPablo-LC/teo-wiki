@@ -12,7 +12,7 @@ tags: ["resumen", "iglesia_cuerpo_místico", "gracia_y_naturaleza", "santidad"]
 
 ## Conceptos básicos referenciados
 
-- [[iglesia_cuerpo_místico]] — templo, árbol y Cuerpo del que se es miembro
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — templo, árbol y Cuerpo del que se es miembro
 - [[comunión]] — la vida recibida en la unidad del Cuerpo
 - [[naturaleza_y_gracia]] — la gracia no destruye la naturaleza
 - [[virtud]] — transmutación de las pasiones y los talentos

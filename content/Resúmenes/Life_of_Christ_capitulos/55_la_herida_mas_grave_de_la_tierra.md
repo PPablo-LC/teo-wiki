@@ -13,7 +13,7 @@ tags: ["resumen", "resurrección", "santa_maría_magdalena", "sepulcro_vacío", 
 ## Conceptos básicos referenciados
 
 - [[resurrección]] — el hecho que los enemigos esperaban y los amigos no
-- [[sepulcro_vacío]] — la prueba negativa y los lienzos ordenados
+- [[sepulcro_vacio]] — la prueba negativa y los lienzos ordenados
 - [[santa_maría_magdalena]] — la primera aparición y el «Rabboni»
 - [[emmaús]] — la Escritura que arde y el pan que abre los ojos
 - [[eucaristía]] — «le reconocieron al partir el pan»

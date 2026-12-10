@@ -13,7 +13,7 @@ tags: ["resumen", "robert_barron", "iglesia", "eclesiología", "bautismo"]
 ## Conceptos básicos referenciados
 
 - [[iglesia]] — sacramento de Cristo y prolongación de la Encarnación
-- [[iglesia_cuerpo_místico]] — Cuerpo cuyo Espíritu es alma
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — Cuerpo cuyo Espíritu es alma
 - [[comunión_de_los_santos]] — coinherencia de los miembros
 - [[unidad_de_la_iglesia]], [[santidad_de_la_iglesia]], [[catolicidad]], [[sucesión_apostólica]] — las cuatro notas
 - [[bautismo]] — puerta de la vida espiritual

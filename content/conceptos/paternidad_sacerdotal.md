@@ -125,7 +125,7 @@ Cristo.
 Se relaciona con [[sacerdocio]], [[sacerdocio_ministerial]],
 [[configuración_con_cristo]], [[celibato_sacerdotal]], [[confesión]],
 [[cura_de_almas]], [[predicación]], [[eucaristía]], [[bautismo]],
-[[sacramentos]], [[iglesia]], [[familia]], [[esponsalidad_sacerdotal]],
+[[sacramento|sacramentos]], [[iglesia]], [[familia]], [[esponsalidad_sacerdotal]],
 [[dios_padre]], [[trinidad]].
 
 ## Ver también

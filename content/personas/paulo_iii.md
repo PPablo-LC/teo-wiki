@@ -30,7 +30,7 @@ Bajo Paulo III, el Concilio de Trento promulgó los decretos doctrinales más im
 
 ## Relaciones doctrinales
 
-Su pontificado marcó el inicio de la [[contrarreforma]] y la definición de la doctrina católica sobre la [[justificación]], el [[pecado_original]] y los [[sacramentos]].
+Su pontificado marcó el inicio de la [[contrarreforma]] y la definición de la doctrina católica sobre la [[justificación]], el [[pecado_original]] y los [[sacramento|sacramentos]].
 
 ## Relaciones
 

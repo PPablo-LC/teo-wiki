@@ -55,7 +55,7 @@ El Concilio Vaticano II afirma que el hombre, participante de la luz de la intel
 
 ## Relaciones doctrinales
 
-Se relaciona con [[dominio_sobre_la_creación]], [[creación]], [[fe_y_razón]], [[antropología_cristiana]], [[técnica]], [[ecología_integral]], [[principio_de_precaución]].
+Se relaciona con [[dominio_sobre_la_creación]], [[creación]], [[fe_y_razón]], [[antropología_cristiana]], [[tecnología|técnica]], [[ecología_integral]], [[principio_de_precaución]].
 
 ## Ver también
 

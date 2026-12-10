@@ -18,4 +18,4 @@ tags: ["resumen", "historia de la iglesia - p. antonio rivero l.c", "siglo_xix"]
 
 Este archivo constituye la cabecera del siglo XIX dentro de la historia de la Iglesia. El texto se limita a anunciar el comienzo de esta centuria, cuyo desarrollo histórico completo se encuentra en el capítulo siguiente de la fuente.
 
-El contenido de este siglo XIX se desarrolla en profundidad en el archivo sucesivo, donde se estudian la era de [[napoleón_bonaparte]] y el [[concordato_de_1801]], la Restauración europea, la [[revolución_industrial]], el [[liberalismo]], las oleadas revolucionarias, los movimientos obreros y el [[marxismo]], así como la labor de los Papas, entre ellos Pío IX y León XIII con su encíclica Rerum Novarum.
+El contenido de este siglo XIX se desarrolla en profundidad en el archivo sucesivo, donde se estudian la era de [[napoleón|napoleón bonaparte]] y el [[concordato_de_1801]], la Restauración europea, la [[revolución_industrial]], el [[liberalismo]], las oleadas revolucionarias, los movimientos obreros y el [[marxismo]], así como la labor de los Papas, entre ellos Pío IX y León XIII con su encíclica Rerum Novarum.

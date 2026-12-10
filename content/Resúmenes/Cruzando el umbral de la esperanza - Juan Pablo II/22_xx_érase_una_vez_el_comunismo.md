@@ -14,7 +14,7 @@ tags: ["resumen", "cruzando el umbral de la esperanza"]
 
 - [[digitus_dei|digitus Dei]] — el «dedo de Dios» visible en la caída del marxismo ateo
 - [[silencio_de_dios|silencio de Dios]] — en realidad voluntad humana de sofocar su voz ya revelada
-- [[divina_providencia|Divina Providencia]] — Dios que obra en la historia mediante los signos de los tiempos
+- [[providencia_divina|Divina Providencia]] — Dios que obra en la historia mediante los signos de los tiempos
 - [[fátima|Fátima]] — «Rusia se convertirá»; «al final, mi Corazón triunfará»
 
 ## Contenido

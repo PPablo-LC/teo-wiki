@@ -27,7 +27,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[vida_religiosa]] — licitud de las órdenes y religiones
 - [[juramento]] — licitud de los juramentos de los contratos civiles
 - [[libre_albedrío]] — condena de la necesidad absoluta
-- [[testamento_nuevo|Epístolas decretales]] — no son apócrifas ni apartan de la fe
+- [[nuevo_testamento|Epístolas decretales]] — no son apócrifas ni apartan de la fe
 
 
 ## Contenido

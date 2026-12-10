@@ -1,4 +1,5 @@
 ---
+aliases: ["ipsum esse subsistens", "ipsum_esse_subsistens"]
 type: Concepto Teológico
 title: "Ipsum esse"
 description: "Fórmula tomista que designa a Dios como el ser mismo subsistente, cuya esencia es la existencia y que sostiene toda realidad creada."

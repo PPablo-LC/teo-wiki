@@ -79,7 +79,7 @@ El número combina ensayos teológicos, análisis cultural, entrevistas con conv
 
 ## Ver también
 
-[[evangelización]], [[evangelización_digital]], [[nueva_evangelización]], [[medios_de_comunicación_social]], [[belleza]], [[verdad]], [[oración]], [[sacramentos]], [[santos]], [[caridad]], [[verdad]], [[adicciones]], [[videojuegos]], [[identidad]], [[comunidad]], [[misión]]
+[[evangelización]], [[evangelización_digital]], [[nueva_evangelización]], [[medios_de_comunicación_social]], [[belleza]], [[verdad]], [[oración]], [[sacramento|sacramentos]], [[santos]], [[caridad]], [[verdad]], [[adicciones]], [[videojuegos]], [[identidad]], [[comunidad]], [[misión]]
 
 ## Referencias
 

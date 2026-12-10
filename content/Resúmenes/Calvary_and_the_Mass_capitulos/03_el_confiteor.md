@@ -19,7 +19,7 @@ tags: ["resumen", "liturgia", "pecado", "perdón", "penitencia", "fulton_sheen"]
 - [[contrición]] · [[penitencia]] — el perdón no excusa el pecado, mueve a arrepentirse
 - [[confesión]] — el confesionario, lugar donde se sintoniza el perdón de la cruz
 - [[sangre_de_cristo]] · [[sagrado_corazón]] · [[misericordia]]
-- [[ángeles_caídos]] — conocieron el mal y su decisión fue irrevocable
+- [[demonios|ángeles caídos]] — conocieron el mal y su decisión fue irrevocable
 
 ## El Confiteor de Cristo (Lc 23,34)
 

@@ -31,7 +31,7 @@ inspirada en la carta del Papa León XIV a los sacerdotes del encuentro
 - [[fidelidad_doctrinal]] — la caridad sin la verdad es un engaño que esconde reconocimiento o mundanización
 - [[madurez_afectiva]] — estabilidad afectiva y espiritual del sacerdote
 - [[acompañamiento_espiritual]] — no libera a las personas del reto de discernir
-- [[sacramentos]] — la gracia como fuerza más real y eficaz del ministerio
+- [[sacramento|sacramentos]] — la gracia como fuerza más real y eficaz del ministerio
 - [[bautismo]] — la pila recuerda que somos hijos antes que pastores
 - [[misericordia]] — el confesionario como escuela de humildad y lugar del descenso
 - [[sacramento_de_la_reconciliación]] — la confesión interpela al sacerdote y lo llama a conversión

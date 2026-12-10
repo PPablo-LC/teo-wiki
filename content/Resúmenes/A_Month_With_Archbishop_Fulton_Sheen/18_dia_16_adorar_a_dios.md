@@ -13,7 +13,7 @@ tags: ["resumen", "adoración", "Dios", "ídolos"]
 
 - [[adoración]] — deber del hombre y centro del alma
 - [[dios]] — único objeto digno de adoración
-- [[ídolo]] — el yo como sustituto de Dios
+- [[ídolos|ídolo]] — el yo como sustituto de Dios
 
 ## Día dieciséis
 

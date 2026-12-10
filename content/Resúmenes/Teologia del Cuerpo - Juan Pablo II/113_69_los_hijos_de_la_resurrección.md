@@ -22,13 +22,13 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[libertad_del_don]] — la fuente redescubierta en el cuerpo glorificado
 - [[comunion_personarum]] — la comunión de personas desde el principio
 - [[comunión_de_los_santos]] — la gran comunidad del «otro mundo»
-- [[sacramento_del_cuerpo]] — el cuerpo como signo de la persona creada
+- sacramento del cuerpo — el cuerpo como signo de la persona creada
 - [[muerte]] — la muerte como significado elocuente sobre la existencia
-- [[glorificación]] — el valor definitivo de la espiritualización divinizante
+- glorificación — el valor definitivo de la espiritualización divinizante
 - [[imagen_de_dios]] — el hombre como imagen y semejanza realizada
 - [[experiencia]] — el substrato terrestre de la comprensión escatológica
 - [[esponsalicio_virginal]] — la condición virginal del significado esponsalicio
-- [[espíritu_y_cuerpo]] — la tensión superada definitivamente
+- [[unidad_alma_cuerpo|espíritu y cuerpo]] — la tensión superada definitivamente
 - [[teología_del_cuerpo]] — el nuevo umbral de la verdad integral
 
 ## Contenido

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Significado nupcial del cuerpo"
+aliases: ["dimensión_esponsal"]
 description: "Concepto central de la Teología del Cuerpo: el cuerpo, en su masculinidad y feminidad, es lenguaje del don y signo que hace visible el amor esponsalicio; la concupiscencia lo empequeñece y la pureza del corazón lo restaura."
 tags: [teología_del_cuerpo, antropología, matrimonio]
 timestamp: 2026-08-23
@@ -21,7 +22,7 @@ Juan Pablo II desarrolla este concepto como eje de su antropología teológica:
 
 1. **Fundamento en el principio**: en el estado original, el hombre y la mujer se conocen «cuerpo a cuerpo» en la comunión de las personas; el cuerpo porta desde el creationismo originario esa dimensión de don desinteresado, sin sombra de apropiación.
 
-2. **Herida por la concupiscencia**: con el pecado, la relación de don mutuo se convierte en relación de apropiación (Gn 3,16). La concupiscencia «empequeñece» el significado nupcial: reduce la riqueza personal de la feminidad o masculinidad al valor sexual como objeto de goce; el cuerpo deja de ser «lenguaje del espíritu» y pierde su carácter de signo. El «deseo» de Mt 5,27-28 pasa «sobre las ruinas del significado esponsalicio».
+2. **Herida por la concupiscencia**: con el pecado, la relación de don mutuo se convierte en relación de apropiación (Gn 3,16). La concupiscencia «empequeñece» el significado nupcial: reduce la riqueza personal de la feminidad o masculinidad al valor sexual como objeto de goce; el cuerpo deja de ser lenguaje del espíritu y pierde su carácter de signo. El «deseo» de Mt 5,27-28 pasa «sobre las ruinas del significado esponsalicio».
 
 3. **Restauración por la pureza**: el llamamiento de Cristo al corazón (pureza del corazón) no destruye ese significado, sino que lo libera y restaura: la pureza custodia el don y permite ver en el otro un don, no un objeto. El equilibrio del don —especialmente responsabilidad del varón— sostiene la *communio personarum*.
 
@@ -31,7 +32,7 @@ Juan Pablo II desarrolla este concepto como eje de su antropología teológica:
 
 ### Según Teología del Cuerpo (Juan Pablo II)
 
-Las catequesis sobre el significado nupcial originario, la concupiscencia y la donación mutua (nn. 13-33) desarrollan los puntos anteriores; en particular: la concupiscencia hace perder la libertad interior de la donación mutua (n. 32); la pertenencia recíproca según la analogía personal conserva el significado nupcial cuando expresa reciprocidad del don, no posesión (n. 33); bajo el mal deseo, «la feminidad deja de ser... un lenguaje específico del espíritu; pierde el carácter de signo» (n. 40).
+Las catequesis sobre el significado nupcial originario, la concupiscencia y la donación mutua (nn. 13-33) desarrollan los puntos anteriores; en particular: la concupiscencia hace perder la libertad interior de la donación mutua (n. 32); la pertenencia recíproca según la analogía personal conserva el significado nupcial cuando expresa reciprocidad del don, no posesión (n. 33); bajo el mal deseo, la feminidad «deja de ser un lenguaje específico del espíritu; pierde el carácter de signo» (n. 40).
 
 ### Según Catequesis sobre el matrimonio (Juan Pablo II)
 

@@ -13,7 +13,7 @@ tags: ["resumen", "normae de delictis gravioribus"]
 ## Conceptos básicos referenciados
 
 - [[delitos_contra_la_fe]] — introducción de los delicta contra fidem
-- [[delitos_contra_la_eucaristía]] — delitos contra la Eucaristía separados y redefinidos
+- [[delitos_contra_la_eucaristia]] — delitos contra la Eucaristía separados y redefinidos
 - [[delitos_contra_la_penitencia]] — nuevos delitos contra la Penitencia
 - [[atentada_ordenación_de_mujer]] — atentada ordenación de una mujer como delito
 

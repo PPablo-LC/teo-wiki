@@ -32,7 +32,7 @@ tags: ["resumen", "elegidos en cristo para ser santos", "santidad", "fin último
 - [[dones_del_espíritu_santo]] — medios de la vida de unión con Dios
 - [[llamada_universal_a_la_santidad]] — la santidad como fin práctico alcanzable por todos los cristianos
 - [[iglesia_como_sacramento_universal_de_salvación]] — la santidad se realiza en la Iglesia, Cuerpo místico de Cristo
-- [[cuerpo_místico_de_cristo]] — la santidad es participación de la vida trinitaria en Jesús
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la santidad es participación de la vida trinitaria en Jesús
 - [[configuración_con_cristo]] — el seguimiento de Cristo configura al discípulo con su Señor
 - [[contemplación]] — esfuerzo de descubrir a Dios en todo acontecimiento de la propia vida
 - [[perspectiva_de_la_primera_persona]] — exigencia de comenzar la teología moral con el estudio del fin último

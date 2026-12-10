@@ -25,10 +25,10 @@ tags: ["resumen", "teologia_de_la_perfeccion_cristiana", "dogmatica"]
 - [[jesucristo]]
 - [[misterio_de_cristo]]
 - [[virgen_maría]]
-- [[mediación_mariana]]
+- [[mediación_de_maría|mediación_mariana]]
 - [[esclavitud_mariana]]
 - [[iglesia]]
-- [[cuerpo_místico_de_cristo]]
+- [[cuerpo_místico|cuerpo_místico_de_cristo]]
 
 ## CAPÍTULO I — El fin de la vida cristiana
 

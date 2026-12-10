@@ -48,7 +48,7 @@ Se relaciona con la templanza, la comida común, el ayuno, la glotonería, la ob
 
 ## Ver también
 
-[[medida_de_comida]], [[comedor_comunitario]], [[templanza]], [[ayuno]], [[glotonería]], [[ayuno_cuaresmal]], [[murmuración]]
+[[medida_de_comida]], [[comedor_comunitario]], [[templanza]], [[ayuno]], [[gula|glotonería]], [[ayuno_cuaresmal]], [[murmuración]]
 
 ## Referencias
 

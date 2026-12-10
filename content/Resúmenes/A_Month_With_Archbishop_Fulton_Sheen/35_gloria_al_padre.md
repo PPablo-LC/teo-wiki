@@ -12,7 +12,7 @@ tags: ["resumen", "trinidad", "doxología", "oración"]
 ## Conceptos básicos referenciados en este capítulo
 
 - [[trinidad]] — Padre, Hijo y Espíritu Santo
-- [[doxología]] — glorificación de las tres Personas divinas
+- doxología — glorificación de las tres Personas divinas
 
 ## Texto
 

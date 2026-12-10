@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: Amasías
+aliases: ["amazías"]
 description: "Rey de Judá (796-781 a.C.), vencedor de los edomitas pero derrotado y humillado por Jehoás de Israel; murió asesinado tras conspirar contra él sus propios servidores."
 tags: ["antiguo_testamento", "historia_de_israel", "monarquía"]
 timestamp: 2026-10-19

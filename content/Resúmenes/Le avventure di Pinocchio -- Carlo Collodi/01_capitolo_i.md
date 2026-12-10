@@ -12,7 +12,7 @@ tags: ["resumen", "pinocchio", "creación", "asombro", "carlo_collodi"]
 
 ## Conceptos básicos referenciados en esta obra
 
-- [[pinocchio]] — El marioneta protagonista de la novela de Carlo Collodi.
+- [[pinocho|pinocchio]] — El marioneta protagonista de la novela de Carlo Collodi.
 - [[creación]] — La madera que cobra vida como acto de creación.
 - [[asombro]] — La reacción de asombro ante lo sobrenatural.
 

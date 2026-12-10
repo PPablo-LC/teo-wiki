@@ -15,7 +15,7 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "pentecostés", "ayuno", "cua
 - [[pentecostés]] — Tiempo litúrgico de alegría y descanso espiritual
 - [[ayuno]] — Práctica indiferente que depende de la oportunidad y la intención
 - [[cuaresma]] — Tiempo de penitencia que ofrece el diezmo del año
-- [[ley-de-gracia]] — Estado de perfección evangélica superior a la Ley mosaica
+- [[ley_y_gracia]] — Estado de perfección evangélica superior a la Ley mosaica
 - [[perfección-evangélica]] — Ideal al que aspiran los perfectos
 - [[abad-teonas]] — Anciano que enseña sobre el descanso de Pentecostés
 

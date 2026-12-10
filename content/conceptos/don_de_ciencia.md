@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Don de ciencia
+aliases: ["ciencia_don"]
 tags: ["ascética", "mística"]
 
 timestamp: 2026-08-06

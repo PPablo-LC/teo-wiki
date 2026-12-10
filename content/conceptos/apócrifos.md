@@ -29,11 +29,11 @@ El Denzinger recoge la condena de los apócrifos en el Decreto Gelasiano (D-166)
 
 ## Relaciones doctrinales
 
-Los apócrifos se distinguen de los libros [[deuterocanónicos]] (que son canónicos) y de los libros [[protocanónicos]]. Su rechazo se fundamenta en el [[canon_bíblico]] definido por el [[magisterio]].
+Los apócrifos se distinguen de los libros [[deuterocanónicos]] (que son canónicos) y de los libros [[protocanónicos]]. Su rechazo se fundamenta en el [[canon_bíblico]] definido por el [[magisterio_de_la_iglesia|magisterio]].
 
 ## Ver también
 
-[[canon_bíblico]], [[deuterocanónicos]], [[sagrada_escritura]], [[inspiración_bíblica]], [[magisterio]]
+[[canon_bíblico]], [[deuterocanónicos]], [[sagrada_escritura]], [[inspiración_bíblica]], [[magisterio_de_la_iglesia|magisterio]]
 
 ## Referencias
 

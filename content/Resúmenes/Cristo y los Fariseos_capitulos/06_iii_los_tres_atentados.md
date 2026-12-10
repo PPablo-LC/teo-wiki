@@ -16,7 +16,7 @@ tags: ["resumen", "fariseísmo", "cristología", "pasión", "calumnia"]
 - [[fariseísmo]] — «fermento farisaico», mano negra tras el tumulto
 - [[defensa_de_cristo]] — se esquiva el asesinato imprevisto porque «no había llegado su hora»
 - [[indignación_viril]] — la justa indignación de Cristo deviene pretexto de condena
-- [[mesianismo_político]] — esperanza de un Mesías «bizarro, arrogante, jayán, dominador y belicoso»
+- [[mesianismo_politico]] — esperanza de un Mesías «bizarro, arrogante, jayán, dominador y belicoso»
 
 ## «Si me descuido, el maldito / Me levanta de un lanzazo» (Martín Fierro)
 

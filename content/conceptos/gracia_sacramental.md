@@ -53,7 +53,7 @@ Royo Marín dedica un capítulo a los sacramentos (Parte III, Libro II, Cap. 1).
 
 ## Relaciones doctrinales
 
-Se relaciona con [[gracia_santificante]], [[sacramentos]], [[carácter_sacramental]], [[gracia_actual]], [[gracia_habitual]].
+Se relaciona con [[gracia_santificante]], [[sacramento|sacramentos]], [[carácter_sacramental]], [[gracia_actual]], [[gracia_habitual]].
 
 ## Ver también
 

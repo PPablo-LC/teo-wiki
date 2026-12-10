@@ -20,7 +20,7 @@ El Juramento antimodernista fue promulgado mediante el motu proprio Sacrorum Ant
 
 ## Ver también
 
-[[modernismo]], [[magisterio]], [[pascendi_dominici_gregis]], [[fe]], [[tradición]]
+[[modernismo]], [[magisterio_de_la_iglesia|magisterio]], [[pascendi|pascendi dominici gregis]], [[fe]], [[tradición]]
 
 ## Referencias
 

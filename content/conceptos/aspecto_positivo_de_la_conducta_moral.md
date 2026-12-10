@@ -33,11 +33,11 @@ La vida moral cristiana es un proceso de progresiva [[santificación]]. Esto se 
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[santidad_cristiana]], la [[unión_con_cristo]], la [[santificación]], el [[crecimiento_en_la_santidad]], la [[progreso_espiritual]], la [[caridad]], los [[sacramentos]], la [[eucaristía]], la [[oración]], la [[mortificación]] y la [[cruz]].
+Se relaciona con la [[santidad_cristiana]], la [[unión_con_cristo]], la [[santificación]], el [[crecimiento_en_la_santidad]], la [[progreso_espiritual]], la [[caridad]], los [[sacramento|sacramentos]], la [[eucaristía]], la [[oración]], la [[mortificación]] y la [[cruz]].
 
 ## Ver también
 
-[[santidad_cristiana]], [[unión_con_cristo]], [[santificación]], [[crecimiento_en_la_santidad]], [[progreso_espiritual]], [[caridad]], [[sacramentos]]
+[[santidad_cristiana]], [[unión_con_cristo]], [[santificación]], [[crecimiento_en_la_santidad]], [[progreso_espiritual]], [[caridad]], [[sacramento|sacramentos]]
 
 ## Referencias
 

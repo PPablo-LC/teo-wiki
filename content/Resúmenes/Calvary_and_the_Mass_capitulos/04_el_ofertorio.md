@@ -14,7 +14,7 @@ tags: ["resumen", "liturgia", "eucaristía", "penitencia", "fe", "fulton_sheen"]
 
 - [[ofertorio]] — Cristo se ofrece al Padre y une a su ofrenda la del fiel
 - [[buen_ladrón]] — Dismas, primera «pequeña hostia»; penitencia y fe
-- [[cuerpo_místico_de_cristo]] — lo que falta a los sufrimientos de Cristo se completa en nosotros
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — lo que falta a los sufrimientos de Cristo se completa en nosotros
 - [[eucaristía]] · [[sacrificio_de_la_misa]] — pan y vino, substancia de la vida entregada
 - [[cruz]] · [[resurrección]] — participar en la cruz para participar en la gloria
 - [[penitencia]] · [[fe]] · [[realeza_de_cristo]] · [[juicio_universal]]

@@ -16,7 +16,7 @@ tags: ["resumen", "il volto dei santi capitoli"]
 ## Conceptos básicos referenciados
 
 - [[conversión]] — del ateísmo materialista a la fe vía Pascal
-- [[cuerpo_y_resurrección]] — el cuerpo «proprietà sacra di Dio... deve ritornare in vita come corpo glorioso»
+- [[resurrección_de_la_carne]] — el cuerpo «proprietà sacra di Dio... deve ritornare in vita come corpo glorioso»
 - [[sufrimiento]] — la ruina atómica leída como inmolación expiatoria
 - [[fidelidad]] — los *kakure kirishitan* de Urakami
 - [[alegría_cristiana]] — el Nyokodō: «La prima cosa che penso... è che sono felice»

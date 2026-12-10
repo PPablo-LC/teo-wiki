@@ -14,7 +14,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 
 - [[concupiscencia_de_la_mirada]] — la «mirada concupiscente» como adulterio en el corazón
 - [[adulterio_en_el_corazón]] — la naturaleza misma de la concupiscencia como criterio
-- [[dignidad_personal]] — la valoración moral según la dignidad de la persona
+- [[dignidad_de_la_persona|dignidad_personal]] — la valoración moral según la dignidad de la persona
 - [[status_naturæ_lapsæ]] — la concupiscencia de la carne como disposición permanente
 - [[utilitarismo]] — el recíproco «para» reducido a función utilitaria
 - [[instinto]] — el instinto vs la atracción personal

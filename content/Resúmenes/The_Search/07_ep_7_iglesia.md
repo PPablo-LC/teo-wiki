@@ -14,7 +14,7 @@ tags: ["resumen", "apologética", "eclesiología"]
 
 - [[iglesia]] — vehículo de encuentro con Dios
 - [[comunidad]] — la fe se vive en comunidad, no en soledad
-- [[sacramentos]] — expresión corporal de la espiritualidad
+- [[sacramento|sacramentos]] — expresión corporal de la espiritualidad
 - [[eucaristía]] — presencia real y tangible
 - [[templo_del_espíritu_santo]] — cada fiel como lugar sagrado
 - [[comunión]] — la Trinidad como comunión de personas

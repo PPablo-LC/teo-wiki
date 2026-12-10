@@ -34,11 +34,11 @@ El artículo explora cómo la ELA destina al enfermo a su «propia crucifixión 
 
 ## Relaciones doctrinales
 
-Su historia es una reflexión profunda sobre el [[sufrimiento]], la [[rendición]] ante la voluntad divina y la [[gracia]] que se manifiesta en la debilidad. Se relaciona con la [[cruz]] y la [[muerte_a_sí_mismo]], así como con la [[esperanza_cristiana]] frente a la enfermedad terminal.
+Su historia es una reflexión profunda sobre el [[sufrimiento]], la [[rendición]] ante la voluntad divina y la [[gracia]] que se manifiesta en la debilidad. Se relaciona con la [[cruz]] y la [[muerte_a_si_mismo]], así como con la [[esperanza_cristiana]] frente a la enfermedad terminal.
 
 ## Ver también
 
-[[sufrimiento]], [[rendición]], [[cruz]], [[gracia]], [[esperanza_cristiana]], [[muerte_a_sí_mismo]]
+[[sufrimiento]], [[rendición]], [[cruz]], [[gracia]], [[esperanza_cristiana]], [[muerte_a_si_mismo]]
 
 ## Referencias
 

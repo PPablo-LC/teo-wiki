@@ -71,7 +71,7 @@ La controversia es el trasfondo histórico de [[gracia_eficaz]], [[gracia_sufici
 - **[[libertad]]:** el otro término que la disputa pretende salvar.
 - **[[báñez]]** y **[[santo_tomás_de_aquino]]:** referencia de la escuela dominicana.
 - **[[jansenismo]]:** herejía que intentó capitalizar los documentos de la congregación.
-- **[[magisterio]]:** la disputa ilustra su función de delimitar sin definirlo todo.
+- **[[magisterio_de_la_iglesia|magisterio]]:** la disputa ilustra su función de delimitar sin definirlo todo.
 
 ## Ver también
 
@@ -82,7 +82,7 @@ La controversia es el trasfondo histórico de [[gracia_eficaz]], [[gracia_sufici
 - [[predestinación]]
 - [[libertad]]
 - [[jansenismo]]
-- [[magisterio]]
+- [[magisterio_de_la_iglesia|magisterio]]
 
 ## Referencias
 

@@ -11,7 +11,7 @@ tags: ["ascética", "santidad", "pecado", "virtudes"]
 
 ## Conceptos básicos referenciados
 
-[[santidad]], [[concupiscencia]], [[pecado]], [[salvación]], [[virtudes]], [[providencia]]
+[[santidad]], [[concupiscencia]], [[pecado]], [[salvación]], [[virtud|virtudes]], [[providencia]]
 
 ## Contenido
 

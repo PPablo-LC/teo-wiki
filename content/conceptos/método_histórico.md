@@ -71,7 +71,7 @@ Newman añade dos cautelas que impiden leerlo como fideísmo. La primera: si la 
 
 ## Relaciones doctrinales
 
-Se ordena al [[desarrollo_doctrinal]], cuya inteligibilidad histórica hace posible, y supone una teología de la [[providencia]] y del [[principio_sacramental]], según el cual lo visible es tipo e instrumento de lo invisible. Sirve a la [[tradición]] y al [[magisterio_de_la_iglesia]] como instrumento, no como instancia; y su inversión —el método erigido en juez— produce el [[juicio_privado]], del que depende el [[liberalismo_religioso]] y el [[modernismo]]. Su reverso simétrico es el [[antiguarismo]], que hace de la era patrística el único tribunal legítimo. Afecta al [[dogma]], a la [[fe]] y a la [[razón_y_fe]], y se articula con la [[historicidad]], la [[hermenéutica]] y la [[historia_de_la_iglesia]]. En la historia de la teología se lee a través de [[edward_gibbon]] y de [[johann_joseph_ignaz_von_döllinger]].
+Se ordena al [[desarrollo_doctrinal]], cuya inteligibilidad histórica hace posible, y supone una teología de la [[providencia]] y del [[principio_sacramental]], según el cual lo visible es tipo e instrumento de lo invisible. Sirve a la [[tradición]] y al [[magisterio_de_la_iglesia]] como instrumento, no como instancia; y su inversión —el método erigido en juez— produce el [[juicio_privado]], del que depende el [[liberalismo_religioso]] y el [[modernismo]]. Su reverso simétrico es el [[antiguarismo]], que hace de la era patrística el único tribunal legítimo. Afecta al [[dogma]], a la [[fe]] y a la [[fe_y_razón|razón_y_fe]], y se articula con la [[historicidad]], la [[hermenéutica]] y la [[historia_de_la_iglesia]]. En la historia de la teología se lee a través de [[edward_gibbon]] y de [[johann_joseph_ignaz_von_döllinger]].
 
 ## Ver también
 
@@ -82,7 +82,7 @@ Se ordena al [[desarrollo_doctrinal]], cuya inteligibilidad histórica hace posi
 - [[providencia]]
 - [[tradición]]
 - [[magisterio_de_la_iglesia]]
-- [[razón_y_fe]]
+- [[fe_y_razón|razón_y_fe]]
 - [[historicidad]]
 - [[john_henry_newman]]
 - [[edward_gibbon]]

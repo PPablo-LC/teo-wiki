@@ -13,7 +13,7 @@ tags: ["resumen", "robert_barron", "cristología", "jesús_histórico", "eucaris
 ## Conceptos básicos referenciados
 
 - [[robert_barron]] — autor de *The Priority of Christ*
-- [[jesús_histórico]] — el debate con la exégesis histórico-crítica
+- [[jesus_historico]] — el debate con la exégesis histórico-crítica
 - [[cristología]] · [[encarnación]] — el centro de la teología de Barron
 - [[eucaristía]] · [[presencia_real]] — cumplimiento del culto de Israel
 - [[resurrección]] — el quicio de la fe

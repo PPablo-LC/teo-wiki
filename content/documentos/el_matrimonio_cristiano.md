@@ -1,6 +1,7 @@
 ---
 type: Documento
 title: "El matrimonio cristiano"
+aliases: ["matrimonio_cristiano"]
 description: "Obra de Mons. Tihamér Tóth sobre el matrimonio desde su institución divina hasta la pedagogía familiar: monogamia, indisolubilidad, mesa familiar, crucifijo y cuna."
 tags: [documento, matrimonio, familia, pastoral_sacramental]
 timestamp: 2026-09-23

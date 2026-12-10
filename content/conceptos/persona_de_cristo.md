@@ -55,11 +55,11 @@ Santo Tomás trata la cuestión en la III Parte, al estudiar «la unión del Ver
 
 ## Relaciones doctrinales
 
-La persona de Cristo es el corazón de la [[unión_hipostática]] y de los [[concilios_cristologicos]]; fundamenta la [[comunicación_de_idiomas]], la [[redención_de_cristo]] y la [[encarnación]]; se relaciona con la [[filiación_divina_de_cristo]], el [[cuerpo_místico]] y la [[cabeza_de_la_iglesia]], y se celebra en la [[eucaristía]].
+La persona de Cristo es el corazón de la [[unión_hipostática]] y de los [[concilios_cristologicos]]; fundamenta la [[comunicación_de_idiomas]], la [[redencion_de_cristo]] y la [[encarnación]]; se relaciona con la [[filiacion_divina_de_cristo]], el [[cuerpo_místico]] y la [[cabeza_de_la_iglesia]], y se celebra en la [[eucaristía]].
 
 ## Ver también
 
-[[unión_hipostática]], [[concilios_cristologicos]], [[comunicación_de_idiomas]], [[encarnación]], [[filiación_divina_de_cristo]], [[dualidad_cristologica]], [[cabeza_de_la_iglesia]], [[redención_de_cristo]], [[divinidad_de_cristo|naturaleza divina de Cristo]], [[cristología]]
+[[unión_hipostática]], [[concilios_cristologicos]], [[comunicación_de_idiomas]], [[encarnación]], [[filiacion_divina_de_cristo]], [[dualidad_cristologica]], [[cabeza_de_la_iglesia]], [[redencion_de_cristo]], [[divinidad_de_cristo|naturaleza divina de Cristo]], [[cristología]]
 
 ## Referencias
 

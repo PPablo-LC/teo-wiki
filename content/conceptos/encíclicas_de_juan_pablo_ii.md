@@ -39,7 +39,7 @@ Sobre *Redemptoris missio* (Cap. XVIII) dice que abarca la historia de la evange
 
 ## Relaciones doctrinales
 
-[[magisterio]], [[redemptor_hominis]], [[dives_in_misericordia]], [[veritatis_splendor]], [[redemptoris_missio]], [[nueva_evangelización]], [[tercer_milenio_cristiano]]
+[[magisterio_de_la_iglesia|magisterio]], [[redemptor_hominis]], [[dives_in_misericordia]], [[veritatis_splendor]], [[redemptoris_missio]], [[nueva_evangelización]], [[tercer_milenio_cristiano]]
 
 ## Referencias
 

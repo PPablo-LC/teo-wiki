@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 11"]
 ## Conceptos básicos referenciados en este capítulo
 
 - [[escatología]] — necesidad de evangelización
-- [[nt_wright]] — escatología activista insuficientemente radical
+- [[n_t_wright|nt wright]] — escatología activista insuficientemente radical
 - [[platón]] — mitos de la tierra verdadera (Fedón)
 - [[reino_de_los_cielos]] — imágenes del banquete y las bodas
 - [[nueva_jerusalen]] — Apocalipsis 21

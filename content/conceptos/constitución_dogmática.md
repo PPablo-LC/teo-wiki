@@ -38,11 +38,11 @@ El Concilio Vaticano II produjo cuatro constituciones:
 
 ## Relaciones doctrinales
 
-Las constituciones dogmáticas se sitúan en la cúspide del [[magisterio]] conciliar. La [[lumen_gentium]] y la [[dei_verbum]] son las dos constituciones dogmáticas del [[concilio_vaticano_ii]].
+Las constituciones dogmáticas se sitúan en la cúspide del [[magisterio_de_la_iglesia|magisterio]] conciliar. La [[lumen_gentium]] y la [[dei_verbum]] son las dos constituciones dogmáticas del [[concilio_vaticano_ii]].
 
 ## Ver también
 
-[[concilio_vaticano_ii]], [[magisterio]], [[dogmas]], [[lumen_gentium]], [[dei_verbum]]
+[[concilio_vaticano_ii]], [[magisterio_de_la_iglesia|magisterio]], [[dogmas]], [[lumen_gentium]], [[dei_verbum]]
 
 ## Referencias
 

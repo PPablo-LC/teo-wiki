@@ -22,7 +22,7 @@ tags: ["resumen", "fides et ratio"]
 - [[dios]] — origen común de la luz de la razón y de la luz de la fe.
 - [[verdad]] — pasión por la verdad de santo Tomás; su filosofía es la filosofía del ser.
 - [[encarnación]] — el Verbo encarnado, bien sumo y verdad suprema encontrados por los Padres.
-- [[magisterio]] — la Iglesia propone a santo Tomás como maestro de pensamiento.
+- [[magisterio_de_la_iglesia|magisterio]] — la Iglesia propone a santo Tomás como maestro de pensamiento.
 
 ## Contenido
 

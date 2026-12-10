@@ -13,7 +13,7 @@ tags: ["resumen", "robert_barron", "bibliografía"]
 ## Conceptos básicos referenciados
 
 - [[robert_barron]] — autor que selecciona y cita estas fuentes
-- [[fuentes]] — criterio de jerarquía documental del wiki
+- [[fuente]] — criterio de jerarquía documental del wiki
 
 ## Composición de la bibliografía
 

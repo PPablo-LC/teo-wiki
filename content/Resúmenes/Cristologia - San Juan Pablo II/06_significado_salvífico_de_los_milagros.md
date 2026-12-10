@@ -16,7 +16,7 @@ tags: ["resumen", "cristologia", "catequesis", "juan_pablo_ii", "milagros", "sal
 - [[salvación]] — Liberación del pecado y de la muerte
 - [[pecado]] — Mal espiritual que separa al hombre de Dios
 - [[resurrección]] — Victoria sobre la muerte
-- [[exorcismos]] — Expulsión de espíritus malignos
+- [[exorcismo]] — Expulsión de espíritus malignos
 - [[cruz]] — Cumplimiento definitivo de la salvación
 
 ## Contenido

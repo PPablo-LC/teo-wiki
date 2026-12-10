@@ -1,15 +1,16 @@
 ---
 type: Concepto Teológico
 title: Ley natural
+aliases: ["ley_moral_natural"]
 tags: ["moral"]
 
-timestamp: 2026-11-03
+timestamp: 2026-12-09
 description: "La ley natural es la participación de la sabiduría y bondad del Creador en el hombre, formado a imagen de Dios; ley escrita en el corazón según Giussani (Rm 2,14-15; Antígona)."
 ---
 # Ley natural
 
 > Área: Moral
-> Última actualización: 2026-11-03
+> Última actualización: 2026-12-09
 
 ## Definición
 
@@ -18,6 +19,8 @@ La ley natural es la participación de la sabiduría y bondad del Creador en el 
 ## Desarrollo doctrinal
 
 La ley natural expresa el sentido moral original que permite al hombre discernir mediante la razón el bien del mal. Está inscrita y grabada en el alma de todos y cada uno de los hombres (§1954). Contiene los preceptos primeros y esenciales que rigen la vida moral. Es universal en sus preceptos e inmutable a través de las variaciones de la historia (§1956-1958). La ley natural proporciona los fundamentos sólidos para el edificio de las normas morales y la base necesaria a la ley civil (§1959).
+
+Su conocimiento es progresivo: se profundiza con la razón, se enriquece con la tradición y se ilumina con la Revelación. Las limitaciones del conocimiento individual —problema que ya Platón y Aristóteles habían identificado— hacen que la conciencia moral deba formarse continuamente. Platón, en la *República*, defendió la existencia de un bien universal cognoscible por la razón, pero confió su aplicación a los filósofos-reyes. Aristóteles, en la *Ética Nicomáquea*, distinguió entre la ley natural (*physikon dikaion*) y la ley convencional (*nomikon dikaion*), reconociendo que la primera es inmutable y la segunda mudable. Ambos anticiparon, desde perspectivas distintas, la doctrina cristiana de la ley natural.
 
 ## Perspectivas por fuente
 
@@ -62,26 +65,19 @@ Santo Tomás trata la ley natural en la cuestión 94 de la Ia-IIae, cuyos seis a
 
 **Abolición.** La ley natural no puede ser abolida en el corazón humano en cuanto a sus principios más comunes considerados en universal (q.94 a.6). Puede ser abolida en algún caso concreto cuando la razón se ve impedida por la concupiscencia o la pasión. Los preceptos secundarios pueden ser borrados por malas persuasiones o por costumbres depravadas y hábitos corrompidos.
 
-
-- [CEC §1954-1960]
-- [CEC §2070-2071]
-- [Santo Tomás, S.Th. I-II, q. 90-97]
-- [CIC cc. 22, 24 §1, 199, 1°]
-- Ele_Xto_Stos, *Elegidos en Cristo para ser santos*, cap. sobre la ley
-
 ### Según Memoria e Identidad (MI)
 
 Juan Pablo II presenta la ley natural como el fundamento de toda legislación humana, especialmente en el sistema democrático. «La ley establecida por el hombre, por los parlamentos o por cualquier otra entidad legislativa, no puede contradecir la ley natural, es decir, en definitiva, la ley eterna de Dios» [MI, cap. 22].
 
 Santo Tomás definió la ley: «*Lex est quaedam rationis ordinatio ad bonum commune, ab eo qui curam communitatis habet promulgata*» [MI, cap. 22]. «En cuanto "ordenamiento de la razón", la ley se funda en la verdad del ser: la verdad de Dios, la verdad del hombre, la verdad de la realidad creada en su conjunto. Dicha verdad es la base de la ley natural» [MI, cap. 22].
 
-La ley natural está grabada en el corazón del hombre: «Los mandamientos esculpidos en las dos tablas que recibió Moisés en el Sinaí están grabados al mismo tiempo en el corazón del hombre. Lo enseña Pablo en la Carta a los Romanos: "Muestran tener la realidad de esa ley escrita en su corazón, atestiguándolo su conciencia"» (Rm 2,15) [MI, cap. 22].
+La ley natural está grabada en el corazón del hombre: «Los mandamientos esculpidos en las dos tablas que recibió Moisés en el Sinaí están grabados al mismo tiempo en el corazón del hombre». Lo enseña Pablo en la Carta a los Romanos: «Muestran tener la realidad de esa ley escrita en su corazón, atestiguándolo su conciencia con sus juicios contrapuestos que les acusan» (Rm 2,15) [MI, cap. 22].
 
 La ley natural tiene valor vinculante incluso para quienes no aceptan la Revelación: «La ley divina del Decálogo tiene valor vinculante como ley natural también para los que no aceptan la Revelación: no matar, no fornicar, no robar, no dar falso testimonio, honra a tu padre y a tu madre…» [MI, cap. 22].
 
 ### Según la Veritatis Splendor (VS)
 
-La Veritatis Splendor es la encíclica que con mayor profundidad reafirma la doctrina de la ley natural en el magisterio reciente. Sigue a santo Tomás definiendo la ley natural como «la luz de la inteligencia infundida en nosotros por Dios; gracias a ella conocemos lo que se debe hacer y lo que se debe evitar» (§12, citando a Sto. Tomás). La ley natural es participación de la ley eterna en la criatura racional (§42-44). Es universal e inmutable (§51-53), inscrita en el corazón del hombre (Rm 2,15). La encíclica rechaza las objeciones de fisicismo y naturalismo contra la ley natural (§46-47), afirmando que la ley natural se refiere a la naturaleza de la persona humana en su integralidad de alma y cuerpo (§48-50).
+La Veritatis Splendor es la encíclica que con mayor profundidad reafirma la doctrina de la ley natural en el magisterio reciente. Sigue a santo Tomás definiendo la ley natural como «no es más que la luz de la inteligencia infundida en nosotros por Dios. Gracias a ella conocemos lo que se debe hacer y lo que se debe evitar. Dios dio esta luz y esta ley en la creación» (§12, citando a Sto. Tomás). La ley natural es participación de la ley eterna en la criatura racional (§42-44). Es universal e inmutable (§51-53), inscrita en el corazón del hombre (Rm 2,15). La encíclica rechaza las objeciones de fisicismo y naturalismo contra la ley natural (§46-47), afirmando que la ley natural se refiere a la naturaleza de la persona humana en su integralidad de alma y cuerpo (§48-50).
 
 ### Según Pinckaers (FMC)
 
@@ -103,7 +99,7 @@ Pinckaers dedica el capítulo XVII de *Las Fuentes de la Moral Cristiana* a las 
 
 ### Según Elegidos en Cristo para ser santos (Ele_Xto_Stos)
 
-La primera y fundamental participación del hombre en la ley eterna es llamada por la teología "ley moral natural". Consiste en la «luz de la inteligencia infusa en nosotros por Dios. Gracias a ella conocemos lo que se debe cumplir y lo que se debe evitar. Esta luz y esta ley, Dios las ha dado en la creación». (Ele_Xto_Stos, Cap. VIII, §1b)
+La primera y fundamental participación del hombre en la ley eterna es llamada por la teología "ley moral natural". Consiste en «la luz de la inteligencia puesta en nosotros por Dios; por ella conocemos lo que es preciso hacer y lo que es preciso evitar. Esta luz o esta ley, Dios la ha dado al hombre en la creación» (CEC §1955). (Ele_Xto_Stos, Cap. VIII, §1b)
 
 La ley moral natural no es otra cosa que el hecho, incontestable, de que el hombre ha sido creado por Dios como un ser moral, y de que la razón humana es, de por sí, una razón moral, capaz de ordenar nuestra conducta en vista del bien humano. La instancia moral nace inmediatamente del interior del hombre, y encuentra en él una estructura que la alimenta y la sostiene. Es la primera y fundamental participación del hombre en la ley eterna en sentido lógico, pues supone la originaria constitución del hombre como sujeto moral, que hace posible la inteligibilidad y la recepción de cualquier otra disposición ético-positiva, tanto divina como humana. (Ele_Xto_Stos, Cap. VIII, §1b)
 
@@ -117,11 +113,11 @@ El Catecismo enseña que «la ley natural expresa el sentido moral original que 
 
 El Catecismo y la encíclica Veritatis splendor, sin entrar en cuestiones de escuela, han favorecido un notable esclarecimiento de la doctrina de la ley natural, inclinándose en sustancia por el enfoque de Santo Tomás, como ya había hecho León XIII. Mientras la definición catequística del CEC presenta la ley natural como el sentido moral original discernible por la razón, la Veritatis splendor la presenta además como participación activa del hombre en la ley eterna en la criatura racional y como presencia natural de la ley eterna en la luz de la razón humana. (Ele_Xto_Stos, Cap. VIII, §2a)
 
-Siguiendo a Santo Tomás, se distinguen tres categorías de preceptos de la ley moral natural según su evidencia o su proximidad o lejanía de los principios evidentes. Los principios primeros y comunes gozan de la máxima evidencia para todos y se extienden a diversos ámbitos del actuar («no se debe hacer daño a nadie», la regla de oro); responden a los fines virtuosos considerados en su máxima generalidad y no han sido promulgados en el decálogo, pues su evidencia hacía superflua la promulgación. Los preceptos secundarios próximos se refieren a ámbitos específicos del actuar y pueden ser conocidos con razonamientos asequibles a la capacidad de todos; a este grupo pertenecen los preceptos del decálogo. Los preceptos de la tercera categoría derivan de la segunda a través de razonamientos más complicados, solo accesibles a los sabios: «estos preceptos llegan al pueblo mediante la enseñanza de los doctos»; no están explícitamente contenidos en el decálogo, aunque encuentran en él las premisas de las que proceden. En el plano reflexivo, lo decisivo para establecer si un principio moral pertenece a la ley natural no es la índole inmediata o mediata de la evidencia, sino que tenga una conexión necesaria con los primeros principios o con las virtudes. (Ele_Xto_Stos, Cap. VIII, §2c)
+Siguiendo a Santo Tomás, se distinguen tres categorías de preceptos de la ley moral natural según su evidencia o su proximidad o lejanía de los principios evidentes. Los principios primeros y comunes gozan de la máxima evidencia para todos y se extienden a diversos ámbitos del actuar («no se debe hacer daño al prójimo», la regla de oro); responden a los fines virtuosos considerados en su máxima generalidad y no han sido promulgados en el decálogo, pues su evidencia hacía superflua la promulgación. Los preceptos secundarios próximos se refieren a ámbitos específicos del actuar y pueden ser conocidos con razonamientos asequibles a la capacidad de todos; a este grupo pertenecen los preceptos del decálogo. Los preceptos de la tercera categoría derivan de la segunda a través de razonamientos más complicados, solo accesibles a los sabios: «estos preceptos llegan al pueblo mediante la enseñanza de los doctos»; no están explícitamente contenidos en el decálogo, aunque encuentran en él las premisas de las que proceden. En el plano reflexivo, lo decisivo para establecer si un principio moral pertenece a la ley natural no es la índole inmediata o mediata de la evidencia, sino que tenga una conexión necesaria con los primeros principios o con las virtudes. (Ele_Xto_Stos, Cap. VIII, §2c)
 
 ### Según Il senso religioso (SR)
 
-**La ley escrita en el corazón (cap. X).** En el itinerario del sentido religioso, Giussani señala que la conciencia descubre la ley moral escrita en el corazón: «cuando los gentiles, que no tienen ley, cumplen naturalmente lo que la ley dispone, ellos mismos son ley para sí» (Rm 2,14-15). Esta ley universal, anterior a cualquier precepto positivo, es uno de los caminos por los que la razón se abre al Misterio: el «cielo estrellado sobre mí y la ley moral en mí» (Kant, citado literalmente) son dos presencias que no podemos evitar (SR, `17_capitolo_decimo.md`, §59-70, 86-95).
+**La ley escrita en el corazón (cap. X).** En el itinerario del sentido religioso, Giussani señala que la conciencia descubre la ley moral escrita en el corazón: cuando los gentiles, que no tienen ley, cumplen naturalmente lo que la ley dispone, ellos mismos son ley para sí (Rm 2,14-15). Esta ley universal, anterior a cualquier precepto positivo, es uno de los caminos por los que la razón se abre al Misterio: el «cielo estrellado, encima de mí, y la ley moral, dentro de mí» (Kant, citado por Loring) son dos presencias que no podemos evitar (SR, `17_capitolo_decimo.md`, §59-70, 86-95).
 
 **El drama de Antígona.** La ley del corazón puede entrar en conflicto con la ley positiva: el ejemplo de Antígona de Sófocles y la reflexión de Pascoli ilustran que la razón última de la conciencia remite a una instancia más alta que cualquier legislación humana (SR, `17_capitolo_decimo.md`, §86-95).
 
@@ -144,14 +140,61 @@ intelectual hacia la ley natural como camino hacia Dios. La obra insiste en
 que la ley natural no es una abstracción católica, sino la verdad sobre el
 bien humano que hace posible el diálogo con quien no comparte la fe.
 
+### Según Word on Fire — Lección 5 (WoF-5)
+
+**Frey** presenta la ley natural como parte del *common law* (derecho consuetudinario): supone un gobierno limitado y una nación que reconoce a Dios como fuente de la autoridad. La ley natural no es un invento de la modernidad, sino una herencia milenaria que los pueblos occidentales recibieron del derecho romano y de la tradición judeocristiana.
+
+**Amenaza actual:** Frey advierte que la ley natural se encuentra amenazada por la democracia corrupta: cuando la mayoría decide ignorar los principios morales universales, la ley natural queda desterrada del espacio público. La erosión del derecho natural conlleva la arbitrariedad del poder estatal y la tiranía de las mayorías.
+
+**Consenso pagano y patriarcal:** los ancianos paganos y los patriarcas del Antiguo Testamento apoyaban las prohibiciones universales derivadas del derecho natural; el imperio del *natural law* circulaba entre los gentiles como un conocimiento tácito, transmitido por la tradición y la experiencia humana común. Esta observación subraya la universalidad de la ley natural, anterior a la Revelación específica.
+
+### Según La convenienza umana della fede (CUDF)
+
+Giussani lee el capítulo 19 de Mateo (el del matrimonio y el divorcio) como una evidencia estrepitosa, un capítulo que hay que retomar siempre (CUDF, 01, p. 161).
+
+**El ideal determina la estimación última.** Giussani comenta aquí que Cristo produce una inclinación poderosa de fidelidad a la ley: la ley es el reflejo del ideal sobre las circunstancias, el reflejo de la estimación última y de la conciencia del nexo entre las circunstancias y la totalidad del designio. Ser fieles a la ley en el hacer nuestras cosas es lo que Cristo produce, porque el ideal debe determinar la estimación última en base a la cual lo hacemos todo (CUDF, 01, p. 163).
+
+**Qué es el ideal.** El ideal significa la totalidad de la que es función lo que haces. Por eso la fidelidad a la ley, tal como Giussani la describe, no es otra cosa que la afirmación del amor como supremo dinamismo de la vida: al afirmarme a mí mismo, te afirmo a ti; al afirmarme a mí mismo plenamente, de verdad, te afirmo a ti (CUDF, 01, p. 165).
+
+**El cálculo y la gratuidad.** La gratuidad es el alma extraña de todo lo que se hace; y no solo no exime de calcular bien todo lo que hay que hacer, sino que obliga a ser más serio en ese cálculo (CUDF, 01, p. 165).
+
+**El trabajo como lugar de la gratuidad.** Ser fieles a la ley es reflejo del ideal sobre las circunstancias y, por tanto, afirmación del amor o de la gratuidad; el trabajo es el lugar común y ordinario donde esta gratuidad se ejerce, no un trabajo con fin en sí mismo ni que recupera exclusivamente en sí mismo sus propias razones (CUDF, 01, p. 167).
+
+### Según *Priests—What Lies Ahead?* (PWL)
+
+Melina defiende los absolutos morales frente a su reducción a preceptos culturales o jurídicos abolibles: son normas que afectan la verdad del amor y prohíben actos que por su objeto son siempre contra la persona (por ejemplo, la eutanasia). La ley es revelación de la bondad y sabiduría de Dios, impulso a imitar su amor, no mera voluntad legislativa. Critica la casuística de excepciones y la visión nominalista y voluntarista de la ley; la ley es sabiduría que ordena las realidades a su fin. La unidad de intención y acto se opone a toda separación gnóstica (1 Jn 2,4), que Raymond Brown llama «docetismo moral». La *Humanae vitae* propone una auténtica «ecología humana»: hay una naturaleza del cuerpo y relaciones constitutivas cuyo sentido se manifiesta en relación con la felicidad.
+
+## Distinciones importantes
+
+- **Ley natural conocida explícitamente vs. conocimiento tácito (Finnis):** John Finnis distingue entre el conocimiento proposicional explícito de los principios de la ley natural y su conocimiento tácito, no proposicional. Los principios morales fundamentales —como «El bien ha de hacerse y buscarse; el mal ha de evitarse» (SmTh I-II q.94 a.2)— son conocidos tácitamente por todos los seres racionales, sin necesidad de formulación explícita. Este conocimiento tácito no es inferior: es el modo natural en que la razón humana accede a los primeros principios morales.
+- **El *lex naturalis* como *reluctant witness* vs. mero escepticismo:** la tradición del derecho natural presenta la ley natural como un testigo reacio (*reluctant witness*): no impone conclusiones morales desde fuera, sino que permite a la razón humana descubrirlas por sí misma. Esto la distingue tanto del absolutismo moral (que impone dogmas sin apelar a la razón) como del escepticismo moral (que niega la posibilidad de verdades morales universales).
+- **Ley natural y derecho positivo:** la ley natural establece los principios generales, pero su aplicación concreta requiere la determinación de la autoridad legítima. Una ley humana contraria a la ley natural no obliga en conciencia, según la tradición tomista consolidada.
+- **Universalidad vs. uniformidad de aplicación:** la ley natural es universal en sus preceptos, pero su aplicación varía según lugares, épocas y circunstancias (CEC §1957).
+- **Inmutabilidad vs. cambio de las conclusiones próximas:** los primeros principios son completamente inmutables; las conclusiones próximas pueden cambiar en casos particulares (SmTh I-II q.94 a.5).
+
+## Relaciones doctrinales
+
+La ley natural se articula con la [[conciencia_moral]], pues es la conciencia el instrumento por el que la criatura racional percibe sus dictámenes. Se vincula con la [[moral_católica]], que la integra junto con la ley divina positiva y la [[ley_evangélica]], y con la [[filosofía_moral]] como disciplina que investiga sus fundamentos racionales. Se conecta con el [[derecho_canónico]], que la reconoce como límite del derecho eclesiástico positivo, y con la [[ley_eterna]], de la que es participación.
+
 ## Ver también
 
 [[conciencia_moral]], [[decálogo]], [[ley_evangélica]], [[virtud_de_la_prudencia]], [[ley_eterna]], [[ley_moral]], [[ratio_naturalis]]
 
 ## Referencias
 
-- CEC nn. 1954-1955
-- Ele_Xto_Stos, *Elegidos en Cristo para ser santos*, Cap. VIII, §2a y §2c
-- S.Th., I-II, q. 94, a. 6; q. 100, a. 3; II-II, q. 122, a. 1
+- CEC nn. 1954-1960, 2070-2071
+- CIC cc. 22, 24 §1, 199, 1°
+- CompDS §§2-3, 22, 53, 140-142
+- S.Th., I-II, q. 90-97 (sobre todo q. 94, aa. 1-6); q. 100, a. 3; II-II, q. 122, a. 1
+- MI, *Memoria e identidad*, cap. 22
+- VS §§12, 42-53
+- Pinckaers, *Las fuentes de la moral cristiana*, cap. XVII
+- Denzinger D-2279 (Pío XII, *Summi Pontificatus*)
+- Ele_Xto_Stos, *Elegidos en Cristo para ser santos*, Cap. VIII, §1b, §2a y §2c
+- SR, *Il senso religioso*, cap. X
 - EPL, *The Epiphany of Love* (Livio Melina, Eerdmans, 2010), índice en `raw/Bases_doctrinales-raw/The_Epiphany_of_Love/índice.md`.
 - LTL, *Living the Truth in Love: Pastoral Approaches to Same-Sex Attraction* (Janet E. Smith y Paul Check, eds., Ignatius Press, 2015).
+- WoF-5 (Word on Fire, Lección 5)
+- CUDF, *La convenienza umana della fede* (Luigi Giussani)
+- PWL, *Priests—What Lies Ahead?* (Carlos Granados, ed., Ignatius Press), índice en `raw/Bases_doctrinales-raw/Priests_What_Lies_Ahead/índice.md`.
+- Platón, *República*; Aristóteles, *Ética Nicomáquea*; Finnis, *Natural Law and Natural Rights*

@@ -1,6 +1,7 @@
 ---
 type: Concepto LC
 title: Abuso de autoridad
+aliases: ["abuso_de_poder"]
 tags: ["moral", "derecho_canónico"]
 
 timestamp: 2026-05-25

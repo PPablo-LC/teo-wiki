@@ -61,8 +61,8 @@ orientan al bien.
 
 ## Relaciones doctrinales
 
-Se relaciona con [[felicidad]], [[virtudes]], [[libertad]], [[ley_natural]],
-[[ley_moral_natural]], [[acto_humano]], [[cristo]], [[vocación]],
+Se relaciona con [[felicidad]], [[virtud|virtudes]], [[libertad]], [[ley_natural]],
+[[ley_natural|ley_moral_natural]], [[acto_humano]], [[cristo]], [[vocación]],
 [[persona]], [[deseo]], [[amor]].
 
 ## Analizado en contexto cultural
@@ -71,8 +71,8 @@ Se relaciona con [[felicidad]], [[virtudes]], [[libertad]], [[ley_natural]],
 
 ## Ver también
 
-[[felicidad]], [[virtudes]], [[libertad]], [[ley_natural]],
-[[ley_moral_natural]], [[acto_humano]], [[cristo]], [[vocación]],
+[[felicidad]], [[virtud|virtudes]], [[libertad]], [[ley_natural]],
+[[ley_natural|ley_moral_natural]], [[acto_humano]], [[cristo]], [[vocación]],
 [[persona]], [[deseo]], [[amor]]
 
 ## Referencias

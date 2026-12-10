@@ -79,7 +79,7 @@ Sicre concluye que esta exposición no afirma ni niega el papel del Espíritu Sa
 
 ## Ver también
 
-[[biblia]], [[inspiración_bíblica]], [[tradición_apostólica]], [[magisterio]], [[antiguo_testamento]], [[sagrada_escritura]]
+[[biblia]], [[inspiración_bíblica]], [[tradición_apostólica]], [[magisterio_de_la_iglesia|magisterio]], [[antiguo_testamento]], [[sagrada_escritura]]
 
 ## Referencias
 

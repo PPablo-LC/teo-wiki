@@ -39,11 +39,11 @@ Esto vale también para los pecados internos y para los que se cometen directame
 
 ## Relaciones doctrinales
 
-Se relaciona con [[pecado_social]], [[pecado]], [[iglesia_cuerpo_místico]], [[comunión_de_los_santos]], [[caridad]], [[iglesia]], [[santidad]].
+Se relaciona con [[pecado_social]], [[pecado]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[comunión_de_los_santos]], [[caridad]], [[iglesia]], [[santidad]].
 
 ## Ver también
 
-[[pecado_social]], [[pecado]], [[iglesia_cuerpo_místico]], [[comunión_de_los_santos]]
+[[pecado_social]], [[pecado]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[comunión_de_los_santos]]
 
 ## Referencias
 

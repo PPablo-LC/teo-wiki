@@ -33,7 +33,7 @@ Capítulo II (catálogo de falsificaciones), capítulos IV y XII (Nietzsche, Che
 El Catecismo advierte contra la reducción de Cristo a un «simple hombre» o a un «mito» (CEC 464-469) y afirma la identidad indisoluble entre su persona y su misión: «Jesús es el Cristo, el Hijo de Dios vivo, el Salvador del mundo» (CEC 436-451). El Concilio Calcedoniano y el Vaticano II ([[cristología]]) impiden tanto la desencarnación como la «docetización» moral.
 
 ### VocTeoBib — Vocabulario de Teología Bíblica
-La búsqueda del «Jesús histórico» no puede separar al Jesús de la fe pascual de la Iglesia; los evangelios son testimonio de la persona y de su obra, no meros materiales para reconstruir un moralista ([[jesús_histórico]]).
+La búsqueda del «Jesús histórico» no puede separar al Jesús de la fe pascual de la Iglesia; los evangelios son testimonio de la persona y de su obra, no meros materiales para reconstruir un moralista ([[jesus_historico]]).
 
 ## Distinciones importantes
 
@@ -47,7 +47,7 @@ Se vincula con [[cristo]], [[cristología]], [[fariseísmo]], [[indignación_vir
 
 ## Ver también
 
-[[05_ii_el_dulce_nazareno]] · [[14_xi_un_galileo_de_la_psicología]] · [[15_xii_la_cárcel_de_oscar_wilde]] · [[jesús_histórico]]
+[[05_ii_el_dulce_nazareno]] · [[14_xi_un_galileo_de_la_psicología]] · [[15_xii_la_cárcel_de_oscar_wilde]] · [[jesus_historico]]
 
 ## Referencias
 

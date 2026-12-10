@@ -14,7 +14,7 @@ tags: ["resumen", "evangelization and culture - 10"]
 
 - [[libertad_religiosa]] — Dignitatis Humanae como fruto maduro
 - [[libertad_de_prensa]] — los católicos y la opinión pública
-- [[razón_y_fe]] — fe e Ilustración no fueron enemigos
+- [[fe_y_razón|razón_y_fe]] — fe e Ilustración no fueron enemigos
 
 ## Contenido
 

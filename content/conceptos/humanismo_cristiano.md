@@ -38,7 +38,7 @@ El capítulo 13 (San Tommaso Moro) desarrolla el binomio «umanesimo e croce»:
 
 ## Relaciones doctrinales
 
-[[cristología]], [[encarnación]], [[dignidad_humana]], [[libertad]], [[conciencia_moral]], [[martirio]], [[razón_y_fe]]
+[[cristología]], [[encarnación]], [[dignidad_humana]], [[libertad]], [[conciencia_moral]], [[martirio]], [[fe_y_razón|razón_y_fe]]
 
 ## Ver también
 

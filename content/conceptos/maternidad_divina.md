@@ -57,7 +57,7 @@ Desde la cruz, la maternidad divina se extiende a la maternidad espiritual. Jes�
 
 ## Relaciones doctrinales
 
-Se relaciona con [[virgen_maría]], [[jesucristo]], [[encarnación]], [[iglesia_cuerpo_místico]], [[gracia_santificante]] y la [[configuración_con_cristo]].
+Se relaciona con [[virgen_maría]], [[jesucristo]], [[encarnación]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[gracia_santificante]] y la [[configuración_con_cristo]].
 
 ## Ver también
 

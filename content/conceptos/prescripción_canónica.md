@@ -1,4 +1,5 @@
 ---
+aliases: ["prescripcion de delitos canonicos", "prescripcion_de_delitos_canonicos"]
 type: Concepto Teológico
 title: Prescripción canónica
 tags: ["derecho_canónico"]

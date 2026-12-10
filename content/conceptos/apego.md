@@ -79,7 +79,7 @@ prevalencia, no causalidad**: los acontecimientos de la infancia no
 ## Relaciones doctrinales
 
 Se articula con la **[[identidad]]**, la **[[familia]]**, el
-**[[desarrollo_psicológico]]** y la **[[herida_emocional]]**; explica parte de
+**[[madurez|desarrollo psicológico]]** y la **[[sanación_interior|herida emocional]]**; explica parte de
 la génesis de la **[[atracción_por_el_mismo_sexo]]** sin agotarla; se ordena a
 la **[[castidad]]**, a la **[[amistad_cristiana]]** y al
 **[[acompañamiento_pastoral]]**; su sanación remite a la

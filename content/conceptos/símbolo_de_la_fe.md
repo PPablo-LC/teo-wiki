@@ -48,11 +48,11 @@ El Denzinger recoge diversas fórmulas determinadas del Símbolo de la fe en dis
 
 ## Relaciones doctrinales
 
-El símbolo de la fe se distingue del acto de profesar la fe ([[confesión_de_fe]]) y de los dogmas ([[dogma]]), que son definiciones particulares del Magisterio. Contiene los artículos fundamentales del [[depósito_de_la_fe]] y se custodia por el [[magisterio]]; es la regla de la [[fe_de_la_iglesia]] y se profesa en el [[bautismo]] y en la liturgia.
+El símbolo de la fe se distingue del acto de profesar la fe ([[confesión_de_fe]]) y de los dogmas ([[dogma]]), que son definiciones particulares del Magisterio. Contiene los artículos fundamentales del [[depósito_de_la_fe]] y se custodia por el [[magisterio_de_la_iglesia|magisterio]]; es la regla de la [[fe_de_la_iglesia]] y se profesa en el [[bautismo]] y en la liturgia.
 
 ## Ver también
 
-[[fe]], [[fe_de_la_iglesia]], [[confesión_de_fe]], [[profesión_de_fe]], [[dogma]], [[magisterio]], [[depósito_de_la_fe]], [[credo]], [[símbolo_apostólico]], [[bautismo]]
+[[fe]], [[fe_de_la_iglesia]], [[confesión_de_fe]], [[profesión_de_fe]], [[dogma]], [[magisterio_de_la_iglesia|magisterio]], [[depósito_de_la_fe]], [[credo]], [[símbolo_apostólico]], [[bautismo]]
 
 ## Referencias
 

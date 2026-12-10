@@ -100,7 +100,7 @@ El autor dedica un capítulo entero a describir las «estaciones de la vida» y 
 
 **Convergencias:** La alegría de compartir experiencias con seres queridos es genuinamente humana. El deseo de felicidad es universal y ha sido creado por Dios (CEC §1718). La crítica al trabajo excesivo que impide el disfrute de la vida es un reclamo legítimo.
 
-**Tensiones:** La [[bienaventuranza]] cristiana no es la maximización de experiencias placenteras, sino la visión beatífica de Dios —el bien infinito que colma todas las capacidades humanas (CEC §1718-1724). Perkins confunde la felicidad subjetiva con la bienaventuranza objetiva. Su modelo no puede dar cuenta del sufrimiento, del sacrificio ni del amor crucificado que la tradición cristiana considera camino de bienaventuranza (Mt 5,10-12). [[La alegría cristiana]] no es el resultado de una optimización, sino el fruto del Espíritu Santo (Gal 5,22), que puede coexistir con la cruz.
+**Tensiones:** La [[bienaventuranza]] cristiana no es la maximización de experiencias placenteras, sino la visión beatífica de Dios —el bien infinito que colma todas las capacidades humanas (CEC §1718-1724). Perkins confunde la felicidad subjetiva con la bienaventuranza objetiva. Su modelo no puede dar cuenta del sufrimiento, del sacrificio ni del amor crucificado que la tradición cristiana considera camino de bienaventuranza (Mt 5,10-12). [[alegría_cristiana]] no es el resultado de una optimización, sino el fruto del Espíritu Santo (Gal 5,22), que puede coexistir con la cruz.
 
 ### [[sabiduría]]
 

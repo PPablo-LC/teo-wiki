@@ -23,7 +23,7 @@ La Iglesia tiene su origen en la voluntad salvífica de Dios Padre, fue preparad
 
 ### La Iglesia como misterio
 
-La Iglesia no es una mera institución humana sino un misterio de fe: es el [[iglesia_cuerpo_místico|Cuerpo Místico de Cristo]], el Templo del Espíritu Santo y el [[pueblo_de_dios|Pueblo de Dios]]. Esta dimensión teológica fue recuperada con fuerza en el Concilio Vaticano II, especialmente en *[[lumen_gentium]]*, que presenta a la Iglesia como «sacramento, o sea signo e instrumento de la unión íntima con Dios y de la unidad de todo el género humano» (LG 1).
+La Iglesia no es una mera institución humana sino un misterio de fe: es el [[cuerpo_místico|Cuerpo Místico de Cristo]], el Templo del Espíritu Santo y el [[pueblo_de_dios|Pueblo de Dios]]. Esta dimensión teológica fue recuperada con fuerza en el Concilio Vaticano II, especialmente en *[[lumen_gentium]]*, que presenta a la Iglesia como «sacramento, o sea signo e instrumento de la unión íntima con Dios y de la unidad de todo el género humano» (LG 1).
 
 ### La Iglesia como Pueblo de Dios
 
@@ -79,7 +79,7 @@ La eclesiología se relaciona con la [[cristología]] (la Iglesia procede de Cri
 
 ## Ver también
 
-[[iglesia]], [[iglesia_cuerpo_místico]], [[pueblo_de_dios]], [[lumen_gentium]], [[concilio_vaticano_ii]], [[colegialidad_episcopal]], [[sacerdocio_común]], [[llamada_universal_a_la_santidad]], [[subsistit_in]], [[notas_de_la_iglesia]]
+[[iglesia]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[pueblo_de_dios]], [[lumen_gentium]], [[concilio_vaticano_ii]], [[colegialidad_episcopal]], [[sacerdocio_común]], [[llamada_universal_a_la_santidad]], [[subsistit_in]], [[notas_de_la_iglesia]]
 
 ## Referencias
 

@@ -1,4 +1,5 @@
 ---
+aliases: ["cuerpo y resurrección", "cuerpo_y_resurrección"]
 type: Concepto Teológico
 title: Resurrección de la Carne
 tags: ["escatología"]

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Alegría cristiana
+aliases: ["la_alegria_cristiana"]
 tags: ["ascética", "espiritualidad"]
 
 timestamp: 2026-08-31

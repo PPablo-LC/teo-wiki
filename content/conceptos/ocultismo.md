@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Ocultismo"
+aliases: ["espiritismo"]
 description: "Conjunto de prácticas y saberes pretendidamente secretos que pretenden acceder a potencias ocultas (adivinación, magia, espiritismo), rechazados por la revelación bíblica y el primer mandamiento."
 tags: [primera_tabla, pecado, fenómenos_religiosos, discernimiento, new_age]
 timestamp: 2026-09-17

@@ -17,7 +17,7 @@ La identificación real —no meramente simbólica ni retórica— del Cristo re
 
 ## Desarrollo doctrinal
 
-Cristo resucitado prolonga en la historia, de modo sacramental pero real, su propia corporalidad en los sufrientes: son «sus miembros», en los que «mejor resplandece su adorables Pasión que se prolonga en la historia». El fundamento es doble: el Mt 25,31-46 (identificación escatológica de Cristo con los hambrientos, sedientos, forasteros, desnudos, enfermos y encarcelados) y la eclesiología del [[cuerpo_místico_de_cristo]] (1 Cor 12; Hch 9,4: «Saulo, Saulo, ¿por qué me persigues?»).
+Cristo resucitado prolonga en la historia, de modo sacramental pero real, su propia corporalidad en los sufrientes: son «sus miembros», en los que «mejor resplandece su adorables Pasión que se prolonga en la historia». El fundamento es doble: el Mt 25,31-46 (identificación escatológica de Cristo con los hambrientos, sedientos, forasteros, desnudos, enfermos y encarcelados) y la eclesiología del [[cuerpo_místico|cuerpo_místico_de_cristo]] (1 Cor 12; Hch 9,4: «Saulo, Saulo, ¿por qué me persigues?»).
 
 El punto decisivo enseñado por los santos de la caridad es la **realidad** de esta identificación: el pobre no es «una imagen de Cristo», un símbolo devoto o una excusa para ejercer generosidad; **es** Cristo en persona. De ahí se sigue una teología del servicio que distingue al cristiano de toda filantropía: no se ayuda «a algo» (una causa, un problema social) sino «a Alguien» — y no a un anyone: a Dios mismo encarnado en el pequeño.
 
@@ -42,7 +42,7 @@ Dos capítulos documentan la fórmula en estado puro:
 
 ## Ver también
 
-[[cristo_en_nosotros]], [[obras_de_caridad]], [[opción_preferencial_por_los_pobres]], [[dignidad_de_la_persona_enferma]], [[caridad]], [[juicio_final]], [[cuerpo_místico_de_cristo]], [[obras_de_misericordia]], [[san_camilo_de_lelis]], [[san_giuseppe_benedetto_cottolengo]]
+[[cristo_en_nosotros]], [[obras_de_caridad]], [[opción_preferencial_por_los_pobres]], [[dignidad_de_la_persona_enferma]], [[caridad]], [[juicio_final]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[obras_de_misericordia]], [[san_camilo_de_lelis]], [[san_giuseppe_benedetto_cottolengo]]
 
 ## Referencias
 

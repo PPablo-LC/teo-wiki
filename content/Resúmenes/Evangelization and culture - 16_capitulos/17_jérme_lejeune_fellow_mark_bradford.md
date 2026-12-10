@@ -21,9 +21,9 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 - [[aborto]] / [[eutanasia]] — la cultura de la muerte que devalúa la vida
 - [[imagen_de_dios]] — la humanidad creada a imagen de Dios
 - [[conversión]] — la conversión de Mark Bradford al catolicismo
-- [[desarrollo_de_la_doctrina]] — el ensayo de Newman sobre el desarrollo de la doctrina
+- [[desarrollo_doctrinal|desarrollo de la doctrina]] — el ensayo de Newman sobre el desarrollo de la doctrina
 - [[gracia]] — el pasaje de Efesios y la «inundación de gracia»
-- [[sacramentos]] / [[catequesis]] — la formación y preparación sacramental de las personas con discapacidad
+- [[sacramento|sacramentos]] / [[catequesis]] — la formación y preparación sacramental de las personas con discapacidad
 - [[fe]] / [[esperanza]] — «quien tiene esperanza vive de otra manera»
 - [[teología_moral]] / [[bioética]] — la bioética católica aplicada a la salud y las ciencias de la vida
 

@@ -25,7 +25,7 @@ tags: ["resumen", "evangelization and culture - 18 capitulos"]
 - [[gracia]] — «la conversión es obra de Dios y misterio de gracia, pero la gracia nos llega a través del Cuerpo de Cristo»
 - [[encuentro_personal_con_cristo]] — el encuentro con el Cristo vivo, esencial para católicos nuevos y viejos
 - [[eucaristía]] — la participación sacramental con toda la comunidad como foco de la mystagogia
-- [[pastoral_de_acompañamiento]] — el cuidado pastoral del sacerdote hacia los nuevos católicos (referencia a la necesidad que describe el autor)
+- [[acompañamiento_pastoral]] — el cuidado pastoral del sacerdote hacia los nuevos católicos (referencia a la necesidad que describe el autor)
 
 ## Contenido
 

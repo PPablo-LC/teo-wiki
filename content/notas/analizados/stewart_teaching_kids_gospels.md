@@ -26,7 +26,7 @@ Entrevista de Matt Nelson (Word on Fire Institute) a Haley Stewart, convertida d
 
 - **[[iglesia_doméstica]]**: El hogar de Stewart funciona como una verdadera iglesia doméstica donde los padres son «los primeros predicadores de la fe, mediante la palabra y el ejemplo» (LG §11). La lectura de las lecturas del día en el desayuno vincula la liturgia de la Iglesia universal con la vida doméstica, realizando la misión peculiar de la familia de ser testigo del Evangelio (CompDS §220, §231).
 
-- **[[magisterio]]**: Stewart testimonia que la incorporación a la Iglesia Católica enriqueció su lectura de la Escritura porque la «centró y fundamentó» en la interpretación del Magisterio y la tradición de 2000 años de la Iglesia. Esto converge con DV 10 sobre la relación entre Escritura, Tradición y Magisterio.
+- **[[magisterio_de_la_iglesia|magisterio]]**: Stewart testimonia que la incorporación a la Iglesia Católica enriqueció su lectura de la Escritura porque la «centró y fundamentó» en la interpretación del Magisterio y la tradición de 2000 años de la Iglesia. Esto converge con DV 10 sobre la relación entre Escritura, Tradición y Magisterio.
 
 - **[[tipología]]**: Stewart relata cómo su profesor católico le reveló la tipología de Abraham e Isaac como prefiguración de Cristo, y cómo el leccionario muestra las conexiones entre el AT y el NT. Esta hermenéutica tipológica es la que la Tradición católica ha aplicado desde los Padres de la Iglesia (CEC §128-130).
 
@@ -54,4 +54,4 @@ No se identifican tensiones ni divergencias con la base doctrinal. El texto es p
 
 ## Ver también
 
-[[evangelios]], [[catequesis]], [[educación_de_los_hijos]], [[iglesia_doméstica]], [[lectura_espiritual]], [[pasión_de_cristo]], [[magisterio]], [[tipología]], [[rosario]], [[familia]]
+[[evangelios]], [[catequesis]], [[educación_de_los_hijos]], [[iglesia_doméstica]], [[lectura_espiritual]], [[pasión_de_cristo]], [[magisterio_de_la_iglesia|magisterio]], [[tipología]], [[rosario]], [[familia]]

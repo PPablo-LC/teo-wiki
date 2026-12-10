@@ -4,6 +4,7 @@ title: Cuidado pastoral
 tags: ["pastoral", "eclesiología"]
 
 timestamp: 2026-08-09
+aliases: ["responsabilidad pastoral"]
 description: "El conjunto de deberes, actividades y virtudes del pastor de almas (obispo, presbítero) ordenados al bien espiritual de los fieles, imitando a Cristo Buen Pastor que da la vida por sus ovejas."
 ---
 # Cuidado pastoral
@@ -50,7 +51,7 @@ El cuidado de los hermanos sacerdotes se convierte, en la conferencia, en una pr
 
 ## Relaciones doctrinales
 
-Se relaciona con [[obispo]], [[presbítero]], [[sacerdocio]], [[ministerio_pastoral]], [[dirección_espiritual]], [[caridad_pastoral]], [[buen_pastor]], [[iglesia]], [[evangelización]], [[predicación]], [[sacramentos]]
+Se relaciona con [[obispo]], [[presbítero]], [[sacerdocio]], [[ministerio_pastoral]], [[dirección_espiritual]], [[caridad_pastoral]], [[buen_pastor]], [[iglesia]], [[evangelización]], [[predicación]], [[sacramento|sacramentos]]
 
 ## Ver también
 

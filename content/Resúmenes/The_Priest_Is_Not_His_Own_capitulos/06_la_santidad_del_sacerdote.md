@@ -14,7 +14,7 @@ tags: ["resumen", "sacerdocio_ministerial", "santidad", "cuerpo_místico_de_cris
 
 - [[sacerdocio_ministerial]] — el sacerdote como mediador de santidad
 - [[santidad]] — la santidad como participación de la de Cristo
-- [[cuerpo_místico_de_cristo]] — la comunicación de santidad entre cabeza y miembros
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la comunicación de santidad entre cabeza y miembros
 - [[sacrificio]] — la santificación como inmolación
 - [[vocación_sacerdotal]] — la oración como medio primero para suscitarla
 - [[oración_sacerdotal]] — la plegaria de Juan 17

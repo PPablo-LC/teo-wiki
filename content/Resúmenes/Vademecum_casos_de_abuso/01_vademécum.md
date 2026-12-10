@@ -17,7 +17,7 @@ tags: ["resumen", "vademecum_casos_de_abuso", "derecho_canónico", "protección_
 - [[investigación_previa]] — Fase preliminar para verificar la verosimilitud de la denuncia
 - [[medidas_cautelares]] — Medidas de protección durante la investigación y el proceso
 - [[proceso_penal_canónico]] — Procedimiento judicial o extrajudicial para juzgar delitos
-- [[derecho_a_la_defensa]] — Garantía del acusado en todas las fases
+- derecho a la defensa — Garantía del acusado en todas las fases
 - [[secreto_de_oficio]] — Obligación de reserva en el procedimiento
 - [[secreto_sacramental]] — Inviolabilidad del sigilo de confesión
 - [[delitos_contra_la_moral]] — Delitos de clérigos con menores de 18 años

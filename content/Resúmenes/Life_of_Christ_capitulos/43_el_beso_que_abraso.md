@@ -13,7 +13,7 @@ tags: ["resumen", "getsemaní", "traición_de_judas", "san_pedro", "hora_de_cris
 ## Conceptos básicos referenciados
 
 - [[getsemaní]] — el huerto donde el que libertó a Lázaro se entrega a la muerte
-- [[traición_de_judas]] — el beso como señal convenida con las autoridades
+- traición de Judas — el beso como señal convenida con las autoridades
 - [[san_pedro]] — la espada que corta la oreja de Malco
 - [[hora_de_cristo]] — «This is your hour and the power of darkness»
 - [[sacrificio]] — «Am I not to drink that cup Which My Father Himself has appointed»

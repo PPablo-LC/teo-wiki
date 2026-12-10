@@ -13,7 +13,7 @@ tags: ["resumen", "jesus de nazaret ii"]
 ## Conceptos básicos referenciados
 
 - [[resurrección_de_cristo]] — salto cualitativo, nueva dimensión de ser hombre
-- [[sepulcro_vacío]] — presupuesto necesario del anuncio pascual
+- [[sepulcro_vacio]] — presupuesto necesario del anuncio pascual
 - [[confesión_de_fe]] — tradición en forma de confesión (1 Co 15)
 - [[apariciones_del_resucitado]] — dialéctica de identidad y alteridad
 - [[eucaristía]] — comunión de mesa del Resucitado; «comer la sal» (Hch 1, 4)

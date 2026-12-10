@@ -21,7 +21,7 @@ tags: ["resumen", "constutuciones de los legionarios de cristo-2020"]
 - [[consagración_religiosa]]
 - [[seguimiento_de_cristo]]
 - [[vida_religiosa]]
-- [[providencia_de_dios]]
+- [[providencia_divina|providencia_de_dios]]
 - [[paternidad_espiritual]]
 - [[celibato]]
 - [[castidad_perfecta]]
@@ -37,7 +37,7 @@ Los legionarios, mediante la profesión de los consejos evangélicos con voto p�
 
 ### Art. 2. Vida pobre
 
-La [[pobreza_religiosa]] se vive por amor a Cristo, quien siendo rico se hizo pobre para enriquecernos. Los legionarios encauzan su corazón a los bienes del espíritu y se ponen en manos de la [[providencia_de_dios]]. Se imponen un radical desprendimiento afectivo y efectivo de los bienes materiales, con dependencia del legítimo superior y estilo de vida sobrio. Renuncian por voto al derecho de usar y disponer de bienes sin permiso.
+La [[pobreza_religiosa]] se vive por amor a Cristo, quien siendo rico se hizo pobre para enriquecernos. Los legionarios encauzan su corazón a los bienes del espíritu y se ponen en manos de la [[providencia_divina|providencia_de_dios]]. Se imponen un radical desprendimiento afectivo y efectivo de los bienes materiales, con dependencia del legítimo superior y estilo de vida sobrio. Renuncian por voto al derecho de usar y disponer de bienes sin permiso.
 
 Los frutos de la pobreza incluyen: mantener el alma abierta hacia Dios y hacia los hombres, crear un clima propicio a la oración y la colaboración, alimentar la [[esperanza]], engendrar la justicia y la misericordia, y donar serenidad y alegría. Se pide a los legionarios que remitan a Dios toda preocupación por las cosas temporales y se desprendan de sí mismos.
 

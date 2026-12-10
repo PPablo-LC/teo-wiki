@@ -22,7 +22,7 @@ tags: ["resumen", "writings of saint francis of assisi"]
 - [[discernimiento_espiritual]] — Reconocimiento del Espíritu de Dios en la vida cotidiana
 - [[paciencia_cristiana]] — Virtud que se revela en la adversidad
 - [[oración]] — Vida de contemplación y adoración continua
-- [[virtudes]] — Virtudes teologales y cardinales como fundamento de la vida espiritual
+- [[virtud|virtudes]] — Virtudes teologales y cardinales como fundamento de la vida espiritual
 - [[sacramento_de_la_reconciliación]] — Confesión y enmienda de los pecados
 - [[jerarquía_eclesiástica]] — Respeto a los sacerdotes por su ministerio
 

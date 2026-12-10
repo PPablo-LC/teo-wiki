@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 23", "oración"]
 ## Conceptos básicos referenciados
 
 - [[oración]] — tema central de la edición; arte y ciencia de la oración
-- [[tradición_mística]] — la corriente mística bíblica de los Padres de la Iglesia a los grandes místicos
+- [[mística|tradición_mística]] — la corriente mística bíblica de los Padres de la Iglesia a los grandes místicos
 - [[san_bernardo]] — maestro de la tradición mística
 - [[santa_teresa_de_jesús]] — maestra de la oración contemplativa
 - [[meister_eckhart]] — místico medieval referenciado por Barron
@@ -31,7 +31,7 @@ tags: ["resumen", "evangelization and culture - 23", "oración"]
 
 ### The Quiet Virtue of Courage
 
-El obispo [[robert_barron]] presenta esta edición de *Evangelization & Culture* dedicada a la [[oración]]. Comparte su itinerario personal de oración: aunque oró de niño y asistió a la Misa dominical, su fascinación por la oración nació en la adolescencia al descubrir las obras de [[thomas_merton]], especialmente *La montaña de las siete grutas*, *Semillas de contemplación* y *El signo de Jonás*. Estos libros le abrieron la mente a la [[tradición_mística]] que se extiende desde los autores bíblicos hasta [[san_bernardo]], [[santa_teresa_de_jesús]], [[meister_eckhart]] y [[san_juan_de_la_cruz]].
+El obispo [[robert_barron]] presenta esta edición de *Evangelization & Culture* dedicada a la [[oración]]. Comparte su itinerario personal de oración: aunque oró de niño y asistió a la Misa dominical, su fascinación por la oración nació en la adolescencia al descubrir las obras de [[thomas_merton]], especialmente *La montaña de las siete grutas*, *Semillas de contemplación* y *El signo de Jonás*. Estos libros le abrieron la mente a la [[mística|tradición_mística]] que se extiende desde los autores bíblicos hasta [[san_bernardo]], [[santa_teresa_de_jesús]], [[meister_eckhart]] y [[san_juan_de_la_cruz]].
 
 ### La experiencia monástica en St. Meinrad
 

@@ -25,7 +25,7 @@ tags: ["resumen", "juventud", "antropología_cristiana", "gracia", "esperanza"]
 - [[libertad]] — «*capacità realizzatrice di ideali*»
 - [[pecado]] / [[pecado_original]] / [[concupiscencia]] — el mal depende del cattivo uso de la libertad
 - [[gracia]] / [[redención]] — «*Gratia Dei per Jesum Christum*»
-- [[oración]] / [[prácticas_de_piedad]] / [[sacramentos]] / [[eucaristía]] / [[misa]] — condiciones del attaccamento a Cristo
+- [[oración]] / [[prácticas_de_piedad]] / [[sacramento|sacramentos]] / [[eucaristía]] / [[misa]] — condiciones del attaccamento a Cristo
 - [[esperanza]] / [[esperanza]] / [[paciencia]] / [[fe]] — la respuesta dialéctica
 - [[reino_de_dios]] / [[apostolado]] / [[santidad]] / [[cruz]] — la solución ya presente
 

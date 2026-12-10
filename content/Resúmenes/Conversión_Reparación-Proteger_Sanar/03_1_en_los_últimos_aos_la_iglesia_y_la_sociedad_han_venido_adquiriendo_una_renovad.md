@@ -16,7 +16,7 @@ tags: ["resumen", "conversión_reparación-proteger_sanar"]
 - [[abuso_sexual_de_menores]] — fenómeno que la Congregación pretende erradicar con medidas concretas
 - [[ambientes_seguros]] — estándares de prevención, respuesta y supervisión en instituciones de la Legión de Cristo
 - [[justicia_restaurativa]] — procesos restaurativos para encuentro, escucha y sanación con víctimas
-- [[prescripcion_de_delitos_canonicos]] — posibilidad de levantar prescripción para juzgar abusos del pasado
+- [[prescripción_canónica]] — posibilidad de levantar prescripción para juzgar abusos del pasado
 - [[tribunal_eclesiástico]] — tribunal constituido por la Legión de Cristo para juzgar causas canónicas de abusos
 - [[presunción_de_inocencia]] — derecho del legionario acusado hasta que se demuestre culpabilidad
 - [[confidencialidad]] — prohibición de imponer cláusulas de confidencialidad en acuerdos con víctimas

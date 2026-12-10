@@ -62,13 +62,13 @@ En el artículo 7, Tomás afirma que el diablo no es verdadera Cabeza de los hom
 
 ## Relaciones doctrinales
 
-El título de Cristo Cabeza es fundamental para la eclesiología del [[cuerpo_místico_de_cristo]], pues establece la relación jerárquica entre Cristo y la Iglesia. Se conecta con la [[gracia_capital]], que es el medio por el cual la Cabeza comunica la vida sobrenatural. También se vincula con la [[autoridad_de_cristo]], pues la Cabeza gobierna el cuerpo, y con la [[comunión_de_los_santos]], pues la unidad del cuerpo se funda en la Cabeza.
+El título de Cristo Cabeza es fundamental para la eclesiología del [[cuerpo_místico|cuerpo_místico_de_cristo]], pues establece la relación jerárquica entre Cristo y la Iglesia. Se conecta con la [[gracia_capital]], que es el medio por el cual la Cabeza comunica la vida sobrenatural. También se vincula con la [[autoridad_de_cristo]], pues la Cabeza gobierna el cuerpo, y con la [[comunión_de_los_santos]], pues la unidad del cuerpo se funda en la Cabeza.
 
 ## Ver también
 
 - [[gracia_capital]]
 - [[autoridad_de_cristo]]
-- [[cuerpo_místico_de_cristo]]
+- [[cuerpo_místico|cuerpo_místico_de_cristo]]
 - [[comunión_de_los_santos]]
 - [[mediación_de_cristo]]
 

@@ -54,7 +54,7 @@ La honra a los padres incluye el cuidado en la vejez y la enfermedad, así como 
 
 ## Relaciones doctrinales
 
-Se relaciona con [[familia]], [[educación]], [[autoridad]], [[piedad_filial]], [[bien_común]], [[obediencia]], [[justicia]], [[sociedad]], [[padres]], [[hijos]]
+Se relaciona con [[familia]], [[educación]], [[autoridad]], [[piedad_filial]], [[bien_común]], [[obediencia]], [[justicia]], [[sociedad]], [[padres]], [[hijo]]
 
 ## Ver también
 

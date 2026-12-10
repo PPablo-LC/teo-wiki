@@ -17,7 +17,7 @@ tags: ["resumen", "evangelization and culture - 15"]
 - [[pecado_original]] — la capacidad para el mal como esencial a la naturaleza humana («amamos a Sodoma y a la Virgen»)
 - [[conciencia]] / [[conversión]] — el sufrimiento como ocasión de arrepentimiento y crecimiento moral
 - [[redención]] — la semilla de trigo que muere para dar fruto (Jn 12,24)
-- [[providencia]] / [[misterio_del_mal]] — el sufrimiento que puede exaltar o envilecer según la respuesta personal
+- [[providencia]] / [[mysterium_iniquitatis|misterio del mal]] — el sufrimiento que puede exaltar o envilecer según la respuesta personal
 - [[dignidad_humana]] — imágenes de la verdadera humanidad en medio del sufrimiento
 
 ## Contenido

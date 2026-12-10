@@ -35,7 +35,7 @@ Las pruebas se regulan en los cc. 1526-1586, distribuidos en seis capítulos. La
 
 ## Ver también
 
-[[sentencia_canónica]], [[litiscontestación]], [[instancia_judicial]], [[juez]], [[confesión_judicial]]
+[[sentencia_canónica]], [[litiscontestación]], [[instancia_judicial]], [[juez]]
 
 ## Referencias
 

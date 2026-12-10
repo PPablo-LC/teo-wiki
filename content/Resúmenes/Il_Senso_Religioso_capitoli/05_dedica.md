@@ -14,7 +14,7 @@ tags: ["resumen", "il senso religioso capitoli"]
 
 - [[obispo]] — destinatario de la dedicatoria de la obra
 - [[iglesia]] — comunión eclesial a la que el autor se adhiere con la dedicatoria
-- [[magisterio]] — autoridad del propio obispo en la diócesis de Milán
+- [[magisterio_de_la_iglesia|magisterio]] — autoridad del propio obispo en la diócesis de Milán
 
 ## Contenido
 

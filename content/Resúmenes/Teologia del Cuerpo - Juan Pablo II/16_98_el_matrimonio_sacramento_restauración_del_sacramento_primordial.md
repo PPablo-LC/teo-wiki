@@ -14,7 +14,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 
 - [[sacramento_primordial]] — el matrimonio instituido en el estado de justicia originaria
 - [[sacramento_de_la_creación]] — la gratificación sobrenatural del hombre en la creación misma
-- [[sacramento_de_la_redención]] — la nueva gratificación del hombre en Cristo
+- [[eucaristía|sacramento_de_la_redención]] — la nueva gratificación del hombre en Cristo
 - [[pecado_original]] — la ruptura de la primera alianza con el Creador
 - [[matrimonio]] — figura del sacramento de Cristo y de la Iglesia
 - [[teología_nupcial]] — el desposorio de Cristo con la Iglesia

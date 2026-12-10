@@ -45,7 +45,7 @@ Sheen se pregunta por qué el sacerdocio de Cristo es «a la manera de Melquised
 
 ## Relaciones
 
-Se relaciona con [[cristo_sacerdote]], [[sumo_sacerdote]], [[sacerdocio_de_cristo]], [[mesías_sacerdote]], [[eucaristía]], [[abrahán]], [[hebreos]], [[pan_eucarístico]], [[logos]], [[bodas_de_caná]]
+Se relaciona con [[cristo_sacerdote]], [[sumo_sacerdote]], [[sacerdocio_de_cristo]], [[mesías_sacerdote]], [[eucaristía]], [[abraham|Abrahán]], [[hebreos]], [[pan_eucarístico]], [[logos]], [[bodas_de_caná]]
 
 ## Ver también
 

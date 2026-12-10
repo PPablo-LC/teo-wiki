@@ -20,7 +20,7 @@ tags: ["resumen", "summa theologiae"]
 - [[tentación_de_cristo]], [[transfiguración]]
 - [[pasión_de_cristo]], [[muerte_de_cristo]], [[resurrección_de_cristo]], [[ascensión]]
 - [[descenso_a_los_infiernos]]
-- [[sacramentos]], [[gracia_sacramental]], [[carácter_sacramental]]
+- [[sacramento|sacramentos]], [[gracia_sacramental]], [[carácter_sacramental]]
 - [[bautismo]], [[bautismo_de_san_juan]]
 - [[confirmación]]
 - [[eucaristía]], [[transubstanciación]], [[consagración]], [[comunión]]
@@ -68,7 +68,7 @@ Dado que nuestro Salvador y Señor [[jesucristo]], salvando al pueblo de sus pec
 
 #### En general
 
-- **Q.60–65 — Definición y naturaleza**: Los [[sacramentos]] son signos sensibles de la gracia; su necesidad se funda en la naturaleza humana que necesita sensibles para lo espiritual; su efecto principal es la [[gracia_sacramental|gracia]]; el segundo efecto es el [[carácter_sacramental]]; fueron instituidos por Cristo; son siete en número.
+- **Q.60–65 — Definición y naturaleza**: Los [[sacramento|sacramentos]] son signos sensibles de la gracia; su necesidad se funda en la naturaleza humana que necesita sensibles para lo espiritual; su efecto principal es la [[gracia_sacramental|gracia]]; el segundo efecto es el [[carácter_sacramental]]; fueron instituidos por Cristo; son siete en número.
 
 #### Bautismo
 

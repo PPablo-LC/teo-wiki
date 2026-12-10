@@ -18,7 +18,7 @@ tags: ["resumen", "dare la vita per lopera di un altro capitoli"]
 - [[experiencia]] — el emerger de la realidad a la conciencia; «es razonable someter la razón a la experiencia»
 - [[sentido_de_la_vida]] — Dios concebido distaccato de la experiencia vacía el sentido de la vida
 - [[signo]] — realidad experimentable que remite a otra; el Misterio se hace experiencia a través del signo
-- [[sacramentos]] — el signo que llega hasta la completa identidad con el Misterio
+- [[sacramento|sacramentos]] — el signo que llega hasta la completa identidad con el Misterio
 - [[corazón]] — unidad de sentimiento y razón, condición del actuarse sano de la razón
 - [[prejuicio]] — el punto de partida del que nace la ideología
 - [[memoria]] — el cristianismo presente como memoria: riacadere de la Presencia misma

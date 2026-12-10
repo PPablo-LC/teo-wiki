@@ -31,7 +31,7 @@ tags: ["resumen", "elegidos en cristo para ser santos", "conducta moral", "santi
 - [[decálogo]] — confirmación del obrar moral cristiano
 - *unidad de vida* — coherencia de toda la conducta personal del cristiano
 - [[santificación]] — la vida cristiana se alimenta de adoración, oración, cruz, acción de gracias, petición, docilidad, abandono, humildad y penitencia
-- [[sacramentos]] — medios de santificación dispuestos por el Señor
+- [[sacramento|sacramentos]] — medios de santificación dispuestos por el Señor
 - [[eucaristía]] — centro y cima de la vida cristiana
 - [[penitencia]] — sacramento medio de santificación por excelencia junto con la Eucaristía
 - [[contemplación]] — «mirada» de la fe fija en Jesús, realizable en la vida ordinaria

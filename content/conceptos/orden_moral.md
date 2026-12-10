@@ -55,11 +55,11 @@ Y su fundamento antropológico: la ley natural se refiere a «la naturaleza de l
 
 ## Relaciones doctrinales
 
-El orden moral se funda en la [[ley_eterna]] y la [[ley_moral_natural]]; se concreta en la [[ley_positiva]] y el [[derecho]]; se ordena al [[bien_común]], la [[justicia]] y la [[paz]]; se relaciona con la [[conciencia]], la [[libertad]] y la [[autoridad]], y se restaura por la [[gracia]] y la [[conversión]].
+El orden moral se funda en la [[ley_eterna]] y la [[ley_natural|ley_moral_natural]]; se concreta en la [[ley_positiva]] y el [[derecho]]; se ordena al [[bien_común]], la [[justicia]] y la [[paz]]; se relaciona con la [[conciencia]], la [[libertad]] y la [[autoridad]], y se restaura por la [[gracia]] y la [[conversión]].
 
 ## Ver también
 
-[[ley_eterna]], [[ley_moral_natural]], [[bien_común]], [[justicia]], [[autoridad]], [[conciencia]], [[ley_injusta]], [[objeción_de_conciencia]], [[doctrina_social_de_la_iglesia]], [[orden_social]]
+[[ley_eterna]], [[ley_natural|ley_moral_natural]], [[bien_común]], [[justicia]], [[autoridad]], [[conciencia]], [[ley_injusta]], [[objeción_de_conciencia]], [[doctrina_social_de_la_iglesia]], [[orden_social]]
 
 ## Referencias
 

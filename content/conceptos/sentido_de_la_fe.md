@@ -35,7 +35,7 @@ Ver artículo principal: [[sensus_fidei]]
 
 ## Ver también
 
-[[sensus_fidei]], [[fe]], [[pueblo_de_dios]], [[magisterio]]
+[[sensus_fidei]], [[fe]], [[pueblo_de_dios]], [[magisterio_de_la_iglesia|magisterio]]
 
 ## Referencias
 

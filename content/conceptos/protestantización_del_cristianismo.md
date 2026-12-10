@@ -29,14 +29,14 @@ El cristianismo no nace como teoría sino como acontecimiento: la presencia de C
 ## Distinciones importantes
 
 - **Protestantización vs. protestantismo histórico**: Giussani no invalida a las comunidades nacidas de la Reforma como fieles cristianas; describe una tendencia moderna que reduce el cristianismo a Palabra y conciencia, con pérdida del hecho objetivo.
-- **Subjetivismo vs. catolicidad**: en la protestantización el último criterio es la propia conciencia; en la catolicidad, la obediencia a la mediación visible ([[magisterio]], [[primado_de_pedro]]).
+- **Subjetivismo vs. catolicidad**: en la protestantización el último criterio es la propia conciencia; en la catolicidad, la obediencia a la mediación visible ([[magisterio_de_la_iglesia|magisterio]], [[primado_de_pedro]]).
 - **Reducción estructural vs. incoherencia ética**: el problema no es que el cristiano peque, sino que el cristianismo haya sido reducido a dimensión subjetiva.
 
 ## Relaciones doctrinales
 
 - [[hecho_cristiano]] — lo que la protestantización reduce
 - [[unidad_de_la_iglesia]] — el daño estructural
-- [[primado_de_pedro]] y [[magisterio]] — las mediaciones negadas
+- [[primado_de_pedro]] y [[magisterio_de_la_iglesia|magisterio]] — las mediaciones negadas
 - [[subjetividad]] — el resultado filosófico
 - [[convivencia_con_cristo]] — la realidad ocultada
 - [[moralismo]] — el síntoma ético

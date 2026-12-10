@@ -84,7 +84,7 @@ La conciencia del pecado es el primer paso hacia la liberación: «Felix culpa»
 
 ## Ver también
 
-[[creación]], [[pecado_original]], [[jesucristo]], [[gracia_santificante]], [[matrimonio]], [[virgen_maría]], [[unión_alma-cuerpo]], [[alma]], [[cuerpo]], [[naturaleza_humana]]
+[[creación]], [[pecado_original]], [[jesucristo]], [[gracia_santificante]], [[matrimonio]], [[virgen_maría]], [[unidad_alma_cuerpo|unión alma-cuerpo]], [[alma]], [[cuerpo]], [[naturaleza_humana]]
 
 ## Referencias
 

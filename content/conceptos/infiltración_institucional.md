@@ -34,7 +34,7 @@ Modalidad de [[abuso_de_autoridad]] en la que el agresor, en vez de operar al ma
 
 ## Ver también
 
-[[protección_de_menores]], [[abuso_de_autoridad]], [[abuso_sexual_de_menores]], [[ambientes_seguros]], [[conversión_institucional]], [[justicia_restaurativa]], [[Vos_estis_lux_mundi]], [[proteger_y_sanar]]
+[[protección_de_menores]], [[abuso_de_autoridad]], [[abuso_sexual_de_menores]], [[ambientes_seguros]], [[conversión_institucional]], [[justicia_restaurativa]], [[vos_estis_lux_mundi]], [[proteger_y_sanar]]
 
 ## Referencias
 

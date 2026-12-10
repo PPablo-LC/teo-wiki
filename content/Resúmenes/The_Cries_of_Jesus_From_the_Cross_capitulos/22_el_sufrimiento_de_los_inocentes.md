@@ -19,7 +19,7 @@ tags: ["resumen", "sufrimiento", "maría", "amor", "expiación", "víctimas"]
 - [[corredención]] — María comparte la redención porque ama
 - [[comunión_de_los_santos]] — el cosmos y la humanidad como organismos
 - [[santa_maría_magdalena]] — compañera de María al pie de la Cruz
-- [[víctimas]] — las almas que se ofrecen
+- [[víctima|víctimas]] — las almas que se ofrecen
 
 ## La pregunta
 

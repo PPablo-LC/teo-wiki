@@ -12,7 +12,7 @@ tags: ["resumen", "il senso religioso capitoli"]
 
 ## Conceptos básicos referenciados
 
-- [[magisterio]] — censura eclesiástica previa que garantiza la ortodoxia de la obra
+- [[magisterio_de_la_iglesia|magisterio]] — censura eclesiástica previa que garantiza la ortodoxia de la obra
 - [[fe]] — la doctrina de fe queda bajo la tutela de la autoridad eclesiástica
 - [[depósito_de_la_fe]] — lo que la aprobación eclesiástica custodia frente a errores
 - [[iglesia]] — autoridad que concede nihil obstat e imprimatur

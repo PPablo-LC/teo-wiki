@@ -17,7 +17,7 @@ tags: ["resumen", "tradición", "iglesia", "memoria", "vocación"]
 - [[memoria]] — el método concreto de la transmisión
 - [[vocación]] — el lugar donde la tradición alcanza de modo más continuo
 - [[ofrenda]] — la ofrenda potencial del alba que sostiene la jornada
-- [[magisterio]] — garantía de que la «flexión» de la comunidad no contradice la tradición
+- [[magisterio_de_la_iglesia|magisterio]] — garantía de que la «flexión» de la comunidad no contradice la tradición
 
 ## El fenómeno de la presión osmótica
 

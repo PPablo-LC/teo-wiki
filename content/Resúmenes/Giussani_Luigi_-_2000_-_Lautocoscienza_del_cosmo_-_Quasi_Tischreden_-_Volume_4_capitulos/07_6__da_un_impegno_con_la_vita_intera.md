@@ -14,7 +14,7 @@ tags: ["resumen", "giussani", "vida_entera", "tradición", "realidad"]
 
 - [[dualismo]] / [[espíritu]] / [[materia]] / [[resurrección_de_la_carne]]
 - [[encarnación]] — «Dio si è reso uomo, follia […] scandalo»
-- [[realidad]] / [[historicidad]] / [[julián_carron]]
+- [[realidad]] / [[historicidad]] / [[julian_carron]]
 - [[vida_entera]] / [[totalidad]] / [[cristo]]
 - [[infinito]] / [[misterio]]
 - [[tradición]] / [[tiempo]] / [[familia]]
@@ -32,7 +32,7 @@ El dualismo *ético* (bien/mal, espíritu/carne) es absurdo: «ontológicamente,
 
 ### «La realidad es testaduda»
 
-El hecho es «insistente» (Julián Carrón); Bulgakov, *Il Maestro e Margherita*: el demonio que defiende la historicidad de Cristo. La [[realidad]] se impone tras milenios ([[julián_carron]]).
+El hecho es «insistente» (Julián Carrón); Bulgakov, *Il Maestro e Margherita*: el demonio que defiende la historicidad de Cristo. La [[realidad]] se impone tras milenios ([[julian_carron]]).
 
 ### El empeño con la vida entera
 

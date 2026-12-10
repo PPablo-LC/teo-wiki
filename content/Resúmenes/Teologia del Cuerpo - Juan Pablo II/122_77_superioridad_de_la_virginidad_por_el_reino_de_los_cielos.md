@@ -15,7 +15,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[superioridad]] — la superioridad implícita de la continencia por el Reino
 - [[donación_sincera_de_sí]] — «don sincero para los demás» (GS 24)
 - [[salida_del_círculo_del_bien]] — la renuncia vinculada a cierto sacrificio de sí
-- [[renuncia_al_matrimonio]] — la renuncia consciente y voluntaria
+- [[celibato_por_el_reino|renuncia al matrimonio]] — la renuncia consciente y voluntaria
 -[[Responsabilidad_por_el_bien_elegido]] — el género distinto de responsabilidad
 - [[misterio_de_la_redención]] — el perfil y el dinamismo de la redención
 - [[antropología_de_la_resurrección]] — la antropología iluminada por la resurrección

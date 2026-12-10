@@ -58,7 +58,7 @@ tags: ["resumen", "catecismo iglesia católica"]
 - [[pecado]]
 - [[redención]]
 - [[mediador]]
-- [[doxología]]
+- doxología
 - [[santidad]]
 - [[seguimiento_de_cristo]]
 - [[vida_eterna]]

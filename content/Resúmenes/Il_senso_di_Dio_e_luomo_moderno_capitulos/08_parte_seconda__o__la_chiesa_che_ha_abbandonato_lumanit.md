@@ -18,7 +18,7 @@ tags: ["resumen", "il senso di dio e luomo moderno capitulos"]
 - [[primado_de_pedro]] — el debilitamiento de la unidad orgánica y del nexo con el Vescovo de Roma como tercera «caída»
 - [[cuerpo_místico]] — el cristianismo como hecho objetivo: Cuerpo de Cristo, «popolo di Dio», guiado por el Vescovo de Roma
 - [[gracia_santificante]] — la «moralidad como gracia»: la salvación que se da viviendo dentro de una realidad viva
-- [[magisterio]] — la conciencia viva de un cuerpo viviente que interpreta la Palabra y guía el camino al verdadero
+- [[magisterio_de_la_iglesia|magisterio]] — la conciencia viva de un cuerpo viviente que interpreta la Palabra y guía el camino al verdadero
 - [[movimientos_eclesiales]] — los «movimientos» como fenómeno de la concreción histórica del hecho cristiano
 
 ## Contenido

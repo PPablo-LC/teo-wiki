@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Celibato por el Reino
+aliases: ["renuncia al matrimonio"]
 tags: ["vida_religiosa", "espiritualidad"]
 
 timestamp: 2026-08-24

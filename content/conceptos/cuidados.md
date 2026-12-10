@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Cuidados
+aliases: ["cuidado"]
 tags: ["moral", "teología_espiritual"]
 
 timestamp: 2026-06-02

@@ -13,7 +13,7 @@ tags: ["resumen", "levantaos vamos"]
 ## Conceptos básicos referenciados
 
 - [[buen_pastor|buen pastor]] — «el pastor es para las ovejas y no las ovejas para el pastor»
-- [[sacramentos|sacramentos]] — tesoro más valioso del obispo, confiado a los Apóstoles y sus sucesores
+- [[sacramento|sacramentos]] — tesoro más valioso del obispo, confiado a los Apóstoles y sus sucesores
 - [[misterio_del_sufrimiento|misterio del sufrimiento]] — los enfermos abren el horizonte a la misericordia
 
 ## Contenido

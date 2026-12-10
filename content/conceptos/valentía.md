@@ -30,11 +30,11 @@ Firmeza del ánimo ante el temor y audacia moderada ante el peligro, realizada c
 
 ## Relaciones doctrinales
 
-[[fortaleza]], [[virtudes_humanas]], [[virtudes_teologales]], [[martirio]], [[sagrada_comunión]], [[templanza]], [[esperanza]], [[sufrimiento]], [[espíritu_santo]], [[martirio_incruento]]
+[[fortaleza]], [[virtudes_humanas]], [[virtudes_teologales]], [[martirio]], [[sagrada_comunión]], [[templanza]], [[esperanza]], [[sufrimiento]], [[espíritu_santo]], [[martirio]]
 
 ## Ver también
 
-[[fortaleza]], [[virtudes_humanas]], [[martirio]], [[sagrada_comunión]], [[esperanza]], [[sufrimiento]], [[martirio_incruento]], [[clasificación_tomista_de_virtudes_morales]]
+[[fortaleza]], [[virtudes_humanas]], [[martirio]], [[sagrada_comunión]], [[esperanza]], [[sufrimiento]], [[martirio]], [[clasificación_tomista_de_virtudes_morales]]
 
 ## Referencias
 

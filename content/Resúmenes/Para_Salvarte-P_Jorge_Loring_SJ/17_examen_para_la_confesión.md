@@ -20,7 +20,7 @@ tags: ["resumen", "para salvarte-p jorge loring sj"]
 - [[propósito_de_enmienda]] — no querer volver a pecar
 - [[fe]] — creer y profesar lo que enseña la Iglesia Católica
 - [[masonería]] — afiliación incompatible con la fe católica (pecado grave)
-- [[espiritismo]] — prohibido por la Iglesia asistir a sesiones
+- [[ocultismo|espiritismo]] — prohibido por la Iglesia asistir a sesiones
 
 ## Contenido
 

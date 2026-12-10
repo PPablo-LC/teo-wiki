@@ -48,7 +48,7 @@ Toda la formación del legionario ha de tener un enfoque [[apostolado|apostólic
 
 ### Estudios de filosofía y teología
 
-Los religiosos realicen los estudios filosóficos y teológicos de acuerdo con las disposiciones de la Iglesia para la preparación académica de las [[sacramentos|órdenes sagradas]], con la exigencia y espíritu propio de los estudios universitarios. Se procure que los legionarios se especialicen en alguna ciencia eclesiástica o disciplina útil para su ministerio, obteniendo títulos universitarios eclesiásticos o civiles.
+Los religiosos realicen los estudios filosóficos y teológicos de acuerdo con las disposiciones de la Iglesia para la preparación académica de las [[sacramento|órdenes sagradas]], con la exigencia y espíritu propio de los estudios universitarios. Se procure que los legionarios se especialicen en alguna ciencia eclesiástica o disciplina útil para su ministerio, obteniendo títulos universitarios eclesiásticos o civiles.
 
 ## Secciones incluidas
 

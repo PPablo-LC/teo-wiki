@@ -42,7 +42,7 @@ La Constitución *Dei Verbum* desarrolla la revelación como comunicación de Di
 
 ## Relaciones doctrinales
 
-Se relaciona con [[palabra_de_dios]], [[revelación_divina]], [[verbo]], [[jesucristo]], [[escritura]], [[tradición]], [[predicación]], [[verdad]], [[comunicación]], [[lenguaje]], [[teología]], [[magisterio]].
+Se relaciona con [[palabra_de_dios]], [[revelación_divina]], [[verbo]], [[jesucristo]], [[escritura]], [[tradición]], [[predicación]], [[verdad]], [[comunicación]], [[lenguaje]], [[teología]], [[magisterio_de_la_iglesia|magisterio]].
 
 ## Ver también
 

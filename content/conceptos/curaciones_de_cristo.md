@@ -53,11 +53,11 @@ El Vocabulario añade una advertencia válida para hoy: el lenguaje del milagro 
 
 ## Relaciones doctrinales
 
-Las curaciones manifiestan el [[reino_de_los_cielos]] y la [[misericordia]]; acreditan la [[filiación_divina_de_cristo]] y la [[misión_profética_de_cristo]]; anticipan la [[resurrección]] y la [[salvación_integral]]; se prolongan en el [[sacramento_de_la_unción_de_los_enfermos]] y en la [[caridad]] con los enfermos.
+Las curaciones manifiestan el [[reino_de_los_cielos]] y la [[misericordia]]; acreditan la [[filiacion_divina_de_cristo]] y la [[mision_profetica_de_cristo]]; anticipan la [[resurrección]] y la [[salvación_integral]]; se prolongan en el [[unción_de_los_enfermos|sacramento_de_la_unción_de_los_enfermos]] y en la [[caridad]] con los enfermos.
 
 ## Ver también
 
-[[milagros_de_jesus]], [[reino_de_los_cielos]], [[enfermedad_y_curación]], [[sacramento_de_la_unción_de_los_enfermos]], [[fe]], [[misericordia]], [[resurrección]], [[salvación]], [[compasión]], [[leprosos]]
+[[milagros_de_jesus]], [[reino_de_los_cielos]], [[enfermedad_y_curación]], [[unción_de_los_enfermos|sacramento_de_la_unción_de_los_enfermos]], [[fe]], [[misericordia]], [[resurrección]], [[salvación]], [[compasión]], [[leprosos]]
 
 ## Referencias
 

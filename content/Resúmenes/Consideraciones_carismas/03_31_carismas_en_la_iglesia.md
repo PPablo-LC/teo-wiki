@@ -17,7 +17,7 @@ tags: ["resumen", "consideraciones carismas"]
 - [[virtudes_teologales]] — fe, esperanza y caridad, dones sobrenaturales del alma
 - [[virtud_adquirida]] — virtudes alcanzadas con la gracia actual de Dios
 - [[virtudes_infusas]] — virtudes dadas directamente por Dios junto con la gracia
-- [[cuerpo_místico_de_cristo]] — la Iglesia como cuerpo del que Cristo es cabeza
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la Iglesia como cuerpo del que Cristo es cabeza
 - [[lumen_gentium]] — Constitución Dogmática del Concilio Vaticano II sobre la Iglesia
 - [[iuvenescit_ecclesia]] — Carta de la Congregación para la Doctrina de la Fe sobre dones jerárquicos y carismáticos
 - [[nueva_evangelización]] — tarea de re-evangelizar culturas y personas que perdieron la fe

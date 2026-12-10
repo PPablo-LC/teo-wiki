@@ -16,7 +16,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[matrimonio_sacramento]] — instituido por Cristo y confiere la gracia
 - [[indisolubilidad_del_matrimonio]] — lazo perpetuo e indisoluble
 - [[gracia]] — confiere la gracia que perfecciona el amor natural
-- [[sacramentos]] — sacramento del matrimonio
+- [[sacramento|sacramentos]] — sacramento del matrimonio
 - [[castidad]] — voto de castidad, celibato, virginidad
 - [[impedimentos_matrimoniales]] — impedimentos dirimentes
 - [[divorcio]] — imposibilidad de desatar el vínculo

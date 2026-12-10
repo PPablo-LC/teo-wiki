@@ -82,7 +82,7 @@ La fuente es el texto integral de la obra. Conceptos centrales expuestos:
 - [[alma_espiritual]] e [[inmortalidad_del_alma]] — la antropología
 - [[encarnación]] y [[unión_hipostática]] — la persona del Verbo encarnado
 - [[satisfacción]] y [[redención]] — la obra salvífica
-- [[sacramentos]], [[eucaristía]] y [[transubstanciación]] — signos y realidades
+- [[sacramento|sacramentos]], [[eucaristía]] y [[transubstanciación]] — signos y realidades
 - [[gracia_santificante]], [[gracia_actual]] y [[divinización]] — la vida del Espíritu
 - [[virtudes_teologales]], [[virtudes_cardinales]], [[caridad]] y [[dones_del_espíritu_santo]] — la vida virtuosa
 - [[oración_de_petición]], [[providencia]] y [[contemplación]] — el último capítulo

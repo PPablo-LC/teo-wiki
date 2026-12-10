@@ -23,7 +23,7 @@ tags: ["resumen", "catecismo iglesia católica"]
 - [[tradición_apostólica]] — transmisión viva de la Revelación (§74-79).
 - [[tradición]] — distinta de la sagrada Escritura pero estrechamente ligada a ella (§78).
 - [[sagrada_escritura]] — palabra de Dios escrita por inspiración del Espíritu Santo (§81).
-- [[magisterio]] — oficio de interpretar auténticamente la palabra de Dios (§85).
+- [[magisterio_de_la_iglesia|magisterio]] — oficio de interpretar auténticamente la palabra de Dios (§85).
 - [[depósito_de_la_fe]] — depositum fidei confiado a la Iglesia (§84).
 - [[dogma]] — verdades propuestas de forma que obligan a adhesión irrevocable (§88).
 - [[sensus_fidei]] — sentido sobrenatural de la fe de todo el pueblo (§91-93).

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Mandamiento del amor
+aliases: ["mandamiento_del_amor_al_projimo"]
 tags: ["moral", "teología_bíblica"]
 timestamp: 2026-07-02
 description: "Mandamiento nuevo de Jesús de amarse los unos a los otros como Él mismo ha amado, que constituye el resumen y plenitud de toda la Ley."

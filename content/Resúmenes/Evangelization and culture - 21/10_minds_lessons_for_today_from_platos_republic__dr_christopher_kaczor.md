@@ -16,7 +16,7 @@ tags: ["resumen", "evangelization and culture - 21"]
 - [[subsidiariedad]] — principio de la doctrina social católica que las decisiones se tomen al nivel más bajo posible
 - [[justicia]] — pregunta fundamental de *La República* de Platón, releyente para debates contemporáneos
 - [[dignidad_humana]] — base del derecho natural que prohíbe hacer el mal incluso impunemente
-- [[ley_moral_natural]] — principios morales objetivos que el mal siempre daña al que lo comete
+- [[ley_natural|ley_moral_natural]] — principios morales objetivos que el mal siempre daña al que lo comete
 - [[bien_común]] — fin de la política que el utopismo totalitario distorsiona
 
 ## Contenido

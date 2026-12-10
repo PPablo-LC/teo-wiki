@@ -13,7 +13,7 @@ tags: ["resumen", "the_pivotal_players", "fulton_sheen", "cuerpo_místico_de_cri
 ## Conceptos básicos referenciados
 
 - [[fulton_sheen]] — Obispo, profesor y comunicador
-- [[cuerpo_místico_de_cristo]] — La Iglesia como organismo, no sociedad
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — La Iglesia como organismo, no sociedad
 - [[evangelización]] — Nueva evangelización y medios modernos
 - [[gracia]] — La vida superior como don que desciende
 - [[eucaristía]] — La hora santa diaria

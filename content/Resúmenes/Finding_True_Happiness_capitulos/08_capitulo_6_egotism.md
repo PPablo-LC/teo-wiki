@@ -17,7 +17,7 @@ tags: ["resumen", "orgullo", "humildad", "egoísmo", "paz_interior", "conocimien
 - [[orgullo]] — hijo de la ignorancia; la humildad, hija del conocimiento
 - [[paz_interior]] — fruto de la humildad y de la dependencia de Dios
 - [[conocimiento]] — humildad ante el objeto y ante Dios
-- [[riqueza]] — el rico humilde ayuda al pobre en lugar de usarlo
+- [[riquezas]] — el rico humilde ayuda al pobre en lugar de usarlo
 - [[juicio_temerario]] — la crítica ajena como consuelo de conciencias inquietas
 
 ## Sugerencia psicológica para la paz

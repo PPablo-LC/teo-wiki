@@ -31,11 +31,11 @@ El Denzinger recoge los decretos de los concilios ecuménicos desde Nicea hasta 
 
 ## Relaciones doctrinales
 
-Los concilios ecuménicos se relacionan con el [[primado_papal]], el [[magisterio]], la [[infalibilidad_papal]] y la [[autoridad_de_los_concilios]]. Sus definiciones tienen carácter infalible cuando son confirmadas por el Papa.
+Los concilios ecuménicos se relacionan con el [[primado_papal]], el [[magisterio_de_la_iglesia|magisterio]], la [[infalibilidad_papal]] y la [[autoridad_de_los_concilios]]. Sus definiciones tienen carácter infalible cuando son confirmadas por el Papa.
 
 ## Ver también
 
-[[autoridad_de_los_concilios]], [[primado_papal]], [[magisterio]], [[infalibilidad_papal]], [[concilio_de_nicea_i]], [[concilio_de_constantinopla_i]], [[concilio_de_éfeso]], [[concilio_de_calcedonia]], [[concilio_de_trento]], [[concilio_vaticano_i]], [[concilio_vaticano_ii]]
+[[autoridad_de_los_concilios]], [[primado_papal]], [[magisterio_de_la_iglesia|magisterio]], [[infalibilidad_papal]], [[concilio_de_nicea_i]], [[concilio_de_constantinopla_i]], [[concilio_de_éfeso]], [[concilio_de_calcedonia]], [[concilio_de_trento]], [[concilio_vaticano_i]], [[concilio_vaticano_ii]]
 
 ## Referencias
 

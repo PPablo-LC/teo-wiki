@@ -12,7 +12,7 @@ tags: ["resumen", "denzinger capitulos"]
 
 ## Conceptos básicos referenciados
 
-- [[calcedonia]] — concilio que definió las dos naturalezas de Cristo
+- [[concilio_de_calcedonia|Calcedonia]] — concilio que definió las dos naturalezas de Cristo
 - [[unión_hipostática]] — unión de las dos naturalezas en una persona
 - [[divinidad_de_cristo]] — Cristo es verdadero Dios
 - [[humanidad_de_cristo]] — Cristo es verdadero hombre

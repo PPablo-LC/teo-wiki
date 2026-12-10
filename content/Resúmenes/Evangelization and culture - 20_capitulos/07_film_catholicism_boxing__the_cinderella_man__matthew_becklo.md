@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 20 capitulos"]
 ## Conceptos básicos referenciados
 
 - [[sufrimiento]] — valor redentor del sufrimiento físico
-- [[virtudes]] — familia, humildad, honestidad y justicia
+- [[virtud|virtudes]] — familia, humildad, honestidad y justicia
 - [[fe]] — el papel de la fe católica en la vida de Braddock
 - [[eucaristía]] — la Misa como centro de la vida
 - [[cruz]] — la lucha y el sacrificio como camino espiritual

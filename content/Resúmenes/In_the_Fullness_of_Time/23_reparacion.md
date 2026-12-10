@@ -12,7 +12,7 @@ tags: ["resumen", "reparación", "comunión_de_los_santos", "satisfacción"]
 
 ## Conceptos básicos referenciados
 
-- [[iglesia_cuerpo_místico]] — reciprocidad entre los miembros
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — reciprocidad entre los miembros
 - [[comunión_de_los_santos]] — sentir como propio el dolor y el gozo ajenos
 - [[reparación]] — injertar oración, transfundir sacrificio
 - [[satisfacción]] — la deuda del pecado debe pagarse

@@ -18,7 +18,7 @@ tags: ["resumen", "eucaristia misterio de amor toth"]
 - [[adoración_eucarística]] — tercera relación de Cristo: entre nosotros
 - [[preparación de la visita]] — Sagrario, lámpara, primer saludo, genuflexión
 - [[reparación]] — segundo momento de la visita
-- [[alfonso maría de ligorio]] — «entre todas las devociones, ésta es la primera»
+- [[san_alfonso_maría_de_ligorio|alfonso maría de ligorio]] — «entre todas las devociones, ésta es la primera»
 - [[espíritu_santo]] — el secreto de la santidad según Mercier
 
 ## Contenido

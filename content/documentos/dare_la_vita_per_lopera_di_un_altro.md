@@ -71,7 +71,7 @@ timestamp: 2026-09-18
 - [[bautismo]] / [[nueva_creación]] / [[hombre_nuevo]] — «se uno è in Cristo è una creatura nuova»
 - [[estupor]] / [[belleza]] — «solo lo stupore conosce»
 - [[oración]] / [[oración_de_petición]] — toda acción es oración; «pregare = scongiurare a Quien pertenecemos»
-- [[cuerpo_místico]] / [[iglesia_cuerpo_místico]] / [[cuerpo_tangible_de_cristo]] — la Iglesia, «Corpo tangibile di Cristo»
+- [[cuerpo_místico]] / [[cuerpo_místico|iglesia_cuerpo_místico]] / [[cuerpo_tangible_de_cristo]] — la Iglesia, «Corpo tangibile di Cristo»
 - [[memoria]] / [[tradición]] — el cristianismo como avvenimento presente como memoria
 - [[carisma]] / [[movimientos_eclesiales]] — el carisma como ánima alimentadora de la institución; Comunione e Liberazione
 - [[misericordia_divina]] / [[compasión_de_cristo]] — la viuda de Naín; el Misterio como misericordia

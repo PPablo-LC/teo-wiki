@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: "Hans Urs von Balthasar"
+aliases: ["balthasar_hans_urs_von"]
 description: "Teólogo suizo (1905-1988), autor de la trilogía Gloria, Theo-Drama y Theologica: la «teología arrodillada» y los tres arquetipos de discipulado."
 tags: ["historia_de_la_teología", "teología_dogmática", "estética_teológica"]
 timestamp: "2026-11-06"

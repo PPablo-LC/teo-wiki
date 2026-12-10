@@ -12,8 +12,8 @@ tags: ["resumen", "jesus de nazaret ii"]
 
 ## Conceptos básicos referenciados
 
-- [[voluntad_divina]] — «no se haga mi voluntad, sino la tuya»
-- [[calcedonia]] — dos naturalezas en una única Persona, sin confusión ni división
+- [[voluntad_de_dios|voluntad_divina]] — «no se haga mi voluntad, sino la tuya»
+- [[concilio_de_calcedonia|Calcedonia]] — dos naturalezas en una única Persona, sin confusión ni división
 - [[monotelismo]] — herejía de una sola voluntad; refutada por Máximo el Confesor
 - [[getsemaní]] — restauración de la sinergia entre voluntad humana y divina
 - [[abbá]] — clave última de la oración: el Hijo habla a su Padre

@@ -12,7 +12,7 @@ tags: ["resumen", "evangelization_and_culture", "deportes", "cultura"]
 
 ## Conceptos básicos referenciados
 
-- [[deportes]] — el deporte como gimnasio del espíritu y fuerza evangelizadora
+- [[deporte]] — el deporte como gimnasio del espíritu y fuerza evangelizadora
 - [[virtud]] — la disciplina, perseverancia y autocontrol en el deporte
 
 ## Contenido

@@ -48,7 +48,7 @@ En la estructura de la Suma (FMC cap. IX), santo Tomás sitúa los actos humanos
 
 ## Ver también
 
-[[libertad_humana]], [[conciencia_moral]], [[pecado]], [[virtudes]], [[ley_natural]], [[bienaventuranzas]]
+[[libertad_humana]], [[conciencia_moral]], [[pecado]], [[virtud|virtudes]], [[ley_natural]], [[bienaventuranzas]]
 
 ## Referencias
 

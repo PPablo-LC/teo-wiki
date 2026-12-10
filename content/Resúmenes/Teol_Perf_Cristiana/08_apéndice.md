@@ -87,7 +87,7 @@ Valor del buen amigo: «alianza de dos almas que se unen para obrar el bien» (B
 
 ### ARTÍCULO 4 — El apostolado
 
-Concepto: enviado de Dios para predicar el Evangelio. Grados: Cristo (supremo), apóstoles, Papa y obispos, sacerdotes, seglares en organizaciones apostólicas, cualquier persona. Obligatoriedad universal: exigencia de la caridad (para con Dios, el prójimo y uno mismo) y consecuencia del dogma del [[cuerpo_místico_de_cristo]]. Formas: como estado (Papa y obispos), como vida (sacerdotes), como práctica (seglares). Relaciones con la [[perfección_cristiana]]: el [[apostolado]] es efecto formal del amor; la vida mixta (contemplación + acción) es la más perfecta. Errores: activismo (herejía de la acción) y quietismo. Fórmula justa: _contemplari et contemplata aliis tradere_.
+Concepto: enviado de Dios para predicar el Evangelio. Grados: Cristo (supremo), apóstoles, Papa y obispos, sacerdotes, seglares en organizaciones apostólicas, cualquier persona. Obligatoriedad universal: exigencia de la caridad (para con Dios, el prójimo y uno mismo) y consecuencia del dogma del [[cuerpo_místico|cuerpo_místico_de_cristo]]. Formas: como estado (Papa y obispos), como vida (sacerdotes), como práctica (seglares). Relaciones con la [[perfección_cristiana]]: el [[apostolado]] es efecto formal del amor; la vida mixta (contemplación + acción) es la más perfecta. Errores: activismo (herejía de la acción) y quietismo. Fórmula justa: _contemplari et contemplata aliis tradere_.
 
 ### ARTÍCULO 5 — La dirección espiritual
 

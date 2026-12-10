@@ -45,7 +45,7 @@ Hay que notar, además, que toda verdadera exigencia moral es potencialmente uni
 
 ## Relaciones doctrinales
 
-Se relaciona con [[conciencia_moral]], [[normas_morales_negativas]], [[actos_intrínsecamente_malos]], [[prudencia]], [[vocación]], [[ley_moral]], [[ética_de_situación]].
+Se relaciona con [[conciencia_moral]], [[normas_morales_negativas]], [[intrinsece_malum|actos_intrínsecamente_malos]], [[prudencia]], [[vocación]], [[ley_moral]], [[ética_de_situación]].
 
 ## Ver también
 

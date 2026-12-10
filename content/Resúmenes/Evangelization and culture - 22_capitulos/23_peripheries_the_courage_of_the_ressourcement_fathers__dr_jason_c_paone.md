@@ -19,7 +19,7 @@ tags: ["resumen", "evangelization and culture - 22 capitulos"]
 - [[jean_danielou]] — jesuita coeditor de la colección Sources Chrétiennes
 - [[eclesiología]] — renovación del entendimiento de la Iglesia impulsada por los padres del ressourcement
 - [[concilio_vaticano_ii]] — concilio que vindicó la visión de los teólogos ressourcement en sus documentos
-- [[dialogo_iglesia_mundo]] — apertura al diálogo con el mundo moderno como necesidad misionera de la Iglesia
+- [[diálogo_iglesia_mundo]] — apertura al diálogo con el mundo moderno como necesidad misionera de la Iglesia
 - [[segunda_escritura]] — retorno a las Escrituras y a los Padres de la Iglesia como fuente primaria de la teología
 - [[valentía]] — coraje de los teólogos que resistieron censuras y hostilidad por su fidelidad a la verdad
 

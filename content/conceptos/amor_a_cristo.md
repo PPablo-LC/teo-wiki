@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Amor a Cristo"
+aliases: ["amor_de_cristo", "amor_por_cristo"]
 description: "El amor a Cristo como forma de todo acto: la caridad que determina el rostro y el cómo del obrar cristiano."
 tags: ["espiritualidad", "afección", "caridad", "obrar_cristiano"]
 timestamp: 2026-11-01

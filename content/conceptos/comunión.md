@@ -92,7 +92,7 @@ Melina (Cap. II) presenta la comunión como fin intrínseco, don original y verd
 - Recibe su plenitud en la [[eucaristía]]
 - Supone la [[confirmación]] y el [[bautismo]]
 - Exige el estado de [[gracia_santificante]]
-- Se ordena a la unidad de la [[iglesia_cuerpo_místico]]
+- Se ordena a la unidad de la [[cuerpo_místico|iglesia_cuerpo_místico]]
 
 
 ## Analizado para
@@ -104,7 +104,7 @@ Melina (Cap. II) presenta la comunión como fin intrínseco, don original y verd
 - [[strive_detox_from_porn]]
 
 ## Ver también
-[[eucaristía]], [[iglesia_cuerpo_místico]], [[comunión_de_los_santos]], [[bautismo]], [[confirmación]], [[gracia_santificante]]
+[[eucaristía]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[comunión_de_los_santos]], [[bautismo]], [[confirmación]], [[gracia_santificante]]
 
 ## Referencias
 

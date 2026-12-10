@@ -61,7 +61,7 @@ Finalmente, Royo Marín inserta la doctrina en el tratado de la predestinación:
 
 ## Distinciones importantes
 
-- **Cristo total vs. Cuerpo místico.** El [[cuerpo_místico_de_cristo]] designa principalmente la unidad orgánica de los fieles con Cristo y entre sí; «Cristo total» designa esa unidad en cuanto *plenitud*: la Cabeza y los miembros como un solo Cristo. El primero subraya la dimensión social; el segundo, la perfección del todo.
+- **Cristo total vs. Cuerpo místico.** El [[cuerpo_místico|cuerpo_místico_de_cristo]] designa principalmente la unidad orgánica de los fieles con Cristo y entre sí; «Cristo total» designa esa unidad en cuanto *plenitud*: la Cabeza y los miembros como un solo Cristo. El primero subraya la dimensión social; el segundo, la perfección del todo.
 - **Cristo total vs. cristomonismo.** La doctrina no absorbe al Padre ni al Espíritu en Cristo: la unidad de la Cabeza con los miembros es obra del Espíritu y se ordena al Padre (Jn 17).
 - **Una sola persona mística, no una sola persona física.** La expresión «una sola persona» es analógica: la persona del Verbo es una; la unidad con la Iglesia es de comunión y de gracia, no de naturaleza.
 - **Cristo total y María.** María es Madre del Cristo total (CEC 726), no miembro anónimo: su maternidad se extiende a la Cabeza y a los miembros.
@@ -69,16 +69,16 @@ Finalmente, Royo Marín inserta la doctrina en el tratado de la predestinación:
 
 ## Relaciones doctrinales
 
-El Cristo total se apoya en la doctrina de [[cristo_cabeza]] y de la [[gracia_capital]], que explican la comunicación de vida de la Cabeza a los miembros. Se distingue de la [[iglesia_esposa]] como la unidad de un todo se distingue de la relación esponsal entre sus términos. Se vincula con la [[comunión_de_los_santos]], pues los miembros están unidos entre sí en la única Cabeza; con la [[incorporación_a_cristo]] y la [[gracia_santificante]], que realizan la unidad; con la [[eucaristía]], sacramento que edifica el Cuerpo y hace presente al Cristo total; y con la [[escatología]], término de la plenitud. La mariología aporta la maternidad espiritual, y la [[cristología]] la primacía de la Cabeza.
+El Cristo total se apoya en la doctrina de [[cristo_cabeza]] y de la [[gracia_capital]], que explican la comunicación de vida de la Cabeza a los miembros. Se distingue de la [[iglesia_esposa]] como la unidad de un todo se distingue de la relación esponsal entre sus términos. Se vincula con la [[comunión_de_los_santos]], pues los miembros están unidos entre sí en la única Cabeza; con la [[incorporacion_a_cristo]] y la [[gracia_santificante]], que realizan la unidad; con la [[eucaristía]], sacramento que edifica el Cuerpo y hace presente al Cristo total; y con la [[escatología]], término de la plenitud. La mariología aporta la maternidad espiritual, y la [[cristología]] la primacía de la Cabeza.
 
 ## Ver también
 
-- [[cuerpo_místico_de_cristo]]
+- [[cuerpo_místico|cuerpo_místico_de_cristo]]
 - [[cristo_cabeza]]
 - [[gracia_capital]]
 - [[comunión_de_los_santos]]
 - [[iglesia_esposa]]
-- [[incorporación_a_cristo]]
+- [[incorporacion_a_cristo]]
 - [[eucaristía]]
 
 ## Referencias

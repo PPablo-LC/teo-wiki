@@ -1,6 +1,7 @@
 ---
 type: Documento
 title: "PerCorso (serie de Luigi Giussani)"
+aliases: ["per corso"]
 description: "Serie de volúmenes con que Luigi Giussani expone el itinerario de la fe: del sentido religioso al acontecimiento cristiano y a su verificación en la Iglesia. Sus tres primeros volúmenes forman la trilogía."
 tags: ["teología_fundamental", "fe_y_razón", "comunión_y_liberación", "educación"]
 timestamp: 2026-12-05

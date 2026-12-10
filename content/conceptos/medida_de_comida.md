@@ -47,11 +47,11 @@ El abad tiene autoridad para agregar algo más cuando el trabajo ha sido mayor: 
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[templanza]], el [[ayuno]], la [[vida_religiosa]], el [[comedor_comunitario]], la [[obediencia_religiosa]] (el abad determina las medidas), la [[humildad]], la [[glotonería]] como vicio opuesto.
+Se relaciona con la [[templanza]], el [[ayuno]], la [[vida_religiosa]], el [[comedor_comunitario]], la [[obediencia_religiosa]] (el abad determina las medidas), la [[humildad]], la [[gula|glotonería]] como vicio opuesto.
 
 ## Ver también
 
-[[comedor_comunitario]], [[medida_de_bebida]], [[ayuno]], [[templanza]], [[glotonería]], [[ayuno_cuaresmal]], [[mayordomo]]
+[[comedor_comunitario]], [[medida_de_bebida]], [[ayuno]], [[templanza]], [[gula|glotonería]], [[ayuno_cuaresmal]], [[mayordomo]]
 
 ## Referencias
 

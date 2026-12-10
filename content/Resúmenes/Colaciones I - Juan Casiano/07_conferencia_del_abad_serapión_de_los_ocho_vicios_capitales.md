@@ -20,7 +20,7 @@ tags:
 
 - [[ocho_vicios_capitales]] — gula, lujuria, avaricia, ira, tristeza, acidia, vanagloria, soberbia
 - [[vicios_naturales|vicios_naturales_y_extranaturales]] — con o sin concurso del cuerpo; intrínsecos o extrínsecos
-- [[tentacion_de_cristo]] — solo en gula, vanagloria y soberbia: donde Adán cayó intacta su imagen
+- [[tentación_de_cristo]] — solo en gula, vanagloria y soberbia: donde Adán cayó intacta su imagen
 - [[conexion_entre_vicios]] — el exceso de uno engendra al siguiente; táctica de las raíces
 - [[siete_naciones]] — sentido místico de Dt 7; la gula como Egipto no exterminado sino abandonado
 

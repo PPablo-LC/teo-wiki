@@ -18,7 +18,7 @@ tags: ["resumen", "informe_anual_2020", "espiritualidad_legionaria", "conversió
 - [[reparación_económica]] — Programa sistemático e independiente de reparación económica para las víctimas
 - [[conversión_continua]] — Cita del papa Francisco: el camino de renovación no ha terminado
 - [[proteger_y_sanar]] — Documento normativo capitular cuya implementación se informa
-- [[conversión_y_reparación]] — Documento capitular con la petición de perdón a las víctimas
+- [[conversion_y_reparacion]] — Documento capitular con la petición de perdón a las víctimas
 
 ## Contenido
 

@@ -18,7 +18,7 @@ tags: ["resumen", "análisis_cultural", "experiencias_cercanas_a_la_muerte", "al
 - [[conciencia]] — los niños describen los mismos elementos de ECM que los adultos, sin haber oído hablar de ellas.
 - [[alma_separada]] — experiencia extracorporal infantil con percepciones desde fuera del cuerpo.
 - [[experiencia_extracorporal]] — las ECM infantiles y las experiencias extracorporales espontáneas (forward reference).
-- [[amor_incondicional]] — el amor y la calidez sentidos en el encuentro con la hermana fallecida (forward reference).
+- amor incondicional — el amor y la calidez sentidos en el encuentro con la hermana fallecida (forward reference).
 
 ## Contenido
 

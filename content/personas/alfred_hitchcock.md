@@ -21,7 +21,7 @@ En *I Confess* (1953), Hitchcock llevó a la pantalla la tensión entre la liber
 
 ## Relaciones doctrinales
 
-[[sacramento_de_la_reconciliación]], [[sello_de_la_confesión]], [[ley_moral_natural]], [[verdad]], [[conciencia_moral]], [[martirio]]
+[[sacramento_de_la_reconciliación]], [[sello_de_la_confesión]], [[ley_natural|ley_moral_natural]], [[verdad]], [[conciencia_moral]], [[martirio]]
 
 ## Ver también
 

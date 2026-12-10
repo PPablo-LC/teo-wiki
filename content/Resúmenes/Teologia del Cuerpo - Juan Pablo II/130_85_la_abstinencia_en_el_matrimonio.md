@@ -27,7 +27,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[espíritu_santo]] — el Espíritu Santo que habita en el cuerpo
 - [[concupiscencia_de_la_carne]] — la debilidad y pecabilidad del hombre
 - [[concupiscencia]] — la debilidad a causa de la concupiscencia de la carne
-- [[don_de_dios]] — el don que cada uno recibe de Dios, la gracia propia
+- don de Dios — el don que cada uno recibe de Dios, la gracia propia
 - [[gracia]] — la gracia que hace del cuerpo «templo del Espíritu Santo»
 - [[carne]] — «una sola carne» (Gén 2, 24)
 - [[cuerpo]] — el cuerpo del hombre y de la mujer
@@ -36,7 +36,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[oración]] — «daros a la oración» (1 Cor 7, 5)
 - [[satanás]] — «a fin de que no os tiente Satanás» (1 Cor 7, 5)
 - [[consejos_evangélicos]] — la distinción entre mandamiento y consejo evangélico
-- [[mandamiento]] — la distinción paulina entre mandamiento y consejo
+- [[mandamientos]] — la distinción paulina entre mandamiento y consejo
 - [[teología_del_cuerpo]] — la teología del cuerpo como fundamento de la hermenéutica antropológica
 - [[escatología]] — el cumplimiento definitivo (escatológico) de la doctrina evangélica
 - [[significado_esponsal_del_cuerpo]] — el significado de la masculinidad y feminidad

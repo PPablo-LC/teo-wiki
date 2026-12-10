@@ -18,7 +18,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[continencia]] — la continencia voluntaria por el reino
 - [[reino_de_dios]] — el fin de la continencia voluntaria
 - [[consejos_evangélicos]] — la virginidad como consejo y no mandamiento
-- [[mandamiento]] — la distinción entre consejo y mandamiento (cf. Mt 19, 11-12)
+- [[mandamientos]] — la distinción entre consejo y mandamiento (cf. Mt 19, 11-12)
 - [[san_pablo]] — el Apóstol y su interpretación del enunciado de Cristo
 - [[cristo]] — la fuente última de las deliberaciones de Pablo
 - [[iglesia]] — las primeras comunidades cristianas

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Adulterio en el corazón"
+aliases: ["adulterio_de_corazon"]
 description: "Palabra de Cristo en el Sermón de la Montaña (Mt 5,27-28): mirar con deseo ya es adulterio interior; en Juan Pablo II, alejamiento del significado esponsalicio del cuerpo que constituye un auténtico conflicto de conciencia con la dignidad personal."
 tags: [moral, teología_del_cuerpo, castidad]
 timestamp: 2026-08-23

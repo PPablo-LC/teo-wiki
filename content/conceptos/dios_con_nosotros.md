@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Dios con nosotros"
+aliases: ["emmanuel", "Emmanuel"]
 description: "El Emmanuel: la promesa de la presencia de Dios que culmina en la Encarnación y se prolonga en la Iglesia y en la Eucaristía; «Dios con nosotros» es nombre del Niño de Isaías."
 tags: [bíblica, dogmática, cristología]
 timestamp: 2026-11-22
@@ -53,11 +54,11 @@ Los signos son diversos: la teofanía del Sinaí con tormenta, trueno, fuego y v
 
 ## Relaciones doctrinales
 
-«Dios con nosotros» se cumple en la [[encarnación]] y en el [[nombre_de_jesús]]; se anuncia en el [[adviento]] y la [[navidad]]; se prolonga en la [[inhabitación_trinitaria]], la [[iglesia]] y la [[eucaristía]]; y se consuma en la [[visión_beatífica]], donde la presencia será definitiva.
+«Dios con nosotros» se cumple en la [[encarnación]] y en el [[nombre_de_jesus]]; se anuncia en el [[adviento]] y la [[navidad]]; se prolonga en la [[inhabitación_trinitaria]], la [[iglesia]] y la [[eucaristía]]; y se consuma en la [[visión_beatífica]], donde la presencia será definitiva.
 
 ## Ver también
 
-[[emmanuel]], [[presencia_de_dios]], [[encarnación]], [[inhabitación_trinitaria]], [[adviento]], [[navidad]], [[eucaristía]], [[alianza]], [[nombre_de_jesús]], [[templo_del_espíritu_santo]]
+[[presencia_de_dios]], [[encarnación]], [[inhabitación_trinitaria]], [[adviento]], [[navidad]], [[eucaristía]], [[alianza]], [[nombre_de_jesus]], [[templo_del_espíritu_santo]]
 
 ## Referencias
 

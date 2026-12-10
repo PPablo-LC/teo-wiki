@@ -59,13 +59,13 @@ El documental presenta esto como el conflicto teológico central: "uno tiene que
 #### El [[yoga]] como corazón del hinduismo
 El yoga se remonta a Shiva ("Señor del Yoga"); se menciona en la Gita como "el mejor medio para obtener la salvación". La palabra significa "yugo" o "unión" con Brahma (el absoluto hindú). Técnicas: pranas (respiración), asanas (posiciones), mantras (cantos repetitivos), tantra (magia negra/blanca). El yoga "no es puramente físico según los textos hindúes originales". George Harrison de los Beatles incorporó el canto Hare Krishna junto al aleluya bíblico para "mostrar que ambas religiones son la misma". El mantra yoga se usa como "técnica hipnótica o lavado de cerebro".
 
-#### [[Tantra]] y magia
+#### [[tantra]] y magia
 El tantra es "la expresión máxima del hinduismo"; se excita la [[kundalini]] y se canaliza hacia magia negra (meditar sobre cabezas, comer partes de cremaciones) o magia blanca (sanar). Anton LaVey (Iglesia de Satanás) declara: "creer en la magia blanca es mi mitología; no existe la magia blanca; todo tiene su origen en el poder psíquico oculto".
 
 #### La serpiente como símbolo hindú
 La [[kundalini]] es la "energía serpiente" enrollada en la base del espinazo. El documental establece la equivalencia: las mentiras de la serpiente en el Jardín del Edén son "las mismas mentiras con que la serpiente engañó a Eva" (Génesis 3). En todas las religiones la serpiente es adorada "solo en la Biblia judeocristiana se identifica como el embaucador". Los niños son instruidos para aceptar la serpiente con posiciones de cobra en yoga.
 
-#### [[Pranayama]] y técnicas peligrosas
+#### [[pranayama]] y técnicas peligrosas
 Los ejercicios respiratorios "están diseñados para enseñarte a absorber el prana, la fuerza de energía de la vida". Se advierte que pueden "desencadenar enfermedades emocionales y mentales" y "abrir tu alma para ser poseído por fuerzas de marinatas". Se creó una red de emergencia espiritual de 4500 psiquiatras para tratar afectados.
 
 #### Meditación dinámica de Osho
@@ -77,7 +77,7 @@ El yoga se define como "realinear la fuerza de la serpiente dentro del cuerpo". 
 #### Movimiento misionero hindú
 En 1966 la conferencia hindú internacional planificó convertir al mundo; los gurúes fueron los "primeros cruzados". En 1979: "el hinduismo se está volviendo la religión mundial dominante y el fin del cristianismo está cerca". En 1981: "la misión principal es oponerse al expansivo demonio del cristianismo". La Vishva Hindu Parishad coordina esta campaña global; sus maestros de yoga son "los misioneros del frente de la religión hindú".
 
-#### [[Infiltración_institucional]]
+#### [[infiltración_institucional]]
 En escuelas públicas, la oración cristiana está proscrita pero "el yoga y las técnicas orientales de meditación no solo sean permitidas sino activamente promovidas". Se enseña a niños a "imaginar nubes suaves" y "ver el cielo azul en sus mentes". George Lucas popularizó "La Fuerza" (concepto hindú de energía cósmica). El 66% de universidades ofrece yoga. Hospitales, YMCA y doctores promueven prácticas hindúes sin ser conscientes de su origen religioso.
 
 #### Medicina alternativa y [[nueva_era]]
@@ -89,7 +89,7 @@ La hipnosis es "el puente principal entre el hinduismo y la ciencia moderna". La
 #### [[Redefinición_de_conceptos_bíblicos]]
 Dios como "fuerza impersonal" vs. persona individual. Jesús como "maestro iluminado entre muchos senderos". La bondad inherente del ser humano vs. el [[pecado_original]]. Cada ser humano es "pacífico, puro, bueno por naturaleza".
 
-#### [[Infiltración_institucional]] en la iglesia
+#### [[infiltración_institucional]] en la iglesia
 Monasterios católicos y escuelas protestantes han introducido "sistemas de meditación basados en el yoga". Líderes cristianos "animan a millones a buscar experiencias hindúes cristianizadas". Se construye la relación con Dios "sobre arena" (experiencias sentimentales) en vez de "una base sólida de conocimiento bíblico".
 
 #### Influencia política y [[naciones_unidas]]

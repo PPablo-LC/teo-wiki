@@ -12,9 +12,9 @@ tags: ["resumen", "eucharist barron"]
 
 ## Conceptos básicos referenciados
 
-- [[espiritualidad_cristiana]] — la dimensión donde la fe se encuentra con la inteligencia
+- [[espiritualidad|espiritualidad cristiana]] — la dimensión donde la fe se encuentra con la inteligencia
 - [[visión_sobrenatural]] — ver lo bueno de Dios con los ojos de Cristo
-- [[cuerpo_místico_de_cristo]] — la pertenencia que la serie quiere celebrar
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la pertenencia que la serie quiere celebrar
 - [[conversión]] — el paso de la información a la transformación
 - [[familia_de_dios]] — la unidad espiritual con toda la familia de Dios
 

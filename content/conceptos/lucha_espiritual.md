@@ -44,7 +44,7 @@ La lucha contra el pecado constituye la primera, radical e inmediata exigencia d
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[ascética]], la [[mortificación]], la [[tentación]], los [[enemigos_del_alma]], la [[lucha_contra_el_demonio]], la [[lucha_contra_el_mundo]], la [[lucha_contra_la_carne]], la [[oración]] (como arma principal), y los [[sacramentos]].
+Se relaciona con la [[ascética]], la [[mortificación]], la [[tentación]], los [[enemigos_del_alma]], la [[lucha_contra_el_demonio]], la [[lucha_contra_el_mundo]], la [[lucha_contra_la_carne]], la [[oración]] (como arma principal), y los [[sacramento|sacramentos]].
 
 
 ## Analizado para

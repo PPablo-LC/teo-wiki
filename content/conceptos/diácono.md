@@ -60,7 +60,7 @@ El diácono es el primer ministro después del sacerdote en la celebración euca
 
 ## Ver también
 
-[[diaconado]], [[orden_sacerdotal]], [[sacramentos]], [[obispo]], [[presbítero]], [[iglesia_cuerpo_místico]]
+[[diaconado]], [[orden_sacerdotal]], [[sacramento|sacramentos]], [[obispo]], [[presbítero]], [[cuerpo_místico|iglesia_cuerpo_místico]]
 
 ## Referencias
 

@@ -24,7 +24,7 @@ La **sociedad nueva** es el fruto de la novedad cristiana: un nuevo tipo de rela
 Giussani advierte contra el mito de crear un «tipo humano totalmente diverso» por vía maníaca (II, 27), subrayando que la verdadera novedad es aquella que respeta la permanencia y la libertad. La vida en la comunidad cristiana, vivida en el ambiente, constituye una propuesta de sociedad nueva (II, 91-93).
 
 ## Relaciones doctrinales
-[[reino_de_dios]], [[comunidad]], [[iglesia]], [[cuerpo_místico_de_cristo]], [[caridad]]
+[[reino_de_dios]], [[comunidad]], [[iglesia]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[caridad]]
 
 ## Ver también
 [[cristianismo]]

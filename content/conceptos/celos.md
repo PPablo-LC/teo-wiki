@@ -43,7 +43,7 @@ En la vida ordinaria, la tradición moral distingue los celos del **amor herido*
 - **Celos de Dios / celos humanos**: los primeros son perfección del amor divino; los segundos, afecto humano que puede ser bueno o malo.
 - **Celos / envidia**: la envidia se duele del bien del otro; los celos se duelen de la posible pérdida de un amor o de un bien propio. La envidia es siempre pecado; los celos, no necesariamente.
 - **Celos / desconfianza**: los celos pueden ser un síntoma de falta de confianza en el otro o en uno mismo; la desconfianza sistemática es ya una forma de injusticia.
-- **Celos / celo**: el «celo» por el bien, la verdad o las almas es virtud (cf. [[celo_apostólico]]); los «celos» son pasión.
+- **Celos / celo**: el «celo» por el bien, la verdad o las almas es virtud (cf. [[celo_apostolico]]); los «celos» son pasión.
 - **Celos legítimos / posesividad**: el criterio es si el otro es tratado como persona o como propiedad; el amor quiere el bien del otro, la posesión quiere su sometimiento.
 - **Celos de Dios / intolerancia religiosa**: la exclusividad de la fe no autoriza la coacción; Dios quiere la adoración libre, y la Iglesia la propone, no la impone (cf. [[libertad_religiosa]]).
 
@@ -59,7 +59,7 @@ En la vida ordinaria, la tradición moral distingue los celos del **amor herido*
 ## Ver también
 
 - [[envidia]]
-- [[celo_apostólico]]
+- [[celo_apostolico]]
 - [[infidelidad]]
 - [[idolatría]]
 - [[carácter_esponsal_del_amor|amor esponsal]]

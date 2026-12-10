@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Anticoncepción
+aliases: ["contracepción"]
 tags: ["moral"]
 
 timestamp: 2026-11-03

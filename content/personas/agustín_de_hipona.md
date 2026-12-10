@@ -48,7 +48,7 @@ Mons. Munilla cita a San Agustín en dos momentos clave de la conferencia. Al ha
 
 En el número dedicado a Benedicto XVI (verano de 2023), Agustín es invocado en dos registros:
 
-- **La eclesiología agustiniana de Ratzinger**: Rowland sintetiza que el núcleo del legado de Ratzinger es «una eclesiología agustiniana fuertemente influida por Henri de Lubac y Hans Urs von Balthasar» — es decir, una concepción de la Iglesia como [[comunión]] y [[iglesia_cuerpo_místico|Cuerpo de Cristo]], no como institución secularizada [EAC-16, 15]. También DeClue subraya que la teología trinitaria de Ratzinger (la persona como «relación») se apoya en la doctrina trinitaria de los Padres y de Agustín [EAC-16, 13].
+- **La eclesiología agustiniana de Ratzinger**: Rowland sintetiza que el núcleo del legado de Ratzinger es «una eclesiología agustiniana fuertemente influida por Henri de Lubac y Hans Urs von Balthasar» — es decir, una concepción de la Iglesia como [[comunión]] y [[cuerpo_místico|Cuerpo de Cristo]], no como institución secularizada [EAC-16, 15]. También DeClue subraya que la teología trinitaria de Ratzinger (la persona como «relación») se apoya en la doctrina trinitaria de los Padres y de Agustín [EAC-16, 13].
 - **La justicia y el Estado**: Ratzinger glosa a Agustín (Ciudad de Dios) en su discurso al Bundestag (2008): «sin justicia, ¿qué es el Estado sino una gran banda de ladrones?» — la justicia y los derechos humanos fundados en la fe en un Dios Creador; «una vez que aboláis a Dios, el gobierno se convierte en el Dios» (Chesterton) [EAC-16, 03].
 
 ### Según EAC-18 — Word on Fire Institute

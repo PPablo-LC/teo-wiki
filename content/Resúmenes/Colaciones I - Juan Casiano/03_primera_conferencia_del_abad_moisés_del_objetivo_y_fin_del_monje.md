@@ -24,7 +24,7 @@ tags:
 - [[caridad_permanente]] — «la caridad no pasa jamás» frente a actos virtuosos transitorios
 - [[reino_de_dios]] — «el reino de Dios está dentro de vosotros»: justicia, paz y gozo en el Espíritu Santo
 - [[inmortalidad_del_alma]] — las almas separadas no están inactivas ni privadas de sentimiento
-- [[pensamientos]] — movilidad del alma; muela de molino; tres principios
+- [[pensamiento]] — movilidad del alma; muela de molino; tres principios
 - [[discernimiento_de_espíritus]] — arte del hábil cambista
 
 ## Contenido

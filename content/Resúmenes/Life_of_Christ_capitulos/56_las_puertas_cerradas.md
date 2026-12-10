@@ -16,7 +16,7 @@ tags: ["resumen", "resurrección", "paz", "espíritu_santo", "perdón_de_los_pec
 - [[paz]] — fruto de la justicia y tranquilidad del orden
 - [[espíritu_santo]] — el soplo que repite la creación del alma
 - [[perdón_de_los_pecados]] — el poder judicial conferido a los apóstoles
-- [[confesión_de_los_pecados]] — la humilde acusación ante quien tiene autoridad
+- [[confesion_de_los_pecados]] — la humilde acusación ante quien tiene autoridad
 - [[iglesia]] — los doce como piedras de la nueva ciudad
 - [[eucaristía]] — el cenáculo de la institución y de la paz
 - [[sacerdocio_de_cristo]] — el soplo que asocia a los apóstoles a su vida

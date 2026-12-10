@@ -23,7 +23,7 @@ tags: ["resumen", "concilio vaticano ii", "liturgia"]
 - [[adaptación_litúrgica]] — variaciones y adaptaciones legítimas de la liturgia al genio y tradiciones de los pueblos
 - [[eucaristía]] — sacramento de piedad, signo de unidad, vínculo de caridad y banquete pascual
 - [[concelebración]] — celebración conjunta de la Misa que manifiesta la unidad del sacerdocio
-- [[sacramentos]] — signos instituidos para la santificación de los hombres, la edificación del Cuerpo de Cristo y el culto a Dios
+- [[sacramento|sacramentos]] — signos instituidos para la santificación de los hombres, la edificación del Cuerpo de Cristo y el culto a Dios
 - [[bautismo]] — sacramento por el que los hombres son injertados en el misterio pascual
 - [[confirmación]] — sacramento íntimamente relacionado con toda la iniciación cristiana
 - [[penitencia]] — sacramento cuyo rito debe expresar más claramente su naturaleza y efecto

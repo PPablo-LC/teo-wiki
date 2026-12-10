@@ -11,7 +11,7 @@ tags: ["conversión", "gracia", "maría", "doctrina_social_de_la_iglesia", "ecle
 
 ## Conceptos básicos referenciados
 
-[[conversión]], [[gracia]], [[vocación]], [[discipulado]], [[cuerpo_místico_de_cristo]], [[inmaculada_concepción]], [[anunciación]], [[amor_de_dios]], [[doctrina_social_de_la_iglesia]], [[obras_de_misericordia]], [[opción_por_los_pobres]], [[primado_de_pedro]], [[fe]], [[iglesia]]
+[[conversión]], [[gracia]], [[vocación]], [[discipulado]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[inmaculada_concepción]], [[anunciación]], [[amor_de_dios]], [[doctrina_social_de_la_iglesia]], [[obras_de_misericordia]], [[opción_por_los_pobres]], [[primado_de_pedro]], [[fe]], [[iglesia]]
 
 ## Contenido
 

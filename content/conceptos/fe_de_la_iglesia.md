@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Fe de la Iglesia
+aliases: ["fe_en_la_iglesia"]
 tags: ["dogmática"]
 
 timestamp: 2026-06-19
@@ -39,7 +40,7 @@ La fe de la Iglesia es una sola, recibida de un solo Señor, transmitida por un 
 
 ## Ver también
 
-[[fe]], [[símbolo_de_la_fe]], [[profesión_de_fe]], [[tradición_apostólica]], [[magisterio]], [[iglesia]]
+[[fe]], [[símbolo_de_la_fe]], [[profesión_de_fe]], [[tradición_apostólica]], [[magisterio_de_la_iglesia|magisterio]], [[iglesia]]
 
 ## Referencias
 

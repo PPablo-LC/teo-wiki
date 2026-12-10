@@ -65,11 +65,11 @@ Pitre coincide con Hahn y con Jerónimo en la conclusión —parientes, no hijos
 
 ## Relaciones doctrinales
 
-Se relaciona con [[virginidad_de_maría]], [[concepción_virginal_de_jesús]], [[maternidad_divina]], [[madre_de_dios]], [[santiago_el_menor]], [[familia_de_nazaret]] y [[san_jerónimo]].
+Se relaciona con [[virginidad_de_maría]], [[concepción_virginal]], [[maternidad_divina]], [[madre_de_dios]], [[santiago_el_menor]], [[familia_de_nazaret]] y [[san_jerónimo]].
 
 ## Ver también
 
-[[virginidad_de_maría]], [[concepción_virginal_de_jesús]], [[maternidad_divina]], [[madre_de_dios]], [[nueva_eva]]
+[[virginidad_de_maría]], [[concepción_virginal]], [[maternidad_divina]], [[madre_de_dios]], [[nueva_eva]], [[santiago_el_menor]]
 
 ## Referencias
 

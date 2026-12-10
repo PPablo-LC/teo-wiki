@@ -18,7 +18,7 @@ tags: ["resumen", "eucaristia misterio de amor toth"]
 - [[transustanciación]] — «mysterium fidei» (JEE 15)
 - [[discurso de cafarnaúm]] — Jn 6,48-59, promesa de la Eucaristía
 - [[última_cena]] — institución del Sacramento
-- [[didaché]] — testimonio del siglo I
+- [[didache]] — testimonio del siglo I
 - [[tertuliano]] · [[cipriano de cartago]] · [[cirilo_de_jerusalén]] — testimonios patrísticos
 - [[ley del amor]] — estar juntos, ser uno, vivir el uno por el otro
 - [[adoración_eucarística]] — consecuente a la fe en la presencia real

@@ -20,7 +20,7 @@ La **felicidad** es, según don [[luigi_giussani]] en *Realtà e giovinezza.
 La sfida* (REG), «il compimento totale e permanente dei desideri
 costitutivi» del hombre. No es un estado de ánimo transitorio, sino la
 respuesta plena y definitiva a las [[exigencias_fundamentales]] del
-[[corazón]]. Por eso solo [[Cristo]], que «ha vinto la morte», puede
+[[corazón]]. Por eso solo [[cristo]], que «ha vinto la morte», puede
 responder a la exigencia de felicidad.
 
 ## Desarrollo doctrinal

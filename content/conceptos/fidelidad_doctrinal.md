@@ -38,7 +38,7 @@ Las columnas son «silenciosas pero estructurales»: no se trata de tener un rec
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[tradición_apostólica]], el [[magisterio]], el [[alter_christus]], la [[madurez_afectiva]] y la [[mundanidad_espiritual]].
+Se relaciona con la [[tradición_apostólica]], el [[magisterio_de_la_iglesia|magisterio]], el [[alter_christus]], la [[madurez_afectiva]] y la [[mundanidad_espiritual]].
 
 ## Ver también
 

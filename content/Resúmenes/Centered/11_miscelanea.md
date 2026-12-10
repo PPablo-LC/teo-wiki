@@ -11,7 +11,7 @@ tags: ["cristología", "eclesiología", "relativismo", "apologética"]
 
 ## Conceptos básicos referenciados
 
-[[kerygma]], [[episcopado]], [[demostración_de_la_existencia_de_dios]], [[relativismo]], [[voluntarismo]]
+[[kerygma]], [[episcopado]], [[demostracion_de_la_existencia_de_dios]], [[relativismo]], [[voluntarismo]]
 
 ## Contenido
 

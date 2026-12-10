@@ -5,7 +5,7 @@ fuente: La_biblia_del_ateo_-_Joan_Konner
 capítulo: 3
 timestamp: 2026-08-03
 description: "Resumen del capítulo III: la religión como control social, hipocresía y violencia en nombre de Dios"
-tags: ["resumen", "religión_como_control_social", "hipocresía_religiosa", "violencia_religiosa", "biblia"]
+tags: ["resumen", "religión_como_control_social", "hipocresía", "violencia_religiosa", "biblia"]
 ---
 
 # III — El Evangelio
@@ -13,7 +13,7 @@ tags: ["resumen", "religión_como_control_social", "hipocresía_religiosa", "vio
 ## Conceptos básicos referenciados en este capítulo
 
 - [[religión_como_control_social]] — La religión como mecanismo de dominación y sumisión.
-- [[hipocresía_religiosa]] — La discrepancia entre la práctica religiosa y la moral real.
+- [[hipocresía]] — La discrepancia entre la práctica religiosa y la moral real.
 - [[violencia_religiosa]] — La violencia cometida en nombre de Dios.
 - [[biblia]] — La Biblia como obra de ficción, cuestionada en este capítulo.
 

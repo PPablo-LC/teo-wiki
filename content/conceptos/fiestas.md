@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Fiestas
+aliases: ["fiesta"]
 tags: ["bíblica", "liturgia"]
 
 timestamp: 2026-06-02

@@ -18,7 +18,7 @@ tags: ["resumen", "evangelization and culture - 11"]
 - [[imanentización_del_escatón]] — separar escatología y política
 - [[romano_guardini]] — primacía del logos sobre el ethos
 - [[esperanza]] — Péguy y la niña pequeña
-- [[deificación]] — el sacrificio como divinización (Agustín)
+- [[divinización|deificación]] — el sacrificio como divinización (Agustín)
 
 ## Contenido
 

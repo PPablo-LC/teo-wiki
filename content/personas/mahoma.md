@@ -13,13 +13,13 @@ timestamp: 2026-07-14
 
 ## Definición
 
-Mahoma (c. 570–632), en árabe Muhammad, fue el fundador del [[islam]]. Según la tradición musulmana, es el último profeta y portador de la revelación divina definitiva. Su enseñanza, recogida en el [[corán]], fundamenta la fe islámica y su sistema legal y social.
+Mahoma (c. 570–632), en árabe Muhammad, fue el fundador del [[islam]]. Según la tradición musulmana, es el último profeta y portador de la revelación divina definitiva. Su enseñanza, recogida en el Corán, fundamenta la fe islámica y su sistema legal y social.
 
 ## Desarrollo histórico
 
 Nació en La Meca, en la península arábiga, hacia el año 570, en el seno de la tribu de los Quraysh. Huérfano desde niño, fue criado por su abuelo y luego por su tío Abu Talib. Se dedicó al comercio y contrajo matrimonio con Jadiya, una viuda adinerada que fue su primera seguidora.
 
-Según la tradición islámica, en el año 610, con cuarenta años, recibió la primera revelación del ángel Gabriel en la cueva del monte Hira. Estas revelaciones, que continuaron durante veintitrés años, fueron recogidas en el [[corán]]. Su predicación enfrentó la hostilidad de los notables de La Meca, y en 622 emprendió la Hégira (emigración) a Medina, evento que marca el inicio del calendario musulmán.
+Según la tradición islámica, en el año 610, con cuarenta años, recibió la primera revelación del ángel Gabriel en la cueva del monte Hira. Estas revelaciones, que continuaron durante veintitrés años, fueron recogidas en el Corán. Su predicación enfrentó la hostilidad de los notables de La Meca, y en 622 emprendió la Hégira (emigración) a Medina, evento que marca el inicio del calendario musulmán.
 
 En Medina organizó la comunidad islámica (*umma*), combinando funciones religiosas, políticas y militares. Tras batallas y alianzas, regresó victorioso a La Meca en 630, purificando la Kaaba de los ídolos. Murió en Medina el 8 de junio de 632.
 
@@ -35,7 +35,7 @@ El Islam se relaciona con el cristianismo como religión abrahámica que compart
 
 ## Ver también
 
-[[islam]], [[jesucristo]], [[corán]], [[hégira]], [[relaciones_islam]], [[filioque]]
+[[islam]], [[jesucristo]], Corán, [[hégira]], [[relaciones_islam]], [[filioque]]
 
 ## Referencias
 - [HI, Archivo 14]

@@ -17,7 +17,7 @@ tags: ["resumen", "giussani", "materialismo", "prejuicio", "misericordia"]
 - [[materialismo]] / [[libertad]] / [[educación]] / [[riesgo]]
 - [[conversión]] / [[amor]] / [[moral]] / [[acontecimiento]]
 - [[razón]] / [[infinito]] / [[perdón]] / [[possibilità]]
-- [[misericordia]] / [[oración]] / [[esperanza]] / [[jesús_histórico]]
+- [[misericordia]] / [[oración]] / [[esperanza]] / [[jesus_historico]]
 - [[tristeza]] / [[comunidad]] / [[memoria]]
 
 ## Contenido

@@ -14,7 +14,7 @@ tags: ["resumen", "instituciones capitulos", "oración"]
 
 ## Conceptos básicos referenciados
 
-- [[salmodia]] — el número de doce salmos de la noche y de la tarde en todo Egipto y la Tebaida
+- [[salmódia]] — el número de doce salmos de la noche y de la tarde en todo Egipto y la Tebaida
 - [[oración_cristiana]] — oraciones canónicas; oraciones breves y frecuentes contra los dardos del demonio
 - [[oración_de_lectura]] — las dos lecciones (AT y NT) añadidas como adición para los que desean meditar las Escrituras
 - [[vigilia]] — vigilias privadas en las celdas hasta el amanecer, unidas al trabajo manual

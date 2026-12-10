@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Estudio"
+aliases: ["estudios"]
 description: "Acto y esfuerzo de aplicar la inteligencia al aprendizaje de la verdad; se distingue de la virtud de la estudiosidad y se ordena a la formación y al servicio."
 tags: ["educación", "ascética", "moral", "formación"]
 timestamp: 2026-10-20

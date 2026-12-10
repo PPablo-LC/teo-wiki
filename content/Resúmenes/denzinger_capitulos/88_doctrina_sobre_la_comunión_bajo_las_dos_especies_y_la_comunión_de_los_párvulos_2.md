@@ -18,7 +18,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[bautismo]] — regeneración por el lavatorio del bautismo
 - [[gracia]] — los párvulos no pueden perder la gracia recibida
 - [[concilio_de_trento]] — sesión XXI
-- [[sacramentos]] — potestad de la Iglesia en su administración
+- [[sacramento|sacramentos]] — potestad de la Iglesia en su administración
 
 ## Contenido
 
@@ -34,7 +34,7 @@ tags: ["resumen", "denzinger capitulos"]
 
 ## *Cap.* 2. De la potestad de la Iglesia acerca de la administración del sacramento de la Eucaristía
 
-- D-931: La Iglesia tuvo siempre poder para estatuir o mudar en la administración de los [[sacramentos]], salva la sustancia de ellos, lo que juzgara más conveniente. Aunque al principio no fue infrecuente el uso de las dos especies, cambiada la costumbre por graves y justas causas, la Iglesia aprobó la comunión bajo una sola especie y decretó que no es lícito rechazarla o cambiarla sin su autoridad.
+- D-931: La Iglesia tuvo siempre poder para estatuir o mudar en la administración de los [[sacramento|sacramentos]], salva la sustancia de ellos, lo que juzgara más conveniente. Aunque al principio no fue infrecuente el uso de las dos especies, cambiada la costumbre por graves y justas causas, la Iglesia aprobó la comunión bajo una sola especie y decretó que no es lícito rechazarla o cambiarla sin su autoridad.
 
 ## *Cap.* 3. Bajo cualquiera de las especies se recibe a Cristo, todo e íntegro, y el verdadero sacramento
 

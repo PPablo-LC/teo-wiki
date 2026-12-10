@@ -1,6 +1,7 @@
 ---
 type: Concepto LC
 title: Víctimas de abusos
+aliases: ["victimas_de_abusos", "victimas_de_abuso", "víctimas_de_abuso"]
 tags: ["víctimas", "reparación", "pastoral"]
 timestamp: 2026-08-05
 description: "Las personas menores de edad que sufrieron abusos sexuales por parte de miembros de la Legión de Cristo, y los caminos de reparación y reconciliación."

@@ -21,7 +21,7 @@ Sobre la obediencia de Cristo, Guardini escribió: «Sentimos la terrible soleda
 
 ## Relaciones doctrinales
 
-[[obediencia_de_cristo]], [[voluntad_divina]], [[liturgia]], [[antropología_cristiana]], [[libertad]]
+[[obediencia_de_cristo]], [[voluntad_de_dios|voluntad_divina]], [[liturgia]], [[antropología_cristiana]], [[libertad]]
 
 ## Perspectivas por fuente
 

@@ -13,7 +13,7 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "cenobitismo", "anacorétismo
 ## Conceptos básicos referenciados
 
 - [[cenobitismo]] — Vida en comunidad con mortificación de la voluntad propia
-- [[anacorétismo]] — Vida solitaria con desprendimiento de las cosas terrenas
+- [[vida_eremítica|anacorétismo]] — Vida solitaria con desprendimiento de las cosas terrenas
 - [[humildad]] — Virtud fundamental del cenobita
 - [[paciencia]] — Virtud para soportar las debilidades de los hermanos
 - [[castidad]] — Virtud que requiere método distinto para su examen

@@ -40,7 +40,7 @@ Hanby (18_feature_hanby.md) añade la dimensión de Agustín: la Ciudad de Dios 
 
 ## Relaciones doctrinales
 
-Se relaciona con [[cristianismo_y_política]], [[derechos_inalienables]], [[gobierno_representativo], [separación_de_poderes]], [[teología_de_la_historia]], [[ley_natural]]
+Se relaciona con [[cristianismo_y_política]], [[derechos_inalienables]], [[gobierno_representativo]], [[separación_de_poderes]], [[teología_de_la_historia]], [[ley_natural]]
 
 ## Ver también
 

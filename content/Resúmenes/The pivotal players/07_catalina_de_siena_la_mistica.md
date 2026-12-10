@@ -16,7 +16,7 @@ tags: ["resumen", "the_pivotal_players", "santa_catalina_de_siena", "mística", 
 - [[cristo_puente]] — La imagen central del *Diálogo*
 - [[mística]] — Unión transformante y *epektasis*
 - [[caridad]] — Amor bien ordenado y sin recompensa
-- [[cuerpo_místico_de_cristo]] — La Iglesia como prolongación de Cristo
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — La Iglesia como prolongación de Cristo
 - [[sangre_de_cristo]] — Símbolo dominante de su obra
 
 ## Contenido

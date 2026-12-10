@@ -18,7 +18,7 @@ tags: ["resumen", "don y misterio - juan pablo ii"]
 - [[sacramento_del_orden|sacramento del Orden]] — el Espíritu Santo artífice de la consagración
 - [[in_persona_christi|in persona Christi]] — el sacerdote renueva el sacrificio con la fuerza del Espíritu
 - [[admirabile_commercium]] — «maravilloso intercambio» entre Dios y el hombre en la vocación
-- [[devoción_a_maría|devoción mariana]] — trayectoria mariana de la vocación; *Totus Tuus*
+- [[devociones_marianas|devoción mariana]] — trayectoria mariana de la vocación; *Totus Tuus*
 - [[mysterium_fidei|misterio de la fe]] — densidad del anuncio eucarístico
 - [[misericordia_divina]] — el sacerdote, testigo e instrumento de la misericordia divina
 - [[santidad|llamado a la santidad]] — vocación especial del sacerdote al radicalismo evangélico

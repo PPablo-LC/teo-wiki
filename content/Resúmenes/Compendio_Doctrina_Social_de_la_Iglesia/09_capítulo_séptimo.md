@@ -21,7 +21,7 @@ tags: ["resumen", "doctrina_social", "economía", "moral", "empresa", "mercado",
 - [[globalización]] — Proceso de integración económico-financiera mundial
 - [[desarrollo_integral]] — Fin último de la economía
 - [[destino_universal_de_los_bienes]] — Los bienes están destinados a todos
-- [[consumismo]] — Tendencia negativa que debe ser superada
+- [[consumo|consumismo]] — Tendencia negativa que debe ser superada
 
 ## I. ASPECTOS BÍBLICOS
 

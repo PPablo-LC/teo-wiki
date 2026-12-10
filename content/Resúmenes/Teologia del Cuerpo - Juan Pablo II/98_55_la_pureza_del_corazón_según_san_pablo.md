@@ -17,7 +17,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[eco_de_la_inocencia]] — el «negativo» impreso de la imagen originaria
 - [[respeto]] — el respeto paulino por los miembros más débiles
 - [[valoración]] — el hilo de valuación en la descripción realista
-- [[dignidad]] — la dignidad debida a la verdad de la creación
+- [[dignidad_humana|dignidad]] — la dignidad debida a la verdad de la creación
 - [[armonía]] — la armonía objetiva y subjetiva de los miembros
 - [[pureza_del_corazon]] — la «pureza del corazón» que armoniza
 - [[communio_personarum]] — la unión personal de varón y mujer

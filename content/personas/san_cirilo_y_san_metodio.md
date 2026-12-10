@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: "San Cirilo y San Metodio"
+aliases: ["cirilo_y_metodio"]
 description: "Apóstoles de los eslavos (s. IX), creadores del alfabeto cirílico y traductores de la Biblia al paleoeslavo. Copatronos de Europa."
 tags: ["historia_de_la_iglesia", "medieval", "evangelización", "lingüística"]
 timestamp: 2026-07-14

@@ -12,7 +12,7 @@ tags: ["resumen", "evangelization and culture - 23"]
 
 ## Conceptos básicos referenciados
 
-[[oración]], [[contemplación]], [[predicación]], [[orden_dominica]], [[san_domingo_de_guzmán]], [[santo_tomás_de_aquino]], [[santa_catalina_de_siena]], [[eucaristía]], [[liturgia]], [[lectio_divina]], [[amor_al_prójimo]], [[contemplación_y_acción]], [[tradición_mística]], [[gracia]], [[caridad]], [[virtud_de_la_religión]]
+[[oración]], [[contemplación]], [[predicación]], [[orden_dominica]], [[san_domingo_de_guzmán]], [[santo_tomás_de_aquino]], [[santa_catalina_de_siena]], [[eucaristía]], [[liturgia]], [[lectio_divina]], [[amor_al_prójimo]], [[contemplación_y_acción]], [[mística|tradición_mística]], [[gracia]], [[caridad]], [[virtud_de_la_religión]]
 
 ## Contenido
 

@@ -21,7 +21,7 @@ tags: ["resumen", "dare la vita per lopera di un altro capitoli"]
 - [[bautismo]] — confiere la ontología del nuevo vínculo con todos los hombres
 - [[gracia]] — lo que el Misterio, en el Bautismo, ha comenzado a comunicar
 - [[cristo_todo_en_todos]] — san Máximo el Confesor: Cristo como centro donde convergen las líneas
-- [[iglesia_cuerpo_místico]] — emergencia del misterio de la Iglesia, Corpo místico di Cristo
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — emergencia del misterio de la Iglesia, Corpo místico di Cristo
 - [[presencia_de_cristo]] — la presencia de Jesús es un avvenimento que se encuentra en el presente
 
 ## Contenido

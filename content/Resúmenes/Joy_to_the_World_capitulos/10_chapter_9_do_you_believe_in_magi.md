@@ -12,9 +12,9 @@ tags: ["resumen", "joy to the world capitulos"]
 
 ## Conceptos básicos referenciados
 
-- [[magos]] — los sabios de Oriente que adoran al Mesías
+- [[magos_de_oriente|magos]] — los sabios de Oriente que adoran al Mesías
 - [[gentiles]] — la salvación ofrecida a las naciones
-- [[estrella_de_belén]] — el astro de Balaam y su lectura angélica
+- [[estrella_de_belen]] — el astro de Balaam y su lectura angélica
 - [[profecía_mesiánica]] — Números 24:17-19; Isaías 60; Salmo 72
 - [[oro_incienso_y_mirra]] — el simbolismo de los dones
 - [[adoración]] — la respuesta de los pueblos al Rey recién nacido

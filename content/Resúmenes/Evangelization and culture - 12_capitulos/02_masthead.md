@@ -12,7 +12,7 @@ tags: ["resumen", "evangelization_and_culture_12", "masthead"]
 
 ## Conceptos básicos referenciados
 
-- [[evangelización_y_cultura]] — revista del Word on Fire Institute
+- [[evangelización_de_la_cultura]] — revista del Word on Fire Institute
 
 ## Contenido
 

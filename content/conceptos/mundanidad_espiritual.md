@@ -53,11 +53,11 @@ El diario personal de [[papa_francisco]], presentado por [[víctor_manuel_ferná
 
 ## Relaciones doctrinales
 
-Se relaciona con [[conversión_pastoral]], [[conversión_eclesial]], [[clericalismo]], [[elitismo_narcisista]], [[gnosticismo_pastoral]], [[neo-pelagianismo]], [[espiritualidad_misionera]], [[discernimiento_evangélico]]
+Se relaciona con [[conversión_misionera|conversión pastoral]], [[conversión_eclesial]], [[clericalismo]], [[elitismo_narcisista]], [[gnosticismo_pastoral]], [[neo-pelagianismo]], [[espiritualidad_misionera]], [[discernimiento_evangélico]]
 
 ## Ver también
 
-[[conversión_pastoral]], [[espiritualidad_misionera]], [[discernimiento_evangélico]]
+[[conversión_misionera|conversión pastoral]], [[espiritualidad_misionera]], [[discernimiento_evangélico]]
 
 ## Referencias
 

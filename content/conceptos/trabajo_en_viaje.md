@@ -40,7 +40,7 @@ El capítulo 46 (*Los que trabajan en viajes*) establece las normas para el monj
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[hospitalidad]], el [[trabajo]], la [[obediencia_religiosa]], la [[excomunión_monástica]] (riesgo en cap. 51) y la [[disciplina_monástica]].
+Se relaciona con la [[hospitalidad]], el [[trabajo]], la [[obediencia_religiosa]], la [[excomunión_monástica]] (riesgo en cap. 51) y la [[regla_de_san_benito|disciplina monástica]].
 
 ## Ver también
 

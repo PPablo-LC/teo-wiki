@@ -51,14 +51,14 @@ sanación completa suele requerir tiempo, consejo profesional, más oración y
 amistades sólidas.
 
 Su aportación equilibra el volumen: frente a los capítulos doctrinales, sitúa
-la **[[herida_emocional]]** y el **[[apego]]** en el centro del diagnóstico
+la **[[sanación_interior|herida emocional]]** y el **[[apego]]** en el centro del diagnóstico
 pastoral, y frente a los relatos testimoniales, recuerda que la gracia actúa a
 través de mediaciones concretas —sacramentos, terapia, comunidad— y no por
 atajos.
 
 ## Ver también
 
-[[living_the_truth_in_love]] [[apego]] [[herida_emocional]] [[sanación_interior]]
+[[living_the_truth_in_love]] [[apego]] [[sanación_interior]]
 [[acompañamiento_pastoral]] [[identidad]] [[castidad]]
 [[sufrimiento_redentor]]
 

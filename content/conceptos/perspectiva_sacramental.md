@@ -73,7 +73,7 @@ La obra se estructura en cuatro partes: la primera identifica el terreno en que 
 
 ## Ver también
 
-[[sacramento]], [[eucaristía]], [[bautismo]], [[cuerpo_místico]], [[encarnación]], [[cultura_cristiana]], [[nueva_evangelización]], [[teología_sacramental]], [[matrimonio]]
+[[sacramento]], [[eucaristía]], [[bautismo]], [[cuerpo_místico]], [[encarnación]], [[cultura_cristiana]], [[nueva_evangelización]], [[matrimonio]]
 
 ## Referencias
 

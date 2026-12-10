@@ -66,7 +66,7 @@ El mismo Mesías de los pobres es también un pobre: Belén *Lc 2,7*, Nazaret *M
 
 ### II. La pobreza espiritual
 
-Es normal que los discípulos de Jesús consideren la pobreza como una actitud espiritual, y tal es el aspecto subrayado por san Mateo: «Bienaventurados los pobres de espíritu» *5,3*, es decir, «los que tienen un alma de pobre». Jesús pide a los suyos el desasimiento interior respecto a los bienes temporales a fin de ser capaces de desear y recibir las verdaderas riquezas *Mt 6,24.33* *13,22*. Hay que notar también la conciencia de su miseria personal en el plano religioso, de su necesidad del auxilio divino. Lejos de manifestar la suficiencia ilusoria del [[fariseos|fariseo]] confiado en su propia justicia, comparten la humildad del publicano *Lc 18,9-14*. Por el sentimiento de su indigencia se asemejan a los [[niños|niños]] y, como a éstos, les pertenece el reino de Dios *Lc 18,15ss* *Mt 19,13-24*.
+Es normal que los discípulos de Jesús consideren la pobreza como una actitud espiritual, y tal es el aspecto subrayado por san Mateo: «Bienaventurados los pobres de espíritu» *5,3*, es decir, «los que tienen un alma de pobre». Jesús pide a los suyos el desasimiento interior respecto a los bienes temporales a fin de ser capaces de desear y recibir las verdaderas riquezas *Mt 6,24.33* *13,22*. Hay que notar también la conciencia de su miseria personal en el plano religioso, de su necesidad del auxilio divino. Lejos de manifestar la suficiencia ilusoria del [[fariseos|fariseo]] confiado en su propia justicia, comparten la humildad del publicano *Lc 18,9-14*. Por el sentimiento de su indigencia se asemejan a los [[niño|niños]] y, como a éstos, les pertenece el reino de Dios *Lc 18,15ss* *Mt 19,13-24*.
 
 ### III. La pobreza efectiva
 

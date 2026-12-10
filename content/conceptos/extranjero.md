@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Extranjero
+aliases: ["extranjeros"]
 tags: ["bíblica", "moral"]
 
 timestamp: 2026-06-02

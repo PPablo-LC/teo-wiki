@@ -28,7 +28,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[egoísmo]] — el egoísmo como enemigo del verdadero amor
 - [[eros_y_ethos]] — la relación recíproca retomada
 - [[antropología_cristiana]] — la antropología fundamentada en palabras de Cristo
-- [[magisterio]] — la actualización contemporánea del Evangelio
+- [[magisterio_de_la_iglesia|magisterio]] — la actualización contemporánea del Evangelio
 -[[castidad]] — la educación de la castidad y su clima
 
 ## Contenido

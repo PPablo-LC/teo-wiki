@@ -16,7 +16,7 @@ tags: ["resumen", "vocabulario bíblico"]
 
 - [[juicio]] — las sentencias del juez
 - [[ley]] — la justicia legal
-- [[pobre]] — la causa de los pobres
+- [[pobres]] — la causa de los pobres
 - [[gracia]] — la justicia como cualidad moral
 - [[dios]] — el Dios justo
 - [[alianza]] — la justicia divina como fidelidad a la alianza
@@ -38,7 +38,7 @@ La justicia de Dios desempeña un lugar eminente en la Escritura, pero dista muc
 
 ## La justicia en el hombre
 
-En la vida diaria, la [[justicia humana]] regula las relaciones de los hombres entre sí; se complace en los jueces que pronuncian los [[juicio|juicios]] y en los soberanos que hacen reinar el orden *2Sa 8,15*. Muy a menudo, sin embargo, esta justicia se degrada en justicia puramente formal: la del escriba que casa con la [[ley|ley]]. Para el profeta, no es éste el sentido de la verdadera justicia: la conservación o el restablecimiento del orden querido por Dios se opone a la del justo formalista. El hombre justo no es ya el que procede según las sentencias promulgadas, sino el que cumple la voluntad de Dios *Gen 6,9* *Job 1,1*: práctica de la equidad, atención al [[pobre|pobre]] *Sal 37,21*, defensa de la causa del desvalido, del huérfano y de la viuda *Is 1,17*, rectitud en las relaciones humanas *Gen 18,19*; todos aceptan el juicio de Dios sobre lo que es [[gracia|bueno]] y sobre lo que es pecado. Por justicia se entiende la conducta conforme a la voluntad de Dios que el AT describe concretamente: el hombre tiene que ser justo, y la "justicia" designa esta cualidad moral, con tal que en todas las acciones el hombre honre a Dios y ame al prójimo.
+En la vida diaria, la [[justicia humana]] regula las relaciones de los hombres entre sí; se complace en los jueces que pronuncian los [[juicio|juicios]] y en los soberanos que hacen reinar el orden *2Sa 8,15*. Muy a menudo, sin embargo, esta justicia se degrada en justicia puramente formal: la del escriba que casa con la [[ley|ley]]. Para el profeta, no es éste el sentido de la verdadera justicia: la conservación o el restablecimiento del orden querido por Dios se opone a la del justo formalista. El hombre justo no es ya el que procede según las sentencias promulgadas, sino el que cumple la voluntad de Dios *Gen 6,9* *Job 1,1*: práctica de la equidad, atención al [[pobres|pobre]] *Sal 37,21*, defensa de la causa del desvalido, del huérfano y de la viuda *Is 1,17*, rectitud en las relaciones humanas *Gen 18,19*; todos aceptan el juicio de Dios sobre lo que es [[gracia|bueno]] y sobre lo que es pecado. Por justicia se entiende la conducta conforme a la voluntad de Dios que el AT describe concretamente: el hombre tiene que ser justo, y la "justicia" designa esta cualidad moral, con tal que en todas las acciones el hombre honre a Dios y ame al prójimo.
 
 ## La justicia de Dios
 

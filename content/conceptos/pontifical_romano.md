@@ -37,7 +37,7 @@ En el Pontifical Romano de la ordenación de los presbíteros se encuentra una f
 
 ## Relaciones doctrinales
 
-[[orden_sacerdotal]], [[liturgia]], [[ritual_romano]], [[presbítero]], [[sacramentos]]
+[[orden_sacerdotal]], [[liturgia]], [[ritual_romano]], [[presbítero]], [[sacramento|sacramentos]]
 
 ## Referencias
 

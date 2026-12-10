@@ -15,7 +15,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[llamada_a_la_gloria]] — la «llamada a la gloria» (Rom 8, 30)
 - [[santidad]] — la santidad que entró en el mundo con el hombre
 - [[sacramento]] — el sacramento primordial de la creación
-- [[sacramento_del_cuerpo]] — el cuerpo como signo del misterio invisible
+- sacramento del cuerpo — el cuerpo como signo del misterio invisible
 - [[inocencia_originaria]] — la inocencia como «pureza de corazón»
 - [[pureza_de_corazón]] — la imposibilidad de reducir al otro a objeto
 - [[significado_esponsal_del_cuerpo]] — la conciencia primordial del significado esponsalicio

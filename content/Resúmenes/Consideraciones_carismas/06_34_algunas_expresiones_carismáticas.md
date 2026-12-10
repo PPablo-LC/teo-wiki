@@ -18,7 +18,7 @@ tags: ["resumen", "consideraciones carismas"]
 - [[imposición_de_manos]] — gesto de.implorar la unción del Espíritu sobre una persona
 - [[bautismo_en_el_espíritu]] — experiencia del amor de Dios que transforma la vida
 - [[descanso_en_el_espíritu]] — forma de descansar y abandonarse en Dios con confianza filial
-- [[kérigma]] — primer anuncio del Evangelio
+- [[kerigma]] — primer anuncio del Evangelio
 - [[filiación_divina]] — conciencia del don de ser hijos de Dios
 - [[gracia_santificante]] — gracia que santifica y da vida sobrenatural
 
@@ -30,7 +30,7 @@ tags: ["resumen", "consideraciones carismas"]
 
 Existe un tipo de oración de alabanza emotiva y experiencial, conocida como «Worship», con origen en la música evangélica estadounidense del último cuarto del siglo XX, vinculada con la categoría «gospel» y el movimiento neopentecostal. Si se utiliza adecuadamente, puede ser buena preparación o continuidad de la [[liturgia]] de la Iglesia. La alabanza es la forma de orar que reconoce más directamente que Dios es Dios; le canta por Él mismo, da gloria no por lo que hace sino por lo que es (CEC 2639). Mediante ella, el Espíritu se une a nuestro espíritu para dar testimonio de que somos hijos de Dios (Rm 8, 16).
 
-La alabanza integra las otras formas de oración. Quien entra por este camino experimenta sed de más oración y se abre a recibir dones del Señor, particularmente el impulso a anunciar el [[kérigma]]. El ministerio de la música, movido por amor a Dios y favorecido por la unción del Espíritu, es riqueza para la comunidad. San Agustín enseña que «quien canta alabanzas no solo alaba, sino que alaba con alegría; no solo canta, sino que ama a quien le canta».
+La alabanza integra las otras formas de oración. Quien entra por este camino experimenta sed de más oración y se abre a recibir dones del Señor, particularmente el impulso a anunciar el [[kerigma]]. El ministerio de la música, movido por amor a Dios y favorecido por la unción del Espíritu, es riqueza para la comunidad. San Agustín enseña que «quien canta alabanzas no solo alaba, sino que alaba con alegría; no solo canta, sino que ama a quien le canta».
 
 ### 3.4.2 La oración con el cuerpo
 

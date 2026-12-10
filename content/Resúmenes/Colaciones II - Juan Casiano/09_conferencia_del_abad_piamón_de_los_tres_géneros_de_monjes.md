@@ -13,7 +13,7 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "cenobitismo", "anacorétismo
 ## Conceptos básicos referenciados
 
 - [[cenobitismo]] — Vida en comunidad bajo gobierno de un anciano
-- [[anacorétismo]] — Vida solitaria de ermitaños en el desierto
+- [[vida_eremítica|anacorétismo]] — Vida solitaria de ermitaños en el desierto
 - [[sarabaítas]] — Monjes degenerados que viven sin regla ni obediencia
 - [[humildad]] — Virtud fundamental para la paciencia
 - [[paciencia]] — Fortaleza del alma ante las adversidades

@@ -19,7 +19,7 @@ tags: ["resumen", "evangelization and culture - 14"]
 - [[virtud]] — la representación viva de virtudes en Austen (humildad, constancia, prudencia, compasión, templanza)
 - [[vicio]] — la representación de los vicios como lo que impide ser buena persona
 - [[gracia_santificante]] — la gracia de los sacramentos que lo cambia todo
-- [[sacramentos]] — la gracia sacramental tras la conversión
+- [[sacramento|sacramentos]] — la gracia sacramental tras la conversión
 - [[evangelización]] — compartir historias como forma de evangelizar
 - [[familia_(teología)]] — la vida familiar, la liturgia doméstica y los hábitos de hospitalidad
 - [[fe_y_razón]] — el encuentro con la enseñanza de los Padres de la Iglesia y la belleza de la fe
@@ -35,7 +35,7 @@ Haley Stewart creció en Tallahassee (Florida) en una devota familia protestante
 
 ### Conversión al catolicismo
 
-Cuenta que Dios la iba atrayendo a la Iglesia desde la niñez, cautivada por la belleza de la fe católica (recuerda *The Sound of Music*); pero no fue hasta la universidad, leyendo a los Padres de la Iglesia (las Cartas de San Ignacio de Antioquía) y a novelistas católicos del siglo XX (Flannery O'Connor, Evelyn Waugh), cuando creyó que la Iglesia era no solo bella sino también verdadera. El nacimiento de su primer hijo Benjamín fue la gracia que los llevó a inscribirse en el RCIA: «nuestro hijo recién nacido fue la gracia que Dios usó para ayudarnos a cruzar el Tíber». Afirma que «experimentar la gracia de los [[sacramentos]] lo ha cambiado todo, absolutamente todo», y que la sabiduría de la Iglesia le permite descansar en vez de reinventar constantemente su interpretación de todo. Admite que el catolicismo «ciertamente no es fácil ni cómodo, pero está lleno de gracia».
+Cuenta que Dios la iba atrayendo a la Iglesia desde la niñez, cautivada por la belleza de la fe católica (recuerda *The Sound of Music*); pero no fue hasta la universidad, leyendo a los Padres de la Iglesia (las Cartas de San Ignacio de Antioquía) y a novelistas católicos del siglo XX (Flannery O'Connor, Evelyn Waugh), cuando creyó que la Iglesia era no solo bella sino también verdadera. El nacimiento de su primer hijo Benjamín fue la gracia que los llevó a inscribirse en el RCIA: «nuestro hijo recién nacido fue la gracia que Dios usó para ayudarnos a cruzar el Tíber». Afirma que «experimentar la gracia de los [[sacramento|sacramentos]] lo ha cambiado todo, absolutamente todo», y que la sabiduría de la Iglesia le permite descansar en vez de reinventar constantemente su interpretación de todo. Admite que el catolicismo «ciertamente no es fácil ni cómodo, pero está lleno de gracia».
 
 ### Escribir y contar historias
 

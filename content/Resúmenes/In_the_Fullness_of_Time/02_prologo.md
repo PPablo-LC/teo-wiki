@@ -14,7 +14,7 @@ tags: ["resumen", "fulton_sheen", "cruz", "cuerpo_místico"]
 
 - [[cristo]] — plenitud de la vida y del tiempo
 - [[cruz]] — centro del cristianismo y vínculo entre los creyentes
-- [[iglesia_cuerpo_místico]] — unidad de todos en Cristo
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — unidad de todos en Cristo
 - [[contemplación]] — «entrar en el cuarto» y mirar la propia vida
 
 ## Prólogo de Patricia A. Kossmann

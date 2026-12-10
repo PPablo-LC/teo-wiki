@@ -49,11 +49,11 @@ La Iglesia misionera es también «casa abierta del Padre» (EG 46-51) con puert
 
 ## Relaciones doctrinales
 
-La Iglesia misionera se relaciona con [[misión_de_la_iglesia]], [[evangelización]], [[apostolado]], [[iglesia_cuerpo_místico]], [[comunio_eclesiarum]] y [[europa_cristiana]].
+La Iglesia misionera se relaciona con [[misión_de_la_iglesia]], [[evangelización]], [[apostolado]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[comunio_eclesiarum]] y [[europa_cristiana]].
 
 ## Ver también
 
-[[misión_de_la_iglesia]], [[evangelización]], [[apostolado]], [[iglesia_cuerpo_místico]]
+[[misión_de_la_iglesia]], [[evangelización]], [[apostolado]], [[cuerpo_místico|iglesia_cuerpo_místico]]
 
 ## Referencias
 

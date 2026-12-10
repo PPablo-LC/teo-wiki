@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Padre Nuestro"
+aliases: ["nuestro_padre"]
 tags: ["dogmática", "ascética", "liturgia"]
 timestamp: 2026-10-31
 description: "Oración dominical que el Señor Jesús enseñó a sus discípulos (Mt 6,9-13; Lc 11,2-4), modelo perfecto de toda oración cristiana y resumen del Evangelio."

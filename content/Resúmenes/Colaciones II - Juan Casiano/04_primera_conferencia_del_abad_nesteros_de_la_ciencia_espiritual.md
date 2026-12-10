@@ -12,13 +12,13 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "ciencia_espiritual", "contem
 
 ## Conceptos básicos referenciados
 
-- [[ciencia-espiritual]] — Conocimiento de los misterios divinos y de la Escritura
+- [[ciencia_espiritual|ciencia-espiritual]] — Conocimiento de los misterios divinos y de la Escritura
 - [[ciencia-práctica]] — Reforma de costumbres y purificación de vicios
 - [[ciencia-teorética]] — Contemplación de las cosas divinas
 - [[abad-nesteros]] — Monje notable por su ciencia consumada
 - [[cuatro-sentidos-escritura]] — Histórico, alegórico, tropológico, anagógico
 - [[humildad]] — Virtud necesaria para recibir la ciencia divina
-- [[pureza-de-corazón]] — Condición indispensable para la ciencia espiritual
+- [[pureza_de_corazón|pureza-de-corazón]] — Condición indispensable para la ciencia espiritual
 
 ## PALABRAS DE NESTEROS SOBRE LA CIENCIA RELIGIOSA
 

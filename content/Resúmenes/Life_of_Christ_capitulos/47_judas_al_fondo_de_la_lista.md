@@ -13,7 +13,7 @@ tags: ["resumen", "judas_iscariote", "traición_de_judas", "remordimiento", "arr
 ## Conceptos básicos referenciados
 
 - [[judas_iscariote]] — el que sabía dónde encontrar al Señor después de oscurecer
-- [[traición_de_judas]] — el beso como señal convenida
+- traición de Judas — el beso como señal convenida
 - [[remordimiento]] — el dolor que no pide perdón
 - [[arrepentimiento]] — el cambio de mente que se vuelve a Dios
 - [[desesperación]] — el pecado que cierra la puerta a la misericordia

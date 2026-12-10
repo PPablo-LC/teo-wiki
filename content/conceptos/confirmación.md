@@ -162,7 +162,7 @@ PS presenta la confirmación como el sacramento que fortalece la gracia recibida
 - [[joey_stevens_grit_perseverance]]
 
 ## Ver también
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
 - [[bautismo]]
 - [[orden_sacerdotal]]
 - [[carácter_sacramental]]

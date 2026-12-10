@@ -1,15 +1,16 @@
 ---
 type: Concepto Teológico
 title: Virtud
+aliases: ["virtudes"]
 tags: ["moral"]
 
-timestamp: 2026-08-06
+timestamp: 2026-12-09
 description: "Disposición habitual y firme a hacer el bien. Permite a la persona no solo realizar actos buenos, sino dar lo mejor de sí misma."
 ---
 # Virtud
 
 > Área: Moral
-> Última actualización: 2026-08-06
+> Última actualización: 2026-12-09
 
 ## Definición
 Disposición habitual y firme a hacer el bien. Permite a la persona no solo realizar actos buenos, sino dar lo mejor de sí misma. Con todas sus fuerzas sensibles y espirituales, la persona virtuosa tiende hacia el bien, lo busca y lo elige a través de acciones concretas.
@@ -17,10 +18,35 @@ Disposición habitual y firme a hacer el bien. Permite a la persona no solo real
 ## Desarrollo doctrinal
 La virtud es un hábito operativo bueno. Se distingue entre virtudes humanas (adquiridas por la repetición de actos) y virtudes infusas (dadas por Dios con la gracia santificante). Las virtudes teologales (fe, esperanza y caridad) tienen a Dios por objeto directo. Las virtudes morales (cardinales: prudencia, justicia, fortaleza, templanza) ordenan los actos humanos según la razón y la fe. El ejercicio de todas las virtudes está animado por la caridad, que es «la forma de las virtudes».
 
+## Clasificación de las virtudes
+
+### Virtudes teologales
+
+Tienen a Dios como objeto inmediato:
+- [[virtud_de_la_fe]]: creer en Dios y todo lo que revela
+- [[esperanza]]: confiar en la promesa de la vida eterna
+- [[virtud_de_la_caridad]]: amar a Dios sobre todas las cosas y al prójimo por Dios
+
+### Virtudes cardinales (morales principales)
+
+- [[virtud_de_la_prudencia]]: recta razón en el obrar
+- [[virtud_de_la_justicia]]: dar a cada uno lo suyo
+- [[virtud_de_la_fortaleza]]: vencer las dificultades y temores
+- [[virtud_de_la_templanza]]: moderar los apetitos y pasiones
+
+### Otras virtudes morales (anejas o partes de las cardinales)
+
+A la prudencia: [[memoria]], [[docilidad]], [[sagacidad]], [[razonamiento]], [[previsión]], [[circunspección]], [[caución]]
+A la justicia: [[virtud_de_la_religión]], [[piedad]], [[observancia]], [[obediencia]], [[gratitud]], [[veracidad]], [[liberalidad]], [[afabilidad]]
+A la fortaleza: [[paciencia]], [[longanimidad]], [[magnanimidad]], [[magnificencia]]
+A la templanza: [[castidad]], [[humildad]], [[mansedumbre]], [[modestia]], [[abstinencia]], [[sobriedad]], [[eutrapelia]], [[estudiosidad]]
+
 ## Perspectivas por fuente
 
 ### Según el Catecismo (CEC)
 «Todo cuanto hay de verdadero, de noble, de justo, de puro, de amable, de honorable, todo cuanto sea virtud y cosa digna de elogio, todo eso tenedlo en cuenta» (§1803). La virtud es una disposición habitual y firme a hacer el bien (§1833). Las virtudes humanas se adquieren mediante la educación y actos deliberados (§1804, §1839). Las virtudes teologales son infundidas por Dios (§1813). La caridad es «el vínculo de la perfección» y la forma de las virtudes (§1827). Con la ayuda de la gracia crecen en la virtud (§1700).
+
+Las virtudes humanas son «actitudes firmes, disposiciones estables, perfecciones habituales del entendimiento y de la voluntad que regulan nuestros actos, ordenan nuestras pasiones y guían nuestra conducta según la razón y la fe»; proporcionan «facilidad, dominio y gozo para llevar una vida moralmente buena», y el hombre virtuoso es el que practica libremente el bien (§1804).
 
 ### Según el Compendio (CompDS)
 
@@ -48,6 +74,8 @@ Quienes tienen responsabilidades políticas deben ejercer el poder mediante el r
 
 ### Según Royo Marín (TPCr)
 El Capítulo 1 de la Segunda Parte estudia el organismo sobrenatural: las virtudes infusas (teologales y morales) y los dones del Espíritu Santo. Las virtudes morales infusas son hábitos que disponen las potencias del alma para seguir el dictamen de la razón iluminada por la fe con relación a los medios conducentes al fin sobrenatural. La caridad es la forma de todas las virtudes: sin ella, las demás virtudes no pueden ordenarse al fin último sobrenatural.
+
+Las virtudes infusas crecen con el aumento de la gracia santificante y se pierden con el pecado mortal (las teologales y morales infusas) o al menos se debilitan con el pecado venial deliberado [TPCr, Parte II, Cap. 2].
 
 ### Según el Enchiridion Symbolorum (Denzinger)
 
@@ -89,11 +117,15 @@ La ética de Barron es una ética de la virtud arraigada en la Escritura y en la
 
 Frente a Kant y a los moralistas de la opción fundamental, Barron insiste en que el agente no legisla libre de naturaleza, comunidad, hábitos y consecuencias. La virtud se aprende en una tradición y se ve en modelos concretos: los santos son los «iconos» que muestran el patrón de la vida recta, y las virtudes infusas —fe, esperanza y caridad— liberan para encarnar la entrega de Cristo (cap. 5).
 
-Con MacIntyre, subraya que las comunidades cultivan ciertos tipos de virtudes y que estas son constituidas por la tradición. Las catedrales lo enseñaban visualmente: en la fachada de Notre-Dame, la valentía triunfa sobre la cobardía; en Amiens, la caridad se alza sobre la avaricia. Esas imágenes inculcaban las prácticas que hacen posible «jugar el juego del cristianismo» (cap. 4).
+Con MacIntyre, subraya que las comunidades cultivan ciertos tipos de virtudes y que estas son constituidas por la tradición. Las catedrales lo enseñaban visualmente: en la fachada de Notre-Dame, la valentía triunfa sobre la cobardía; en Amiens, la caridad se alza sobre la avaricia. Esas imágenes inculcaban las prácticas que hacen posible vivir el cristianismo como un juego (cap. 4).
 
 ### Según *The Way of Love* (TWL)
 
 El volumen presenta la virtud como el «orden del amor» que hace realizable la experiencia amorosa: lo que san Agustín llama virtud es lo que permite que el amor madure e integre todas las dimensiones de la persona (cap. 21, con DCE 6). Di Pietro precisa que la formación moral abarca los dos planos que se cruzan —las virtudes morales o cardinales (prudencia, justicia, fortaleza, templanza) y las infusas o teologales (fe, esperanza, caridad)—, porque el hombre, compuesto de cuerpo y alma, necesita hábitos que regulen también lo sensible y pasional (cap. 26, con Ravasi). El hábito virtuoso no es repetición pasiva sino capacidad de orientar la libertad hacia los valores verdaderos; sin él la persona no construye el «filtro» con que discernir qué aceptar y qué rechazar (cap. 26).
+
+### Según *The Epiphany of Love* (EPL)
+
+Melina (Introducción) presenta las virtudes como disposiciones estables que permiten alcanzar la plenitud oculta en la acción. El rol cognitivo y dinámico de las virtudes es esencial. Las virtudes son el camino de perfección que responde al llamado de Cristo.
 
 ## Distinciones importantes
 - Virtud infusa (dada por Dios) ≠ virtud adquirida (por repetición de actos humanos)
@@ -112,10 +144,11 @@ Se relaciona con [[virtudes_cardinales]], [[virtudes_morales]], [[virtudes_infus
 - [[strive_detox_from_porn]]
 
 ## Ver también
-[[hábito]], [[gracia_santificante]], [[bienaventuranzas]], [[amor_puro]]
+[[hábito]], [[gracia_santificante]], [[bienaventuranzas]], [[amor_puro]], [[virtudes_infusas]], [[virtudes_teologales]], [[virtudes_cardinales]], [[virtudes_morales]], [[organismo_sobrenatural]]
 
 ## Referencias
 - [CEC §1803-1845]
 - [TPCr, Segunda Parte, Cap. 1; Tercera Parte, Libro II, Cap. 2]
 - Denzinger D-1344–D-1347 (Inocencio XII, *Cum alias*)
 - Ele_Xto_Stos, *Elegidos en Cristo para ser santos*, Cap. VII, §1a; §1b
+- EPL, *The Epiphany of Love* (Livio Melina, Eerdmans, 2010), índice en `raw/Bases_doctrinales-raw/The_Epiphany_of_Love/índice.md`.

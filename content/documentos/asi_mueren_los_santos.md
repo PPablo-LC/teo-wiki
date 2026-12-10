@@ -89,19 +89,19 @@ Resúmenes completos por capítulo en `wiki/Resúmenes/asi_mueren_los_santos_cap
 
 | # | Resumen |
 |---|---------|
-| 1 | [[01_así_mueren_los_santos__100_relatos_de_vida_y_resurrección|Portada y preliminares]] |
-| 2 | [[02_introducción__muerte_amor_santidad|Introducción: Muerte, amor, santidad]] |
-| 3 | [[03_i_morir_mártir|I. Morir mártir]] |
-| 4 | [[04_ii_morir_de_amor|II. Morir de amor]] |
-| 5 | [[05_iii_morir_de_pasión_eclesial|III. Morir de pasión eclesial]] |
-| 6 | [[06_iv_morir_de_caridad_maternal|IV. Morir de caridad maternal]] |
-| 7 | [[07_v_morir_de_caridad_paternal|V. Morir de caridad paternal]] |
-| 8 | [[07_vi_morir_de_trabajos_apostólicos|VI. Morir de trabajos apostólicos]] |
-| 9 | [[09_vii_morir_inocente|VII. Morir inocente]] |
-| 10 | [[10_viii_morir_santos|VIII. Morir santos]] |
-| 11 | [[11_conclusión_mariana|Conclusión mariana]] |
-| 12 | [[autor_sicari|Ficha de autor]] |
-| 13 | [[índice_alfabético_ams|Índice alfabético]] |
+| 1 | [[01_así_mueren_los_santos__100_relatos_de_vida_y_resurrección\|Portada y preliminares]] |
+| 2 | [[02_introducción__muerte_amor_santidad\|Introducción: Muerte, amor, santidad]] |
+| 3 | [[03_i_morir_mártir\|I. Morir mártir]] |
+| 4 | [[04_ii_morir_de_amor\|II. Morir de amor]] |
+| 5 | [[05_iii_morir_de_pasión_eclesial\|III. Morir de pasión eclesial]] |
+| 6 | [[06_iv_morir_de_caridad_maternal\|IV. Morir de caridad maternal]] |
+| 7 | [[07_v_morir_de_caridad_paternal\|V. Morir de caridad paternal]] |
+| 8 | [[07_vi_morir_de_trabajos_apostólicos\|VI. Morir de trabajos apostólicos]] |
+| 9 | [[09_vii_morir_inocente\|VII. Morir inocente]] |
+| 10 | [[10_viii_morir_santos\|VIII. Morir santos]] |
+| 11 | [[11_conclusión_mariana\|Conclusión mariana]] |
+| 12 | [[autor_sicari\|Ficha de autor]] |
+| 13 | [[índice_alfabético_ams\|Índice alfabético]] |
 
 ## Ver también
 

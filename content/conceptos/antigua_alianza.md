@@ -61,7 +61,7 @@ La Antigua Alianza se relaciona con el [[antiguo_testamento]], la [[alianza]], e
 
 ## Ver también
 
-[[alianza]], [[antiguo_testamento]], [[nueva_alianza]], [[decálogo]], [[iglesia_cuerpo_místico]], [[sacerdocio]]
+[[alianza]], [[antiguo_testamento]], [[nueva_alianza]], [[decálogo]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[sacerdocio]]
 
 ## Referencias
 

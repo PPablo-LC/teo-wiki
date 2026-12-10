@@ -14,7 +14,7 @@ tags: ["resumen", "teología", "dios", "anselmo", "tomás_de_aquino", "creación
 
 - [[trascendencia]] — otherly other, no contrastiva ni competitiva
 - [[creación]] — *creatio ex nihilo* como relación no violenta
-- [[simplicidad_de_dios]] — *ipsum esse subsistens*, no genus ni especie
+- [[simplicidad_divina|simplicidad de Dios]] — *ipsum esse subsistens*, no genus ni especie
 - [[argumento_ontológico]] — el *argumentum* de Anselmo como nombre, no definición
 - [[ser]] — «aquello-than-cual-nada-mayor-puede-pensarse»
 - [[santo_tomás_de_aquino]] — *De potentia Dei*, causalidad primaria y secundaria

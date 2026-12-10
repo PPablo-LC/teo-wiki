@@ -17,7 +17,7 @@ tags: ["resumen", "doctrina_social", "familia", "matrimonio", "procreación", "e
 - [[procreación]] — Responsabilidad de los padres como ministros de la vida
 - [[educación]] — Primera escuela de virtudes sociales
 - [[subsidiariedad]] — La sociedad no debe absorber a la familia
-- [[derechos_familia]] — Derechos originarios e inviolables
+- [[derechos_de_la_familia]] — Derechos originarios e inviolables
 - [[indisolubilidad]] — Carácter permanente del vínculo matrimonial
 
 ## I. LA FAMILIA, PRIMERA SOCIEDAD NATURAL

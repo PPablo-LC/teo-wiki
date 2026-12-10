@@ -18,7 +18,7 @@ tags: ["resumen", "dare la vita per lopera di un altro capitoli"]
 - [[carisma]] — el «carisma que es una historia», ofrecido a quienquiera como posibilidad de vida
 - [[iglesia]] — el Cuerpo de Cristo cuya unidad constituye la pasión de don Giussani
 - [[ecumenismo]] — la renovada dimensión ecuménica del encuentro con otras confesiones y religiones
-- [[cuerpo_místico_de_cristo]] — la Iglesia, unidad del Corpo di Cristo en el mundo
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la Iglesia, unidad del Corpo di Cristo en el mundo
 
 ## Contenido
 

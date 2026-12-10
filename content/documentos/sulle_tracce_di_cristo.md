@@ -36,17 +36,17 @@ Sobre ese eje espiritual, la crónica sostiene un segundo registro: la reconstru
 
 | # | Archivo | Contenido | Resumen |
 |---|---------|-----------|---------|
-| 0 | `00_preliminares.md` | Portada, presentación y semblanza de los autores | [[01_preliminares_stc|Preliminares]] |
-| 1 | `01_prefazione.md` | Prefacio del card. Pizzaballa (2024): la encarnación y la esperanza en la guerra | [[02_prefazione_pizzaballa|Prefacio de Pizzaballa]] |
-| 2 | `02_prefazione_all_edizione_2006.md` | Prefacio de Amicone a la edición de 2006 | [[03_prefazione_2006|Prefacio de 2006]] |
-| 3 | `03_introduzione.md` | Introducción: «si conosce solo ciò che si ama» y el género del libro | [[04_introduzione_stc|Introducción]] |
-| 4 | `04_tel_aviv.md` | Cap. I — Tel Aviv y el «nervio descubierto» del mundo | [[05_tel_aviv|Tel Aviv]] |
-| 5 | `05_cesarea_marittima_meghiddo_haifa_monte_carmel.md` | Cap. II — Galilea: Cesarea, Meguido, Carmelo, Nazaret, Caná | [[06_galilea|Galilea]] |
-| 6 | `06_tiberiade_cafarnao_tabgha_monte_tabor_travers.md` | Cap. III — En casa de Pedro: Tiberíades, Cafarnaún, Tabgha, Tabor, la tempestad | [[07_cafarnao|Cafarnaún]] |
-| 7 | `07_rive_del_giordano_samaria_zababida_betlemme.md` | Cap. IV — Jordán, Samaria, Zababida, Belén | [[08_samaria_betlem|Samaria y Belén]] |
-| 8 | `08_gerusalemme.md` | Cap. V — Belén, Ain-Karem, Cenáculo, Muro, Vía Dolorosa, Emaús | [[09_jerusalen|Jerusalén]] |
-| 9 | `09_deserto_di_giuda_gerico_mar_morto_ein_boqeq_m.md` | Cap. VI — Desierto de Judá, Jericó, Masada, Qumrán, Betania | [[10_desierto_juda|Desierto de Judá]] |
-| 10 | `10_intervista_a_luigi_giussani.md` | Entrevista final: encarnación, otras fes, Muro, presencia y poder | [[11_entrevista_giussani|Entrevista a Giussani]] |
+| 0 | `00_preliminares.md` | Portada, presentación y semblanza de los autores | [[01_preliminares_stc\|Preliminares]] |
+| 1 | `01_prefazione.md` | Prefacio del card. Pizzaballa (2024): la encarnación y la esperanza en la guerra | [[02_prefazione_pizzaballa\|Prefacio de Pizzaballa]] |
+| 2 | `02_prefazione_all_edizione_2006.md` | Prefacio de Amicone a la edición de 2006 | [[03_prefazione_2006\|Prefacio de 2006]] |
+| 3 | `03_introduzione.md` | Introducción: «si conosce solo ciò che si ama» y el género del libro | [[04_introduzione_stc\|Introducción]] |
+| 4 | `04_tel_aviv.md` | Cap. I — Tel Aviv y el «nervio descubierto» del mundo | [[05_tel_aviv\|Tel Aviv]] |
+| 5 | `05_cesarea_marittima_meghiddo_haifa_monte_carmel.md` | Cap. II — Galilea: Cesarea, Meguido, Carmelo, Nazaret, Caná | [[06_galilea\|Galilea]] |
+| 6 | `06_tiberiade_cafarnao_tabgha_monte_tabor_travers.md` | Cap. III — En casa de Pedro: Tiberíades, Cafarnaún, Tabgha, Tabor, la tempestad | [[07_cafarnao\|Cafarnaún]] |
+| 7 | `07_rive_del_giordano_samaria_zababida_betlemme.md` | Cap. IV — Jordán, Samaria, Zababida, Belén | [[08_samaria_betlem\|Samaria y Belén]] |
+| 8 | `08_gerusalemme.md` | Cap. V — Belén, Ain-Karem, Cenáculo, Muro, Vía Dolorosa, Emaús | [[09_jerusalen\|Jerusalén]] |
+| 9 | `09_deserto_di_giuda_gerico_mar_morto_ein_boqeq_m.md` | Cap. VI — Desierto de Judá, Jericó, Masada, Qumrán, Betania | [[10_desierto_juda\|Desierto de Judá]] |
+| 10 | `10_intervista_a_luigi_giussani.md` | Entrevista final: encarnación, otras fes, Muro, presencia y poder | [[11_entrevista_giussani\|Entrevista a Giussani]] |
 
 ## Conceptos tratados
 

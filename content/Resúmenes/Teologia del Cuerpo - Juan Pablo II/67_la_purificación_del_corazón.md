@@ -30,7 +30,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[deseo]] — el deseo como acto interior (David y Betsabé)
 - [[mirada]] — la relación del deseo con el sentido de la vista
 - [[teología_del_cuerpo]] — la revelación del cuerpo en las palabras de Cristo
-- [[magisterio]] — el sermón de la montaña como clave magisterial
+- [[magisterio_de_la_iglesia|magisterio]] — el sermón de la montaña como clave magisterial
 - [[pedagogía_divina]] — la pedagogía legislativa de Dios
 
 ## Contenido

@@ -16,7 +16,7 @@ tags: ["resumen", "dare la vita per lopera di un altro capitoli"]
 - [[bautismo]] — el lugar donde nace el hombre nuevo: Cristo elige y toma una vida
 - [[hombre_nuevo]] — la creatura nueva generada por la pertenencia a Cristo
 - [[cristo]] — el Hombre al que se pertenece; el sentido de la historia
-- [[cuerpo_místico_de_cristo]] — el pueblo que prolonga en la historia la humanidad de Cristo
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — el pueblo que prolonga en la historia la humanidad de Cristo
 - [[iglesia]] — la comunidad de la que los cristianos tienen origen
 - [[carisma]] — intervención del Espíritu de Cristo que aumenta la pertenencia a Cristo
 - [[gloria_de_dios]] — el primer fin de la creatura nueva: la gloria del Padre

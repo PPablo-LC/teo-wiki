@@ -46,7 +46,7 @@ La Iglesia enseña que la paz es un bien insustituible y un deber que correspond
 - [[justicia]]
 - [[justicia_social]]
 - [[solidaridad_internacional]]
-- [[defensa_legítima]]
+- [[legítima_defensa]]
 - [[comunidad_internacional]]
 
 ## Ver también

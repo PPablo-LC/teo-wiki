@@ -15,7 +15,7 @@ tags: ["resumen", "1 pedro"]
 - [[persecución]] — la hostilidad difusa como condición normal del cristiano
 - [[contracultura_cristiana]] — la fe nunca es «cultura», siempre contracultura
 - [[autoridad_civil]] — respeto al emperador, reverencia solo a Dios
-- [[matrimonio_cristiano]] — la esposa creyente y el marido incrédulo
+- [[el_matrimonio_cristiano]] — la esposa creyente y el marido incrédulo
 - [[imitación_de_cristo]] — sufrir haciendo el bien, sin responder al insulto
 
 ## Contenido

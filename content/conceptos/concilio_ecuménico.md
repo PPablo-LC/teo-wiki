@@ -17,7 +17,7 @@ Reunión solemne de todo el Colegio Episcopal bajo la autoridad y presidencia de
 
 ## Desarrollo doctrinal
 
-El concilio ecuménico es la expresión suprema del [[magisterio]] extraordinario de la Iglesia. En él, el [[colegio_episcopal]] unido a su Cabeza ejerce la autoridad docente recibida de Cristo sobre el [[depósito_de_la_fe]]. La Iglesia ha celebrado veintiún concilios ecuménicos desde Nicea I (325) hasta el [[concilio_vaticano_ii]] (1962-1965).
+El concilio ecuménico es la expresión suprema del [[magisterio_de_la_iglesia|magisterio]] extraordinario de la Iglesia. En él, el [[colegio_episcopal]] unido a su Cabeza ejerce la autoridad docente recibida de Cristo sobre el [[depósito_de_la_fe]]. La Iglesia ha celebrado veintiún concilios ecuménicos desde Nicea I (325) hasta el [[concilio_vaticano_ii]] (1962-1965).
 
 ## Perspectivas por fuente
 
@@ -41,7 +41,7 @@ El concilio ecuménico expresa la [[colegialidad_episcopal]] en su grado máximo
 
 ## Ver también
 
-[[concilio]], [[concilio_vaticano_ii]], [[concilio_de_trento]], [[colegio_episcopal]], [[magisterio]], [[infalibilidad]]
+[[concilio]], [[concilio_vaticano_ii]], [[concilio_de_trento]], [[colegio_episcopal]], [[magisterio_de_la_iglesia|magisterio]], [[infalibilidad]]
 
 ## Referencias
 

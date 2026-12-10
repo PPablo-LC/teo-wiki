@@ -39,7 +39,7 @@ del [[deseo]] y de su insatisfacción constitutiva:
   tal ante la mínima contradicción.
 
 La poesía de Leopardi sirve así como expresión de la [[insatisfacción]]
-del deseo humano, que solo el [[misterio]] y, en último término, [[Cristo]]
+del deseo humano, que solo el [[misterio]] y, en último término, [[cristo]]
 pueden responder.
 
 ## Ver también

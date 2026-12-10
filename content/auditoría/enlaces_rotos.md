@@ -3,13 +3,15 @@ type: Auditoría
 title: Enlaces sin resolver
 description: "Clasificación por causa de los wikilinks que no resuelven a ningún artículo en la wiki (2026-11-06)."
 tags: ["auditoría","mantenimiento"]
-timestamp: 2026-12-05
+timestamp: 2026-12-06
 ---
 
 # Enlaces sin resolver
 
 > Área: Mantenimiento
-> Última actualización: 2026-12-05
+> Última actualización: 2026-12-06
+
+> **Actualización 2026-12-06 (retargets del lote 8 y barrido de filas obsoletas):** incorporados a esta foto los seis retargets con variante canónica del lote 8 de huérfanos. De los seis, solo `[[santidad_inicial_(respuesta)]]` tenía fila en la tabla —las otras cinco grafías (`[[robo]]`, `[[abrahán]]`, `[[calcedonia]]`, `[[glotonería]]`, `[[alma_humana]]`) no llegaron nunca al corte de 210 filas porque sus tres referencias quedaban por debajo—, y su fila queda marcada **resuelto** con el destino [[santidad_inicial]]. Los seis destinos nuevos son [[hurto|robo]] —corrigiendo de paso el bloque CEC de `hurto.md`, que atribuía a §2408/§2409/§2456 textos que no les corresponden—, [[abraham|abrahán]], [[concilio_de_calcedonia|Calcedonia]], [[gula|glotonería]], [[alma|alma humana]] y [[santidad_inicial|santidad inicial]]. **Barrido de filas obsoletas:** se cotejaron las 210 filas de la tabla con el texto actual de `wiki/` (excluida `wiki/auditoría/`). Resultado: **5 destinos ya no aparecen en ningún archivo** (`[[SantoTomásDeAquino]]`, `[[redenccion]]`, `[[EspírituSanto]]`, `[[abusos_autoridad_y_conciencia]]` y `[[género_literario_bíblico]]`) y los cinco **ya estaban marcados `cerrado`** por el barrido del 2026-12-05, de modo que no queda ninguna fila obsoleta sin marcar por los retargets anteriores. Sí había **dos filas desactualizadas en el otro sentido**, de los lotes 4 y 5: `[[audición_del_menor]]` y `[[banquete_eucarístico]]` tienen ya artículo propio y pasan a **resuelto**. Los recuentos de «Resumen por causa» y el total de la metodología siguen siendo los de la foto del 2026-11-06: no se recalculan, porque la tabla se mantiene como foto marcada y no como medición viva (el recuento vigente de huérfanos se anota en `wiki/auditoría/huérfanos.md`).
 
 > **Actualización 2026-12-05 (verificación de la foto):** se ha contrastado cada una de las **210 filas** con el estado real del wiki, incluidos los retargets de los lotes de huérfanos. Resultado: **92 destinos siguen sin resolución**, **31 tienen ya artículo** (el diagnóstico era correcto; la creación posterior lo cerró: `[[timothy_g_lock]]`, `[[ahitofel]]`, `[[catolicismo]]`, `[[deborah_savage]]`, `[[jueces]]`, `[[ambiente_cristiano]]`, `[[aseidad]]`, `[[culpa]]`, `[[memorial]]`, `[[marana_tha]]`…) y **87 ya no aparecen en ningún archivo** del wiki, porque sus enlaces se retargetearon o se retiraron. Las filas afectadas llevan ahora la marca **resuelto** (con el artículo de destino) o **cerrado** en la tercera columna; las demás conservan la foto de 2026-11-06, y los recuentos de «Resumen por causa» siguen siendo los de esa foto. Se ha preferido marcar en vez de retirar las filas para no perder la trazabilidad de la foto. **Cierres con destino conocido:** `[[Pablo_apóstol]]` → [[san_pablo]] y `[[apelación_al_papa]]` → [[apelación_canónica]] (cuatro referencias cada uno, en los resúmenes de *The Rites and Wrongs of Liturgy* y del Denzinger; cerrados el 2026-12-05), `[[celibato_eclesiástico]]` → [[celibato_sacerdotal]], `[[creación_del_alma]]` → [[creacionismo_alma]] e `[[icono]]` → [[iconos]]. En los demás cierres sin destino único el enlace se sustituyó por texto plano o quedó absorbido en el artículo canónico correspondiente.
 
@@ -73,8 +75,8 @@ Huérfano real: no hay destino equivalente.
 | `[[aseidad]]` | 4 | `Resúmenes/And Now I See/06_la_mente_de_la_confianza.md` — **resuelto** (artículo: [[aseidad]]) |
 | `[[asentimiento]]` | 4 | `Resúmenes/Evangelization and culture - 7/18_st_john_henry_newman__the_new_evangelization__bishop_barron.md` |
 | `[[asentimiento_religioso]]` | 4 | `Resúmenes/Codex_Iuri_Canonici/03_libro_iii.md` — **resuelto** (artículo: [[asentimiento_religioso]]) |
-| `[[audición_del_menor]]` | 4 | `Resúmenes/Ley_protección_menores/09_articolo_5.md` |
-| `[[banquete_eucarístico]]` | 4 | `Resúmenes/eucharist_barron/01_eucharist.md` |
+| `[[audición_del_menor]]` | 4 | `Resúmenes/Ley_protección_menores/09_articolo_5.md` — **resuelto** (artículo: [[audición_del_menor]]) |
+| `[[banquete_eucarístico]]` | 4 | `Resúmenes/eucharist_barron/01_eucharist.md` — **resuelto** (artículo: [[banquete_eucarístico]]) |
 | `[[buenas_obras]]` | 4 | `Resúmenes/Vocabulario_bíblico/111_gloria.md` — **resuelto** (artículo: [[buenas_obras]]) |
 | `[[celibato_eclesiástico]]` | 4 | `Resúmenes/denzinger_capitulos/15_san_felix_i_269274_san_cayo_283296_san_eutiquiano_275283.md` — **cerrado** (retarget a [[celibato_sacerdotal]]) |
 | `[[clausura_religiosa]]` | 4 | `Resúmenes/Constutuciones_de_los_Legionarios_de_Cristo-2020/24_capítulo_4_vida_fraterna_en_comunidad.md` |
@@ -241,7 +243,7 @@ Títulos de libros o artículos, con fechas y paréntesis, en lugar de conceptos
 
 | Destino | Veces | Aparece en |
 |---|---:|---|
-| `[[santidad_inicial_(respuesta)]]` | 3 | `conceptos/cooperación_moral_al_don_de_dios.md` |
+| `[[santidad_inicial_(respuesta)]]` | 3 | `conceptos/cooperación_moral_al_don_de_dios.md` — **resuelto** (retarget: [[santidad_inicial|santidad inicial (respuesta)]]) |
 | `[[Congregación_para_los_Institutos_de_Vida_Consagrada_y_las_Sociedades_de_Vida_Apostólica]]` | 2 | `Resúmenes/capitulos_lc_frg/30_apéndice.md` |
 | `[[Convención_Internacional_de_los_Laicos_del_Regnum_Christi_2016]]` | 2 | `Resúmenes/capitulos_lc_frg/19_mensaje_de_la_asamblea_general_extraordinaria_de_2018_a_los_miembros_del_regnum.md` |
 | `[[tradición_(teología)]]` | 2 | `conceptos/hermenéutica_bíblica.md` |

@@ -19,7 +19,7 @@ tags: ["resumen", "encarnación", "maría", "navidad", "cruz", "obediencia", "ba
 - [[obediencia]] — los treinta años de Nazaret como reparación del orgullo
 - [[bautismo]] — el Jordán como anticipo del bautismo de sangre
 - [[santísima_trinidad]] — las semillas de la doctrina trinitaria en el Jordán
-- [[magos]] — los sabios de Oriente y sus tres dones
+- [[magos_de_oriente|magos]] — los sabios de Oriente y sus tres dones
 
 ## El cuarto hecho distintivo
 

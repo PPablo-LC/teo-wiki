@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Hermano
+aliases: ["hermanos"]
 tags: ["moral", "eclesiología"]
 
 timestamp: 2026-06-02

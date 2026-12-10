@@ -12,13 +12,13 @@ tags: ["resumen", "memoria e identidad"]
 
 ## Conceptos básicos referenciados
 
-- [[pietas|pietas]] — dimensión religiosa del respeto a los padres y a la patria
+- pietas — dimensión religiosa del respeto a los padres y a la patria
 - [[patriotismo|patriotismo]] — amar todo lo que es patrio; amor social ordenado
 - [[nacionalismo|nacionalismo]] — degeneración que desconoce los derechos de las demás naciones
 
 ## Contenido
 
-¿Cómo entender el patriotismo? Su valor moral deriva de la relación patria-paternidad: si se pregunta por su lugar en el decálogo, la respuesta es inequívoca —es parte del **cuarto mandamiento**—. Es uno de los sentimientos que el latín incluye en *[[pietas|pietas]]*, subrayando la dimensión religiosa del respeto debido a los padres, que representan a Dios Creador al participar en el misterio de la creación. La patria es verdaderamente una madre: el patrimonio espiritual que transmite funda en nosotros el deber de la pietas.
+¿Cómo entender el patriotismo? Su valor moral deriva de la relación patria-paternidad: si se pregunta por su lugar en el decálogo, la respuesta es inequívoca —es parte del **cuarto mandamiento**—. Es uno de los sentimientos que el latín incluye en *pietas*, subrayando la dimensión religiosa del respeto debido a los padres, que representan a Dios Creador al participar en el misterio de la creación. La patria es verdaderamente una madre: el patrimonio espiritual que transmite funda en nosotros el deber de la pietas.
 
 Patriotismo significa amar todo lo que es patrio —historia, tradiciones, lengua, configuración geográfica, obras y genio de los compatriotas—. La amenaza a la patria verifica ese amor: los polacos han sabido sacrificarlo todo por él, como muestran sus tumbas en todos los frentes. La patria es bien común de todos y gran deber, aunque haya épocas de mengua por el interés privado y el individualismo.
 

@@ -14,7 +14,7 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "espiritualidad_monástica"]
 
 - [[vida_monastica]] — Forma de vida dedicada a la oración y la contemplación
 - [[caridad]] — Amor perfecto que une al alma con Dios
-- [[perfección-cristiana]] — Meta última de la vida espiritual
+- [[perfección_cristiana|perfección-cristiana]] — Meta última de la vida espiritual
 - [[conferencias-padres-desierto]] — Enseñanzas de los monjes egipcios
 - [[vida-cenobítica]] — Comunidad de monjes bajo una regla
 

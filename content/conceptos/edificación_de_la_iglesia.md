@@ -40,11 +40,11 @@ Royo Marín señala la necesidad de trabajar incansablemente en la edificación 
 
 ## Relaciones doctrinales
 
-La edificación de la Iglesia se conecta con los [[carismas]] (dones ordenados a la edificación), con la [[iglesia_cuerpo_místico]] (cuerpo que crece), con los [[sacramentos]] (medios de edificación), con el [[apostolado]] (cooperación a la edificación) y con la [[santidad]] (la Iglesia crece por la santidad de sus fieles).
+La edificación de la Iglesia se conecta con los [[carismas]] (dones ordenados a la edificación), con la [[cuerpo_místico|iglesia_cuerpo_místico]] (cuerpo que crece), con los [[sacramento|sacramentos]] (medios de edificación), con el [[apostolado]] (cooperación a la edificación) y con la [[santidad]] (la Iglesia crece por la santidad de sus fieles).
 
 ## Ver también
 
-[[iglesia_cuerpo_místico]], [[carismas]], [[apostolado]], [[sacramentos]], [[santidad]]
+[[cuerpo_místico|iglesia_cuerpo_místico]], [[carismas]], [[apostolado]], [[sacramento|sacramentos]], [[santidad]]
 
 ## Referencias
 

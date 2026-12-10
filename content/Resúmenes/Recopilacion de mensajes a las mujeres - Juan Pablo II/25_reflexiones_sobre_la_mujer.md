@@ -13,7 +13,7 @@ tags: ["resumen", "recopilacion de mensajes a las mujeres - juan pablo ii"]
 ## Conceptos básicos referenciados
 
 - [[dignidad_de_la_mujer]] — condición femenina y denuncia de las injusticias
-- [[Conferencia_de_Pekin]] — IV Conferencia Mundial sobre la Mujer (1995)
+- [[conferencia_de_pekín]] — IV Conferencia Mundial sobre la Mujer (1995)
 - [[plan_de_Dios]] — anuncio positivo para que madure una cultura respetuosa con la femineidad
 - [[genio_femenino]] — reflexiones del Papa sobre los dones de la mujer
 

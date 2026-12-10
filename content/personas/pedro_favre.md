@@ -13,7 +13,7 @@ description: "San Pedro Favre (1506-1546), jesuita, primer sacerdote de la Compa
 
 ## Contexto histórico
 
-Pedro Favre (Villaret, Saboya, 1506-Roma, 1546) fue uno de los primeros compañeros de san [[ignacio_de_loyola]] en París y el primer sacerdote ordenado de la Compañía de Jesús. Destacó como director espiritual, teólogo y artífice del diálogo en el contexto de la Reforma. Fue canonizado por [[papa_francisco]] en 2013.
+Pedro Favre (Villaret, Saboya, 1506-Roma, 1546) fue uno de los primeros compañeros de san [[san_ignacio_de_loyola|ignacio_de_loyola]] en París y el primer sacerdote ordenado de la Compañía de Jesús. Destacó como director espiritual, teólogo y artífice del diálogo en el contexto de la Reforma. Fue canonizado por [[papa_francisco]] en 2013.
 
 ## Aportación teológica y espiritual
 
@@ -37,7 +37,7 @@ En *El diario personal del papa Francisco*, la profesión de San Pedro Favre apa
 
 ## Ver también
 
-- [[ignacio_de_loyola]]
+- [[san_ignacio_de_loyola|ignacio_de_loyola]]
 - [[vida_espiritual]]
 - [[consolación_espiritual]]
 

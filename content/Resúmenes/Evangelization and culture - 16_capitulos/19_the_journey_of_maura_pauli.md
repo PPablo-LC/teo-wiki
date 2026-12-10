@@ -17,7 +17,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 - [[rosario]] — la devoción al Rosario heredada de su abuela
 - [[vía_crucis]] — las Estaciones de la Cruz en Cuaresma
 - [[vocación]] / [[vida_religiosa]] — vocaciones de un tío y una prima
-- [[crucifijo]] / [[cruz]] — la mirada al crucifijo como signo del amor de Jesús
+- [[cruz|crucifijo]] / [[cruz]] — la mirada al crucifijo como signo del amor de Jesús
 - [[amor_al_prójimo]] / [[gran_mandamiento]] — el mandamiento del amor
 - [[espíritu_santo]] — la acción del Espíritu Santo en la evangelización
 - [[evangelización]] — la evangelización de la cultura

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Abandono"
+aliases: ["abandono de Dios"]
 description: "El desamparo de Cristo en la cruz y, en la vida espiritual, la entrega confiada en las manos del Padre: dos sentidos que hay que distinguir sin separar."
 tags: ["cristología", "ascética", "confianza_en_dios", "pasión_de_cristo"]
 timestamp: 2026-12-01

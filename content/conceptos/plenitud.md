@@ -33,7 +33,7 @@ El VocTeoBib explica que la palabra *pléróma* tiene varios matices: contenido 
 
 ## Relaciones doctrinales
 
-[[cristo]], [[iglesia_cuerpo_místico]], [[encarnación]], [[gracia]], [[sabiduría]], [[cumplir]], [[presencia_de_dios]]
+[[cristo]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[encarnación]], [[gracia]], [[sabiduría]], [[cumplir]], [[presencia_de_dios]]
 
 ## Ver también
 

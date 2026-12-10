@@ -34,7 +34,7 @@ La fuente detalla su llamado: «Hollywood es mi Kolkata» y su misión de amar a
 
 ## Relaciones doctrinales
 
-Su historia se relaciona con la [[conversión]], la [[vocación]] artística y la [[divinización]]. Ilustra la lucha por la [[castidad]] y la [[integridad_moral]] en entornos hostiles, y el papel de la [[oración]] y los [[sacramentos]] en la vida de un laico comprometido.
+Su historia se relaciona con la [[conversión]], la [[vocación]] artística y la [[divinización]]. Ilustra la lucha por la [[castidad]] y la [[integridad_moral]] en entornos hostiles, y el papel de la [[oración]] y los [[sacramento|sacramentos]] en la vida de un laico comprometido.
 
 ## Ver también
 

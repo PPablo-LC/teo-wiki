@@ -17,7 +17,7 @@ tags: ["resumen", "iluminados por una gloria oculta - ejercicios espirituales 20
 - [[pasión_de_cristo]] — escena de desamparo y traición que, sin embargo, manifiesta la gloria.
 - [[gloria]] — «gloria oculta» perceptible ya en esta vida en los santos, los sacramentos y la gracia.
 - [[santos]] — pruebas de que la enfermedad y la degradación pueden servir a un propósito glorioso.
-- [[sacramentos]] — canales de la «gloria oculta» que iluminan la vida del creyente.
+- [[sacramento|sacramentos]] — canales de la «gloria oculta» que iluminan la vida del creyente.
 - [[eucaristía]] — la más espléndida y velada manifestación de la gloria oculta.
 - [[gracia]] — la fuerza que Dios concede a través del Cuerpo Místico de Cristo.
 - [[imagen_de_dios]] — nunca se pierde del todo en el ser humano, puede ser rescatada y hecha resplandeciente.
@@ -34,4 +34,4 @@ Agustín subraya que la gloria de la [[imagen_de_dios]] nunca puede perderse: es
 
 ## La gloria en los santos, los sacramentos y la Eucaristía
 
-La Iglesia manifiesta el resplandor de la «gloria oculta» en sus [[santos]], que se alzan como prueba de que incluso la enfermedad y la degradación pueden ser medios de la Providencia para un propósito glorioso, confiriendo fuerza a los débiles y haciéndolos radiantes. La Iglesia canaliza esta gloria en sus [[sacramentos]]: todo católico sabe qué luz puede irrumpir en el confesionario, la unción, la ordenación o una boda. La más espléndida y velada es la gloria de la Santa [[eucaristía]]: el sacerdote que ofrece la Misa conoce un asombro glorioso, como la gran música dijo de un instrumento en una luminosa comunicación de belleza, sanación y verdad: «la muerte no sería realmente una tragedia, pues lo mejor de lo que está en el centro de la vida humana ha sido visto y vivido».
+La Iglesia manifiesta el resplandor de la «gloria oculta» en sus [[santos]], que se alzan como prueba de que incluso la enfermedad y la degradación pueden ser medios de la Providencia para un propósito glorioso, confiriendo fuerza a los débiles y haciéndolos radiantes. La Iglesia canaliza esta gloria en sus [[sacramento|sacramentos]]: todo católico sabe qué luz puede irrumpir en el confesionario, la unción, la ordenación o una boda. La más espléndida y velada es la gloria de la Santa [[eucaristía]]: el sacerdote que ofrece la Misa conoce un asombro glorioso, como la gran música dijo de un instrumento en una luminosa comunicación de belleza, sanación y verdad: «la muerte no sería realmente una tragedia, pues lo mejor de lo que está en el centro de la vida humana ha sido visto y vivido».

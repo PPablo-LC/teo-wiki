@@ -12,7 +12,7 @@ tags: ["resumen", "pinocchio", "robo", "justicia", "desengaño"]
 
 ## Conceptos básicos referenciados en este capítulo
 
-- [[robo]] — El Zorro y el Gato roban las monedas sembradas.
+- [[hurto|robo]] — El Zorro y el Gato roban las monedas sembradas.
 - [[justicia]] — El proceso y la cárcel.
 - [[desengaño]] — Pinocho descubre que lo engañaron.
 - [[injusticia]] — El castigo desproporcionado que sufre.

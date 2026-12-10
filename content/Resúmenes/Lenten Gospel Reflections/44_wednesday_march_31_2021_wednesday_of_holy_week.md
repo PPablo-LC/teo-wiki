@@ -17,7 +17,7 @@ tags: ["resumen", "semana_santa", "pascua", "cordero_de_dios", "eucaristía", "s
 - [[sacrificio]] — el cordero definitivo
 - [[eucaristía]] — presencia sacramental del sacrificio en cada Misa
 - [[reconciliación]] — divinidad y humanidad reconciliadas
-- [[judas]] — las treinta monedas y la traición
+- [[judas_iscariote|Judas]] — las treinta monedas y la traición
 
 ## Contenido
 

@@ -76,7 +76,7 @@ Chaput precisa que la visión católica del ministerio es configuración, no lid
 
 ## Relaciones doctrinales
 
-La configuración con Cristo es el medio para alcanzar la [[perfección_cristiana]], presupone la [[gracia_santificante]] y las [[virtudes_infusas]], se realiza en el seno de la [[iglesia_cuerpo_místico]] y tiene por modelo a la [[virgen_maría]]. Se relaciona con la [[inhabitación_trinitaria]] en cuanto que la configuración nos hace templo de la Trinidad. Como respuesta activa al don divino, se vincula con la [[respuesta_a_la_comunicación_divina]], la [[santidad_inicial]], el [[crecimiento_en_la_santidad]], la [[cooperación_moral_al_don_de_dios]], la [[unión_con_cristo]], las [[virtudes_teologales]] y las [[virtudes_morales]].
+La configuración con Cristo es el medio para alcanzar la [[perfección_cristiana]], presupone la [[gracia_santificante]] y las [[virtudes_infusas]], se realiza en el seno de la [[cuerpo_místico|iglesia_cuerpo_místico]] y tiene por modelo a la [[virgen_maría]]. Se relaciona con la [[inhabitación_trinitaria]] en cuanto que la configuración nos hace templo de la Trinidad. Como respuesta activa al don divino, se vincula con la [[respuesta_a_la_comunicación_divina]], la [[santidad_inicial]], el [[crecimiento_en_la_santidad]], la [[cooperación_moral_al_don_de_dios]], la [[unión_con_cristo]], las [[virtudes_teologales]] y las [[virtudes_morales]].
 
 
 ## Analizado para
@@ -84,7 +84,7 @@ La configuración con Cristo es el medio para alcanzar la [[perfección_cristian
 - [[tim_barry_mortification_maketh_man]]
 
 ## Ver también
-[[perfección_cristiana]], [[gracia_santificante]], [[iglesia_cuerpo_místico]], [[virgen_maría]], [[teología_moral]], [[gracia]], [[unión_con_cristo]], [[respuesta_divina]]
+[[perfección_cristiana]], [[gracia_santificante]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[virgen_maría]], [[teología_moral]], [[gracia]], [[unión_con_cristo]], [[respuesta_divina]]
 
 ## Referencias
 

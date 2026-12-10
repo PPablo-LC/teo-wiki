@@ -18,7 +18,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[persona_humana]] — el yo humano revelado mediante el sexo
 - [[identidad_personal]] — la unicidad e irrepetibilidad del varón y de la mujer
 - [[fecundidad]] — la bendición de la fecundidad (Gén 1, 27-28)
-- [[pecado_y_muerte]] — el mysterium iniquitatis y la muerte
+- [[pecado_muerte|pecado y muerte]] — el mysterium iniquitatis y la muerte
 - [[arquetipo]] — el «conocimiento» como arquetipo de la corporeidad humana
 - [[varón_y_mujer]] — la dualidad del sexo y la comunión de personas
 - [[subjetividad]] — la específica profundidad del propio yo

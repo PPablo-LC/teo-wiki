@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Ciencia de Dios"
+aliases: ["presciencia"]
 description: "Atributo divino por el que Dios conoce perfectamente todo lo real y lo posible, pasado, presente y futuro, incluidos los actos libres."
 tags: ["teología", "atributos_divinos", "teología_natural"]
 timestamp: 2026-07-01

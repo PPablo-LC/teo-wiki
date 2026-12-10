@@ -13,7 +13,7 @@ tags: ["resumen", "para salvarte-p jorge loring sj"]
 ## Conceptos básicos referenciados en este capítulo
 
 - [[bautismo]] — sacramento que lava el pecado original, infunde la gracia santificante y nos hace miembros de la Iglesia
-- [[sacramentos]] — signos sensibles instituidos por Cristo para conferir la gracia que significan; son siete
+- [[sacramento|sacramentos]] — signos sensibles instituidos por Cristo para conferir la gracia que significan; son siete
 - [[confirmación]] — sacramento que con la unción del crisma concede el Espíritu Santo y el carácter de soldado de Cristo
 - [[orden_sacerdotal]] — sacramento que por la imposición de manos del Obispo hace sacerdotes, e imprime carácter
 - [[matrimonio]] — sacramento por el que los contrayentes se entregan mutua y definitivamente, uno con una para siempre

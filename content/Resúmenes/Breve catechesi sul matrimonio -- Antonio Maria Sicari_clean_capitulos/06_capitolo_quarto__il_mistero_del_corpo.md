@@ -13,7 +13,7 @@ tags: ["resumen", "breve catechesi sul matrimonio", "cuerpo", "sexualidad", "teo
 ## Conceptos básicos referenciados
 
 - [[cuerpo]] — el «símbolo real» de la persona, lugar donde el yo se revela y se hace presente
-- [[sacramento_del_cuerpo]] — el cuerpo como único sacramento del misterio de la creación
+- sacramento del cuerpo — el cuerpo como único sacramento del misterio de la creación
 - [[unidad_de_la_persona]] — el hombre no *tiene* cuerpo: *es* cuerpo
 - [[tortura]] — intento de alcanzar el espíritu a través del cuerpo
 - [[martirio]] — el cuerpo martirizado como testigo de la inmortalidad del alma

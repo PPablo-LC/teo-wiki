@@ -57,7 +57,7 @@ En la nave de la catedral —el espacio del pueblo de Dios—, el sacerdote «ap
 
 La superación del clericalismo requiere:
 - [[conversión|Conversión]] personal y comunitaria de los pastores
-- Reconocimiento del [[sacerdocio_común]] de los fieles y de su igual [[dignidad_humana|dignidad]] bautismal
+- Reconocimiento del [[sacerdocio_común]] de los fieles y de su igual dignidad bautismal
 - Ejercicio de la autoridad como servicio, no como poder
 - Transparencia y rendición de cuentas
 - Promoción de la [[sinodalidad]] como estilo de vida eclesial

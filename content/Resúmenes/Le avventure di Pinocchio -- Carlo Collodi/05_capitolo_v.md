@@ -12,7 +12,7 @@ tags: ["resumen", "pinocchio", "hambre", "necedad"]
 
 ## Conceptos básicos referenciados en este capítulo
 
-- [[pinocchio]] — La marioneta protagonista, hambrienta por haber huido de casa.
+- [[pinocho|pinocchio]] — La marioneta protagonista, hambrienta por haber huido de casa.
 - [[hambre]] — El hambre como consecuencia de la desobediencia.
 - [[necedad]] — La necedad de no haber escuchado al Grillo.
 

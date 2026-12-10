@@ -51,7 +51,7 @@ Camilo encarna la teología del «Cristo sufrido en los pobres»: «I poveri inf
 
 ## Relaciones doctrinales
 
-[[caridad]], [[cristo_en_los_pequeños]], [[conversión]], [[obras_de_caridad]], [[dignidad_de_la_persona_enferma]], [[cultura_de_la_muerte]], [[muerte_a_sí_mismo]], [[obras_de_misericordia]], [[misericordia]]
+[[caridad]], [[cristo_en_los_pequeños]], [[conversión]], [[obras_de_caridad]], [[dignidad_de_la_persona_enferma]], [[cultura_de_la_muerte]], [[muerte_a_si_mismo]], [[obras_de_misericordia]], [[misericordia]]
 
 ## Ver también
 

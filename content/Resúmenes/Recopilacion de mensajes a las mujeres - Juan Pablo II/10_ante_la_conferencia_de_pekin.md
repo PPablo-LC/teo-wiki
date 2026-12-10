@@ -12,7 +12,7 @@ tags: ["resumen", "recopilacion de mensajes a las mujeres - juan pablo ii"]
 
 ## Conceptos básicos referenciados
 
-- [[Conferencia_de_Pekin]] — IV Conferencia Mundial de la ONU sobre la Mujer (1995)
+- [[conferencia_de_pekín]] — IV Conferencia Mundial de la ONU sobre la Mujer (1995)
 - [[dignidad_de_la_mujer]] — dignidad, papel y derechos de la mujer como tema central
 - [[santa_sede]] — participación activa en las reuniones preparatorias
 
@@ -24,7 +24,7 @@ tags: ["resumen", "recopilacion de mensajes a las mujeres - juan pablo ii"]
 
 26 de mayo de 1995
 
-Este mensaje fue entregado a la señora Gertrude Mongella, Secretaria General de la [[Conferencia_de_Pekin]]. El Papa expresa su profundo aprecio por los esfuerzos encaminados a hacer de la Conferencia —cuyo tema es «Acción por la igualdad, el desarrollo y la paz»— una ocasión para reflexionar serena y objetivamente sobre las metas vitales que atañen a la dignidad, al papel y a los derechos de la mujer.
+Este mensaje fue entregado a la señora Gertrude Mongella, Secretaria General de la [[conferencia_de_pekín]]. El Papa expresa su profundo aprecio por los esfuerzos encaminados a hacer de la Conferencia —cuyo tema es «Acción por la igualdad, el desarrollo y la paz»— una ocasión para reflexionar serena y objetivamente sobre las metas vitales que atañen a la dignidad, al papel y a los derechos de la mujer.
 
 La Santa Sede ha participado activamente en las reuniones preparatorias y regionales, discutiendo tanto cuestiones locales como globales de particular interés para la mujer. La Delegación de la [[santa_sede]], compuesta en su mayor parte por mujeres, ha escuchado con gran interés las esperanzas, temores, preocupaciones y exigencias de mujeres de todo el mundo.
 

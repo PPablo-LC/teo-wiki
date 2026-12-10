@@ -12,8 +12,8 @@ tags: ["resumen", "evangelization_and_culture", "vocaciones", "fe"]
 
 ## Conceptos básicos referenciados
 
-- [[vocaciones]] — el llamado a la vida religiosa
-- [[sacramentos]] — la Eucaristía como fuente de encuentro
+- [[vocación|vocaciones]] — el llamado a la vida religiosa
+- [[sacramento|sacramentos]] — la Eucaristía como fuente de encuentro
 - [[evangelización]] — la urgencia de la evangelización según Alberione
 
 ## Contenido

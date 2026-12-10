@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Desarrollo de la doctrina"
+aliases: ["desarrollo de la doctrina"]
 description: "Crecimiento orgánico y homogéneo de la doctrina cristiana en la tradición, que profundiza y explicita lo ya contenido en la revelación sin invertirlo ni contradecirlo."
 tags: ["teología_dogmática", "teología_fundamental", "historia_de_la_teología", "magisterio"]
 timestamp: 2026-11-02
@@ -105,14 +106,14 @@ El libro muestra el desarrollo en acto en tres casos: el primado petrino («The 
 
 ## Relaciones doctrinales
 
-Se relaciona con [[tradición]], [[revelación]], [[magisterio]],
+Se relaciona con [[tradición]], [[revelación]], [[magisterio_de_la_iglesia|magisterio]],
 [[depósito_de_la_fe]], [[john_henry_newman|Newman]], [[dogma]], [[hermenéutica_de_la_continuidad]],
 [[amoris_laetitia]], [[humanae_vitae]], [[divorciados_vueltos_a_casar]],
 [[matrimonio]], [[eucaristía]].
 
 ## Ver también
 
-[[tradición]], [[revelación]], [[magisterio]], [[dogma]],
+[[tradición]], [[revelación]], [[magisterio_de_la_iglesia|magisterio]], [[dogma]],
 [[john_henry_newman]], [[amoris_laetitia]], [[humanae_vitae]],
 [[divorciados_vueltos_a_casar]]
 

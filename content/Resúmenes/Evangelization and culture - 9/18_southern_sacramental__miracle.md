@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 9"]
 ## Conceptos básicos referenciados
 
 - [[fe_y_belleza]] — nubes bíblicas e «incienso dulce de flora y combustible»: lo sacramental en lo sureño
-- [[milagros_de_jesús]] — «Miracle» de Heaney: los portadores del paralítico (Mc 2)
+- [[milagros_de_jesus]] — «Miracle» de Heaney: los portadores del paralítico (Mc 2)
 - [[poesía]] — dos poemas: original y traducción poética como lectura teológica
 
 ## Contenido

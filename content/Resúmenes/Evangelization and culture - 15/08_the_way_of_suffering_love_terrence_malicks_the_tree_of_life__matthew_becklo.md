@@ -18,7 +18,7 @@ tags: ["resumen", "evangelization and culture - 15"]
 - [[misterio_pascual]] — la cruz de Cristo cambia el significado de la vida humana y de la propia vida
 - [[encarnación]] — Jesús, el Amor encarnado, que sufre con nosotros
 - [[resurrección]] / [[nueva_creación]] — la reunión de los O'Brien en la nueva creación (Agnus Dei)
-- [[cruz]] / [[árbol_de_la_vida]] — la cruz como «nuestra respuesta última al sufrimiento, nuestra única esperanza, nuestro árbol de vida»
+- [[cruz]] / [[árbol|árbol de la vida]] — la cruz como «nuestra respuesta última al sufrimiento, nuestra única esperanza, nuestro árbol de vida»
 - [[muerte]] / [[esperanza_cristiana]] — el pecado, el sufrimiento y la muerte no tienen la última palabra
 - [[providencia]] — el sufrimiento envuelto por el amor y la sabiduría de Dios
 - [[oración]] — la película como «una forma de oración» (Ebert)

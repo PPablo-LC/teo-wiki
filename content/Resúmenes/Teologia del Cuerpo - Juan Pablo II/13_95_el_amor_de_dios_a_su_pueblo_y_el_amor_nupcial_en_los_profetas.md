@@ -21,7 +21,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[misterio]] — el misterio escondido casi en el corazón mismo de Dios
 - [[elección]] — la elección a la santidad y la adopción de hijos (Ef 1,4-5)
 - [[iglesia]] — la relación Cristo-Iglesia que reemplaza la de Dios-Israel
-- [[cuerpo_místico_de_cristo]] — la Iglesia como Cuerpo del que Cristo es Cabeza
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la Iglesia como Cuerpo del que Cristo es Cabeza
 - [[cristo_último_adán]] — la aplicación a Cristo de lo que en el AT se refiere a Yavé y al Siervo
 - [[nueva_alianza]] — la perspectiva cristológica y eclesiológica de la realización del misterio
 

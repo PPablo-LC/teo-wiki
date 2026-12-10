@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Pecado original
+aliases: ["pecado-original"]
 tags: ["dogmática"]
 
 timestamp: 2026-10-02

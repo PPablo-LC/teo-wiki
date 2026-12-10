@@ -69,7 +69,7 @@ Tomas aéreas y terrestres de 20 millones de hindúes reunidos en procesión (pr
 
 Demostración visual de asanas (Bhujangasana), con instructor corrigiendo posturas. Conexión entre ejercicio físico y práctica espiritual hindú.
 
-#### [[Pranayama]] (ejercicios respiratorios)
+#### [[pranayama]] (ejercicios respiratorios)
 
 Técnicas de respiración para absorber prana (energía cósmica) y llevarla a los chakras para despertar la [[kundalini]].
 

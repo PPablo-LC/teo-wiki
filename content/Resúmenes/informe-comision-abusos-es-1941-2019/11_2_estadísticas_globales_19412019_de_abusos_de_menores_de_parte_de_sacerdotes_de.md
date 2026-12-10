@@ -14,7 +14,7 @@ tags: ["resumen", "informe_1941_2019", "abuso_sexual", "estadísticas", "marcial
 
 - [[informe_1941_2019]] — Informe sobre el fenómeno del abuso sexual de menores en la Congregación
 - [[abuso_sexual_de_menores]] — Fenómeno estudiado en el informe
-- [[víctimas_de_abuso]] — Menores que sufrieron los abusos
+- [[víctimas_de_abusos|víctimas_de_abuso]] — Menores que sufrieron los abusos
 - [[marcial_maciel]] — Fundador, cuyo caso es emblemático en las estadísticas
 - [[cadenas_de_abuso]] — Repetición del abuso en víctimas que a su vez abusan
 - [[abuso_de_autoridad]] — Abusos cometidos mientras se ocupaban puestos de autoridad

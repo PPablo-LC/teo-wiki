@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Vigilia
+aliases: ["vigilias"]
 tags: ["ascética"]
 
 timestamp: 2026-05-22

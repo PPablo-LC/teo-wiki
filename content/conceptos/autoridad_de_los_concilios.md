@@ -31,11 +31,11 @@ El Denzinger recoge en D-164 la recepción de los concilios por el Decreto Gelas
 
 ## Relaciones doctrinales
 
-La autoridad de los concilios se relaciona con el [[primado_papal]], el [[magisterio]], la [[infalibilidad_papal]] y la [[tradición_apostólica]]. Los concilios ecuménicos expresan el magisterio extraordinario de la Iglesia.
+La autoridad de los concilios se relaciona con el [[primado_papal]], el [[magisterio_de_la_iglesia|magisterio]], la [[infalibilidad_papal]] y la [[tradición_apostólica]]. Los concilios ecuménicos expresan el magisterio extraordinario de la Iglesia.
 
 ## Ver también
 
-[[concilios_ecuménicos]], [[primado_papal]], [[magisterio]], [[infalibilidad_papal]], [[tradición_apostólica]], [[concilio_de_nicea_i]], [[concilio_de_constantinopla_i]], [[concilio_de_éfeso]], [[concilio_de_calcedonia]]
+[[concilios_ecuménicos]], [[primado_papal]], [[magisterio_de_la_iglesia|magisterio]], [[infalibilidad_papal]], [[tradición_apostólica]], [[concilio_de_nicea_i]], [[concilio_de_constantinopla_i]], [[concilio_de_éfeso]], [[concilio_de_calcedonia]]
 
 ## Referencias
 

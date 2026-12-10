@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Sindicatos
+aliases: ["sindicato"]
 tags: ["doctrina_social"]
 
 timestamp: 2026-06-17

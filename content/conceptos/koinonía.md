@@ -44,7 +44,7 @@ Se relaciona con [[comunión]], [[comunión_de_los_santos]], [[cuerpo_místico]]
 
 ## Ver también
 
-[[comunión]], [[comunión_de_los_santos]], [[fraternidad]], [[iglesia_cuerpo_místico]]
+[[comunión]], [[comunión_de_los_santos]], [[fraternidad]], [[cuerpo_místico|iglesia_cuerpo_místico]]
 
 ## Referencias
 

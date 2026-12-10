@@ -117,7 +117,7 @@ El libro trata la concupiscencia como el terreno donde se libra el combate: «la
 
 ## Relaciones doctrinales
 
-La concupiscencia es consecuencia del [[pecado_original]] y pérdida del don preternatural de la [[integridad]]. Se relaciona con la [[tentación]], la [[mortificación]], la [[ascética]] y la [[lucha_espiritual]]. La [[gracia_actual]] y los [[sacramentos]] son los medios para vencerla.
+La concupiscencia es consecuencia del [[pecado_original]] y pérdida del don preternatural de la [[integridad]]. Se relaciona con la [[tentación]], la [[mortificación]], la [[ascética]] y la [[lucha_espiritual]]. La [[gracia_actual]] y los [[sacramento|sacramentos]] son los medios para vencerla.
 
 ## Analizado para
 

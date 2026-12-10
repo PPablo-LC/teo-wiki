@@ -19,7 +19,7 @@ tags: ["resumen", "desarrollo_doctrinal", "newman", "liberalismo_religioso", "do
 - [[infalibilidad_papal]] — la definición de 1870 y su recepción (Döllinger, Fessler)
 - [[mariología]] — la Inmaculada Concepción como prueba esgrimida por Pusey
 - [[herejía]] — la corrupción doctrinal desde el NT y los Padres
-- [[razón_y_fe]] — el reto historicista y la hipótesis del historiador
+- [[fe_y_razón|razón_y_fe]] — el reto historicista y la hipótesis del historiador
 
 ## Planteamiento: el «desarrollo» como chistera de mago
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Profesión religiosa
+aliases: ["profesión_perpetua"]
 tags: ["derecho_canónico", "vida_consagrada"]
 timestamp: 2026-06-28
 description: "La profesión religiosa es el acto por el cual el fiel emite los votos de castidad, pobreza y obediencia y es incorporado a un instituto de vida consagrada."

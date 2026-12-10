@@ -13,9 +13,9 @@ tags: ["resumen", "evangelization and culture - 11"]
 ## Conceptos básicos referenciados en este capítulo
 
 - [[causa_final]] — el telos constituye la naturaleza
-- [[gracia_y_naturaleza]] — gratia praesupponit naturam
+- [[naturaleza_y_gracia]] — gratia praesupponit naturam
 - [[cielo]] — estado de ser, no lugar
-- [[deificación]] — participación de la naturaleza divina (2 Pe 1,4)
+- [[divinización|deificación]] — participación de la naturaleza divina (2 Pe 1,4)
 - [[esperanza]] — virtud entre desesperación y presunción
 - [[comunión_de_los_santos]] — dimensión comunitaria del cielo
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Hijo
+aliases: ["hijos"]
 tags: ["dogmática_(cristología", "trinidad)"]
 
 timestamp: 2026-06-02

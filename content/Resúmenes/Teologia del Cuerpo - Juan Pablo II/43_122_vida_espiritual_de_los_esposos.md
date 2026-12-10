@@ -14,7 +14,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 
 - [[ley_divina]] — las exigencias imprescriptibles de la ley divina
 - [[salvación]] — la Iglesia anuncia la salvación
-- [[sacramentos]] — los sacramentos abren los caminos de la gracia
+- [[sacramento|sacramentos]] — los sacramentos abren los caminos de la gracia
 - [[gracia]] — la gracia que hace del hombre una nueva criatura
 - [[nueva criatura]] — el hombre capaz de corresponder en el amor a su Creador y Salvador
 - [[bautismo]] — la vocación cristiana iniciada en el bautismo
@@ -39,7 +39,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 
 ### La vocación cristiana de los esposos
 
-Refiriéndose a la doctrina contenida en la Encíclica «Humanæ vitae», se trata de delinear ulteriormente la vida espiritual de los esposos. Estas son las grandes palabras de la Encíclica: «La Iglesia, al mismo tiempo que enseña las exigencias imprescriptibles de la [[ley_divina]], anuncia la [[salvación]] y abre con los [[sacramentos]] los caminos de la [[gracia]], la cual hace del hombre una nueva criatura, capaz de corresponder en el amor y en la verdadera libertad al designio de su Creador y Salvador y de encontrar suave el yugo de Cristo».
+Refiriéndose a la doctrina contenida en la Encíclica «Humanæ vitae», se trata de delinear ulteriormente la vida espiritual de los esposos. Estas son las grandes palabras de la Encíclica: «La Iglesia, al mismo tiempo que enseña las exigencias imprescriptibles de la [[ley_divina]], anuncia la [[salvación]] y abre con los [[sacramento|sacramentos]] los caminos de la [[gracia]], la cual hace del hombre una nueva criatura, capaz de corresponder en el amor y en la verdadera libertad al designio de su Creador y Salvador y de encontrar suave el yugo de Cristo».
 
 «Los esposos cristianos, pues, dóciles a su voz, deben recordar que su vocación cristiana, iniciada en el [[bautismo]], se ha especificado y fortalecido ulteriormente con el sacramento del [[matrimonio_sacramento|matrimonio]]. Por lo mismo, los cónyuges son corroborados y como consagrados para cumplir fielmente los propios deberes, para realizar su vocación hasta la perfección y para dar testimonio propio de ellos delante del mundo. A ellos ha confiado el Señor la misión de hacer visible ante los hombres la [[santidad]] y la suavidad de la ley que une el amor mutuo de los esposos con su cooperación al amor de Dios, autor de la vida humana» (Humanæ vitae, 25).
 

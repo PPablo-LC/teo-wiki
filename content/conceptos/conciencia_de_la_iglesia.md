@@ -45,11 +45,11 @@ La *Redemptor Hominis* distingue diversos niveles de la conciencia de la Iglesia
 
 ## Relaciones doctrinales
 
-La conciencia de la Iglesia se vincula con [[iglesia]], [[misterio]], [[sacramento]], [[pueblo_de_dios]], [[iglesia_cuerpo_místico]], [[concilio_vaticano_ii]], [[lumen_gentium]], [[colegialidad_episcopal]], [[diálogo_de_la_salvación]], [[sentido_eclesial]], [[misión_de_la_iglesia]], [[magisterio_de_la_iglesia]].
+La conciencia de la Iglesia se vincula con [[iglesia]], [[misterio]], [[sacramento]], [[pueblo_de_dios]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[concilio_vaticano_ii]], [[lumen_gentium]], [[colegialidad_episcopal]], [[diálogo_de_la_salvación]], [[sentido_eclesial]], [[misión_de_la_iglesia]], [[magisterio_de_la_iglesia]].
 
 ## Ver también
 
-[[iglesia]], [[pueblo_de_dios]], [[iglesia_cuerpo_místico]], [[iglesia_como_sacramento_universal_de_salvación]], [[subsistit_in]], [[concilio_vaticano_ii]]
+[[iglesia]], [[pueblo_de_dios]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[iglesia_como_sacramento_universal_de_salvación]], [[subsistit_in]], [[concilio_vaticano_ii]]
 
 ## Referencias
 

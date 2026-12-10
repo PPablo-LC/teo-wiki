@@ -15,7 +15,7 @@ tags: ["resumen", "león xiv-viaje españa-2026"]
 - [[liturgia_de_las_horas]] — oración de la Hora Media (Hora sexta) con la que el Papa inicia su visita en la Catedral de Barcelona
 - [[oficio_divino]] — «la voz de la misma Esposa que habla al Esposo» y «la oración de Cristo, con su Cuerpo, al Padre» (*Sacrosanctum Concilium*, 84)
 - [[sacrosanctum_concilium]] — Constitución del Concilio Vaticano II sobre la sagrada liturgia, citada en la definición del Oficio divino
-- [[iglesia_cuerpo_místico]] — todos «hemos sido bautizados en un mismo Espíritu, para formar un solo cuerpo» (*1 Co* 12,13)
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — todos «hemos sido bautizados en un mismo Espíritu, para formar un solo cuerpo» (*1 Co* 12,13)
 - [[esposa]] — primera imagen: la Iglesia, y esta asamblea, como Esposa amada
 - [[cabeza_de_la_iglesia]] — Cristo, Esposo que amó primero y Cabeza a la que estamos unidos como miembros
 - [[comunión_de_los_santos]] — la «comunidad de los santos» (cf. *1 Co* 1,2) representada por la asamblea de Barcelona

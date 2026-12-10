@@ -43,7 +43,7 @@ La colecta actual —los dones que traemos— es el equivalente del pan y el vin
 
 ## Relaciones doctrinales
 
-[[misa]], [[eucaristía]], [[sacrificio_de_la_misa]], [[cuerpo_místico_de_cristo]], [[buen_ladrón]], [[cruz]], [[penitencia]], [[fe]], [[ofrenda]], [[siete_palabras_de_cristo]]
+[[misa]], [[eucaristía]], [[sacrificio_de_la_misa]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[buen_ladrón]], [[cruz]], [[penitencia]], [[fe]], [[ofrenda]], [[siete_palabras_de_cristo]]
 
 ## Ver también
 

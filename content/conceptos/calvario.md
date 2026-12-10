@@ -39,7 +39,7 @@ La tesis de toda la obra es la identidad de los dos: «Calvary is one with the M
 
 Sobre el Calvario se alza la Misa «renewed, re-enacted, re-presented». El prólogo lo describe con una imagen litúrgica: el Calvario es la catedral del Sumo Sacerdote, la roca es el altar, el sol enrojecido la lámpara del santuario, María y Juan los altares laterales, su Cuerpo la Hostia y su Sangre el vino. Las siete Palabras pronunciadas allí son las siete «notas divinas» que estructuran el Ordinario de la Misa (véase [[siete_palabras_de_cristo]]).
 
-El Calvario se prolonga también en los fieles. El Señor, que ya no puede sufrir en su cuerpo físico, sufre en su [[cuerpo_místico_de_cristo]], la Iglesia: «the Church collects them, harvests them, unifies them, coalesces them, masses them» y une las pequeñas oblaciones al Gran Sacrificio. «As long as sin remains on earth, still will the Cross remain» (CAM, prólogo y caps. 2, 4, 7). En la conclusión del libro, el Sacerdote ha dejado la cruz pero nos ha dejado el altar: «On the Cross He suffered in His physical Body; on the altar He suffers in the Mystical Body which we are» (CAM, cap. 7).
+El Calvario se prolonga también en los fieles. El Señor, que ya no puede sufrir en su cuerpo físico, sufre en su [[cuerpo_místico|cuerpo_místico_de_cristo]], la Iglesia: «the Church collects them, harvests them, unifies them, coalesces them, masses them» y une las pequeñas oblaciones al Gran Sacrificio. «As long as sin remains on earth, still will the Cross remain» (CAM, prólogo y caps. 2, 4, 7). En la conclusión del libro, el Sacerdote ha dejado la cruz pero nos ha dejado el altar: «On the Cross He suffered in His physical Body; on the altar He suffers in the Mystical Body which we are» (CAM, cap. 7).
 
 > «So every soul is a Calvary / And every sin a rood» (poema citado en CAM, prólogo).
 
@@ -55,7 +55,7 @@ Sheen resume allí la misma identidad: «la Misa es el sacrificio del Cuerpo mí
 
 ## Relaciones doctrinales
 
-[[sacrificio_de_la_cruz]], [[sacrificio_de_la_misa]], [[misa]], [[eucaristía]], [[cruz]], [[muerte_de_cristo]], [[redención]], [[sacerdocio_de_cristo]], [[cuerpo_místico_de_cristo]], [[siete_palabras_de_cristo]], [[buen_ladrón]]
+[[sacrificio_de_la_cruz]], [[sacrificio_de_la_misa]], [[misa]], [[eucaristía]], [[cruz]], [[muerte_de_cristo]], [[redención]], [[sacerdocio_de_cristo]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[siete_palabras_de_cristo]], [[buen_ladrón]]
 
 ## Ver también
 

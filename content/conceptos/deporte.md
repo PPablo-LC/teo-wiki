@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Deporte"
+aliases: ["deportes"]
 description: "El deporte como juego, competencia y esfuerzo intelectual; escuela de virtud y camino a Dios, con el peligro de convertirse en ídolo."
 tags: ["cultura", "virtud", "juego"]
 timestamp: 2026-09-08

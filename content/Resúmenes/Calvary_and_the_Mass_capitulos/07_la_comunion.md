@@ -16,7 +16,7 @@ tags: ["resumen", "liturgia", "eucaristía", "comunión", "caridad", "fulton_she
 - [[sagrado_corazón]] — sed de almas del Corazón de Cristo
 - [[oveja_perdida]] — Lc 15,3-7: Dios no se contenta con las noventa y nueve
 - [[divinización]] · [[filiación_divina]] · [[gracia]] — el intercambio: nuestra humanidad por su divinidad
-- [[eucaristía]] · [[cuerpo_místico_de_cristo]] — unidad de todos en el Cuerpo y la Sangre de Cristo
+- [[eucaristía]] · [[cuerpo_místico|cuerpo_místico_de_cristo]] — unidad de todos en el Cuerpo y la Sangre de Cristo
 - [[sacrificio_de_la_misa]] · [[transubstanciación]] · [[felix_culpa]] — no hay Comunión sin Consagración
 - [[caridad]] · [[mortificación]] · [[pecado]] · [[cruz]]
 

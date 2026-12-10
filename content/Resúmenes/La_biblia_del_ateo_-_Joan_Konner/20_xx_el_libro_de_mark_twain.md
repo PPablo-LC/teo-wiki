@@ -5,7 +5,7 @@ fuente: La_biblia_del_ateo_-_Joan_Konner
 capítulo: 20
 timestamp: 2026-08-03
 description: "Resumen del capítulo XX: citas de Mark Twain sobre fe, religión, Iglesia e inmortalidad"
-tags: ["resumen", "fe", "hipocresía_religiosa", "iglesia_institucional", "inmortalidad_del_alma"]
+tags: ["resumen", "fe", "hipocresía", "iglesia_institucional", "inmortalidad_del_alma"]
 ---
 
 # XX — El Libro de Mark (Twain)
@@ -13,7 +13,7 @@ tags: ["resumen", "fe", "hipocresía_religiosa", "iglesia_institucional", "inmor
 ## Conceptos básicos referenciados en este capítulo
 
 - [[fe]] — La fe como creer en lo que se sabe que no es así.
-- [[hipocresía_religiosa]] — La religión como serie de creencias de segunda mano.
+- [[hipocresía]] — La religión como serie de creencias de segunda mano.
 - [[iglesia_institucional]] — La Iglesia como institución que intenta reformar a los demás.
 - [[inmortalidad_del_alma]] — La inmortalidad como creencia compartida por mucha gente, también por los que creían que la Tierra era plana.
 

@@ -24,7 +24,7 @@ El apostolado se realiza espontáneamente cuando el fiel procura ordenar las pro
 
 El apostolado se realiza espontáneamente cuando el fiel procura ordenar las propias actividades buscando ante todo la unión con Cristo (Ele_Xto_Stos, Cap. III, §6).
 
-El clero lo realiza a través del ministerio de la palabra y de los [[sacramentos]]; los religiosos, con su oración y su testimonio escatológico; los fieles laicos, a través de la vida cristiana, la palabra, el servicio fraterno, etc. Tarea específica de los laicos es la animación cristiana del orden temporal (Ele_Xto_Stos, Cap. III, §6).
+El clero lo realiza a través del ministerio de la palabra y de los [[sacramento|sacramentos]]; los religiosos, con su oración y su testimonio escatológico; los fieles laicos, a través de la vida cristiana, la palabra, el servicio fraterno, etc. Tarea específica de los laicos es la animación cristiana del orden temporal (Ele_Xto_Stos, Cap. III, §6).
 
 ## Distinciones importantes
 

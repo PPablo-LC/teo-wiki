@@ -23,7 +23,7 @@ elevado a expresión sintética de toda la fe cristológica.
   [[corazón_de_cristo]]) es objeto directo de culto: latría, porque se
   dirige a la Persona del Verbo; el Corazón herido de la cruz (Jn 19,34) es
   el signo del amor «hasta el fin» (Jn 13,1).
-- **Historia**: las apariciones a [[santa_margarita_maría_alacoque]] (1673-
+- **Historia**: las apariciones a [[santa_margarita_maria_alacoque]] (1673-
   1675, Paray-le-Monial) y la misión de [[san_claude_de_la_colombière]]
   fijan la forma moderna: fiesta, primera devoción de los viernes, hora
   santa; León XIII consagra el género humano al Sagrado Corazón (1899);
@@ -55,13 +55,13 @@ En el capítulo siguiente, la lanzada se lee con tres figuras bíblicas: la **pu
 ## Relaciones doctrinales
 
 [[corazón_de_cristo]], [[encarnación]], [[eucaristía]], [[sagrada_hostia]],
-[[santa_margarita_maría_alacoque]], [[misericordia_divina]], [[reparación]],
+[[santa_margarita_maria_alacoque]], [[misericordia_divina]], [[reparación]],
 [[devoción_mariana|devoción mariana]], [[inmaculado_corazón_de_maría]]
 
 ## Ver también
 
 [[corazón_de_cristo]], [[encarnación]], [[eucaristía]],
-[[santa_margarita_maría_alacoque]], [[misericordia_divina]], [[reparación]],
+[[santa_margarita_maria_alacoque]], [[misericordia_divina]], [[reparación]],
 [[inmaculado_corazón_de_maría]]
 
 ## Referencias

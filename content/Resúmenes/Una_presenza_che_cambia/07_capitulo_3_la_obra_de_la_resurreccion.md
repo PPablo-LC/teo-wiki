@@ -17,7 +17,7 @@ tags: ["resumen", "resurrección", "punto_de_fuga", "ofrenda", "pueblo_de_Dios"]
 - [[ofrenda]] — forma suprema de la pregunta del yo
 - [[experiencia]] — superación de la experiencia naturalista
 - [[ascensión]] — posesión permanente y total de la realidad
-- [[pueblo_de_Dios]] — evidencia histórica del Resucitado
+- [[pueblo_de_dios]] — evidencia histórica del Resucitado
 - [[perdón]] — lo que el hombre menos quiere y más lo agarra
 
 ## Madurez consciente y responsable

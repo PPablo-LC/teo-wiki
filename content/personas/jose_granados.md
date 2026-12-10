@@ -32,12 +32,12 @@ Robert Mixa reseña su *Introduction to Sacramental Theology* en la sección Sta
 
 ## Relaciones doctrinales
 
-[[eucaristía]], [[sacramentos]], [[teología_del_cuerpo]], [[naturaleza_y_gracia]], [[lex_orandi_lex_credendi]], [[nueva_evangelización]]
+[[eucaristía]], [[sacramento|sacramentos]], [[teología_del_cuerpo]], [[naturaleza_y_gracia]], [[lex_orandi_lex_credendi]], [[nueva_evangelización]]
 
 ## Ver también
 
 - [[eucaristía]]
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
 - [[teología_del_cuerpo]]
 - [[evangelization_and_culture_issue_13_eucharist]]
 

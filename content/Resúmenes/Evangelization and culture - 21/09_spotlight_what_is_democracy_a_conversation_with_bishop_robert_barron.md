@@ -17,7 +17,7 @@ tags: ["resumen", "evangelization and culture - 21"]
 - [[bien_común]] — fin del gobierno que los fundadores priorizaron sobre la definición de la felicidad última
 - [[justicia]] — virtud que la democracia debe promover y que requiere controles y equilibrios
 - [[dignidad_humana]] — base de la igualdad y los derechos democráticos, de raíz bíblica
-- [[ley_moral_natural]] — principios permanentes incorporados en los documentos fundacionales
+- [[ley_natural|ley_moral_natural]] — principios permanentes incorporados en los documentos fundacionales
 - [[iglesia_y_estado]] — la religión y las instituciones mediadoras proporcionan la visión del bien que el gobierno no define
 - [[subsidiariedad]] — principio que se refleja en la estructura federal de gobierno
 

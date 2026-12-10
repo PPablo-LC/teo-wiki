@@ -21,7 +21,7 @@ tags: ["resumen", "dare la vita per lopera di un altro capitoli"]
 - [[misericordia_de_dios]] — la posición del Misterio ante cualquier debilidad; el Redentor
 - [[amistad_cristiana]] — la moralidad nace como amistad con Dios; de ella nace un pueblo
 - [[moralidad]] — como adhesión amorosa a una Presencia: el «sí» de Pedro
-- [[sacramentos]] — forma suprema de la mendicanza: la domanda iluminada por Cristo
+- [[sacramento|sacramentos]] — forma suprema de la mendicanza: la domanda iluminada por Cristo
 - [[teología_de_la_historia]] — la gloria humana de Cristo como sentido de la historia
 - [[patriotismo]] — el amor a la patria como implicación de la pietas cristiana, en función del bien de toda la humanidad
 

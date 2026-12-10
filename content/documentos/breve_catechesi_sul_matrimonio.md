@@ -35,10 +35,7 @@ ahí que la moralidad conyugal no pueda fundarse sino en el «asombro» ante el
 don y en la «ley de la gradualidad», que preserva a la vez la integridad de la
 norma y la dignidad de la persona.
 
-Está dirigido a «todos los esposos que he bendecido davanti all'altare di
-Cristo» (dedicatoria) y se declara «un camino de educación al amor,
-dedicato soprattutto alle giovani coppie che si preparano a celebrare il
-sacramento del loro matrimonio» (cap. I, §1).
+Está dirigido a «A tutti gli sposi che ho benedetto davanti all'altare di Cristo» (dedicatoria) y se declara «un cammino di educazione all'amore, che è dedicato soprattutto alle giovani coppie che si preparano a celebrare il sacramento del loro matrimonio» (cap. I, §1).
 
 ## Desarrollo doctrinal
 
@@ -99,7 +96,7 @@ sacramento del loro matrimonio» (cap. I, §1).
   storia sacra»; la contradicción es que el amor, «essenzialmente libero,
   gratuito», no puede ser mandado. Todo el Antiguo Testamento está atravesado
   por esa tensión, que se resuelve con el don de la «nuova Alleanza» (Ez 35,25).
-- **Los profetas «educan el amor» a través de su experiencia conyugal.** Osea
+- **Los profetas educan el amor a través de su experiencia conyugal.** Osea
   («Riprendi con te la prostituta e amala», Os 3,1-5), Jeremías (el celibato
   como compassión con el Señor que es «Sposo senza sposa»), Ezequiel (la
   «delizia dei miei occhi» que muere) y Malaquía («Non fece egli un solo
@@ -119,12 +116,11 @@ sacramento del loro matrimonio» (cap. I, §1).
   prima di essere un dovere; è un dono prima di essere un compito». El
   «desiderio» de indissolubilidad es el test de madurez de los novios; y donde
   la vida la convierte en dificultad, la carità de la Iglesia hacia las
-  parejas en crisis es «la carità de la verdad», no la condescendencia.
+  parejas en crisis es «la carità della verità», no la condescendencia.
 - **La familia es «iglesia doméstica» y «sueño trinitario».** La unidad
   familiar «è un dono che viene dall'alto»; la dificultad de conciliar unidad
   y diversidad es, en la familia-sacramento, el sueño trinitario. De aquí se
-  sigue la «gerarchía nell'unità»: «non l'abolizione della gerarchia nei
-  rapporti può salvare la famiglia terrena, ma la sua sostanza d'amore»
+  sigue la «gerarchía nell'unità»: «Non l'abolizione della gerarchia nei rapporti [...] ma la sua sostanza d'amore»
   ([[iglesia_doméstica]], [[familia]]).
 - **El cuerpo es «il símbolo reale» de la persona.** «L'uomo non *ha* corpo»
   como se posee un objeto; el cuerpo es donde el «io» se revela, se expresa y
@@ -169,28 +165,25 @@ sacramento del loro matrimonio» (cap. I, §1).
   possibili», giudicando la **responsabilidad** según la qualità del cammino
   percorso, senza mai alterar la **verità oggettiva** della norma
   ([[ley_de_la_gradualidad]]).
-- **La procreazione artificiale «non è donazione, è produzione».** «La
-  struttura della fecondazione in vitro non è una struttura di *donazione*,
-  ma di *produzione*»: non è la coppia che, amandosi, si apre alla vita, ma
+- **La procreazione artificiale no es donación, sino producción.** «la struttura della fecondazione in vitro non è una struttura di *donazione*, ma di *produzione*»: non è la coppia che, amandosi, si apre alla vita, ma
   «una equipe medico-biológica». Y de ahí brota la paradoja final: «non saranno
   il padre e la madre a generare i loro figli, ma saranno i figli a generare il
   loro padre e la madre» ([[fecundación_artificial]], [[procreación]]).
 - **Siete «verità» del itinerario espiritual de los cónyuges** (cap. VI):
   el hombre es solo; el besoin d'amour testifica que la existencia se hace en
   la comunión; el pecado es la radical impotencia para el don; el amor
-  conyugal debe ser redimido por un «amor verginale»; el amor se cumple en
+  conyugal debe ser redimido por un «amore verginale»; el amor se cumple en
   el sacramento; al matrimonio-sacramento se llega por vocación, no por
   instinto; y el carisma de la virginidad custodia en la Iglesia el sentido
   de todo amor ([[vocación]], [[celibato]], [[memores_domini]]).
-- **La virginidad, «la primera parola después de la fe».** «La verginità non
+- **La virginidad, «la prima parola che andrebbe pronunciata dopo la parola fede».** «La verginità non
   è una rinuncia al mondo fatta in nome di Cristo, è scegliere Cristo per il
   mondo». La más bella presentación es la parábola de Claudel: Violaine,
   «tabernacolo infranto», que es «la vera sposa e la vera madre»
   ([[virginidad_consagrada]]).
 - **El diálogo final con Giussani**: la pertenencia como estructura del yo;
   el «stupore» como única vía pedagógica; la libertad y la pertenencia no
-  son contradictorias; la moral «cuando toca los fundamentos [...] es la
-  estética de lo que es *dato*»; la castidad prematrimonial sin concesiones;
+  son contradictorias; la moral «quando tocca i fondamenti dell'esistenza, è l'estetica di ciò che è *dato*»; la castidad prematrimonial sin concesiones;
   el matrimonio como «la prima realtà» del design de Dios que, en Cristo,
   pasa a ser «segno, sacramento»; la familia-nascondiglio frente a la
   familia-missionaria; el perdón como «ridare il destino»
@@ -219,7 +212,7 @@ sacramento del loro matrimonio» (cap. I, §1).
   (Giussani).
 - «Le vocazioni non sono tre, anzi la vocazione è unica, quella cristiana con
   due diverse flessioni» (Giussani).
-- «Perdono vuol dire ridare la possibilità di vivere, ridare il destino»
+- «Perdonare vuol dire ridare la possibilità di vivere, ridare il destino»
   (Giussani).
 - «no alla gradualità della legge, sì alla legge della gradualità» (Sicari).
 - «quando due sono uno, allora diventano tre» (Maurice Blondel).
@@ -242,8 +235,7 @@ sacramento del loro matrimonio» (cap. I, §1).
 - **Métodos naturales y anticoncepción.** «Metodi naturali» = abstinencia
   durante los tiempos fértiles, con el ritmo del cuerpo femenino; métodos
   anticonceptivos = intercepción artificial de la fecundación. La diferencia
-  no es de eficacia sino de «artificialidad»: el método natural «esige la
-  corresponsabilità di ambedue i coniugi».
+  no es de eficacia sino de «artificialità»: el método natural «esigono la corresponsabilità di ambedue i coniugi».
 - **Gradualidad de la ley y gradualidad de la ley.** Dos tesis
   complementarias y no intercambiables: la primera protege la **igualdad** de
   todos ante la norma; la segunda protege la **persona** concreta en su
@@ -254,14 +246,14 @@ sacramento del loro matrimonio» (cap. I, §1).
 La obra se sitúa en el horizonte de la [[teología_nupcial]] y del
 [[sacramento_del_matrimonio]], y bebe directamente de la [[teología_del_cuerpo]]
 de Juan Pablo II: la corporalidad como «lenguaje», la «donación mutua», la
-vocación de los cónyuges a «custodiar el misterio» y la intrínseca dignidad de
-la persona humana ([[dignidad_del_cuerpo]], [[donación_mutua]]). Su capítulo
+vocación de los cónyuges a custodiar el misterio y la intrínseca dignidad de
+la persona humana ([[dignidad_del_cuerpo]], [[donacion_mutua]]). Su capítulo
 histórico es una lectura del [[nueva_alianza]] a través de los profetas
 nupciales, y su capítulo quinto se articula con [[paternidad_responsable]],
 [[aborto]], [[anticoncepción]] y [[procreación]] a la luz de *Humanae vitae*
 ([[humanae_vitae]]) y de *Il dono della vita*. La sección sobre la
-«cosificación» del cuerpo y el placer enlaza con [[pornografía]] y con la
-crítica del «mito pagano de la fusión». La vía de la [[ternura]] y la
+cosificación del cuerpo y el placer enlaza con [[pornografía]] y con la
+crítica del «mito pagano della fusione». La vía de la [[ternura]] y la
 [[castidad_prematrimonial]] reenvían a la pedagogía del amor de
 [[educación_a_la_castidad]] y a la mística del [[amor_puro]]. El diálogo final
 con Giussani prolonga esta línea de la [[pertenencia]] y del

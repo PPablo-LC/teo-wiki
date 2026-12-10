@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Devociones marianas
+aliases: ["devoción a María", "devocion_a_maria", "devoción_a_maría"]
 tags: ["espiritualidad", "mariología"]
 
 timestamp: 2026-05-26

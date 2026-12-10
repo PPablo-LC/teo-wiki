@@ -41,7 +41,7 @@ La obra se organiza en seis secciones:
 - **Contemplación y vida mística**: [[contemplación]], [[contemplación_infusa]], [[matrimonio_espiritual]], [[unión_transformante]], [[vía_purgativa]]
 - **Virtudes y ascética**: [[humildad]], [[obediencia]], [[mortificación]], [[paciencia]], [[pobreza_de_espíritu]], [[desapego]]
 - **Oración y vida de oración**: [[oración]], [[oración_contemplativa]], [[presencia_de_dios]], [[silencio_interior]], [[paz_interior]]
-- **Amor de Dios y caridad**: [[amor_de_dios]], [[caridad]], [[acto_de_caridad]], [[voluntad_de_dios]]
+- **Amor de Dios y caridad**: [[amor_de_dios]], [[caridad]], acto de caridad, [[voluntad_de_dios]]
 - **Espiritualidad práctica**: [[dirección_espiritual]], [[examen_de_conciencia]], [[devoción]], [[perseverancia]], [[sequedad_espiritual]]
 
 ## Relación con otras obras de San Juan de la Cruz

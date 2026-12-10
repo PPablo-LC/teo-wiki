@@ -69,11 +69,11 @@ El capítulo 4 de la Regla es el más denso de los primeros capítulos doctrinal
 
 ## Relaciones doctrinales
 
-Se relaciona con el [[mandamiento_del_amor_al_projimo]], el [[decálogo]], la [[humildad]], la [[obediencia]], la [[ayuno]], la [[penitencia]], la [[hospitalidad]], la [[misericordia]], el [[infierno]], la [[vida_eterna]] y la [[reconciliación]].
+Se relaciona con el [[mandamiento_del_amor|mandamiento del amor al prójimo]], el [[decálogo]], la [[humildad]], la [[obediencia]], la [[ayuno]], la [[penitencia]], la [[hospitalidad]], la [[misericordia]], el [[infierno]], la [[vida_eterna]] y la [[reconciliación]].
 
 ## Ver también
 
-[[mandamiento_del_amor_al_projimo]], [[decálogo]], [[humildad]], [[obediencia]], [[ayuno]], [[penitencia]], [[hospitalidad]], [[misericordia]], [[vida_eterna]], [[reconciliación]]
+[[mandamiento_del_amor|mandamiento del amor al prójimo]], [[decálogo]], [[humildad]], [[obediencia]], [[ayuno]], [[penitencia]], [[hospitalidad]], [[misericordia]], [[vida_eterna]], [[reconciliación]]
 
 ## Referencias
 

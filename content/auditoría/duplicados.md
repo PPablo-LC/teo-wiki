@@ -16,6 +16,7 @@ tags: [auditoría, mantenimiento, duplicados]
 - Resueltos en esta auditoría: 22 de 22. Pendiente: (ninguno).
 - `vision_beatifica` / `visio_beatifica` eliminadas (contenido integrado en `visión_beatífica`).
 - Convención: el canónico es la variante **con tilde** (mayor número de enlaces entrantes en todos los casos salvo los marcados).
+- **Fuera de esta auditoría (2026-12-09):** consolidado el par conceptual `unión_alma-cuerpo` / `unidad_alma_cuerpo` en `unidad_alma_cuerpo` (detalle en `huérfanos.md`).
 
 > Nota: los nombres se escriben entre comillas invertidas para que el repuntado de enlaces no los altere.
 

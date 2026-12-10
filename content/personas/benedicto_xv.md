@@ -34,7 +34,7 @@ Benedicto XV sucedió a San Pío X en el estallido de la Gran Guerra. Su encícl
 
 ## Relaciones
 
-[[código_de_derecho_canónico]], [[sagrada_escritura]], [[inerrancia_bíblica]], [[parusía]], [[ciencia_de_cristo]], [[espiritismo]], [[san_pío_x]], [[pío_xi]]
+[[código_de_derecho_canónico]], [[sagrada_escritura]], [[inerrancia_bíblica]], [[parusía]], [[ciencia_de_cristo]], [[ocultismo|espiritismo]], [[san_pío_x]], [[pío_xi]]
 
 ## Ver también
 

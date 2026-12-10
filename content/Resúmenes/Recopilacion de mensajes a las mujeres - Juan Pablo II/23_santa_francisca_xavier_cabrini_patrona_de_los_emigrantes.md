@@ -16,8 +16,8 @@ tags: ["resumen", "recopilacion de mensajes a las mujeres - juan pablo ii"]
 - [[caridad]] — obra como auténtico milagro de caridad
 - [[emigración]] — campo de apostolado de gran actualidad
 - [[providencia_divina]] — confianza únicamente en la divina Providencia
-- [[Corazón_de_Cristo]] — amor que impulsaba y sostenía a la Madre Cabrini
-- [[integración]] — necesidad de integrar plenamente a los emigrantes sin perder sus valores
+- [[corazón_de_cristo]] — amor que impulsaba y sostenía a la Madre Cabrini
+- [[migrantes|integración]] — necesidad de integrar plenamente a los emigrantes sin perder sus valores
 
 ## Contenido
 

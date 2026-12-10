@@ -37,7 +37,7 @@ En el Capítulo X desarrolla el lema *Stat Crux dum volvitur orbis*: la Cruz per
 
 ## Relaciones doctrinales
 
-[[cruz]], [[sufrimiento]], [[redención]], [[kenosis]], [[omnipotencia_divina]], [[misterio_del_mal]], [[judaísmo]], [[islam]]
+[[cruz]], [[sufrimiento]], [[redención]], [[kenosis]], [[omnipotencia_divina]], [[mysterium_iniquitatis|misterio del mal]], [[judaísmo]], [[islam]]
 
 ## Referencias
 

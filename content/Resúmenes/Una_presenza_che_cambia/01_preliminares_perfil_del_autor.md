@@ -14,7 +14,7 @@ tags: ["resumen", "luigi_giussani", "comunión_y_liberación"]
 
 - [[luigi_giussani]] — autor de la obra
 - [[comunión_y_liberación]] — movimiento fundado por él
-- [[per_corso]] — el ciclo de volúmenes de su enseñanza
+- [[percorso|per corso]] — el ciclo de volúmenes de su enseñanza
 
 ## Contenido
 

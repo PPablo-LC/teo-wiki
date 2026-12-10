@@ -46,7 +46,7 @@ La voz «Sacrificio» muestra cómo «los escritos apostólicos desarrollan bajo
 
 ## Relaciones doctrinales
 
-El sacrificio de Isaac ilumina la [[fe]] de Abraham, la [[alianza]] y la [[promesa]]; es tipo de la [[redención_de_cristo]], del [[sacrificio]] del Calvario y de la [[expiación]]; enseña la [[obediencia]] de la fe y la [[oración]] como combate, y se comprende desde la [[providencia]].
+El sacrificio de Isaac ilumina la [[fe]] de Abraham, la [[alianza]] y la [[promesa]]; es tipo de la [[redencion_de_cristo]], del [[sacrificio]] del Calvario y de la [[expiación]]; enseña la [[obediencia]] de la fe y la [[oración]] como combate, y se comprende desde la [[providencia]].
 
 ## Ver también
 

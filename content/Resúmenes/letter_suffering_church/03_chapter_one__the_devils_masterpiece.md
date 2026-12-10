@@ -15,7 +15,7 @@ tags: ["resumen", "letter suffering church"]
 - [[crisis_de_los_abusos]] — el escándalo como plan «diabólicamente» diseñado
 - [[demonio]] — el enemigo que solo actúa con cooperadores humanos
 - [[sacerdocio_ministerial]] — el «sacerdote» como rostro de Dios para los fieles
-- [[cuerpo_místico_de_cristo]] — la Iglesia herida en todas sus células
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la Iglesia herida en todas sus células
 - [[escándalo]] — la pérdida de credibilidad que paraliza la misión
 - [[nones]] — los desafiliados religiosos y su crecimiento
 - [[esperanza_cristiana]] — la razón para no abandonar la barca

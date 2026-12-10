@@ -52,7 +52,7 @@ La vida en el Espíritu comprende un conjunto de dones y expresiones que el Esp�
 
 ## Relaciones doctrinales
 
-Se relaciona con [[espíritu_santo]], [[carismas]], [[dones_del_espíritu_santo]], [[oración]], [[alabanza]], [[imposición_de_manos]], [[sanación]], [[discernimiento_de_espíritus]], [[exorcismo]], [[demonio]], [[lucha_espiritual]], [[bautismo]], [[confirmación]], [[sacramentos]], [[espiritualidad_legionaria]], [[carisma_legionario]].
+Se relaciona con [[espíritu_santo]], [[carismas]], [[dones_del_espíritu_santo]], [[oración]], [[alabanza]], [[imposición_de_manos]], [[sanación]], [[discernimiento_de_espíritus]], [[exorcismo]], [[demonio]], [[lucha_espiritual]], [[bautismo]], [[confirmación]], [[sacramento|sacramentos]], [[espiritualidad_legionaria]], [[carisma_legionario]].
 
 ## Ver también
 

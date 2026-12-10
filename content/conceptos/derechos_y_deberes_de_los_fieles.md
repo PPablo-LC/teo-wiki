@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Derechos y deberes de los fieles
+aliases: ["derechos_deberes_fieles"]
 tags: ["derecho_canónico", "eclesiología"]
 
 timestamp: 2026-05-26

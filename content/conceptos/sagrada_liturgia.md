@@ -33,7 +33,7 @@ La *Sacrosanctum Concilium* es el documento fundacional de la teología litúrgi
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[liturgia]], el [[misterio_pascual]], la [[eucaristía]], los [[sacramentos]], la [[participación_activa]] y la [[renovación_litúrgica]].
+Se relaciona con la [[liturgia]], el [[misterio_pascual]], la [[eucaristía]], los [[sacramento|sacramentos]], la [[participación_activa]] y la [[renovación_litúrgica]].
 
 ## Ver también
 

@@ -40,7 +40,7 @@ Los novicios o religiosos soliciten en carta manuscrita al superior mayor la adm
 
 ### Renovación de la profesión o profesión perpetua
 
-El rector o superior, tras discernimiento, presente al director territorial la petición de los candidatos. La admisión a renovación de votos compete al superior mayor; la admisión a la [[profesión_perpetua]] compete al director general con su Consejo, tras presentación del director territorial. La duración total de la [[votos_temporales]] no ha de ser inferior a un trienio ni superior a nueve años. Transcurrido el máximo de nueve años sin [[profesión_perpetua]], el religioso abandone la Congregación. Los superiores y formadores acompañen de cerca a los religiosos en su discernimiento vocacional durante los votos temporales.
+El rector o superior, tras discernimiento, presente al director territorial la petición de los candidatos. La admisión a renovación de votos compete al superior mayor; la admisión a la [[profesión_religiosa|profesión_perpetua]] compete al director general con su Consejo, tras presentación del director territorial. La duración total de la [[votos_temporales]] no ha de ser inferior a un trienio ni superior a nueve años. Transcurrido el máximo de nueve años sin [[profesión_religiosa|profesión_perpetua]], el religioso abandone la Congregación. Los superiores y formadores acompañen de cerca a los religiosos en su discernimiento vocacional durante los votos temporales.
 
 ### Requisitos para la profesión perpetua
 
@@ -48,7 +48,7 @@ Para la validez de la [[votos_perpetuos]] se requiere: haber cumplido al menos v
 
 ### Virtudes requeridas para la profesión perpetua
 
-Los que se acercan a la [[profesión_perpetua]] deben: vivir un amor personal a Cristo, mostrar fidelidad a la Iglesia y abrazar el espíritu de la Congregación; poseer las cualidades necesarias; ser hombres de sólida vida interior con fe viva y celo apostólico; ser ejemplares en la virtud y en la vivencia de las Constituciones; y buscar evitar incluso los pequeños defectos.
+Los que se acercan a la [[profesión_religiosa|profesión_perpetua]] deben: vivir un amor personal a Cristo, mostrar fidelidad a la Iglesia y abrazar el espíritu de la Congregación; poseer las cualidades necesarias; ser hombres de sólida vida interior con fe viva y celo apostólico; ser ejemplares en la virtud y en la vivencia de las Constituciones; y buscar evitar incluso los pequeños defectos.
 
 ### Facultad para recibir la profesión religiosa
 

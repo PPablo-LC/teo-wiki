@@ -14,7 +14,7 @@ tags: ["resumen", "1 pedro"]
 
 - [[pedro]] — apóstol, «roca» y pastor, autor de la carta
 - [[apostolado]] — única autodesignación explícita fuera de Pablo
-- [[diáspora]] — imagen con que se nombra a los destinatarios gentiles
+- [[dispersión|diáspora]] — imagen con que se nombra a los destinatarios gentiles
 - [[bautismo]] y [[pueblo_de_dios]] — identidad de los lectores
 
 ## Contenido

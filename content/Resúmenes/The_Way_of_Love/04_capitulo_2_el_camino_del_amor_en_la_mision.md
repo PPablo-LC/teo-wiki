@@ -14,7 +14,7 @@ tags: ["resumen", "caridad", "justicia", "eclesiología", "deus_caritas_est"]
 
 - [[caridad]] — participación en el amor misionero del Hijo; servicio esencial de la Iglesia
 - [[justicia]] — fin y criterio intrínseco de la política; nunca sustituye al amor
-- [[diakonia]] — junto al *kerygma-martyria* y la *leitourgia*, constitutiva de la Iglesia
+- [[diakonía]] — junto al *kerygma-martyria* y la *leitourgia*, constitutiva de la Iglesia
 - [[eucaristía]] — «mística» sacramental de carácter social: no se puede poseer a Cristo para sí
 - [[razón]] — purificada por la fe; nunca neutral, ordenada al Logos que es amor
 - [[santos]] — Teresa de Calcuta, Delbrêl, Dorothy Day: la caridad hecha forma de vida

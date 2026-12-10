@@ -26,7 +26,7 @@ Sus homilías, que se conservan en gran número, son una fuente valiosa para la 
 Rivero lo describe como «virtuoso y elocuente obispo de Ravena, que dejó una importante colección de sermones sobre la Sagrada Escritura, en los que desarrolló una exégesis sobre todo moral» (HI, cap. 10). Lo sitúa entre los grandes Padres de lengua latina del siglo V.
 
 ## Ver también
-[[homilías]] [[predicación]] [[exégesis]]
+[[homilía|homilías]] [[predicación]] [[exégesis]]
 
 ## Referencias
 - [[historia_de_la_iglesia_rivero]]

@@ -37,11 +37,11 @@ Pedro proclama: «Exaltado a la diestra de Dios y recibida del Padre la promesa 
 
 ## Relaciones doctrinales
 
-[[iglesia_cuerpo_místico]], [[pentecostés]], [[espíritu_santo_en_la_iglesia]], [[cristo_donante_del_espíritu]], [[apóstoles]], [[misión]], [[ascensión_de_cristo]]
+[[cuerpo_místico|iglesia_cuerpo_místico]], [[pentecostés]], [[espíritu_santo_en_la_iglesia]], [[cristo_donante_del_espíritu]], [[apóstoles]], [[misión]], [[ascensión_de_cristo]]
 
 ## Ver también
 
-[[pentecostés]], [[espíritu_santo_en_la_iglesia]], [[iglesia_cuerpo_místico]], [[ascensión_de_cristo]]
+[[pentecostés]], [[espíritu_santo_en_la_iglesia]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[ascensión_de_cristo]]
 
 ## Referencias
 

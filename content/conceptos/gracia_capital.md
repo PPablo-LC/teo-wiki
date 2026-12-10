@@ -64,7 +64,7 @@ El apóstol Pablo expresa esta realidad con la imagen del cuerpo: «Así nosotro
 
 ## Relaciones doctrinales
 
-La gracia capital se relaciona estrechamente con la doctrina de la [[comunión_de_los_santos]], pues es por ella que los fieles participan de los bienes espirituales de Cristo y se comunican entre sí. Se vincula también con la [[eficacia_de_los_sacramentos]], en la medida en que los sacramentos actúan por la gracia de la Cabeza. Asimismo, conecta con la eclesiología del [[cuerpo_místico_de_cristo]] y con la [[mediación_de_cristo]] como único mediador entre Dios y los hombres.
+La gracia capital se relaciona estrechamente con la doctrina de la [[comunión_de_los_santos]], pues es por ella que los fieles participan de los bienes espirituales de Cristo y se comunican entre sí. Se vincula también con la [[eficacia_de_los_sacramentos]], en la medida en que los sacramentos actúan por la gracia de la Cabeza. Asimismo, conecta con la eclesiología del [[cuerpo_místico|cuerpo_místico_de_cristo]] y con la [[mediación_de_cristo]] como único mediador entre Dios y los hombres.
 
 ## Ver también
 
@@ -72,7 +72,7 @@ La gracia capital se relaciona estrechamente con la doctrina de la [[comunión_d
 - [[autoridad_de_cristo]]
 - [[comunión_de_los_santos]]
 - [[eficacia_de_los_sacramentos]]
-- [[cuerpo_místico_de_cristo]]
+- [[cuerpo_místico|cuerpo_místico_de_cristo]]
 
 ## Referencias
 

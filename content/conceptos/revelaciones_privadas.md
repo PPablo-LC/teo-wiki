@@ -17,7 +17,7 @@ Las revelaciones privadas son manifestaciones divinas que no añaden nada al dep
 
 ## Ver también
 
-[[revelación_divina]], [[revelación_pública]], [[apariciones]], [[magisterio]]
+[[revelación_divina]], [[revelación_pública]], [[apariciones]], [[magisterio_de_la_iglesia|magisterio]]
 
 ## Referencias
 

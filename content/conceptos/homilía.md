@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Homilía
+aliases: ["homilias", "homilías"]
 tags: ["liturgia", "pastoral"]
 
 timestamp: 2026-06-10

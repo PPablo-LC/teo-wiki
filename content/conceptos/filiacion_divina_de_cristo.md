@@ -47,11 +47,11 @@ Pero la filiación de Jesús es de otro orden: Él es el Hijo en sentido único,
 
 ## Relaciones doctrinales
 
-La filiación divina de Cristo se funda en la [[trinidad]] y la [[generación_eterna]]; se define en los [[concilios_cristologicos]] y en la [[persona_de_cristo]]; fundamenta la [[gracia_de_adopcion]] de los creyentes, la [[comunicación_de_idiomas]] y la [[redención_de_cristo]], y se confiesa en el [[credo]].
+La filiación divina de Cristo se funda en la [[trinidad]] y la [[generación_eterna]]; se define en los [[concilios_cristologicos]] y en la [[persona_de_cristo]]; fundamenta la [[gracia_de_adopcion]] de los creyentes, la [[comunicación_de_idiomas]] y la [[redencion_de_cristo]], y se confiesa en el [[credo]].
 
 ## Ver también
 
-[[trinidad]], [[generación_eterna]], [[consustancialidad]], [[gracia_de_adopcion]], [[persona_de_cristo]], [[concilios_cristologicos]], [[arrianismo]], [[hijo_unigénito]], [[bautismo_de_cristo]], [[credo]]
+[[trinidad]], [[generación_eterna]], [[consustancialidad]], [[gracia_de_adopcion]], [[persona_de_cristo]], [[concilios_cristologicos]], [[arrianismo]], [[hijo_unigénito]], [[bautismo_de_jesús]], [[credo]]
 
 ## Referencias
 

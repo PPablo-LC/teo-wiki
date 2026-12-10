@@ -51,7 +51,7 @@ En el umbral de la catedral, Mons. Munilla recupera el sentido del agua bendita 
 
 ## Relaciones doctrinales
 
-El agua bendita es un [[sacramental]] que prepara para recibir los [[sacramentos]]. Se relaciona con el [[bautismo]] (el agua como signo de purificación), el [[exorcismo]] (incluye oraciones de liberación), la [[lucha_espiritual]] contra el [[demonio]] y la [[piedad_popular]].
+El agua bendita es un [[sacramental]] que prepara para recibir los [[sacramento|sacramentos]]. Se relaciona con el [[bautismo]] (el agua como signo de purificación), el [[exorcismo]] (incluye oraciones de liberación), la [[lucha_espiritual]] contra el [[demonio]] y la [[piedad_popular]].
 
 ## Ver también
 

@@ -19,7 +19,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[compromiso_casuístico]] — la casuística de los doctores de la ley
 - [[metáfora]] — ¿es el «adulterio en el corazón» solo metafórico?
 - [[estado_civil]] — el estado de las personas y la individuación del pecado
--[[dignidad_personal]] — la dignidad personal del hombre y de la mujer como criterio
+-[[dignidad_de_la_persona|dignidad_personal]] — la dignidad personal del hombre y de la mujer como criterio
 - [[redención_del_cuerpo]] — la perspectiva de Rom 8, 23
 - [[conocimiento_de_cristo]] — «conocía lo que en el hombre había» (Jn 2, 25)
 - [[indisolubilidad]] — el matrimonio como alianza indefectible

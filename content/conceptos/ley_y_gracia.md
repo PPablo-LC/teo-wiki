@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Ley y gracia"
+aliases: ["ley-de-gracia"]
 description: "Relación entre la Ley de Moisés y la gracia de Cristo en la teología paulina: la justificación es don gratuito de Dios por la fe, no efecto de las obras de la Ley."
 tags: ["teología_bíblica", "san_pablo", "gracia", "ley"]
 timestamp: 2026-10-19

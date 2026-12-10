@@ -63,12 +63,12 @@ Gary Saul Morson, en "Tolstoy's Prosaic Wisdom" (§06), desarrolla la teología 
 - **[[perdón]]**: Tolstoy describe la psicología del perdón al enemigo de manera creíble.
 - **[[caridad]]**: La caridad como acto de amor que se construye por tiny alterations.
 - **[[esperanza]]**: La sabiduría prosaica es una fuente de esperanza: las verdades que buscamos están cerca.
-- **[[virtudes]]**: La bondad cotidiana es la forma ordinaria de la virtud.
+- **[[virtud|virtudes]]**: La bondad cotidiana es la forma ordinaria de la virtud.
 - **[[pecado_capital]]**: La maldad negativa (Stiva) conecta con la negligencia como forma de pecado.
 
 ## Ver también
 
-[[perdón]], [[caridad]], [[esperanza]], [[virtudes]], [[san_judas_tadeo]], [[dante_alighieri]]
+[[perdón]], [[caridad]], [[esperanza]], [[virtud|virtudes]], [[san_judas_tadeo]], [[dante_alighieri]]
 
 ## Referencias
 

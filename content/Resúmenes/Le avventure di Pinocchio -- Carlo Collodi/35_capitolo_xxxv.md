@@ -15,7 +15,7 @@ tags: ["resumen", "pinocchio", "reencuentro", "familia", "liberación"]
 - [[familia]] — El reencuentro con su padre.
 - [[reencuentro]] — El hallazgo de Geppetto en la oscuridad.
 - [[liberación]] — La huida del vientre del monstruo.
-- [[cuidado]] — Pinocho protege y alimenta a su padre.
+- [[cuidados|cuidado]] — Pinocho protege y alimenta a su padre.
 
 ## Contenido
 

@@ -35,7 +35,7 @@ Scott Hahn (BMV, lección 3) presenta las bodas de Caná como la «boda del nuev
 
 ## Ver también
 
-[[virgen_maría]], [[milagros_de_jesús]], [[evangelio_de_juan]], [[intercesión_de_maría]], [[nueva_alianza]], [[matrimonio]]
+[[virgen_maría]], [[milagros_de_jesus]], [[evangelio_de_juan]], [[intercesión_de_maría]], [[nueva_alianza]], [[matrimonio]]
 
 ## Referencias
 

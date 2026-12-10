@@ -74,13 +74,13 @@ PLDC precisa la función de la Iglesia ante el hombre terreno (Parte III, cap. 2
 
 ## Relaciones doctrinales
 
-Se relaciona con [[iglesia_cuerpo_místico]], [[jesucristo]], [[apostolado]], [[evangelización]], [[sacramentos]], [[magisterio_de_la_iglesia]] y [[reino_de_dios]].
+Se relaciona con [[cuerpo_místico|iglesia_cuerpo_místico]], [[jesucristo]], [[apostolado]], [[evangelización]], [[sacramento|sacramentos]], [[magisterio_de_la_iglesia]] y [[reino_de_dios]].
 
 
 - [CEC §727-738, §758-769, §849-856, §1072]
 
 ## Ver también
 
-[[iglesia_cuerpo_místico]], [[apostolado]], [[evangelización]], [[reino_de_dios]]
+[[cuerpo_místico|iglesia_cuerpo_místico]], [[apostolado]], [[evangelización]], [[reino_de_dios]]
 
 ## Referencias

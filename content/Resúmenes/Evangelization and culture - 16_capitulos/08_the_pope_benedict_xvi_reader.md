@@ -19,7 +19,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 - [[lectio_divina]] — la «lectura santa» de la Sagrada Escritura, recomendada por Benedicto XVI
 - [[espiritualidad_benedictina]] — la práctica de la lectio divina
 - [[teología]] / [[espiritualidad]] — la inseparable unidad entre teología y espiritualidad
-- [[relación_con_dios]] — la disposición de apertura y disponibilidad hacia Dios
+- relación con Dios — la disposición de apertura y disponibilidad hacia Dios
 - [[san_josé]] — la devoción que trajo el cargo a la vida de Seseske
 - [[providencia]] — la experiencia de la providencia de Dios
 

@@ -101,7 +101,7 @@ La [[escuela_católica]] es un medio primordial para la educación católica. Se
 
 ## Ver también
 
-[[escuela_católica]], [[magisterio_eclesiástico]], [[evangelization_and_culture_issue_12_childhood]], [[santa_isabel_ana_seton]]
+[[escuela_católica]], [[magisterio_de_la_iglesia|magisterio_eclesiástico]], [[evangelization_and_culture_issue_12_childhood]], [[santa_isabel_ana_seton]]
 
 ## Referencias
 

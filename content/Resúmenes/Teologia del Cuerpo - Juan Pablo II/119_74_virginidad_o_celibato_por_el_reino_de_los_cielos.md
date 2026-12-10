@@ -23,7 +23,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[cambio_de_paradigma]] — el cambio decisivo introducido por Cristo
 - [[conciencia]] — la fructificación en la primera generación de discípulos
 -[[significado_del_cuerpo]] — el entendimiento del cuerpo
-- [[renuncia]] — la renuncia y el esfuerzo espiritual
+- [[renuncia_y_seguimiento]] — la renuncia y el esfuerzo espiritual
 -[[eselect_sect]] — los esenios, Qumrán y el celibato ritual
 - [[signo_profético]] — Jeremías 16, 1-2: el celibato como signo
 - [[esfuerzo_espiritual]] — el gravamen y la consolidación

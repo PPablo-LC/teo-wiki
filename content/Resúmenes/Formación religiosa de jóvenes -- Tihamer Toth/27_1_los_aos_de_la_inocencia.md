@@ -18,7 +18,7 @@ tags: ["resumen", "formación religiosa de jóvenes -- tihamer toth", "educació
 - [[educación]] — formación indirecta en preparación a la pubertad
 - [[modestia]] — aceptación natural de la necesidad de la modestia
 - [[catequesis]] — las maravillas de la creación orientadas a la catequesis y los sacramentos
-- [[sacramentos]] — acercamiento a los sacramentos en la comunidad eclesial
+- [[sacramento|sacramentos]] — acercamiento a los sacramentos en la comunidad eclesial
 - [[feminidad]] — la niña estimulada a valorizar la propia feminidad
 - [[maternidad]] — interés materno de las niñas por los niños pequeños
 - [[vocación]] — llamada de Dios a asumir tareas y responsabilidades

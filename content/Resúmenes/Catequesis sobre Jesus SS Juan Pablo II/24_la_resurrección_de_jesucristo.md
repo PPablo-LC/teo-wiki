@@ -14,11 +14,11 @@ tags: ["resumen", "catequesis sobre jesus ss juan pablo ii"]
 
 - [[resurrección_de_jesucristo]] — verdad culminante de la fe, dogma que se inserta en un hecho histórico constatado
 - [[fe]] — fundamentada en el testimonio de los Apóstoles y en la experiencia directa del Resucitado
-- [[sepulcro_vacío]] — primer signo del triunfo sobre la muerte, aunque no prueba directa por sí mismo
+- [[sepulcro_vacio]] — primer signo del triunfo sobre la muerte, aunque no prueba directa por sí mismo
 - [[apariciones]] — encuentros de Cristo resucitado con mujeres, Apóstoles y discípulos
 - [[revelación]] — la resurrección es culmen y plenitud de la Revelación
 - [[salvación]] — valor salvífico de la resurrección como fuente de la vida nueva
-- [[señorío_de_cristo]] — el Resucitado constituido «Kyrios» y Hijo de Dios con poder
+- [[senorio_de_cristo]] — el Resucitado constituido «Kyrios» y Hijo de Dios con poder
 - [[muerte]] — vencida por Cristo, que pasa de la muerte a la vida nueva
 - [[vencedor_de_la_muerte]] — Cristo victorioso sobre la muerte, centro del testimonio pascual
 

@@ -53,11 +53,11 @@ El relato de la muerte de santa Clara presenta a Inocencio IV de regreso del Con
 
 ## Relaciones
 
-[[concilio_de_lyon_i]], [[federico_ii]], [[santa_clara_de_asís]], [[vida_religiosa]], [[derecho_canónico]], [[cruzadas]], [[papado]]
+[[i_concilio_de_lyon]], [[federico_ii]], [[santa_clara_de_asís]], [[vida_religiosa]], [[derecho_canónico]], [[cruzadas]], [[papado]]
 
 ## Ver también
 
-[[santa_clara_de_asís]], [[cruzadas]], [[vida_religiosa]], [[derecho_canónico]], [[concilio_de_lyon_i]], [[inocencio_iii]]
+[[santa_clara_de_asís]], [[cruzadas]], [[vida_religiosa]], [[derecho_canónico]], [[i_concilio_de_lyon]], [[inocencio_iii]]
 
 ## Referencias
 

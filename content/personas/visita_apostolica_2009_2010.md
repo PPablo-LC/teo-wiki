@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: Visita Apostólica a los Legionarios de Cristo (2009-2010)
+aliases: ["visita apostolica 2009-2010"]
 tags: ["historia_de_la_iglesia", "legión_de_cristo"]
 timestamp: 2026-06-30
 description: "Investigación canónica ordenada por Benedicto XVI en 2009 sobre la Congregación de los Legionarios de Cristo tras las revelaciones sobre la vida doble de su fundador Marcial Maciel, que condujo a un proceso de reestructuración y purificación."

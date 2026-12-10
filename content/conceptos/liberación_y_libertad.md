@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Liberación y Libertad
+aliases: ["libertad_y_liberacion"]
 tags: ["dogmática", "moral"]
 
 timestamp: 2026-06-02

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Nueva Alianza
+aliases: ["alianza_nueva"]
 tags: ["teología_bíblica"]
 
 timestamp: 2026-06-20

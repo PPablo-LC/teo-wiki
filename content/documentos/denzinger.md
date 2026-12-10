@@ -52,7 +52,7 @@ Los resúmenes estructurados están en `wiki/Resúmenes/denzinger_capitulos/` (1
 
 ## Ver también
 
-[[magisterio]], [[símbolo_apostólico]], [[concilio_de_trento]], [[concilio_vaticano_i]], [[concilio_vaticano_ii]], [[dogmas]], [[definiciones_dogmáticas]], [[magisterio_ordinario_y_universal]], [[credo|credos]], [[profesión_de_fe]]
+[[magisterio_de_la_iglesia|magisterio]], [[símbolo_apostólico]], [[concilio_de_trento]], [[concilio_vaticano_i]], [[concilio_vaticano_ii]], [[dogmas]], [[definiciones_dogmáticas]], [[magisterio_ordinario_y_universal]], [[credo|credos]], [[profesión_de_fe]]
 
 ## Referencias
 

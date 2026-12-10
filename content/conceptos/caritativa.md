@@ -45,7 +45,7 @@ mundo por el cristianismo.
 
 La experiencia de la caritativa (REG 19) enseña que no somos nosotros
 quienes hacemos felices a los demás («non siamo noi a farli contenti»),
-sino que «è un Altro che li può fare contenti: Dio», y que [[Cristo]]
+sino que «è un Altro che li può fare contenti: Dio», y que [[cristo]]
 aparece como el sentido de la vida. De ahí las directivas: *sapere perché*,
 *fare per comprendere* y *ordine*.
 

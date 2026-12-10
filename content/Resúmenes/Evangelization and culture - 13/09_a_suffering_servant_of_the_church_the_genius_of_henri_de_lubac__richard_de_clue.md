@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 13"]
 ## Conceptos básicos referenciados
 
 - [[henri_de_lubac]] — teólogo jesuita francés (1896–1991), uno de los más prominentes del siglo XX, clave del movimiento *ressourcement*.
-- [[iglesia_cuerpo_místico]] — relación entre «cuerpo místico» y «cuerpo verdadero» de Cristo tratada en *Corpus Mysticum*.
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — relación entre «cuerpo místico» y «cuerpo verdadero» de Cristo tratada en *Corpus Mysticum*.
 - [[eucaristía]] — la Eucaristía y la Iglesia forman una relación intrínseca, la contribución más importante de de Lubac a la teología contemporánea.
 - [[gracia]] — la cuestión de la relación entre naturaleza y gracia sobrenatural en *Surnaturel*.
 
@@ -21,7 +21,7 @@ tags: ["resumen", "evangelization and culture - 13"]
 
 ### Introducción: triunfo en la adversidad
 
-El triunfo en la faz de la adversidad describe la vida y la obra de Henri de Lubac (1896–1991). Sus sufrimientos fueron múltiples: físicos, políticos, eclesiales y académicos. No obstante, su perseverancia, obediencia y humildad le permitieron superarlos y convertirse en uno de los teólogos católicos más prominentes del siglo XX. El artículo es una introducción a su vida y a los grandes temas de su corpus, concluyendo con la relación intrínseca entre la [[eucaristía]] y la [[iglesia_cuerpo_místico]] —quizá su contribución más importante a la teología contemporánea.
+El triunfo en la faz de la adversidad describe la vida y la obra de Henri de Lubac (1896–1991). Sus sufrimientos fueron múltiples: físicos, políticos, eclesiales y académicos. No obstante, su perseverancia, obediencia y humildad le permitieron superarlos y convertirse en uno de los teólogos católicos más prominentes del siglo XX. El artículo es una introducción a su vida y a los grandes temas de su corpus, concluyendo con la relación intrínseca entre la [[eucaristía]] y la [[cuerpo_místico|iglesia_cuerpo_místico]] —quizá su contribución más importante a la teología contemporánea.
 
 ### Vida temprana y formación
 

@@ -45,7 +45,7 @@ El documental se estructura en 14 bloques temáticos:
 
 6. **[[meditación_trascendental]] y técnicas peligrosas** — Meditación dinámica de Osho; riesgos de enfermedades mentales, suicidios y crímenes; dependencia similar a drogas; red de 4500 psiquiatras para tratar afectados.
 
-7. **[[Tantra]] y magia** — Tantra como magia negra/blanca; Anton LaVey rechaza la idea de "magia blanca"; todas las prácticas de poder psíquico tienen origen oculto.
+7. **[[tantra]] y magia** — Tantra como magia negra/blanca; Anton LaVey rechaza la idea de "magia blanca"; todas las prácticas de poder psíquico tienen origen oculto.
 
 8. **La serpiente como símbolo hindú** — [[kundalini]] como energía serpiente; contraste con la serpiente bíblica (engañador en el Edén); normalización cultural: se enseña a niños a aceptar la serpiente; ejercicios de cobra como conexión con shakti.
 
@@ -53,7 +53,7 @@ El documental se estructura en 14 bloques temáticos:
 
 10. **El movimiento de [[potencial_humano]]** — Autoestima, autoamor como versión occidentalizada de autorrealización yogui; "Todos somos dios" como concepto guru; disfraz científico del [[ocultismo]].
 
-11. **[[Infiltración_institucional]]** — Escuelas públicas con yoga y meditación; George Lucas y "La Fuerza" de Star Wars; universidades y hospitales ofreciendo yoga; 2/3 de universidades incluyen yoga en programas.
+11. **[[infiltración_institucional]]** — Escuelas públicas con yoga y meditación; George Lucas y "La Fuerza" de Star Wars; universidades y hospitales ofreciendo yoga; 2/3 de universidades incluyen yoga en programas.
 
 12. **Redefinición de conceptos bíblicos** — Dios como fuerza impersonal vs. persona individual; Jesús como "maestro iluminado"; bondad inherente vs. [[pecado_original]]; reinterpretación de la Biblia por gurúes.
 
@@ -73,7 +73,7 @@ El documental se estructura en 14 bloques temáticos:
 
 5. **[[reencarnación]] vs. [[resurrección]] como conflicto central** — División teológica fundamental; ambas no pueden ser verdaderas simultáneamente.
 
-6. **[[Infiltración_institucional]] sistémica** — Desde escuelas hasta la ONU, el hinduismo se infiltra en instituciones occidentales.
+6. **[[infiltración_institucional]] sistémica** — Desde escuelas hasta la ONU, el hinduismo se infiltra en instituciones occidentales.
 
 7. **Analogía histórica con el [[nazismo]]** — Paralelo entre la preparación espiritual que permitió la subida de Hitler y el actual movimiento new age.
 

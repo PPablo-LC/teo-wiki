@@ -14,7 +14,7 @@ tags: ["resumen", "recopilacion de mensajes a las mujeres - juan pablo ii"]
 
 - [[educación_para_la_paz]] — proyecto formativo basado en verdad, justicia, amor y libertad
 - [[Pacem_in_terris]] — Encíclica de [[san_juan_xxiii]] que establece valores para una sociedad pacífica
-- [[Populorum_progressio]] — Encíclica de [[san_pablo_vi]] sobre el desarrollo de los pueblos
+- [[populorum_progressio]] — Encíclica de [[san_pablo_vi]] sobre el desarrollo de los pueblos
 - [[mulieris_dignitatem]] — Carta Apostólica sobre la dignidad de la mujer
 
 ## Contenido

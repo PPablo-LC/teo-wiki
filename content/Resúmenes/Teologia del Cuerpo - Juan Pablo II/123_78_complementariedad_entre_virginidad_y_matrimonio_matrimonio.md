@@ -21,9 +21,9 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[perfección_medida_por_la_caridad]] — el metro es la caridad
 - [[consejos_evangélicos]] — pobreza, castidad y obediencia como ayuda
 - [[perfección_en_el_mundo]] — accesible a cada uno, dentro o fuera del instituto
-- [[vocaciones]] — las dos vocaciones esenciales y conscientes
+- [[vocación|vocaciones]] — las dos vocaciones esenciales y conscientes
 - [[amor_esponsalicio]] — la naturaleza del amor en ambos estados
-- [[don_total_de_sí]] — el don total de sí
+- [[don_de_sí|don total de sí]] — el don total de sí
 - [[fidelidad_conyugal]] — la fidelidad y la donación
 - [[paternidad_y_maternidad_espiritual]] — la fecundidad del Espíritu Santo
 - [[obras_educadoras]] — los padres nacidos de la unión conyugal corpórea

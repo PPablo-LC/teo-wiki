@@ -21,7 +21,7 @@ tags: ["resumen", "comunicado capitular 2020"]
 - [[venida_del_reino_de_dios]]
 - [[reino_de_dios]]
 - [[evangelización]]
-- [[conversión_pastoral]]
+- [[conversión_misionera|conversión pastoral]]
 - [[misión_de_la_iglesia]]
 - [[comunidad_de_apóstoles]]
 

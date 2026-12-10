@@ -16,7 +16,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[encarnación]] — el Verbo se hizo hombre
 - [[divinidad_de_cristo]] — Cristo es verdadero Dios
 - [[humanidad_de_cristo]] — Cristo es verdadero hombre
-- [[eutiquianismo]] — herejía que confunde las dos naturalezas de Cristo
+- [[monofisismo|eutiquianismo]] — herejía que confunde las dos naturalezas de Cristo
 - [[nestorianismo]] — herejía que separa las dos personas en Cristo
 - [[madre_de_dios]] — título de María (Theotokos)
 - [[primado_del_romano_pontífice]] — autoridad del papa como sucesor de Pedro

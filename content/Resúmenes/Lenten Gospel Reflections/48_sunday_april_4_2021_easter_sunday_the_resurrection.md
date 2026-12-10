@@ -13,7 +13,7 @@ tags: ["resumen", "pascua", "resurrección", "esperanza", "salvación", "espíri
 ## Conceptos básicos referenciados
 
 - [[resurrección]] — el relato de Juan sobre el sepulcro vacío
-- [[sepulcro_vacío]] — los lienzos y el sudario enrollado aparte
+- [[sepulcro_vacio]] — los lienzos y el sudario enrollado aparte
 - [[san_pedro]] — entra en el sepulcro y ve
 - [[discípulo_amado]] — «vio y creyó»
 - [[esperanza]] — este mundo es gestación hacia algo superior

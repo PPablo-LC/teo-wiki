@@ -78,13 +78,13 @@ obras.
 ## Relaciones doctrinales
 
 Se relaciona con [[comunión]], [[amor]], [[deseo]], [[fe]], [[gracia]],
-[[virtudes]], [[libertad]], [[verdad]], [[reino_de_dios]], [[esperanza]],
+[[virtud|virtudes]], [[libertad]], [[verdad]], [[reino_de_dios]], [[esperanza]],
 [[espíritu_santo]], [[caridad]], [[vocación]], [[cristo]], [[iglesia]],
 [[eucaristía]].
 
 ## Ver también
 
-[[comunión]], [[amor]], [[deseo]], [[fe]], [[gracia]], [[virtudes]],
+[[comunión]], [[amor]], [[deseo]], [[fe]], [[gracia]], [[virtud|virtudes]],
 [[libertad]], [[verdad]], [[reino_de_dios]], [[esperanza]], [[caridad]],
 [[vocación]], [[cristo]], [[iglesia]], [[eucaristía]]
 

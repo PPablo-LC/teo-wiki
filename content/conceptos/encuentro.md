@@ -22,7 +22,7 @@ cui non sono solo nel mondo […] è la parola "incontro"». El [[deseo]] y las
 [[exigencias_fundamentales]] del [[corazón]] no se sostienen en abstracto:
 se despiertan y se determinan al impacto con una presencia concreta, que
 abre a una solución y provoca pena o gozo. En su vértice, el encuentro es
-el **encuentro con [[Cristo]]**, mediado por una **[[compañía]]**.
+el **encuentro con [[cristo]]**, mediado por una **[[compañía]]**.
 
 ## Desarrollo doctrinal
 

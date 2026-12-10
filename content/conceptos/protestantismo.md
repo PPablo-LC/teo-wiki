@@ -56,12 +56,12 @@ El autor subraya dos datos históricos: «El protestantismo nació con Lutero 15
 
 ## Relaciones doctrinales
 
-El protestantismo se comprende desde la [[eclesiología]] de la comunión y desde el [[ecumenismo]]; su origen remite a la [[reforma_protestante]] y a la [[contrarreforma]] católica. Las cuestiones en disputa tocan la [[justificación]], la [[tradición]], el [[magisterio]], el [[primado_papal]], la [[eucaristía]] y el [[sacerdocio]]. Su tratamiento católico se apoya en la [[unidad_de_la_iglesia]] y en la doctrina del [[concilio_vaticano_ii]] sobre las Iglesias y comunidades eclesiales. La ruptura de la unidad afecta también a la [[iglesia]] como sacramento de salvación.
+El protestantismo se comprende desde la [[eclesiología]] de la comunión y desde el [[ecumenismo]]; su origen remite a la [[reforma_protestante]] y a la [[contrarreforma]] católica. Las cuestiones en disputa tocan la [[justificación]], la [[tradición]], el [[magisterio_de_la_iglesia|magisterio]], el [[primado_papal]], la [[eucaristía]] y el [[sacerdocio]]. Su tratamiento católico se apoya en la [[unidad_de_la_iglesia]] y en la doctrina del [[concilio_vaticano_ii]] sobre las Iglesias y comunidades eclesiales. La ruptura de la unidad afecta también a la [[iglesia]] como sacramento de salvación.
 
 ## Ver también
 
 - [[reforma_protestante]] [[contrarreforma]] [[ecumenismo]]
-- [[unidad_de_la_iglesia]] [[iglesia]] [[magisterio]]
+- [[unidad_de_la_iglesia]] [[iglesia]] [[magisterio_de_la_iglesia|magisterio]]
 - [[tradición]] [[justificación]] [[eucaristía]]
 - [[protestantización_del_cristianismo]] [[concilio_vaticano_ii]]
 

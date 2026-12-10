@@ -13,7 +13,7 @@ tags: ["resumen", "redemptor hominis"]
 ## Conceptos básicos referenciados
 
 - [[munus_regale|realeza del hombre]] — prioridad de la ética sobre la técnica, de la persona sobre las cosas
-- [[consumismo]] — civilización consumística frente a los que sufren hambre
+- [[consumo|consumismo]] — civilización consumística frente a los que sufren hambre
 - [[solidaridad]] — principio que debe inspirar instituciones y mecanismos económicos adecuados
 - [[conversión_de_mentalidades|conversión de las mentalidades y corazones]] — condición de las transformaciones estructurales
 - [[juicio_final|Mt 25]] — escena escatológica como medida y examen de conciencia

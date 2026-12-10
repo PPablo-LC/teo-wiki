@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Censuras
+aliases: ["censura"]
 tags: ["derecho_canónico"]
 
 timestamp: 2026-05-25

@@ -13,7 +13,7 @@ tags: ["resumen", "tmo", "existencia_de_dios", "contingencia", "principio_de_raz
 ## Conceptos básicos referenciados en este capítulo
 
 - [[existencia_de_dios]] — cognoscible por la razón a partir de las criaturas.
-- [[cinco_vías]] — caminos tomistas para conocer la existencia de Dios.
+- [[pruebas_de_la_existencia_de_dios|cinco vías]] — caminos tomistas para conocer la existencia de Dios.
 - [[contingencia]] — dependencia de otro para existir.
 - [[necesidad]] — aquello que no depende de nada para existir.
 - [[principio_de_razon_suficiente]] — todo lo existente tiene una explicación de su existencia.

@@ -2,6 +2,7 @@
 type: Concepto Teológico
 title: Hurto
 tags: ["moral"]
+aliases: ["robo"]
 
 timestamp: 2026-06-09
 description: "El hurto es la toma injusta de lo ajeno contra la voluntad razonable del dueño, realizada de modo oculto. Se distingue de la rapiña, que es la toma injusta de lo ajeno mediante violencia pública."
@@ -23,7 +24,7 @@ El hurto y la rapiña son pecados contra la justicia conmutativa porque sustraen
 
 ### Según el Catecismo (CEC)
 
-CEC §2401-2463: Tratado del séptimo mandamiento. §2408: El hurto es tomar o retener el bien del prójimo injustamente. §2409: La rapiña es más grave que el hurto por la violencia empleada. §2411: Las promesas deben cumplirse y los contratos respetarse. §2456: El hurto puede ser venial o mortal según la materia y la intención.
+CEC §2401-2463: Tratado del séptimo mandamiento. §2401: el mandamiento «prohíbe tomar o retener el bien del prójimo injustamente y perjudicar de cualquier manera al prójimo en sus bienes». §2408: «El séptimo mandamiento prohíbe el robo, es decir, la usurpación del bien ajeno contra la voluntad razonable de su dueño»; no hay robo si el consentimiento puede presumirse o si el rechazo es contrario a la razón y al destino universal de los bienes, como en la necesidad urgente y evidente. §2409: «Toda forma de tomar o retener injustamente el bien ajeno, aunque no contradiga las disposiciones de la ley civil, es contraria al séptimo mandamiento». §2411: los contratos están sometidos a la justicia conmutativa, que regula los intercambios en el respeto exacto de los derechos.
 
 ### Según la Summa Theologiae (SmTh)
 
@@ -56,6 +57,7 @@ TPCr, Tratado del séptimo mandamiento: El hurto es pecado contra la justicia. E
 
 - **Hurto**: toma oculta de lo ajeno contra la voluntad del dueño
 - **Rapiña**: toma violenta y pública de lo ajeno
+- **Hurto y robo:** el Catecismo emplea «robo» como término general para la usurpación del bien ajeno contra la voluntad razonable del dueño (CEC §2408); «hurto» designa la forma oculta y «rapiña» la violenta (SmTh II-II q.66)
 - **Hurto simple vs. hurto cualificado** (con fractura, escalamiento, etc.)
 - **Necesidad extrema**: excusa del hurto cuando es el único medio de preservar la vida
 - **Retención injusta**: no devolver lo prestado o lo encontrado es forma de hurto

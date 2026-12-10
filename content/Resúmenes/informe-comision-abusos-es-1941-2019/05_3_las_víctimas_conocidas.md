@@ -13,7 +13,7 @@ tags: ["resumen", "informe_1941_2019", "abuso_sexual", "víctimas", "justicia"]
 ## Conceptos básicos referenciados
 
 - [[informe_1941_2019]] — Informe sobre el fenómeno del abuso sexual de menores en la Congregación
-- [[víctimas_de_abuso]] — Menores que sufrieron abusos sexuales por parte de sacerdotes
+- [[víctimas_de_abusos|víctimas_de_abuso]] — Menores que sufrieron abusos sexuales por parte de sacerdotes
 - [[reparación_y_reconciliación]] — Camino recorrido con aproximadamente la mitad de las víctimas
 - [[eshmá]] — Canal profesional independiente para atención y denuncias de víctimas
 - [[0abusos.org]] — Canal institucional de denuncias

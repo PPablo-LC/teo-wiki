@@ -13,7 +13,7 @@ description: "El orden sacerdotal es el sacramento que imprime el [[carácter_sa
 
 ## Definición
 
-El orden sacerdotal es el sacramento que imprime el [[carácter_sacramental]] indeleble de mayor grado, configura a Cristo sacerdote, y capacita para ejercer el ministerio sagrado en la [[iglesia]], especialmente para celebrar la [[eucaristía]] y administrar los [[sacramentos]].
+El orden sacerdotal es el sacramento que imprime el [[carácter_sacramental]] indeleble de mayor grado, configura a Cristo sacerdote, y capacita para ejercer el ministerio sagrado en la [[iglesia]], especialmente para celebrar la [[eucaristía]] y administrar los [[sacramento|sacramentos]].
 
 ## Desarrollo doctrinal
 
@@ -162,7 +162,7 @@ La colección incluye la Carta Apostólica *Ordinatio Sacerdotalis* (22-V-1994) 
 
 ## Ver también
 
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
 - [[carácter_sacramental]]
 - [[bautismo]]
 - [[confirmación]]

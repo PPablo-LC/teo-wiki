@@ -38,7 +38,7 @@ tags: ["resumen", "catecismo iglesia católica"]
 - [[eucaristía]]
 - [[enfermedad]]
 - [[sufrimiento]]
-- [[curación]]
+- [[sanación|curación]]
 - [[gracia_sacramental]]
 - [[iniciación_cristiana]]
 

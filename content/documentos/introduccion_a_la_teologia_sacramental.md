@@ -87,7 +87,7 @@ El prefacio sitúa además la obra en el Instituto Pontificio Juan Pablo II para
 ## Ver también
 
 - [[sacramento]]
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
 - [[eucaristía]]
 - [[encarnación]]
 - [[misterio_pascual]]

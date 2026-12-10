@@ -25,7 +25,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 - [[testimonio]] / [[santidad]] — personas que hacen creíble a Dios en el mundo
 - [[comunión]] — eclesiología centrada en el tema de la comunión
 - [[teología_de_cristo]] / [[persona_de_cristo]] — reflexiones teológicas sobre la persona de Jesucristo
-- [[relación_con_dios]] — el hombre se hace hombre por el Logos que lo habita
+- relación con Dios — el hombre se hace hombre por el Logos que lo habita
 
 ## The Mind of Romano Guardini
 

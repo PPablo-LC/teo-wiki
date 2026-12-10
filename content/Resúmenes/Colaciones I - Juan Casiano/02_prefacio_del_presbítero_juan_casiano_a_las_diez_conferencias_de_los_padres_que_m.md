@@ -19,7 +19,7 @@ tags:
 
 - [[casiano]] — autor; «establecido en el puerto del silencio»
 - [[colaciones_i_juan_casiano]] — segunda obra, dedicada al obispo Leoncio y a Heladio
-- [[oracion_continua]] — «esta plegaria ininterrumpida que nos aconseja el Apóstol» (1 Ts 5,17)
+- [[oración_continua]] — «esta plegaria ininterrumpida que nos aconseja el Apóstol» (1 Ts 5,17)
 - [[yermo_de_escete]] — escenario de las diez primeras conferencias
 
 ## Contenido

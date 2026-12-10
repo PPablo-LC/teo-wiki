@@ -19,7 +19,7 @@ Paolo Takashi Nagai (1908 – 1951) fue un médico radiólogo japonés de Nagasa
 
 Nagai es el testigo de que la [[fidelidad]] cristiana puede renacer de la ruina absoluta: «la fede eroica permette di vivere la vita in modo nuovo e umano e divenire sorgente di gioia e di speranza» (mons. Takami). Su lectura teológica de la bomba —Urakami «fu immolata come il místico Agnello senza macchia in espiazione del cieco odio»— es una de las páginas más discutidas y profundas de la teología del sufrimiento del siglo XX, y su alegre aceptación de la enfermedad y de la muerte anticipa una manera cristiana de mirar el fin de la vida frente a la cultura del «morir con dignidad» eutanásica: «Se sei malato, non vuol dire che ogni singola parte del tuo corpo sia fuori uso... La vita è data per un compito, per il bene del mondo intero».
 
-Su descubrimiento del cuerpo como «proprietà sacra di Dio» —que debe ser respetado porque «deve ritornare in vita come corpo glorioso»— es una síntesis luminosa de [[cuerpo_y_resurrección]] que revierte todo su materialismo de juventud. Y su *Nyokodō* encarna el doble mandamiento: para amar al prójimo hay que empezar «amando noi stessi», es decir, aceptando la propia vida como don y misión.
+Su descubrimiento del cuerpo como «proprietà sacra di Dio» —que debe ser respetado porque «deve ritornare in vita come corpo glorioso»— es una síntesis luminosa de [[resurrección_de_la_carne]] que revierte todo su materialismo de juventud. Y su *Nyokodō* encarna el doble mandamiento: para amar al prójimo hay que empezar «amando noi stessi», es decir, aceptando la propia vida como don y misión.
 
 ## Perspectivas por fuente
 
@@ -42,7 +42,7 @@ Capítulo 07 (Paolo Takashi Nagai — «Il Santo di Urakami»):
 
 ## Ver también
 
-- [[conversión]], [[sufrimiento]], [[cuerpo_y_resurrección]], [[fidelidad]], [[matrimonio]], [[muerte_cristiana]], [[alegría_cristiana]], [[amor_a_los_enemigos]], [[providencia]], [[dignidad_de_la_persona_enferma]]
+- [[conversión]], [[sufrimiento]], [[resurrección_de_la_carne]], [[fidelidad]], [[matrimonio]], [[muerte_cristiana]], [[alegría_cristiana]], [[amor_a_los_enemigos]], [[providencia]], [[dignidad_de_la_persona_enferma]]
 
 ## Referencias
 

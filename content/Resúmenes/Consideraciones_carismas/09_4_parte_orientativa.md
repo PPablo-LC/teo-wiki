@@ -49,7 +49,7 @@ San Juan de la Cruz recomienda no centrar la vida espiritual en manifestaciones 
 
 **Criterios de [[iuvenescit_ecclesia]]** (n. 18): primado de la vocación a la santidad; compromiso misionero; confesión de la fe católica; testimonio de comunión; respeto a la complementariedad; aceptación de pruebas en el discernimiento; frutos de caridad, alegría, humildad y paz; dimensión social de la evangelización.
 
-Un criterio clave: el don auténtico conduce y alimenta la [[comunión_eclesial]]; si aísla, separa de la comunidad o lleva a disputas, no es auténtico ([[Christifideles_Laici]] 20). La unidad ha de procurarse especialmente en la localidad del RC, donde interactúan miembros de distintas vocaciones.
+Un criterio clave: el don auténtico conduce y alimenta la [[comunión_eclesial]]; si aísla, separa de la comunidad o lleva a disputas, no es auténtico ([[christifideles_laici]] 20). La unidad ha de procurarse especialmente en la localidad del RC, donde interactúan miembros de distintas vocaciones.
 
 El Papa Francisco atestigua su propia evolución respecto a la Renovación Carismática, reconociendo que «los movimientos son una gracia del Espíritu» y que «la Renovación Carismática no sólo sirve para evitar que algunos pasen a confesiones pentecostales: sirve a la misma Iglesia. Nos renueva».
 

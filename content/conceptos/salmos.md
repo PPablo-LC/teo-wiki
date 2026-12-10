@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Salmos
+aliases: ["salmo"]
 tags: ["teología_bíblica", "liturgia"]
 
 timestamp: 2026-05-26

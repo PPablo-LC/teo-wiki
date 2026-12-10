@@ -67,7 +67,7 @@ En el balance final del libro, Francis aparece junto a Gibbon como el representa
 
 ## Relaciones doctrinales
 
-Su itinerario ilustra el [[juicio_privado]] en su versión evangélica y su desembocadura en el [[liberalismo_religioso]]; es el reverso exacto del [[desarrollo_doctrinal]] y del [[principio_sacramental]] que su hermano opone a la acusación de corrupción. Afecta a la [[fe]] como asentimiento, al [[dogma]] como verdad expresable, a la [[escritura]] y su interpretación, al [[magisterio_de_la_iglesia]] como intérprete, y a la [[providencia]] y a la [[razón_y_fe]] en la lectura de la historia. En la historia de la teología se lee junto a [[edward_gibbon]], [[richard_hurrell_froude]], [[edward_bouverie_pusey]] y [[johann_joseph_ignaz_von_döllinger]], los otros cuatro interlocutores de NDC.
+Su itinerario ilustra el [[juicio_privado]] en su versión evangélica y su desembocadura en el [[liberalismo_religioso]]; es el reverso exacto del [[desarrollo_doctrinal]] y del [[principio_sacramental]] que su hermano opone a la acusación de corrupción. Afecta a la [[fe]] como asentimiento, al [[dogma]] como verdad expresable, a la [[escritura]] y su interpretación, al [[magisterio_de_la_iglesia]] como intérprete, y a la [[providencia]] y a la [[fe_y_razón|razón_y_fe]] en la lectura de la historia. En la historia de la teología se lee junto a [[edward_gibbon]], [[richard_hurrell_froude]], [[edward_bouverie_pusey]] y [[johann_joseph_ignaz_von_döllinger]], los otros cuatro interlocutores de NDC.
 
 ## Ver también
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Soledad originaria
+aliases: ["soledad_original"]
 tags: ["teología_del_cuerpo", "antropología", "dogmática"]
 timestamp: 2026-08-03
 description: "La soledad originaria es la conciencia que el hombre adquiere al ser creado: la autoconciencia de su unicidad y de su diferencia frente a los demás seres, y la primera revelación de la persona a sí misma."
@@ -37,11 +38,11 @@ La soledad del hombre se realiza plenamente cuando, al despertar del «sueño pr
 
 ## Relaciones doctrinales
 
-La soledad originaria se relaciona con la [[inocencia_originaria]], la [[comunión_de_personas]], la [[una_sola_carne]], la [[persona_humana]], la [[imagen_de_dios]], la [[cuerpo]] y la [[dimensión_esponsal]].
+La soledad originaria se relaciona con la [[inocencia_originaria]], la [[comunión_de_personas]], la [[una_sola_carne]], la [[persona_humana]], la [[imagen_de_dios]], la [[cuerpo]] y la [[significado_nupcial_del_cuerpo|dimensión_esponsal]].
 
 ## Ver también
 
-[[inocencia_originaria]], [[comunión_de_personas]], [[una_sola_carne]], [[persona_humana]], [[imagen_de_dios]], [[cuerpo]], [[dimensión_esponsal]]
+[[inocencia_originaria]], [[comunión_de_personas]], [[una_sola_carne]], [[persona_humana]], [[imagen_de_dios]], [[cuerpo]], [[significado_nupcial_del_cuerpo|dimensión_esponsal]]
 
 ## Referencias
 

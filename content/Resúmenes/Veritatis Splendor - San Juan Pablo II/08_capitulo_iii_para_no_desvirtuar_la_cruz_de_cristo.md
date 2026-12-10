@@ -17,7 +17,7 @@ tags: ["resumen", "veritatis splendor"]
 - [[fe_católica|fe y moral]] — contra su separación; la fe como verdad que se hace vida
 - [[gracia|gracia y obediencia]] — los mandamientos nunca son imposibles con la ayuda divina
 - [[nueva_evangelización]] — comporta anuncio y propuesta moral
-- [[magisterio]] — responsabilidades de pastores y teólogos moralistas
+- [[magisterio_de_la_iglesia|magisterio]] — responsabilidades de pastores y teólogos moralistas
 
 ## Contenido
 

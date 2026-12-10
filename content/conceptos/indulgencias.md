@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Indulgencias
+aliases: ["indulgencia"]
 tags: ["sacramental"]
 
 timestamp: 2026-05-22

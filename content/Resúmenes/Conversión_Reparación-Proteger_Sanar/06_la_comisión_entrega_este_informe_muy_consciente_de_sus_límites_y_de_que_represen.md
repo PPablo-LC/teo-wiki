@@ -14,7 +14,7 @@ tags: ["resumen", "conversión_reparación-proteger_sanar"]
 
 - [[conversion_y_reparacion]] — compromiso de conversión personal e institucional como respuesta a los abusos
 - [[ambientes_seguros]] — estándares de prevención, respuesta y supervisión implementados desde 2014
-- [[politica_de_ambientes_seguros]] — normativa con 25 estándares articulados en prevención, respuesta y supervisión
+- [[protección_de_menores|politica_de_ambientes_seguros]] — normativa con 25 estándares articulados en prevención, respuesta y supervisión
 - [[acreditacion_praesidium]] — proceso de certificación externa por agencia estadounidense de estándares
 - [[encuentro_con_las_victimas]] — compromiso continuo de escucha, acogida y caminos de reparación
 - [[justicia_restaurativa]] — procesos de justicia restaurativa como herramienta de sanación

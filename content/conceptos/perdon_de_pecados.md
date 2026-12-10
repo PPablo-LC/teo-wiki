@@ -52,11 +52,11 @@ El perdón recibido exige el perdón otorgado: ya Ben Sira descubre el nexo entr
 
 ## Relaciones doctrinales
 
-El perdón de los pecados se funda en la [[redención_de_cristo]] y la [[expiación]]; se recibe en el [[bautismo]] y en el [[sacramento_de_la_reconciliación]]; supone la [[conversión]], la [[contrición]], la [[confesión_de_los_pecados]] y la [[satisfacción]]; se ordena a la [[reconciliación]] con Dios y con la [[iglesia]], y se manifiesta en el [[perdón_de_las_ofensas]] al prójimo.
+El perdón de los pecados se funda en la [[redencion_de_cristo]] y la [[expiación]]; se recibe en el [[bautismo]] y en el [[sacramento_de_la_reconciliación]]; supone la [[conversión]], la [[contrición]], la [[confesion_de_los_pecados]] y la [[satisfacción]]; se ordena a la [[reconciliación]] con Dios y con la [[iglesia]], y se manifiesta en el [[perdón_de_las_ofensas]] al prójimo.
 
 ## Ver también
 
-[[redención_de_cristo]], [[sacramento_de_la_reconciliación]], [[contrición]], [[confesión_de_los_pecados]], [[satisfacción]], [[absolución]], [[indulgencias]], [[misericordia]], [[penitencia]], [[reconciliación]]
+[[redencion_de_cristo]], [[sacramento_de_la_reconciliación]], [[contrición]], [[confesion_de_los_pecados]], [[satisfacción]], [[absolución]], [[indulgencias]], [[misericordia]], [[penitencia]], [[reconciliación]]
 
 ## Referencias
 

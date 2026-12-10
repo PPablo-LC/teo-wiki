@@ -105,7 +105,7 @@ La arquitectura del libro invierte deliberadamente la de la *Summa theologiae*: 
 - [[hans_urs_von_balthasar]]
 - [[john_henry_newman]]
 - [[santo_tomás_de_aquino]]
-- [[teología_postliberal]]
+- [[teología_posliberal|teología_postliberal]]
 - [[virtudes_infusas]]
 
 ## Referencias

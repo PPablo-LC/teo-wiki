@@ -45,7 +45,7 @@ El secreto 7 eleva la bendición paterna a eje de la construcción espiritual de
 
 ## Relaciones doctrinales
 
-Las bendiciones se relacionan con los [[sacramentos]] como sacramentales que disponen a la gracia sin producirla *ex opere operato*. Participan del misterio de la [[liturgia]] como acción santificadora de la Iglesia. La bendición eucarística es una forma de [[adoración_eucarística]].
+Las bendiciones se relacionan con los [[sacramento|sacramentos]] como sacramentales que disponen a la gracia sin producirla *ex opere operato*. Participan del misterio de la [[liturgia]] como acción santificadora de la Iglesia. La bendición eucarística es una forma de [[adoración_eucarística]].
 
 ## Analizado para
 
@@ -53,7 +53,7 @@ Las bendiciones se relacionan con los [[sacramentos]] como sacramentales que dis
 
 ## Ver también
 
-[[sacramentos]], [[sacramentales]], [[liturgia]], [[adoración_eucarística]]
+[[sacramento|sacramentos]], [[sacramentales]], [[liturgia]], [[adoración_eucarística]]
 
 ## Referencias
 

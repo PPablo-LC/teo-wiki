@@ -15,7 +15,7 @@ tags: ["resumen", "análisis_cultural", "experiencias_cercanas_a_la_muerte", "mu
 - [[muerte]] — la pérdida del miedo a la muerte y la convicción de que "la muerte no es el final".
 - [[vida_eterna]] — la creencia en la vida después de la muerte que adquieren los NDErs, fundada ya no en la fe sino en la certeza.
 - [[inmortalidad_del_alma]] — la certeza de los NDErs de que la conciencia sobrevive fuera del cuerpo.
-- [[amor_incondicional]] — el amor experimentado en la ECM y que se convierte en norma de vida (forward reference).
+- amor incondicional — el amor experimentado en la ECM y que se convierte en norma de vida (forward reference).
 - [[alma_separada]] — la vivencia de que la identidad persiste tras dejar el cuerpo.
 - [[cuerpo]] — la identificación decreciente con el cuerpo, visto como "mero aspecto material" de la persona.
 - [[ciencia_y_fe]] — los cambios religiosos: declive de la afiliación religiosa organizada y aumento de la religiosidad individual.

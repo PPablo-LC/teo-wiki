@@ -13,7 +13,7 @@ tags: ["resumen", "evangelization and culture - 16 capitulos"]
 ## Conceptos básicos referenciados
 
 - [[jesucristo]] — el cristianismo invita a un encuentro personal con Cristo
-- [[mística]] / [[misticismo]] — la fe cristiana es iniciación a una mística profunda
+- [[mística]] / [[mística]] — la fe cristiana es iniciación a una mística profunda
 - [[existencia_de_dios]] — argumento sobre la inteligibilidad del mundo presentado en *Introducción al cristianismo*
 - [[evangelización]] — misión del Word on Fire Institute y de la revista
 

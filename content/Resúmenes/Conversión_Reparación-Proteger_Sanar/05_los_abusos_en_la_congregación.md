@@ -15,10 +15,10 @@ tags: ["resumen", "conversión_reparación-proteger_sanar"]
 - [[abuso_sexual_de_menores]] — fenómeno estudiado en la Congregación desde su fundación en 1941
 - [[cadenas_de_abuso]] — patrón en el que víctimas se convierten en abusadores, perpetuando el ciclo
 - [[abusos_en_seminarios_menores]] — ámbito más vulnerable por factores de internado y formación
-- [[politica_de_ambientes_seguros]] — normativa implementada desde 2015 para prevención y respuesta
+- [[protección_de_menores|politica_de_ambientes_seguros]] — normativa implementada desde 2015 para prevención y respuesta
 - [[comision_de_abusos_del_pasado]] — comisión que elaboró el informe para el Capítulo General 2020
 - [[marcial_maciel]] — fundador de la Congregación, responsable de al menos 60 víctimas
-- [[prescripcion_de_delitos_canonicos]] — obstáculo legal para juzgar casos antiguos
+- [[prescripción_canónica]] — obstáculo legal para juzgar casos antiguos
 - [[abuso_de_autoridad]] — 42,4% de sacerdotes que abusaron lo hicieron desde puestos de autoridad
 - [[encubrimiento_y_negligencia]] — aspecto pendiente de investigación profunda
 - [[legionarios_de_cristo]] — Congregación cuya historia de abusos es analizada estadísticamente

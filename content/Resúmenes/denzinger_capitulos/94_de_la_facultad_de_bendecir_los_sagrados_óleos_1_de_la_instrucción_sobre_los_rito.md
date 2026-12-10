@@ -18,7 +18,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[orden]] — ordenación por obispos cismáticos
 - [[penitencia]] — confesión sacramental
 - [[absolución]] — absolución sacramental
-- [[sacramentos]] — administración de los sacramentos
+- [[sacramento|sacramentos]] — administración de los sacramentos
 
 ## Contenido
 

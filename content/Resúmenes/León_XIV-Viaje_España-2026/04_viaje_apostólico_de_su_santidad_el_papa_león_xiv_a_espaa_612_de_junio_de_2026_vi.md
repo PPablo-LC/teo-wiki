@@ -41,7 +41,7 @@ tags: ["resumen", "león xiv-viaje españa-2026"]
 - [[esperanza]] — abiertos al futuro porque no nos espera la muerte
 - [[alegría]] — el joven cristiano luminoso en la alegría y en la prueba
 - [[amor]] — «la caridad cambia la historia más que ninguna otra»
-- [[cuerpo_místico_de_cristo]] — la Iglesia entera como congregación de los creyentes
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — la Iglesia entera como congregación de los creyentes
 - [[carta_a_diogneto]] — «los cristianos son en el mundo lo que el alma es en el cuerpo»
 
 **Santos referentes y años en Perú.**

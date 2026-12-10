@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: IV Concilio de Constantinopla
+aliases: ["concilio_de_constantinopla_iv"]
 tags: ["historia_—_concilios_ecuménicos"]
 
 timestamp: 2026-06-25
@@ -37,7 +38,7 @@ El IV Concilio de Constantinopla fue convocado por el emperador Basilio I para r
 
 ## Ver también
 
-[[focio]], [[san_nicolás_i]], [[cisma_fociano]], [[primado_petrino]], [[culto_a_las_imágenes]], [[alma_humana]]
+[[focio]], [[san_nicolás_i]], [[cisma_fociano]], [[primado_petrino]], [[culto_a_las_imágenes]], [[alma|alma humana]]
 
 ## Referencias
 

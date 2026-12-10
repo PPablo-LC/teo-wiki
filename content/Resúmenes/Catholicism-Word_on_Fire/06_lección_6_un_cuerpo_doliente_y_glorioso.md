@@ -23,7 +23,7 @@ tags:
 - [[eucaristía]] — sacramento del cuerpo místico; de ella nace la justicia social
 - [[marcas_de_la_iglesia]] — una, santa, católica, apostólica
 - [[infalibilidad_papal]] — qué es y qué no es (Newman: voz viviente de autoridad)
-- [[desarrollo_de_la_doctrina]] — la fe se desenvuelve como río o roble (Newman)
+- [[desarrollo_doctrinal|desarrollo de la doctrina]] — la fe se desenvuelve como río o roble (Newman)
 
 ## Contenido
 

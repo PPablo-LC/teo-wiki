@@ -46,11 +46,11 @@ Robert Barron dedica el capítulo segundo a «superar el cientificismo» y prese
 
 ## Relaciones doctrinales
 
-El positivismo lógico es el interlocutor histórico del artículo [[fe_y_razón]]: su tesis de que la fe no es conocimiento obliga a precisar la racionalidad de la [[revelación]], de la [[teología_natural]] y de los [[preambula_fidei]]. Se relaciona con el [[cientificismo]], el [[escepticismo]] —cuyas formas contemporáneas comparten el mismo defecto auto-refutante—, el [[conocimiento]], la [[verdad]], el [[lenguaje]] y la [[demostración_de_la_existencia_de_dios]]. Su crítica al lenguaje religioso como «sin sentido» exige distinguir el [[misterio]] de la oscuridad verbal y el [[simbolismo]] de la vaguedad.
+El positivismo lógico es el interlocutor histórico del artículo [[fe_y_razón]]: su tesis de que la fe no es conocimiento obliga a precisar la racionalidad de la [[revelación]], de la [[teología_natural]] y de los [[preámbulos_de_la_fe]]. Se relaciona con el [[cientificismo]], el [[escepticismo]] —cuyas formas contemporáneas comparten el mismo defecto auto-refutante—, el [[conocimiento]], la [[verdad]], el [[lenguaje]] y la [[demostracion_de_la_existencia_de_dios]]. Su crítica al lenguaje religioso como «sin sentido» exige distinguir el [[misterio]] de la oscuridad verbal y el [[simbolismo]] de la vaguedad.
 
 ## Ver también
 
-[[fe_y_razón]], [[cientificismo]], [[escepticismo]], [[teología_natural]], [[verdad]], [[conocimiento]], [[lenguaje]], [[preambula_fidei]], [[demostración_de_la_existencia_de_dios]], [[principio_de_noncontradicción]], [[arguing_religion]], [[positivismo]]
+[[fe_y_razón]], [[cientificismo]], [[escepticismo]], [[teología_natural]], [[verdad]], [[conocimiento]], [[lenguaje]], [[preámbulos_de_la_fe]], [[demostracion_de_la_existencia_de_dios]], [[principio_de_noncontradicción]], [[arguing_religion]], [[positivismo]]
 
 ## Referencias
 

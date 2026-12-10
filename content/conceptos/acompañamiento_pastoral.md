@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Acompañamiento pastoral
+aliases: ["pastoral_de_acompanamiento"]
 description: "El acompañamiento pastoral es la cercanía compasiva de la Iglesia —y de cada cristiano— junto a quien sufre, ofrecida con disponibilidad y escucha, al modo del Buen Samaritano, sin rehuir el dolor del otro."
 tags:
   - pastoral

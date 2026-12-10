@@ -15,13 +15,13 @@ tags: ["resumen", "espiritualidad_legionaria", "glosario", "proteger_y_sanar", "
 - [[abuso_sexual_menor]] — Contacto/interacción menor-adulto para estimulación sexual adulto; delito siempre que adulto comete actos sexuales con menor; mayoría edad canónica 18 años; civil varía por nación.
 - [[delitos_6to_mandamiento]] — a) Obligar con violencia/amenaza/abuso autoridad a actos sexuales; b) Actos sexuales con menor/vulnerable; c) Producir/exhibir/poseer/distribuir material pornográfico infantil (vía telemática incluida), recluir/inducir menor/vulnerable a exhibiciones pornográficas.
 - [[capítulo_general]] — Autoridad suprema instituto vida consagrada; se reúne cada 6 años: elige gobierno general, trata asuntos importantes, dicta normas obligatorias.
-- [[certeza_moral]] — Basada en información/evidencia suficiente para no dudar razonablemente.
+- [[certeza]] — Basada en información/evidencia suficiente para no dudar razonablemente.
 - [[derecho_propio]] — Legislación propia instituto vida consagrada (vs. derecho común = legislación canónica universal).
 - [[derecho_canónico]] — Legislación general Iglesia Católica.
 - [[encubrimiento]] — Omisión/ocultamiento información acción delictiva conocida, omisión acciones debidas reportar/evitar repetición, acciones entorpecer justicia.
 - [[comité_de_revisión]] — Panel consultivo superior mayor; aconseja evaluar denuncias abuso sexual menores y sanciones.
 - [[justicia_restaurativa]] — Proceso restauración orden social y reparación daño/agravio; diálogo/encuentro vs confrontación; víctima protagonista, responsabilización infractor, reconocimiento daño. Herramientas: mediación, encuentros restaurativos, círculos escucha, comisiones verdad. Trascendencia paradigmas punitivos/retributivos.
-- [[límites]] — Criterio prudencial (condicionado cultura) determinante actuación apropiada/no en relación personas, especialmente con desigualdad (médico-paciente, ministro-fiel, etc.). Clasificación: físicos (quién toca, dónde, cuánto), emocionales (cercanía/intimidad aceptable, tiempo, información compartida), conductuales (qué hace/no hace por principios/convicciones).
+- [[límite|límites]] — Criterio prudencial (condicionado cultura) determinante actuación apropiada/no en relación personas, especialmente con desigualdad (médico-paciente, ministro-fiel, etc.). Clasificación: físicos (quién toca, dónde, cuánto), emocionales (cercanía/intimidad aceptable, tiempo, información compartida), conductuales (qué hace/no hace por principios/convicciones).
 - [[menor]] — Persona <18 años o legalmente equiparada.
 - [[negligencia_culpable]] — Realiza/omite ilegítimamente acto autoridad/ministerio/función asignada → daño a tercero. Gravedad según criterios derecho/moral.
 - [[persona_vulnerable]] — Enfermedad, deficiencia física/psicológica, privación libertad que limite (incluso ocasionalmente) capacidad entender/querer/resistir ofensa.

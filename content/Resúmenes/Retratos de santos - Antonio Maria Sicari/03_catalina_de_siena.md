@@ -16,7 +16,7 @@ tags: ["resumen", "santidad_laical", "mística", "cisma_de_occidente", "escritur
 - [[desposorio_espiritual]] — el núcleo de su experiencia: «Despósame en la fe», el anillo luminoso puesto por el propio Señor.
 - [[matrimonio_espiritual]] — actualización de la promesa del Cantar de los Cantares y de las parábolas nupciales del Evangelio.
 - [[unión_mística]] — el corazón arrancado y sustituido por otro «más parecido al Suyo».
-- [[extasis]] — el estado en que pierde todos los sentidos «excepto el habla» y en el que son sus amanuenses quienes escriben el *Libro*.
+- [[éxtasis]] — el estado en que pierde todos los sentidos «excepto el habla» y en el que son sus amanuenses quienes escriben el *Libro*.
 - [[mística_franciscana]] — el «triple beso»: *osculum pedum, oris et cordis*.
 - [[osculum_pedum]] — besar los pies del Puente, «secreto del corazón» y «boca del Amor crucificado por nosotros».
 - [[cisma_de_occidente]] — la fractura de la que Catalina es víctima y protagonista.

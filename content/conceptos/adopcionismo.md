@@ -41,7 +41,7 @@ El adopcionismo tiene raíces antiguas: Pablo de Samosata (siglo III) y los bono
 
 ## Relaciones doctrinales
 
-El adopcionismo se opone a la [[unión_hipostática]] y a la [[filiación_divina_de_cristo]]. Se relaciona con el [[nestorianismo]] (por separar al Cristo humano del Hijo divino) y con el [[arrianismo]] (por subordinar a Cristo). Fue combatido por [[alcuino_de_york]] y [[beato_de_liébana]].
+El adopcionismo se opone a la [[unión_hipostática]] y a la [[filiacion_divina_de_cristo]]. Se relaciona con el [[nestorianismo]] (por separar al Cristo humano del Hijo divino) y con el [[arrianismo]] (por subordinar a Cristo). Fue combatido por [[alcuino_de_york]] y [[beato_de_liébana]].
 
 ## Ver también
 

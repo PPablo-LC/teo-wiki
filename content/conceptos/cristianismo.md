@@ -64,11 +64,11 @@ cristianesimo*; 02, 11).
 
 ## Relaciones doctrinales
 
-[[iglesia]], [[cristo]], [[misterio_pascual]], [[encarnación]], [[revelación]], [[fe]], [[sacramentos]], [[nueva_evangelización]], [[secularización]], [[religión]]
+[[iglesia]], [[cristo]], [[misterio_pascual]], [[encarnación]], [[revelación]], [[fe]], [[sacramento|sacramentos]], [[nueva_evangelización]], [[secularización]], [[religión]]
 
 ## Ver también
 
-[[iglesia]], [[cristo]], [[misterio_pascual]], [[revelación]], [[fe]], [[sacramentos]], [[nueva_evangelización]], [[cristología]], [[misterio_eucarístico]]
+[[iglesia]], [[cristo]], [[misterio_pascual]], [[revelación]], [[fe]], [[sacramento|sacramentos]], [[nueva_evangelización]], [[cristología]], [[misterio_eucarístico]]
 
 ## Referencias
 

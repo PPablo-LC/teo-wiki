@@ -82,7 +82,7 @@ claramente lo que el Creador ya pone en el corazón de todos los hombres, sus
 criaturas». De ahí el método del examen de conciencia: parangonarse con esas
 «indicaciones», y del parangón nace el juicio que dice si caminamos cojeando,
 si el «pie izquierdo» está mal posado, si corremos el riesgo de hacernos daño
-([[pecado_como_mal_camino]], [[ley_moral_natural]]).
+([[pecado_como_mal_camino]], [[ley_natural|ley_moral_natural]]).
 
 Su recorrido por los mandamientos tiene un acento propio: el primero como
 denuncia del [[ateísmo_práctico]]; el segundo como denuncia de la blasfemia,

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Órdenes Mendicantes
+aliases: ["religiosos predicadores"]
 description: "Familias religiosas nacidas en el siglo XIII que practicaban la pobreza absoluta y la predicación itinerante."
 tags: [historia_de_la_iglesia, medieval, vida_religiosa]
 timestamp: 2026-07-14

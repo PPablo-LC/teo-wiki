@@ -49,11 +49,11 @@ Tomás estudia la capitalidad de Cristo en la IIIª q.8, inmediatamente después
 
 ## Relaciones doctrinales
 
-Se relaciona con [[iglesia_cuerpo_místico]], [[gracia_de_unión]], [[gracia_habitual]], [[sacerdocio_de_cristo]], [[mediación_de_cristo]], [[ángeles]], [[demonio]], [[anticristo]]
+Se relaciona con [[cuerpo_místico|iglesia_cuerpo_místico]], [[gracia_de_unión]], [[gracia_habitual]], [[sacerdocio_de_cristo]], [[mediación_de_cristo]], [[ángeles]], [[demonio]], [[anticristo]]
 
 ## Ver también
 
-[[iglesia_cuerpo_místico]], [[cuerpo_místico]], [[gracia_de_unión]], [[jesucristo]], [[mediador]], [[ángeles]]
+[[cuerpo_místico|iglesia_cuerpo_místico]], [[cuerpo_místico]], [[gracia_de_unión]], [[jesucristo]], [[mediador]], [[ángeles]]
 
 ## Referencias
 

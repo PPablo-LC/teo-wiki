@@ -61,7 +61,7 @@ Juan Pablo II vio el peregrinaje como parte integral de la Nueva Evangelización
 ## Relaciones doctrinales
 
 - **[[esperanza]]**: El peregrinaje es expresión de la esperanza cristiana: caminar hacia la patria celestial.
-- **[[virtudes]]**: Las virtudes del peregrino (humildad, longanimitas, fe, esperanza) son las virtudes de toda la vida cristiana.
+- **[[virtud|virtudes]]**: Las virtudes del peregrino (humildad, longanimitas, fe, esperanza) son las virtudes de toda la vida cristiana.
 - **[[transcendencia]]**: El peregrinaje es antídoto contra la inmanencia postmoderna.
 - **[[iglesia_doméstica]]**: La familia es la primera escuela del peregrinaje.
 - **[[san_maximiliano_kolbe]]**: Kolbe ofreció su vida en Auschwitz como culmen de su peregrinaje.
@@ -69,7 +69,7 @@ Juan Pablo II vio el peregrinaje como parte integral de la Nueva Evangelización
 
 ## Ver también
 
-[[esperanza]], [[virtudes]], [[transcendencia]], [[iglesia_doméstica]], [[vía_pulchritudinis]], [[longanimitas]]
+[[esperanza]], [[virtud|virtudes]], [[transcendencia]], [[iglesia_doméstica]], [[vía_pulchritudinis]], [[longanimitas]]
 
 ## Referencias
 

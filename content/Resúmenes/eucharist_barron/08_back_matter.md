@@ -13,7 +13,7 @@ tags: ["resumen", "eucharist barron"]
 ## Conceptos básicos referenciados
 
 - [[eucaristía]] — el tema del volumen y de la serie
-- [[espiritualidad_cristiana]] — el horizonte de la colección
+- [[espiritualidad|espiritualidad cristiana]] — el horizonte de la colección
 - [[banquete_eucarístico]] — la imagen que inspira una de las notas
 
 ## Contenido

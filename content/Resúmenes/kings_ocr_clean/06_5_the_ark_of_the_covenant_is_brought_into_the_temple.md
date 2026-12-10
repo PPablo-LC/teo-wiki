@@ -18,7 +18,7 @@ tags: ["resumen", "kings_ocr_clean", "antiguo_testamento"]
 - [[templo_de_jerusalén]] — lugar del nombre de Dios y de la oración
 - [[alianza]] — oración de dedicación y promesa a David
 - [[oración]] — intercesión de Salomón
-- [[extranjeros]] — acogida de los peregrinos que buscan a Dios
+- [[extranjero]] — acogida de los peregrinos que buscan a Dios
 
 ## Resumen
 

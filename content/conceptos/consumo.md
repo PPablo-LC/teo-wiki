@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Consumo
+aliases: ["consumismo"]
 tags: ["doctrina_social"]
 
 timestamp: 2026-05-25

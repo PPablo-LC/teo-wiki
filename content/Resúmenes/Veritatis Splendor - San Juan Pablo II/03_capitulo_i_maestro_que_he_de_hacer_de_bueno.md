@@ -17,7 +17,7 @@ tags: ["resumen", "veritatis splendor"]
 - [[perfección_cristiana]] — «Si quieres ser perfecto»: invitación dirigida a todos
 - [[bienaventuranzas]] — autorretrato de Cristo, promesas e indicaciones normativas
 - [[gracia|Ley nueva]] — la gracia del Espíritu Santo dada mediante la fe en Cristo (Santo Tomás)
-- [[magisterio]] — interpretación auténtica de la ley del Señor en la Tradición viva
+- [[magisterio_de_la_iglesia|magisterio]] — interpretación auténtica de la ley del Señor en la Tradición viva
 
 ## Contenido
 

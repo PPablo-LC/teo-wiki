@@ -115,7 +115,7 @@ Este noveno número de *Evangelization & Culture* está dedicado íntegramente a
 | Santa Brígida de Kildare | Abadesa irlandesa (~450-525) | Patrona de los poetas; hospitalidad escatológica gozosa; milagros de generosidad |
 | Jacques y Raïssa Maritain | Filósofos convertidos | Poesis; distinción místico/poeta; crítica de la magia verbal |
 | Thomas Merton | Monje trapense | Verdadero/falso yo; The Seven Storey Mountain como puerta de conversión |
-| [[dana_gioia|Dana Gioia]] | Poeta, ex-presidente NEA | Lo no dicho; escuchar en silencio; la biblioteca amenazada |
+| [[dana_gioia\|Dana Gioia]] | Poeta, ex-presidente NEA | Lo no dicho; escuchar en silencio; la biblioteca amenazada |
 | James Matthew Wilson | Poeta y crítico | Humanismo integral de la poesía; metro, metáfora, memoria |
 | Robert Cording | Poeta y ensayista | Asombro ante lo ordinario; Mc 8; Oración de Jesús |
 | Malcolm Guite | Sacerdote anglicano y poeta | Poesía y oración; Herbert; respuesta poética a la creación |

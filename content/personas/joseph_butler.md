@@ -56,7 +56,7 @@ El retrato de Newman que ofrece este número confirma la lectura de Levering y l
 - [[principio_sacramental]]
 - [[john_henry_newman]]
 - [[john_keble]]
-- [[razón_y_fe]]
+- [[fe_y_razón|razón_y_fe]]
 - [[fe]]
 - [[método_histórico]]
 - [[desarrollo_doctrinal]]

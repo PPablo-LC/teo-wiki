@@ -39,11 +39,11 @@ El Denzinger recoge múltiples fórmulas de profesión de fe que reflejan el des
 
 ## Relaciones doctrinales
 
-Se ordena al [[magisterio]] y a la [[infalibilidad]]; la emiten quienes reciben el [[obispo|episcopado]], el [[presbítero|presbiterado]] o el [[diácono|diaconado]], así como los [[cardenal|cardenales]] y los [[fiel_cristiano|fieles]] que asumen oficios de enseñanza. Se funda en la [[fe]] y en la [[confesión_de_fe]], y su fórmula se contiene en el [[símbolo_de_la_fe]]. El régimen de la recepción de oficios se trata en [[asentimiento_religioso]].
+Se ordena al [[magisterio_de_la_iglesia|magisterio]] y a la [[infalibilidad]]; la emiten quienes reciben el [[obispo|episcopado]], el [[presbítero|presbiterado]] o el [[diácono|diaconado]], así como los [[cardenal|cardenales]] y los [[fiel_cristiano|fieles]] que asumen oficios de enseñanza. Se funda en la [[fe]] y en la [[confesión_de_fe]], y su fórmula se contiene en el [[símbolo_de_la_fe]]. El régimen de la recepción de oficios se trata en [[asentimiento_religioso]].
 
 ## Ver también
 
-[[confesión_de_fe]], [[símbolo_de_la_fe]], [[fe]], [[magisterio]], [[infalibilidad]], [[obispo]], [[presbítero]], [[diácono]], [[cardenal]], [[asentimiento_religioso]], [[fiel_cristiano]]
+[[confesión_de_fe]], [[símbolo_de_la_fe]], [[fe]], [[magisterio_de_la_iglesia|magisterio]], [[infalibilidad]], [[obispo]], [[presbítero]], [[diácono]], [[cardenal]], [[asentimiento_religioso]], [[fiel_cristiano]]
 
 ## Referencias
 

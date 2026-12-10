@@ -12,11 +12,11 @@ tags: ["resumen", "redemptor hominis"]
 
 ## Conceptos básicos referenciados
 
-- [[misión_profética_de_cristo|oficio profético]] — la Iglesia, sujeto social de la responsabilidad de la verdad divina
+- [[mision_profetica_de_cristo|oficio profético]] — la Iglesia, sujeto social de la responsabilidad de la verdad divina
 - [[fe]] — virtud sobrenatural que hace partícipes del conocimiento de Dios
 - [[infalibilidad]] — don prometido a quienes reciben el mandato de enseñar
 - [[teología]] — servicio a la comprensión de la verdad; «intellege ut credas» (San Agustín)
-- [[magisterio]] — servicio confiado a los Obispos en comunión con el Sucesor de Pedro
+- [[magisterio_de_la_iglesia|magisterio]] — servicio confiado a los Obispos en comunión con el Sucesor de Pedro
 - [[catequesis]] — forma perenne y fundamental de la actividad eclesial
 
 ## Contenido

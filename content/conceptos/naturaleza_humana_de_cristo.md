@@ -57,7 +57,7 @@ La naturaleza humana de Cristo no es una persona humana distinta del Verbo (cont
 
 ## Ver también
 
-[[unión_hipostática]], [[encarnación]], [[calcedonia]], [[consubstancial]], [[voluntad_humana_de_cristo]], [[alma_de_cristo]]
+[[unión_hipostática]], [[encarnación]], [[concilio_de_calcedonia|Calcedonia]], [[consubstancial]], [[voluntad_humana_de_cristo]], [[alma_de_cristo]]
 
 ## Referencias
 

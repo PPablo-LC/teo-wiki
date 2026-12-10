@@ -93,13 +93,13 @@ con voz de amor.
 
 Se relaciona con [[cristo_sacerdote]], [[cura_de_almas]], [[confesión]],
 [[reconciliación]], [[misericordia]], [[pecado]], [[gracia]],
-[[sacramentos]], [[iglesia]], [[buen_samaritano]], [[conciencia_moral]],
-[[ley_moral_natural]], [[cruz]].
+[[sacramento|sacramentos]], [[iglesia]], [[buen_samaritano]], [[conciencia_moral]],
+[[ley_natural|ley_moral_natural]], [[cruz]].
 
 ## Ver también
 
 [[cristo_sacerdote]], [[cristo_maestro]], [[pastor_y_rebaño]], [[cura_de_almas]],
-[[confesión]], [[misericordia]], [[iglesia]], [[sacramentos]]
+[[confesión]], [[misericordia]], [[iglesia]], [[sacramento|sacramentos]]
 
 ## Referencias
 

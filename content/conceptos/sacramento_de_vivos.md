@@ -35,7 +35,7 @@ Los sacramentos se dividen en sacramentos de muertos (Bautismo y Penitencia), qu
 
 ## Relaciones doctrinales
 
-Se relaciona con [[sacramento_de_muertos]], [[sacramentos]], [[gracia_santificante]], [[gracia_sacramental]], [[bautismo]], [[sacramento_de_la_reconciliación]], [[eucaristía]], [[confirmación]]
+Se relaciona con [[sacramento_de_muertos]], [[sacramento|sacramentos]], [[gracia_santificante]], [[gracia_sacramental]], [[bautismo]], [[sacramento_de_la_reconciliación]], [[eucaristía]], [[confirmación]]
 
 
 ## Analizado para
@@ -43,7 +43,7 @@ Se relaciona con [[sacramento_de_muertos]], [[sacramentos]], [[gracia_santifican
 - [[brian_cochran_my_personal_emmaus]]
 
 ## Ver también
-[[sacramento_de_muertos]], [[sacramentos]], [[gracia_sacramental]]
+[[sacramento_de_muertos]], [[sacramento|sacramentos]], [[gracia_sacramental]]
 
 ## Referencias
 

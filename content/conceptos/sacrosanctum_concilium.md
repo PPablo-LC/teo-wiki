@@ -44,7 +44,7 @@ La Constitución consta de siete capítulos:
 
 ## Relaciones doctrinales
 
-La *Sacrosanctum Concilium* es la fuente conciliar para la [[liturgia]], la [[eucaristía]], los [[sacramentos]], el [[misterio_pascual]], la [[participación_activa]], la [[renovación_litúrgica]], el [[año_litúrgico]], la [[música_sacra]] y el [[arte_sacro]].
+La *Sacrosanctum Concilium* es la fuente conciliar para la [[liturgia]], la [[eucaristía]], los [[sacramento|sacramentos]], el [[misterio_pascual]], la [[participación_activa]], la [[renovación_litúrgica]], el [[año_litúrgico]], la [[música_sacra]] y el [[arte_sacro]].
 
 ## Ver también
 

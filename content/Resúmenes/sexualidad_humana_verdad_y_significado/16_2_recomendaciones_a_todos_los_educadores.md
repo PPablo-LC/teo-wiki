@@ -16,7 +16,7 @@ tags: ["resumen", "sexualidad humana verdad y significado"]
 - [[pecado_original]] — el realismo del principio doctrinal
 - [[años_de_la_inocencia]] / [[pubertad]] — el principio de oportunidad
 - [[pudor]] — los principios de decencia y respeto
-- [[contracepción]] / [[aborto]] — contra la educación antinatalista
+- [[anticoncepción|contracepción]] / [[aborto]] — contra la educación antinatalista
 
 ## Contenido
 

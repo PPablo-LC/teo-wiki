@@ -13,7 +13,7 @@ timestamp: 2026-09-23
 
 ## Definición
 
-Espiritualidad propia del **Regnum Christi** (movimiento eclesial integrado por Legionarios de Cristo, consagradas y consagrados laicos y laicos comprometidos): forma de vivir el Evangelio orientada a «construir el Reino de Cristo» mediante la [[caridad apostólica]], centrada en la persona de Cristo, el amor a las almas, el amor a la Iglesia y el amor a María, vivida por miembros de todo estado de vida en comunión.
+Espiritualidad propia del **Regnum Christi** (movimiento eclesial integrado por Legionarios de Cristo, consagradas y consagrados laicos y laicos comprometidos): forma de vivir el Evangelio orientada a «construir el Reino de Cristo» mediante la [[caridad_apostolica]], centrada en la persona de Cristo, el amor a las almas, el amor a la Iglesia y el amor a María, vivida por miembros de todo estado de vida en comunión.
 
 ## Desarrollo doctrinal
 
@@ -30,11 +30,11 @@ Espiritualidad propia del **Regnum Christi** (movimiento eclesial integrado por 
 
 ## Relaciones doctrinales
 
-[[espiritualidad_legionaria]], [[carisma_legionario]], [[cristocentrismo_legionario]], [[regnum_christi]], [[caridad_apostólica]], [[movimientos_eclesiales]], [[comunidad_de_apóstoles]], [[apostolado]], [[misión]], [[conversión_institucional]]
+[[espiritualidad_legionaria]], [[carisma_legionario]], [[cristocentrismo_legionario]], [[regnum_christi]], [[caridad_apostolica]], [[movimientos_eclesiales]], [[comunidad_de_apóstoles]], [[apostolado]], [[misión]], [[conversión_institucional]]
 
 ## Ver también
 
-[[espiritualidad_legionaria]], [[carisma_legionario]], [[cristocentrismo_legionario]], [[caridad_apostólica]], [[regnum_christi]], [[movimientos_eclesiales]], [[comunidad_de_apóstoles]], [[RC-EcC-2022]], [[cinco_amores]]
+[[espiritualidad_legionaria]], [[carisma_legionario]], [[cristocentrismo_legionario]], [[caridad_apostolica]], [[regnum_christi]], [[movimientos_eclesiales]], [[comunidad_de_apóstoles]], [[RC-EcC-2022]], [[cinco_amores]]
 
 ## Referencias
 

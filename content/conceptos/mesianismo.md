@@ -39,7 +39,7 @@ Royo Marín aplica el texto mesiánico de Isaías sobre los siete dones del Esp�
 
 ## Relaciones doctrinales
 
-Se relaciona con [[jesucristo]], [[reino_de_dios]], [[redención]], [[profecía_mesiánica]], [[realeza_de_cristo]] y [[iglesia_cuerpo_místico]].
+Se relaciona con [[jesucristo]], [[reino_de_dios]], [[redención]], [[profecía_mesiánica]], [[realeza_de_cristo]] y [[cuerpo_místico|iglesia_cuerpo_místico]].
 
 ## Ver también
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Milagros de Jesús"
+aliases: ["milagro_de_jesus", "milagro_de_jesús"]
 description: "Signos, prodigios y prodigios mesiánicos de Cristo: manifiestan que el Reino está presente en Él, acreditan su misión y anticipan la victoria sobre el mal."
 tags: [bíblica, cristología, dogmática]
 timestamp: 2026-11-22
@@ -58,11 +59,11 @@ En el tiempo de la Iglesia, el Espíritu sigue otorgando milagros: carismas «or
 
 ## Relaciones doctrinales
 
-Los milagros manifiestan el [[reino_de_dios]] y la [[misericordia]] del Padre; acreditan la [[misión_profética_de_cristo]] y la [[filiación_divina_de_cristo]]; anticipan la [[victoria_de_cristo]] sobre el demonio y la [[resurrección]]; se prolongan en los [[sacramentos]] y en los [[carismas]], y exigen la respuesta de la [[fe]].
+Los milagros manifiestan el [[reino_de_dios]] y la [[misericordia]] del Padre; acreditan la [[mision_profetica_de_cristo]] y la [[filiacion_divina_de_cristo]]; anticipan la [[victoria_de_cristo]] sobre el demonio y la [[resurrección]]; se prolongan en los [[sacramento|sacramentos]] y en los [[carismas]], y exigen la respuesta de la [[fe]].
 
 ## Ver también
 
-[[reino_de_dios]], [[signos_y_prodigios]], [[fe]], [[exorcismo]], [[curaciones_de_cristo]], [[victoria_de_cristo]], [[carismas]], [[sacramentos]], [[resurrección]], [[misericordia]]
+[[reino_de_dios]], [[signos_y_prodigios]], [[fe]], [[exorcismo]], [[curaciones_de_cristo]], [[victoria_de_cristo]], [[carismas]], [[sacramento|sacramentos]], [[resurrección]], [[misericordia]]
 
 ## Referencias
 

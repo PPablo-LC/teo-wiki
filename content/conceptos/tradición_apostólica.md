@@ -65,11 +65,11 @@ En el elemento cuarto de la catedral, las columnas, León XIV ve en ellas «la i
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[revelación_divina]] (contenido transmitido), la [[sagrada_escritura]] (modo escrito), el [[magisterio_de_la_iglesia]] (interpretación auténtica), los [[dogmas]] (formulación de la Tradición), y la [[iglesia_cuerpo_místico]] (sujeto de la Tradición).
+Se relaciona con la [[revelación_divina]] (contenido transmitido), la [[sagrada_escritura]] (modo escrito), el [[magisterio_de_la_iglesia]] (interpretación auténtica), los [[dogmas]] (formulación de la Tradición), y la [[cuerpo_místico|iglesia_cuerpo_místico]] (sujeto de la Tradición).
 
 ## Ver también
 
-[[revelación_divina]], [[sagrada_escritura]], [[magisterio_de_la_iglesia]], [[dogmas]], [[iglesia_cuerpo_místico]], [[jorge_loring]]
+[[revelación_divina]], [[sagrada_escritura]], [[magisterio_de_la_iglesia]], [[dogmas]], [[cuerpo_místico|iglesia_cuerpo_místico]], [[jorge_loring]]
 
 ## Referencias
 

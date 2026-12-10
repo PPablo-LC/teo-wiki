@@ -15,8 +15,8 @@ tags: ["resumen", "conversión_reparación-proteger_sanar"]
 - [[abuso_sexual_de_menores]] — fenómeno de abuso sexual de menores por parte del clero, reconocido como plaga universal
 - [[capítulo_general_2020_legionarios_de_cristo]] — asamblea suprema de la Congregación para la que se elaboró el informe
 - [[comision_de_abusos_del_pasado]] — comisión interna creada en junio de 2019 para investigar el pasado
-- [[politica_de_ambientes_seguros]] — normativa implementada desde 2015 para prevención de abusos
-- [[visita_apostolica_2009-2010]] — intervención de la Santa Sede que inició la renovación institucional
+- [[protección_de_menores|politica_de_ambientes_seguros]] — normativa implementada desde 2015 para prevención de abusos
+- [[visita_apostolica_2009_2010|visita apostolica 2009-2010]] — intervención de la Santa Sede que inició la renovación institucional
 - [[legionarios_de_cristo]] — Congregación cuyo historial de abusos es objeto del informe
 - [[reconciliacion_con_las_victimas]] — objetivo pastoral de acercamiento y reparación
 - [[acusaciones_sustanciadas]] — acusaciones con información suficiente para no dudar razonablemente

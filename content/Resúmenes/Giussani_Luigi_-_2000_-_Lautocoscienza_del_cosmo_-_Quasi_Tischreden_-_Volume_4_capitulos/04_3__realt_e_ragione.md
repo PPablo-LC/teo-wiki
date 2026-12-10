@@ -16,7 +16,7 @@ tags: ["resumen", "giussani", "realidad", "razón", "conocimiento"]
 - [[realidad]] — «suma extranjería» al primer vistazo
 - [[conocimiento]] — conocer es adherir
 - [[razón]] / [[realidad]] / [[experiencia]]
-- [[certeza_moral]] / [[confianza]] / [[libertad]]
+- [[certeza]] / [[confianza]] / [[libertad]]
 - [[signo]] / [[misterio]] / [[satanás]] / [[cristo]]
 - [[misericordia]] / [[parábola_del_hijo_pródigo]] / [[dios_padre]]
 
@@ -38,7 +38,7 @@ Exigencia *moral*: disponibilidad inquieta a la totalidad. El factor «excesivo�
 
 ### La razonabilidad del fiarse
 
-Los «motivos adecuados» se reconducen a la exigencia de verdad, bondad, belleza y felicidad ([[compañía]]) de una presencia; [[certeza_moral]], [[experiencia_elemental]], [[libertad]].
+Los «motivos adecuados» se reconducen a la exigencia de verdad, bondad, belleza y felicidad ([[compañía]]) de una presencia; [[certeza]], [[experiencia_elemental]], [[libertad]].
 
 ### Signos y positividad de la realidad
 

@@ -30,7 +30,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[virginidad_consagrada]] — la sacralidad de la virginidad o celibato aceptados por el reino
 - [[celibato]] — la abstención del matrimonio por el reino de Dios
 - [[concupiscencia_de_la_carne]] — la motivación que tenía en cuenta el Apóstol
-- [[don_de_dios]] — el «don» que cada uno recibe de Dios (1 Cor 7, 7)
+- don de Dios — el «don» que cada uno recibe de Dios (1 Cor 7, 7)
 - [[vocación]] — la vocación de vida de cada persona
 - [[mundo]] — el «uso del mundo» en el ambiente de Corinto
 - [[sacramento]] — el carácter sacramental y «carismático» del matrimonio

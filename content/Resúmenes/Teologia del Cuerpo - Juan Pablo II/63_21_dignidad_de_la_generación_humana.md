@@ -12,7 +12,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 
 ## Conceptos básicos referenciados
 
-- [[dignidad]] — la dignidad de la generación humana
+- [[dignidad_humana|dignidad]] — la dignidad de la generación humana
 - [[conocimiento_bíblico]] — el «conoció» del Gén 4, 1 como arquetipo personal
 - [[generación]] — la generación humana y su misterio
 - [[procreación]] — la procreación y la conciencia participante de Dios

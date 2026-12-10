@@ -42,7 +42,7 @@ Catequesis nn. 66-67 («la resurrección de los cuerpos y la antropología teol�
 
 ## Relaciones doctrinales
 
-Se relaciona con [[divinización]], [[resurrección_de_la_carne]], [[cuerpo_glorificado]], [[vida_eterna]], [[teología_del_cuerpo]], [[significado_virginal]], [[justicia_originaria]], [[gracia]], [[escatología_bíblica]] y [[juan_pablo_ii]].
+Se relaciona con [[divinización]], [[resurrección_de_la_carne]], [[cuerpo_glorioso|cuerpo_glorificado]], [[vida_eterna]], [[teología_del_cuerpo]], [[significado_virginal]], [[justicia_originaria]], [[gracia]], [[escatología|escatología bíblica]] y [[juan_pablo_ii]].
 
 ## Ver también
 

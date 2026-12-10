@@ -16,7 +16,7 @@ La «indignación viril» es la reacción justa y enérgica ante el pecado y la 
 
 ## Desarrollo doctrinal
 
-La reivindicación se apoya en los hechos evangélicos: «¿Una pateadura puede salvar un alma? —No— es la respuesta corriente. Pero si una pateadura no pudiese salvar un alma, Cristo no hubiese dado pateaduras. Y el Evangelio nos relata dos formidables pateaduras por lo menos, dadas por Cristo a los mercaderes del Templo» ([[expulsión_de_los_tratantes_del_templo]], [[defensa_de_cristo]]). La mansedumbre no excluye la energía: el Cristo de «poner la otra mejilla» hace de ese gesto «un gesto de león, no de oveja», en la versión caballeresca de Chesterton.
+La reivindicación se apoya en los hechos evangélicos: «¿Una pateadura puede salvar un alma? —No— es la respuesta corriente. Pero si una pateadura no pudiese salvar un alma, Cristo no hubiese dado pateaduras. Y el Evangelio nos relata dos formidables pateaduras por lo menos, dadas por Cristo a los mercaderes del Templo» ([[expulsion_de_los_tratantes_del_templo]], [[defensa_de_cristo]]). La mansedumbre no excluye la energía: el Cristo de «poner la otra mejilla» hace de ese gesto «un gesto de león, no de oveja», en la versión caballeresca de Chesterton.
 
 La indignación se dirige contra el [[fariseísmo]] y sus obras: la ley convertida en ídolo, la autoridad con mayúscula, el oportunismo político, la gazmoñería, el desprecio de los débiles. En el apéndice III se dice que «Jesucristo se reservó el fariseísmo como empresa personal» y que las siete maldiciones del elenco son «los arbotantes de piedra de las Ocho Bienaventuranzas»: la denuncia no contradice la misericordia, sino que la protege ([[elenco_contra_fariseos]]).
 
@@ -43,7 +43,7 @@ Santo Tomás trata la ira como pasión irascible y la *indignatio* como especie 
 
 ## Relaciones doctrinales
 
-Se vincula con [[cristo]], [[fariseísmo]], [[defensa_de_cristo]], [[elenco_contra_fariseos]], [[expulsión_de_los_tratantes_del_templo]], [[mansedumbre]], [[humildad]], [[martirio]], [[caridad]] y [[verdad]].
+Se vincula con [[cristo]], [[fariseísmo]], [[defensa_de_cristo]], [[elenco_contra_fariseos]], [[expulsion_de_los_tratantes_del_templo]], [[mansedumbre]], [[humildad]], [[martirio]], [[caridad]] y [[verdad]].
 
 ## Ver también
 

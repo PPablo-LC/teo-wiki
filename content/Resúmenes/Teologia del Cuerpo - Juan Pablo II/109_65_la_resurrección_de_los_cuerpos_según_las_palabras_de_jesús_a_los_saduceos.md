@@ -13,11 +13,11 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 ## Conceptos básicos referenciados
 
 - [[resurrección]] — la resurrección futura de los cuerpos
-- [[escrituras]] — la Escritura como medio para conocer el poder de Dios
+- [[escritura]] — la Escritura como medio para conocer el poder de Dios
 - [[poder_de_dios]] — el error de fondo de los saduceos
 - [[dios_de_vivos]] — «Porque para El todos viven» (Lc 20, 38)
 - [[alianza]] — la Alianza de Dios con los Patriarcas y con Israel
-- [[árbol_de_la_vida]] — el acceso recuperado por la Alianza
+- [[árbol|árbol de la vida]] — el acceso recuperado por la Alianza
 - [[patriarcas]] — Abraham, Isaac y Jacob como «padres en la fe»
 - [[zarza_ardiente]] — la teofanía de Moisés (Ex 3)
 - [[inmortalidad]] — la vida a la que la muerte no pone fin

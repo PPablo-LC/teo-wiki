@@ -15,7 +15,7 @@ tags: ["resumen", "mandamiento_del_amor", "eros_y_agape", "nietzsche", "ley_mora
 - [[mandamiento_del_amor]] — el doble precepto como respuesta al amor primero de Dios (DCE 1)
 - [[eros_y_agape]] — implicación mutua: sin ágape el eros se empobrece, sin eros el ágape se desencarna
 - [[ley_moral]] — el Decálogo como camino de humanización del eros, no como imperativo extrínseco
-- [[decalogo]] — las «diez palabras de vida» dentro de la teofanía y del prólogo histórico de la Alianza
+- [[decálogo]] — las «diez palabras de vida» dentro de la teofanía y del prólogo histórico de la Alianza
 - [[voluntarismo]] — la moral como puro querer (Ockham, Kant, Nietzsche) frente a la ley inscrita en el corazón
 - [[libertad]] — la libertad como poder de autodeterminación frente a la libertad ordenada al amor
 - [[conciencia_moral]] — el mandamiento «más íntimo que yo mismo»

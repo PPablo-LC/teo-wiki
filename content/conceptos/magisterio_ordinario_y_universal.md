@@ -43,19 +43,19 @@ propuesta infaliblemente por el magisterio ordinario y universal
 - vs. **magisterio auténtico no definitivo** (LG 25, 2): enseñanzas
   vinculantes en grado diverso pero no irreformables (p. ej. gran parte de
   la doctrina social, que exige ponderación histórica).
-- [[sensus_fidelium]]: la recepción universal por el pueblo creyente es el
+- [[sensus_fidei|sensus fidelium]]: la recepción universal por el pueblo creyente es el
   horizonte verificador del ejercicio infalible.
 
 ## Relaciones doctrinales
 
 [[magisterio_de_la_iglesia]], [[infalibilidad]], [[depósito_de_la_fe]],
-[[sensus_fidelium]], [[romano_pontífice]], [[concilio_ecuménico]],
+[[sensus_fidei|sensus fidelium]], [[romano_pontífice]], [[concilio_ecuménico]],
 [[tradición]], [[credenda]]
 
 ## Ver también
 
 [[magisterio_de_la_iglesia]], [[infalibilidad]], [[depósito_de_la_fe]],
-[[sensus_fidelium]], [[tradición]]
+[[sensus_fidei|sensus fidelium]], [[tradición]]
 
 ## Referencias
 

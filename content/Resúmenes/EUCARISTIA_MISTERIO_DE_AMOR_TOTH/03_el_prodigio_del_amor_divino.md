@@ -13,7 +13,7 @@ tags: ["resumen", "eucaristia misterio de amor toth"]
 ## Conceptos básicos referenciados
 
 - [[presencia_real]] — el prodigio que la fe confiesa
-- [[amor de cristo]] — la Eucaristía como «amor hasta el extremo» (Jn 13,1)
+- [[amor_a_cristo]] — la Eucaristía como «amor hasta el extremo» (Jn 13,1)
 - [[milagro de bolsena]] — confirmación histórica del dogma
 - [[sagrada_comunión]] — Cristo entero bajo cada partícula
 - [[adoración_eucarística]] — Cristo oculto y vigilante en el Sagrario

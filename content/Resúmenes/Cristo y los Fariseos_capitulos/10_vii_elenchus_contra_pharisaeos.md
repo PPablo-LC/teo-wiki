@@ -16,7 +16,7 @@ tags: ["resumen", "elenco_contra_fariseos", "fariseísmo", "casuística", "cáte
 - [[elenco_contra_fariseos]] — los ocho «¡Ay de vosotros, escribas y fariseos hipócritas!»
 - [[cátedra_de_moisés]] — «haced lo que dicen, no lo que hacen»
 - [[casuística]] — degenera cuando «se corta de la ley y de su espíritu» y se vacía por dentro
-- [[mesianismo_político]] — «cuando la política entra dentro de la religión se produce una corrupción extraña»
+- [[mesianismo_politico]] — «cuando la política entra dentro de la religión se produce una corrupción extraña»
 - [[pecado_contra_el_espíritu_santo]] — «no tiene perdón ni aquí ni allá arriba»
 - [[falso_pastor]] — «lobos con piel de oveja» que emborrachan al pueblo con palabrería sublime
 

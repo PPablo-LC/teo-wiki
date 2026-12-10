@@ -4,7 +4,7 @@ title: "N. T. Wright"
 description: "Exegeta del Nuevo Testamento cuya recuperación del trasfondo judío y de la resurrección corporal Barron incorpora frente a la exégesis crítica."
 tags: ["exégesis", "resurrección", "cristología", "teólogos"]
 timestamp: 2026-11-30
-aliases: ["Nicholas Thomas Wright", "Tom Wright"]
+aliases: ["Nicholas Thomas Wright", "Tom Wright", "nt wright"]
 ---
 
 # N. T. Wright

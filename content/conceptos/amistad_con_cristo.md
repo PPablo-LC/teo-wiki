@@ -20,7 +20,7 @@ Realización cristológica de la [[amistad_con_dios]]: relación personal, viva 
 - **Iniciativa divina**: «no me elegisteis vosotros, sino que yo os elegí» (Jn 15,16): la amistad con Cristo nace de su llamada gratuita, no de un proyecto religioso humano; se recibe en el encuentro y crece en la convivenza con su Persona (los primeros discípulos: «Venid y veréis», Jn 1,39).
 - **Medios de la amistad**: la oración (dialogar con quien nos ama), la Eucaristía (presencia real y comunión), la Palabra (escucharlo), los sacramentos, la comunidad eclesial (donde Cristo vive), y la obediencia activa de la caridad («vosotros sois mis amigos si hacéis lo que os mando», Jn 15,14).
 - **Familiaridad reverente**: el santo no es el que conoce muchas cosas de Cristo, sino el que lo trata; la tradición espiritual la describe como «trato de amistad» (santa Teresa, CEC §2709) y «hablar con Jesús como un amigo habla con su amigo» (exhortación ignaciana).
-- **Fecundidad**: la amistad con Cristo no es intimismo privado: se convierte en [[celo apostólico]] y fruto permanente («que vuestro fruto permanezca», Jn 15,16); quien es amigo de Cristo hace amigos de Cristo (Pastores dabo vobis §22; Novo millennio ineunte §29-30).
+- **Fecundidad**: la amistad con Cristo no es intimismo privado: se convierte en [[celo_apostolico]] y fruto permanente («que vuestro fruto permanezca», Jn 15,16); quien es amigo de Cristo hace amigos de Cristo (Pastores dabo vobis §22; Novo millennio ineunte §29-30).
 
 ## Perspectivas por fuente
 
@@ -36,7 +36,7 @@ Para Giussani, la amistad con Cristo nace de un encuentro que establece familiar
 
 ## Relaciones doctrinales
 
-[[amistad_con_dios]], [[cristo]], [[caridad]], [[fe]], [[oración]], [[eucaristía]], [[seguimiento_de_cristo]], [[filiación_divina]], [[conformidad_con_cristo]], [[celo_apostólico]]
+[[amistad_con_dios]], [[cristo]], [[caridad]], [[fe]], [[oración]], [[eucaristía]], [[seguimiento_de_cristo]], [[filiación_divina]], [[conformidad_con_cristo]], [[celo_apostolico]]
 
 ## Ver también
 

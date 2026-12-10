@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: San Ignacio de Loyola
+aliases: ["ignacio_de_loyola"]
 tags: ["persona"]
 
 timestamp: 2026-09-05

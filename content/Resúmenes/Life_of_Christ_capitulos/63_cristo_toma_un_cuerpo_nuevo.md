@@ -12,7 +12,7 @@ tags: ["resumen", "cuerpo_místico_de_cristo", "iglesia", "pentecostés", "espí
 
 ## Conceptos básicos referenciados
 
-- [[cuerpo_místico_de_cristo]] — el Cristo prolongado en sus miembros
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — el Cristo prolongado en sus miembros
 - [[iglesia]] — el Cuerpo del que él es Cabeza invisible
 - [[pentecostés]] — el día en que el Cuerpo se manifiesta públicamente
 - [[espíritu_santo]] — el alma que unifica millones de células

@@ -39,7 +39,7 @@ El libro de Isaías contiene los oráculos más explícitos del AT sobre el Mes�
 
 ## Relaciones doctrinales
 
-Se relaciona con [[profetas]], [[mesías]], [[siervo_de_yahvé]], [[emmanuel]], [[jerusalén]], [[resto_de_israel]], [[profecía_mesiánica]], [[antiguo_testamento]]
+Se relaciona con [[profetas]], [[mesías]], [[siervo_de_yahvé]], [[dios_con_nosotros|Emmanuel]], [[jerusalén]], [[resto_de_israel]], [[profecía_mesiánica]], [[antiguo_testamento]]
 
 ## Ver también
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Misiones
+aliases: ["misión ad gentes"]
 tags: ["eclesiología", "misionología"]
 
 timestamp: 2026-05-25

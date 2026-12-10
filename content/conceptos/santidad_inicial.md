@@ -3,6 +3,7 @@ type: Concepto Teológico
 title: "Santidad inicial"
 description: "Primera respuesta humana al don divino: la libre acogida de la justicia de Dios por la fe."
 tags: ["teología_moral", "gracia", "justificación"]
+aliases: ["santidad inicial (respuesta)"]
 timestamp: 2026-08-06
 ---
 # Santidad inicial

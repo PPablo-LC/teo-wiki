@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Exorcismo
+aliases: ["exorcismos"]
 tags: ["sacramental"]
 
 timestamp: 2026-06-05

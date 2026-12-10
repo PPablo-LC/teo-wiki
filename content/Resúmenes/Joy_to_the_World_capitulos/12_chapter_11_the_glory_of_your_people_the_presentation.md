@@ -12,7 +12,7 @@ tags: ["resumen", "joy to the world capitulos"]
 
 ## Conceptos básicos referenciados
 
-- [[presentación_en_el_templo]] — la escena lucana de la consagración del primogénito
+- [[presentacion_en_el_templo]] — la escena lucana de la consagración del primogénito
 - [[circuncisión_de_jesús]] — la primera sangre derramada, anticipo de la cruz
 - [[primogénito]] — la condición sacerdotal de Jesús
 - [[sumo_sacerdote]] — el oficio que Cristo asume y cumplirá en la Carta a los Hebreos

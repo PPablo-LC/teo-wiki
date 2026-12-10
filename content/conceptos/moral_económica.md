@@ -42,7 +42,7 @@ Objeto de la economía es la formación de la riqueza y su incremento progresivo
 
 ## Relaciones doctrinales
 
-Se relaciona con [[economía_de_mercado]], [[justicia_social]], [[solidaridad]], [[bien_común]], [[dignidad_humana]], [[destino_universal_de_los_bienes]], [[consumismo]]
+Se relaciona con [[economía_de_mercado]], [[justicia_social]], [[solidaridad]], [[bien_común]], [[dignidad_humana]], [[destino_universal_de_los_bienes]], [[consumo|consumismo]]
 
 ## Analizado en contexto cultural
 

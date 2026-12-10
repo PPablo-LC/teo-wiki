@@ -47,7 +47,7 @@ No hay un tratamiento doctrinal específico del verbo «seguir» como concepto e
 
 ## Relaciones doctrinales
 
-Se relaciona con [[discipulado]], [[vocación]], [[cruz]], [[conversión]], [[imitación_de_cristo]], [[renuncia]].
+Se relaciona con [[discipulado]], [[vocación]], [[cruz]], [[conversión]], [[imitación_de_cristo]], [[renuncia_y_seguimiento]].
 
 ## Ver también
 

@@ -15,7 +15,7 @@ tags: ["resumen", "misión", "eucaristía", "santidad", "discipulado_misionero"]
 - [[misión]] — comunicar vida a los demás
 - [[santidad]] — testimonio muy creíble de santidad y compromiso
 - [[eucaristía]] — centro vital del universo, capaz de saciar el hambre de vida y felicidad
-- [[sacramentos]] — alimento para el camino ofrecido por Jesús
+- [[sacramento|sacramentos]] — alimento para el camino ofrecido por Jesús
 - [[discipulado_misionero]] — María, imagen perfecta de la discípula misionera
 - [[mandato_misionero]] — "Vayan y hagan discípulos a todos los pueblos" (Mt 28, 19)
 - [[testimonio_cristiano]] — testimonio muy creíble de santidad y compromiso

@@ -16,7 +16,7 @@ tags: ["resumen", "conciencia_moral", "discernimiento", "iglesia"]
 
 - [[conciencia_moral]]
 - [[pluralismo_ético]] y [[relativismo]]
-- [[magisterio]] y [[disenso]]
+- [[magisterio_de_la_iglesia|magisterio]] y [[disenso]]
 - [[reglas_de_discernimiento]] y [[ignaciano_de_loyola]]
 - [[sentire_cum_ecclesia]]
 - [[comunión]] y [[caridad]]

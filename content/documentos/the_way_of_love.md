@@ -62,7 +62,7 @@ Los capítulos siguen el orden de la encíclica y lo amplían con materiales que
 ## Conceptos tratados
 
 - **El amor y su unidad:** [[amor]], [[eros_y_agape]], [[ágape]], [[eros]], [[afectividad]], [[corazón]], [[amor_de_amistad]].
-- **Antropología:** [[antropología_cristiana]], [[unidad_de_cuerpo_y_alma]], [[cuerpo]], [[persona]], [[libertad]], [[virtud]], [[castidad]].
+- **Antropología:** [[antropología_cristiana]], [[unidad_alma_cuerpo]], [[cuerpo]], [[persona]], [[libertad]], [[virtud]], [[castidad]].
 - **Dios y la revelación:** [[deus_caritas_est]], [[trinidad]], [[sagrado_corazón]], [[encarnación]], [[eucaristía]].
 - **Caridad y vida social:** [[caridad]], [[justicia]], [[filantropía]], [[bien_común]], [[subsidiariedad]], [[doctrina_social_de_la_iglesia]].
 - **Matrimonio y familia:** [[matrimonio]], [[amor_conyugal]], [[carácter_esponsal_del_amor]], [[familia]].

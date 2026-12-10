@@ -42,7 +42,7 @@ Su entrevista es la más densa doctrinalmente. Desarrolla una
 [[conciencia_moral]], gracia y libertad; critica el [[pelagianismo]] que
 reduce el cristianismo a un ideal inalcanzable y el [[gnosticismo]] que
 espiritualiza la carne y separa la gracia de la economía sacramental.
-Presenta los **[[sacramentos]]** como regeneración real de la persona y la
+Presenta los **[[sacramento|sacramentos]]** como regeneración real de la persona y la
 **[[confesión]]** como lugar de verdad y misericordia, con un discernimiento
 que no es la propia opinión sino apertura a la verdad.
 

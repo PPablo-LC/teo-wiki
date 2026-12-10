@@ -43,11 +43,11 @@ El Concilio de Trento se ocupó del pecado sobre todo en tres momentos. En la se
 
 ## Relaciones doctrinales
 
-Trento definió la doctrina sobre la [[justificación]] y los [[sacramentos]], reafirmó la [[presencia_real]] de Cristo en la [[eucaristía]] y la [[transubstanciación]], y estableció los seminarios para la [[formación_sacerdotal]]. Su magisterio fue confirmado y desarrollado por el [[concilio_vaticano_i]] (infalibilidad, primado) y el [[concilio_vaticano_ii]].
+Trento definió la doctrina sobre la [[justificación]] y los [[sacramento|sacramentos]], reafirmó la [[presencia_real]] de Cristo en la [[eucaristía]] y la [[transubstanciación]], y estableció los seminarios para la [[formación_sacerdotal]]. Su magisterio fue confirmado y desarrollado por el [[concilio_vaticano_i]] (infalibilidad, primado) y el [[concilio_vaticano_ii]].
 
 ## Ver también
 
-[[concilio_ecuménico]], [[magisterio]], [[concilio_vaticano_ii]], [[justificación]], [[sacramentos]], [[eucaristía]], [[transubstanciación]], [[presencia_real]], [[sacramento_del_orden]], [[seminario]]
+[[concilio_ecuménico]], [[magisterio_de_la_iglesia|magisterio]], [[concilio_vaticano_ii]], [[justificación]], [[sacramento|sacramentos]], [[eucaristía]], [[transubstanciación]], [[presencia_real]], [[sacramento_del_orden]], [[seminario]]
 
 ## Referencias
 

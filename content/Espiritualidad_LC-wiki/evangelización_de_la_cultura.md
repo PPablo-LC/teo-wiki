@@ -1,6 +1,7 @@
 ---
 type: Concepto LC
 title: Evangelización de la cultura
+aliases: ["evangelizacion_y_cultura"]
 tags: ["misionología", "espiritualidad"]
 
 timestamp: 2026-06-12

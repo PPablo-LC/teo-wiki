@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Eucaristía
+aliases: ["sacramento_de_la_redención"]
 tags: ["sacramental"]
 
 timestamp: 2026-11-23
@@ -13,7 +14,7 @@ description: "La eucaristía es el sacramento y sacrificio del Cuerpo y Sangre d
 
 ## Definición
 
-La eucaristía es el sacramento y sacrificio del Cuerpo y Sangre de Nuestro Señor Jesucristo, realmente, verdadera y sustancialmente presente bajo las especies de pan y vino, instituido para ser el alimento espiritual del alma, el sacrificio propiciatorio por los pecados, y el centro y fin de todos los demás [[sacramentos]].
+La eucaristía es el sacramento y sacrificio del Cuerpo y Sangre de Nuestro Señor Jesucristo, realmente, verdadera y sustancialmente presente bajo las especies de pan y vino, instituido para ser el alimento espiritual del alma, el sacrificio propiciatorio por los pecados, y el centro y fin de todos los demás [[sacramento|sacramentos]].
 
 ## Desarrollo doctrinal
 
@@ -586,7 +587,7 @@ Reali muestra, con los discípulos de Emaús, que la Eucaristía es el punto don
 
 ## Relaciones doctrinales
 
-- Es el fin y centro de todos los [[sacramentos]]
+- Es el fin y centro de todos los [[sacramento|sacramentos]]
 - Alimento de la [[gracia_santificante]] y de la [[caridad]]
 - Unión transformante con Cristo
 - Sacrificio propiciatorio por vivos y difuntos
@@ -603,7 +604,7 @@ Reali muestra, con los discípulos de Emaús, que la Eucaristía es el punto don
 - [[the_search_serie_análisis]] — convergencia: la Eucaristía como presencia real y tangible; tensión: no desarrolla la transubstanciación ni la dimensión sacrificial
 
 ## Ver también
-- [[sacramentos]]
+- [[sacramento|sacramentos]]
 - [[gracia_santificante]]
 - [[caridad]]
 - [[transubstanciación]]

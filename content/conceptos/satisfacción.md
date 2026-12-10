@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Satisfacción
+aliases: ["satisfacción vicaria"]
 tags: ["dogmática", "sacramental"]
 
 timestamp: 2026-09-15

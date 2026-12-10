@@ -13,7 +13,7 @@ tags: ["resumen", "índice", "fariseísmo", "bibliografía"]
 ## Conceptos básicos referenciados en este capítulo
 
 - [[fariseísmo]] — término deliberadamente omitido del índice «por hallarse en toda la obra»
-- [[índice]] — doble entrada: analítica (por conceptos) y onomástica (por personas)
+- [[indice]] — doble entrada: analítica (por conceptos) y onomástica (por personas)
 - [[bibliografía]] — la paginación remite a la edición de Ediciones Jauja
 
 ## Estructura del índice

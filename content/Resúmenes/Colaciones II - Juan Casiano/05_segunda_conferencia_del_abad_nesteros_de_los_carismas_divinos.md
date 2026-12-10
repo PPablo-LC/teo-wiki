@@ -18,7 +18,7 @@ tags: ["resumen", "colaciones_ii", "juan_casiano", "carismas", "milagros", "humi
 - [[caridad]] — Virtud superior a todos los carismas
 - [[abad-macario]] — Primer ermitaño del desierto de Escete
 - [[abad-abraham]] — Monje llamado «el simple» por su inocencia
-- [[pureza-de-corazón]] — Don más valioso que los milagros externos
+- [[pureza_de_corazón|pureza-de-corazón]] — Don más valioso que los milagros externos
 
 ## SOBRE TRES GÉNEROS DE CARISMAS
 

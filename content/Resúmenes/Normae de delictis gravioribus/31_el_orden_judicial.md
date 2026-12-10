@@ -15,7 +15,7 @@ tags: ["resumen", "normae de delictis gravioribus"]
 - [[proceso_penal_canónico]] — el proceso judicial como vía ordinaria
 - [[proceso_penal_extrajudicial]] — vía por decreto extrajudicial
 - [[presentación_directa_al_papa]] — presentación directa al Sumo Pontífice en casos gravísimos
-- [[cosa_juzgada_canónica]] — cosa juzgada
+- [[cosa_juzgada|cosa_juzgada_canónica]] — cosa juzgada
 - [[secreto_pontificio]] — secreto sobre las causas
 
 ## Contenido

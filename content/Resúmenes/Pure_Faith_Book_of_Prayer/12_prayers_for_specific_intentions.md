@@ -13,7 +13,7 @@ tags: ["resumen", "oración", "virtudes", "intenciones", "vida_cristiana"]
 ## Conceptos básicos referenciados
 
 - [[oración_de_petición]] — pedir a Dios lo necesario para sí y para los demás
-- [[familia]], [[matrimonio]], [[estudios]] — ámbitos de santificación cotidiana
+- [[familia]], [[matrimonio]], [[estudio]] — ámbitos de santificación cotidiana
 - [[virtudes_teologales]] — fe, esperanza y caridad
 - [[pureza]], [[castidad]], [[templanza]] — virtudes de la sexualidad
 - [[perdón]], [[misericordia]], [[reparación]] — dimensiones del amor al prójimo

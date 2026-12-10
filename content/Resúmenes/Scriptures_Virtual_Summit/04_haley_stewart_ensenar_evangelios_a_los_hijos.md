@@ -13,14 +13,14 @@ tags: ["resumen", "educación_cristiana", "sagrada_escritura", "familia", "litur
 ## Conceptos básicos referenciados en este capítulo
 
 - [[conversión]] — del protestantismo al catolicismo: la fe se enriqueció, no se empobreció
-- [[magisterio]] — la interpretación magisterial frente al *sola scriptura*
+- [[magisterio_de_la_iglesia|magisterio]] — la interpretación magisterial frente al *sola scriptura*
 - [[interpretación_de_la_escritura]] — tradición de 2000 años y conexiones tipológicas del leccionario
 - [[liturgia_de_las_horas]] — lectura de las lecturas de la misa diaria en el desayuno (modelo de Santo Tomás Moro)
 - [[sagrada_escritura]] — leer la Biblia real en familia, no solo Biblias infantiles
 - [[rosario]] — aprendizaje visual con las imágenes de los misterios del rosario
 - [[parábola_del_sembrador]] — narración favorita de los niños, ejemplo de relato visualmente rico
 - [[pasión_de_cristo]] — la Pasión no debe sanitarizarse para los niños; el horror es una respuesta normal
-- [[crucifijo]] — el crucifijo en el hogar como herramienta de enseñanza
+- [[cruz|crucifijo]] — el crucifijo en el hogar como herramienta de enseñanza
 - [[educación_cristiana]] — los padres deben conocer los Evangelios antes de enseñarlos
 
 ## Introducción y conversión de Haley
@@ -45,7 +45,7 @@ Matt Nelson (Word on Fire Institute) entrevista a Haley Stewart. Haley fue criad
 Uso de la **historia del arte** y de las **imágenes de los misterios del rosario** ([[rosario]]) para ayudar a los niños a absorber las historias. Las narraciones favoritas de los niños (Natividad, [[parábola_del_sembrador]], caminar sobre las aguas) son relatos visualmente ricos. **Bajar las expectativas** para el rosario familiar con niños pequeños: pueden ser caóticos; el objetivo es amar el rosario y conectar con María, no la ejecución perfecta. Consejos prácticos: rezar en el coche, en los asientos del auto, bajar expectativas.
 
 ## Las narraciones de la Pasión
-Se requiere **discernimiento niño a niño** respecto a la sensibilidad. El **horror ante la pasión es una respuesta normal y apropiada**. No se debe saltar la crucifixión en las historias de Pascua: los niños deben saber que Jesús sufrió y murió — sanitarizarla les hace un perjuicio. Los **crucifijos en el hogar** pueden ser herramientas de enseñanza ([[crucifijo]], [[pasión_de_cristo]]).
+Se requiere **discernimiento niño a niño** respecto a la sensibilidad. El **horror ante la pasión es una respuesta normal y apropiada**. No se debe saltar la crucifixión en las historias de Pascua: los niños deben saber que Jesús sufrió y murió — sanitarizarla les hace un perjuicio. Los **crucifijos en el hogar** pueden ser herramientas de enseñanza ([[cruz|crucifijo]], [[pasión_de_cristo]]).
 
 ## La propia vida espiritual de los padres
 Los padres deben **conocer los Evangelios primero** para enseñarlos ([[educación_cristiana]]). Hábito diario de leer los Evangelios (Word on Fire Bible) — fuente de estabilidad y claridad en un mundo caótico. Haley lee diariamente y esto la centra y la prepara para ser paciente y amorosa con sus hijos. El ejemplo del padre es el **método primario de enseñanza**: «cuando otros vean tu carácter, que digan: este hombre lee la vida de Jesucristo» (Escrivá).

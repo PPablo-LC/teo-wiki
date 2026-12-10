@@ -14,7 +14,7 @@ tags: ["resumen", "letter suffering church"]
 
 - [[sexualidad_humana]] — don de Dios que se corrompe al salir del amor
 - [[sodoma_y_gomorra]] — la violación como negación del designio creador
-- [[abuso_de_poder]] — el poder usado para manipular, en David y en los sacerdotes
+- [[abuso_de_autoridad|abuso_de_poder]] — el poder usado para manipular, en David y en los sacerdotes
 - [[sacerdocio_ministerial]] — el caso de Ofni y Finés como figura de la crisis
 - [[pecado_original]] — la corrupción que se transmite de generación en generación
 - [[infancia_espiritual]] — el niño como lugar teológico de acceso a Cristo

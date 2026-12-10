@@ -179,7 +179,7 @@ los [[confesores_de_la_fe]] que entregan la vida en el cumplimiento de la carida
 [[san_estanislao_de_kostka]], [[compañía_de_jesús]], [[pureza]],
 [[vocación]], [[santos_patronos]], [[caridad]],
 [[entrega]], [[penitencia]], [[oración]],
-[[virgen_maría]], [[beatificación]], [[misticismo]],
+[[virgen_maría]], [[beatificación]], [[mística]],
 [[compañía_de_jesús]], [[santa_luisa_de_marillac]],
 [[pier_giorgio_frassati]], [[retratos_de_santos]]
 

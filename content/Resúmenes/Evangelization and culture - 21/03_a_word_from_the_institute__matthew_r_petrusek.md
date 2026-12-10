@@ -16,7 +16,7 @@ tags: ["resumen", "evangelization and culture - 21"]
 - [[derechos_inalienables]] — fundamentados en la dignidad inherente de la persona, no en la voluntad mayoritaria
 - [[bien_común]] — valor predemocrático que impide que el voto se reduzca a interés privado
 - [[dignidad_humana]] — valor predemocrático necesario para fundamentar el derecho al voto de cada individuo
-- [[ley_moral_natural]] — base de los valores que hacen posible una democracia justa
+- [[ley_natural|ley_moral_natural]] — base de los valores que hacen posible una democracia justa
 - [[doctrina_social_de_la_iglesia]] — marco que articula los tres valores fundamentales para la democracia
 - [[ciudadanía]] — la ciudadanía democrática solo perdura cuando se sustenta en la moral
 

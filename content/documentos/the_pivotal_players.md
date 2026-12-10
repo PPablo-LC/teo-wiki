@@ -92,7 +92,7 @@ Sus límites son los del género: los capítulos son esbozos de unos cincuenta m
 
 ## Ver también
 
-[[robert_barron]], [[and_now_i_see]], [[thomas_aquinas_spiritual_master]], [[catholicism_barron]], [[agustín_de_hipona]], [[san_benito]], [[san_francisco_de_asís]], [[santo_tomás_de_aquino]], [[santa_catalina_de_siena]], [[san_ignacio_de_loyola]], [[john_henry_newman]], [[g_k_chesterton]], [[fulton_sheen]], [[flannery_o'connor]], [[bartolomé_de_las_casas]], [[desarrollo_doctrinal]], [[fe_y_razón]], [[cuerpo_místico_de_cristo]], [[regla_de_san_benito]], [[evangelización]]
+[[robert_barron]], [[and_now_i_see]], [[thomas_aquinas_spiritual_master]], [[catholicism_barron]], [[agustín_de_hipona]], [[san_benito]], [[san_francisco_de_asís]], [[santo_tomás_de_aquino]], [[santa_catalina_de_siena]], [[san_ignacio_de_loyola]], [[john_henry_newman]], [[g_k_chesterton]], [[fulton_sheen]], [[flannery_o'connor]], [[bartolomé_de_las_casas]], [[desarrollo_doctrinal]], [[fe_y_razón]], [[cuerpo_místico|cuerpo_místico_de_cristo]], [[regla_de_san_benito]], [[evangelización]]
 
 ## Referencias
 

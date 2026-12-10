@@ -15,7 +15,7 @@ tags: ["resumen", "derecho_canónico", "cic_1983", "procesos_canónicos", "tribu
 - [[proceso_canónico]] — Serie de actos jurídico-formales celebrados ante tribunal de justicia
 - [[tribunal]] — Órgano competente para administrar justicia en la Iglesia
 - [[juez]] — Persona a quien se encomienda la función de juzgar
-- [[apelación]] — Impugnación de resoluciones judiciales ante órgano superior
+- [[apelación_canónica|apelación]] — Impugnación de resoluciones judiciales ante órgano superior
 - [[potestad_judicial]] — Función de administrar justicia propiamente dicha
 - [[competencia]] — Ámbito material y personal de la jurisdicción
 - [[derecho_canónico]] — Derecho propio de la Iglesia católica

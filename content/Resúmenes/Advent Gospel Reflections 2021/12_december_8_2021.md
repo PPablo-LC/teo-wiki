@@ -19,7 +19,7 @@ tags: ["resumen", "inmaculada_concepción", "mariología", "encarnación"]
 - [[encarnación]] — el Hijo concebido por obra del Espíritu Santo
 - [[virgen_maría]] — madre de Cristo y de sus miembros
 - [[espíritu_santo]] — junto con la Virgen, agente de la Encarnación
-- [[cuerpo_místico_de_cristo]] — María, madre de todos los discípulos amados
+- [[cuerpo_místico|cuerpo_místico_de_cristo]] — María, madre de todos los discípulos amados
 - [[maternidad_espiritual]] — María madre de los miembros de Cristo
 
 ## Contenido

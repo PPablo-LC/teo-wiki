@@ -36,11 +36,11 @@ La guía identifica una forma pastoral de deísmo en el «deísmo moralista tera
 
 ## Relaciones doctrinales
 
-[[providencia]], [[creación]], [[revelación]], [[milagro]], [[racionalismo]], [[ilustración]], [[laicismo]], [[ateísmo]], [[indiferentismo]], [[fe]]
+[[providencia]], [[creación]], [[revelación]], [[milagro]], [[racionalismo]], [[ilustracion]], [[laicismo]], [[ateísmo]], [[indiferentismo]], [[fe]]
 
 ## Ver también
 
-[[providencia]], [[creación]], [[revelación]], [[milagro]], [[racionalismo]], [[ilustración]], [[laicismo]], [[ateísmo]], [[fe]], [[misterio]]
+[[providencia]], [[creación]], [[revelación]], [[milagro]], [[racionalismo]], [[ilustracion]], [[laicismo]], [[ateísmo]], [[fe]], [[misterio]]
 
 ## Referencias
 

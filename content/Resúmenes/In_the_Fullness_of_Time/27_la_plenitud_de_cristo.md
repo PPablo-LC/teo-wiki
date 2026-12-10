@@ -13,7 +13,7 @@ tags: ["resumen", "cristo_total", "iglesia_cuerpo_místico", "trinidad"]
 ## Conceptos básicos referenciados
 
 - [[cristo_total]] — el vaciamiento y el llenado
-- [[iglesia_cuerpo_místico]] — historia del crecimiento hasta la plena estatura
+- [[cuerpo_místico|iglesia_cuerpo_místico]] — historia del crecimiento hasta la plena estatura
 - [[pentecostés]] — el último vaciamiento de Dios
 - [[trinidad]] — la Bondad perfecta que se difunde
 

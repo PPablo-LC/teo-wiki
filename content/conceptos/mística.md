@@ -2,6 +2,7 @@
 type: Concepto Teológico
 title: Mística
 tags: ["mística", "teología_espiritual"]
+aliases: ["misticismo", "tradición_mística"]
 
 timestamp: 2026-07-23
 description: "La mística es la experiencia espiritual de unión con Dios que trasciende el modo humano de conocer y amar, siendo obra del Espíritu Santo mediante los dones del Espíritu Santo."

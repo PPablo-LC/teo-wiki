@@ -16,7 +16,7 @@ tags: ["resumen", "cristología", "kant", "liberalismo", "dogma", "newman"]
 - [[símbolo]] — Jesús como cifra de un ideal moral o experiencia religiosa
 - [[karl_rahner]] — «Cristología es antropología plenamente desarrollada»
 - [[john_henry_newman]] — asentimiento real frente a asentimiento nocional
-- [[concilio_de_efeso]] — condena del «hombre portador de Dios»
+- [[concilio_de_éfeso]] — condena del «hombre portador de Dios»
 - [[hans_urs_von_balthasar]] — *Schau der Gestalt*, mirar la forma concreta
 
 ## La abstractividad moderna y el vaciamiento de la cristología
