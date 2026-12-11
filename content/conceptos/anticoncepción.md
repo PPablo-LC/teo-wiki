@@ -41,6 +41,12 @@ comprensión misma del amor. La obra propone como alternativa la
 **[[paternidad_responsable]]** y la **[[castidad]]** conyugal, no la mera
 abstinencia técnica.
 
+### Según *Explícame la bioética* (ELB)
+
+Ramón Lucas Lucas contrapone la **regulación natural de la fertilidad** —realizar el acto conyugal en el período no fértil y abstenerse en el fértil— a la anticoncepción (ELB, Parte 2, cap. 4). Describe los métodos naturales —lactancia, temperatura basal, método del ritmo, ovulación «Billings» y sintotérmico— y su juicio ético: no presentan problema en cuanto respetan la naturaleza del acto conyugal, aunque deben vivirse con paternidad responsable y no con motivaciones egoístas.
+
+Define la anticoncepción como toda acción que, en previsión del acto conyugal, se propone como fin o como medio impedir la concepción. Advierte dos precisiones: lo decisivo no es la técnica, sino la voluntad de impedir la concepción; y muchos llamados «anticonceptivos» son en realidad **abortivos**, porque impiden que el óvulo ya fecundado se desarrolle (DIU, píldora del día después, RU 486, prostaglandinas, vacuna abortiva). El juicio es negativo porque separa voluntariamente el aspecto unitivo del procreador y contradice la verdad íntima de la sexualidad. La diferencia con los métodos naturales no está en ser «artificiales», sino en el **estilo de vida y el comportamiento sexual**: en la anticoncepción el artificio actúa por sí mismo; en los métodos naturales es el sujeto quien modifica libremente su comportamiento. Es lícito, en cambio, el **uso terapéutico** de medios anticonceptivos con la anticoncepción como efecto indirecto (doble efecto).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[procreación]], [[paternidad_responsable]], [[matrimonio]], [[amor_conyugal]], [[castidad]]

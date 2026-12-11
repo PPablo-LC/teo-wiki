@@ -8467,3 +8467,34 @@ Procesada la fuente `raw/Para_analizar-raw/Show_Us_the_Father_capitulos/` (9 arc
 - **Lote 12** (commit `b47b2a92`): `racismo`, `medicina`, `secreto_sacramental`, `poder_de_dios`, `música` — 5 artículos nuevos, citas verificadas (0 sin respaldo).
 - **Lote 13** (commit `de9f09e1`): `hombre_de_deseo`, `memoria_historica`, `epistemologia` — 3 artículos; retargets `judas`→[[judas_iscariote]] y `don_total_de_sí`→[[don_de_sí|don total de sí]].
 - Detector: 3.428 → 3.423 huérfanos (cerrados 212). `--nuevos`: 0. Contador del plan: 25/100.
+
+## Fuente ELB — *Explícame la bioética* (2026-12-11)
+
+Procesada la fuente `raw/Bases_doctrinales-raw/Explícame la bioética -- Ramón Lucas Lucas/` (21 archivos canónicos, 20/20 resúmenes). Los resúmenes enlazan **solo conceptos con artículo existente**; los términos técnicos y los conceptos de bioética que aún no tienen ficha se dejaron como texto plano para no sembrar huérfanos. Quedan **registrados aquí como candidatos** para la campaña de los 100 huérfanos, con la fuente donde está su material:
+
+| Concepto pendiente | Dónde está el material |
+|--------------------|------------------------|
+| `cigoto` | ELB Parte 2, cap. 2, y Parte 4, cap. 1 (02, 05, 12) |
+| `pre-embrión` | ELB Parte 4, cap. 1 (12) |
+| `clonación_reproductiva` / `clonación_terapéutica` | ELB Parte 3, cap. 3 (11) |
+| `inseminación_artificial` | ELB Parte 2, cap. 3 (06) |
+| `madre_de_alquiler` | ELB Parte 2, cap. 3 (06) |
+| `reducción_embrional` | ELB Parte 2, cap. 3 (06) |
+| `embrión_híbrido` | ELB Parte 3, cap. 3 (11) |
+| `célula_madre_embrionaria` / `célula_madre_adulta` | ELB Parte 3, cap. 3 (09, 11) |
+| `totipotencia` / `pluripotencia` | ELB Parte 3, cap. 1 (09) |
+| `proyecto_genoma_humano` | ELB Parte 3, cap. 1 (09) |
+| `terapia_génica_germinal` / `terapia_génica_somática` | ELB Parte 3, cap. 2 (10) |
+| `discriminación_genética` | ELB Parte 3, cap. 2 (10) |
+| `indisponibilidad_de_la_persona` | ELB Parte 3, cap. 3 (11) |
+| `aborto_espontáneo` / `aborto_eugenésico` / `aborto_indirecto` | ELB Parte 4, cap. 2, y cap. 3 (13, 14) |
+| `experimentación_con_embriones` / `experimentación_pura` / `experimentación_terapéutica` | ELB Parte 4, cap. 4 (15) |
+| `comercio_de_embriones` / `comercio_de_órganos` | ELB Parte 4, cap. 4, y Parte 5, cap. 4 (15, 19) |
+| `suicidio_asistido` | ELB Parte 5, cap. 1 (16) |
+| `estado_vegetativo` / `muerte_cortical` / `coma` | ELB Parte 5, cap. 4 (19) |
+| `xenotrasplante` / `autotrasplante` | ELB Parte 5, cap. 4 (19) |
+| `enfermo_terminal` | ELB Parte 5, cap. 2 (17, 18) |
+| `cuidados_normales` / `analgésicos` | ELB Parte 5, cap. 3 (18) |
+| `proporcionalidad_de_los_cuidados` | ELB Parte 5, cap. 2 (17) |
+
+**Retargets hechos en esta pasada:** `[[efecto_doble]]` → [[doble_efecto]] (8 enlaces en los resúmenes) y `[[unión_alma-cuerpo]]` → [[unidad_alma_cuerpo]] (2). `verificar-enlaces.py --nuevos`: **nuevos 0, cerrados 214**; total 3.421.

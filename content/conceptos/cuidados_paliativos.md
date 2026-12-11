@@ -26,9 +26,29 @@ La [[ética_médica]] distingue entre la obligación de usar medios ordinarios p
 
 Juan Pablo II en *[[evangelium_vitae]]* (EV §65) presenta los cuidados paliativos como expresión de la [[cultura_de_la_vida]].
 
-## Relaciones
+## Perspectivas por fuente
 
-Se relaciona con [[eutanasia]], [[ética_médica]], [[quinto_mandamiento]], [[vida_humana]], [[dignidad_de_la_persona]], [[cultura_de_la_vida]], [[doble_efecto]], [[médicos]], [[enfermedad]]
+### Según el Catecismo (CEC)
+
+El Catecismo presenta los cuidados paliativos como una forma privilegiada de caridad y distingue entre los tratamientos proporcionados, que se deben procurar, y los desproporcionados, que es lícito rechazar. Es lícito el uso de analgésicos para aliviar el dolor, incluso cuando puedan abreviar la vida como efecto no querido, y en la inminencia de una muerte inevitable es lícito renunciar a tratamientos que prolongarían penosamente la agonía, sin interrumpir los cuidados normales (CEC 2278-2279).
+
+### Según *Explícame la bioética* (ELB)
+
+Ramón Lucas Lucas distingue los **cuidados normales** —alimentación e hidratación, también artificial, ayuda a la respiración, higiene, medicamentos normales— de los **cuidados paliativos**, que son el tratamiento de los enfermos irreversibles con medicinas que no curan la enfermedad pero controlan los síntomas sin empeorar significativamente la calidad de vida (ELB, Parte 5, cap. 3). Su objetivo no es aumentar la cantidad de tiempo vivido, sino mejorar la **calidad de vida** en sentido pleno: física, psíquica y espiritual.
+
+Sobre los **analgésicos**, afirma que es lícito usarlos aunque comporten riesgo de abreviar la vida o de quitar la conciencia, si no hay otros medios para aliviar el dolor; la licitud depende de tres condiciones: que estén dirigidos directamente a aliviar el dolor, que el paciente dé su consentimiento y que no existan otros medios (acción con doble efecto). Añade el deber de **verdad al enfermo grave**: el paciente tiene derecho a la información y el médico el deber de comunicarla prudentemente, de forma gradual y en un clima de comprensión.
+
+## Distinciones importantes
+
+- **Cuidados paliativos ≠ eutanasia**: alivian sin provocar la muerte; la eutanasia la causa.
+- **Cuidados paliativos ≠ encarnizamiento**: buscan la calidad de vida, no la prolongación a cualquier precio.
+- **Sedación ≠ eutanasia**: la sedación paliativa busca aliviar el dolor, no la muerte, aunque pueda abreviar la vida como efecto no querido (doble efecto).
+- **Medios ordinarios ≠ extraordinarios**: los primeros son obligatorios; los segundos, no siempre.
+- **Verdad al enfermo ≠ crueldad**: se comunica gradualmente y con esperanza real.
+
+## Relaciones doctrinales
+
+Se relaciona con [[eutanasia]], [[encarnizamiento_terapéutico]], [[ética_médica]], [[quinto_mandamiento]], [[vida_humana]], [[dignidad_de_la_persona]], [[cultura_de_la_vida]], [[doble_efecto]], [[médicos]], [[enfermedad]]
 
 ## Ver también
 

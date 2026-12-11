@@ -80,6 +80,16 @@ Lucas Lucas llega a la persona desde la cuestión previa de la **sustancialidad*
 - **El Yo y la persona.** El término *persona* designa la constitución ontológica; el **Yo**, la psicológica. El Yo es punto unitario de referencia de todos los actos (conciencia concomitante) y se descubre como sujeto autoconsciente en el conocimiento reflejo (cap. IX, «Constitución psicológica de la persona»).
 - **Valor absoluto.** La persona es fin en sí porque está abierta al Absoluto: la inteligencia capta el ser en cuanto ser y la voluntad no se sacia con ningún bien finito. Su dignidad le viene de Dios, que la quiere así, absoluta, y ni siquiera Él la usa como medio; de ahí los derechos naturales y el derecho positivo (cap. IX, «Valor absoluto de la persona»).
 
+### Según *Explícame la bioética* (ELB)
+
+En su manual de bioética, el mismo autor resume su concepción personalista con una fórmula que articula los tres elementos: la persona es un **sujeto individual racional** (ELB, Parte 1, cap. 1).
+
+- **Sujeto**: pertenece a sí mismo, existe en sí y por sí, tiene valor propio y no solo instrumental.
+- **Individuo**: unidad interna y distinción de los demás, no solo numérica sino cualitativa; cada persona es única, inconfundible, insustituible e irrepetible.
+- **Racional**: la racionalidad no es un acto, sino un modo de ser espiritual que abarca inteligencia, amor, sentimientos, moralidad y religiosidad; basta que esté presente como capacidad esencial, no como operación, y por eso es persona quien duerme, el minusválido y el embrión.
+
+El ser persona pertenece al **orden ontológico**: o se es persona o no se es; no hay «prepersona», «pospersona» o «subpersona». Distingue **persona** —lo específico del hombre, que funda su dignidad y derechos— de **personalidad** —la manifestación progresiva de esas características—. Su valor es absoluto porque el hombre no es solo materia sino espíritu, un espíritu encarnado.
+
 ## Distinciones importantes
 
 - **Persona vs. individuo**: el individuo se define por sí; la persona es

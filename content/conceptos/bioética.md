@@ -28,6 +28,12 @@ Documentos como *Donum vitae* (CDF, 1987), *Evangelium vitae* (Juan Pablo II, 19
 ### Según Juan Pablo II (*Evangelium vitae*)
 Juan Pablo II denuncia la mentalidad que justifica el aborto, la eutanasia y la eliminación de los «inútiles», y propone una cultura de la vida fundada en el amor, la solidaridad y el respeto a la dignidad de cada persona. También subraya la responsabilidad de los profesionales de la salud y de los legisladores.
 
+### Según *Explícame la bioética* (ELB)
+
+Ramón Lucas Lucas define la disciplina como «la ciencia que regula la conducta humana, en el campo de la vida y la salud, a la luz de valores y principios morales racionales» (ELB, Introducción). Sus caracteres son cuatro: **humana** (concierne a la vida y la salud del hombre), **racional** (se funda en la dignidad de la persona), **universal** (válida para todos, sin distinción de cultura o religión) e **interdisciplinar** (se sirve de la biología, la medicina, el derecho y la filosofía).
+
+Su tesis más característica es la crítica de las adjetivaciones: la bioética «ni es religiosa ni laica», y cualquier adjetivación representa una deformación tendenciosa; sí cabe hablar de una **bioética personalista**, cuyo criterio es la dignidad y el valor absoluto de la persona (ELB, Introducción). De ahí los seis principios que desarrolla: valor absoluto e inviolabilidad de la vida; nexo vida-verdad-libertad; conocer para curar y no para manipular; límite moral de la técnica; tutela del bien de las personas por la ley civil; y acción con doble efecto (ELB, Parte 1, cap. 2). El manual ordena la materia en cinco bloques —persona y principios, procreación, genética, embrión y fase terminal—, que se despliegan en los artículos correspondientes.
+
 ## Distinciones importantes
 
 - **Dignidad vs. calidad de vida:** El valor de la vida no depende de su calidad, utilidad o autonomía, sino de ser don de Dios.

@@ -3,7 +3,7 @@ tags:
   - meta
   - index
 title: Wiki Index
-updated: '2026-12-10'
+updated: '2026-12-11'
 note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts/regenerar-indice.py'
 ---
 
@@ -107,6 +107,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[adolescencia]]
 - [[adopción]]
 - [[adopción_divina]]
+- [[adopción_prenatal]]
 - [[adopción_sobrenatural]]
 - [[adopcionismo]]
 - [[adoración]]
@@ -488,6 +489,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[celibato_sacerdotal]]
 - [[celo]]
 - [[celos]]
+- [[células_madre]]
 - [[cementerio]]
 - [[cenobita_y_ermitaño]]
 - [[cenobitismo]]
@@ -726,6 +728,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[consejos_evangélicos]]
 - [[consenso_de_los_fieles]]
 - [[consentimiento]]
+- [[consentimiento_informado]]
 - [[consentimiento_matrimonial]]
 - [[conservación]]
 - [[consideración]]
@@ -812,6 +815,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[credo_niceno-constantinopolitano]]
 - [[cremación]]
 - [[criaturidad]]
+- [[crioconservación_de_embriones]]
 - [[crisis]]
 - [[crisis_de_fe]]
 - [[crisis_de_identidad]]
@@ -970,6 +974,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[derecho_a_la_información]]
 - [[derecho_a_la_intimidad]]
 - [[derecho_a_la_vida]]
+- [[derecho_a_morir]]
 - [[derecho_a_no_emigrar]]
 - [[derecho_canónico]]
 - [[derecho_casuístico_y_apodíctico]]
@@ -1043,6 +1048,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[diaconado_permanente]]
 - [[diaconía]]
 - [[diácono]]
+- [[diagnóstico_prenatal]]
 - [[diakonía]]
 - [[dialéctica]]
 - [[diálogo]]
@@ -1260,6 +1266,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[encarnación_como_finalizada_a_la_salvación]]
 - [[encarnación_milagro_de_los_milagros]]
 - [[encarnación_revaloriza_la_humanidad]]
+- [[encarnizamiento_terapéutico]]
 - [[encíclicas_de_juan_pablo_ii]]
 - [[encuentro]]
 - [[encuentro_con_cristo]]
@@ -1606,6 +1613,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[genio_femenino]]
 - [[genio_religioso]]
 - [[genocidio]]
+- [[genoma_humano]]
 - [[gentiles]]
 - [[genuflexion]]
 - [[gestos_liturgicos]]
@@ -1865,6 +1873,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[infinito]]
 - [[infinitud_divina]]
 - [[influjo_de_pasiones_en_imputabilidad]]
+- [[ingeniería_genética]]
 - [[ingratitud]]
 - [[inhabitación_del_espíritu_santo]]
 - [[inhabitación_trinitaria]]
@@ -2391,6 +2400,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[muerte_a_si_mismo]]
 - [[muerte_cristiana]]
 - [[muerte_de_cristo]]
+- [[muerte_encefálica]]
 - [[muerte_espiritual]]
 - [[mujer]]
 - [[mujer_del_apocalipsis]]
@@ -2954,6 +2964,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[principio_de_noncontradicción]]
 - [[principio_de_precaución]]
 - [[principio_de_razon_suficiente]]
+- [[principio_de_totalidad]]
 - [[principio_sacramental]]
 - [[principios_de_la_doctrina_social]]
 - [[principios_de_la_moral_política]]
@@ -3598,6 +3609,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[teología_sacramental]]
 - [[teología_trinitaria]]
 - [[teólogo]]
+- [[terapia_génica]]
 - [[tercer_mandamiento]]
 - [[tercer_milenio_cristiano]]
 - [[término_medio_relativo_a_nosotros]]
@@ -3606,6 +3618,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[tesoro_de_la_iglesia]]
 - [[test_de_turing]]
 - [[testamento]]
+- [[testamento_vital]]
 - [[testimonio]]
 - [[testimonio_apostólico]]
 - [[testimonio_cristiano]]
@@ -3671,6 +3684,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[trascendencia_divina]]
 - [[trascendencia_no_competitiva]]
 - [[trascendentales]]
+- [[trasplante_de_órganos]]
 - [[tres_categorías_de_verdades]]
 - [[tres_grados_de_la_vida_humana]]
 - [[tres_grupos_de_inclinaciones_naturales]]
@@ -4830,6 +4844,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[evangelization_and_culture_issue_7_catholic_sensibility]]
 - [[evangelization_and_culture_issue_8_humor]]
 - [[evangelization_and_culture_issue_9_poetry]]
+- [[explícame_la_bioetica]]
 
 ### F (Documentos)
 

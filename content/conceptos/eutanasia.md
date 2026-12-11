@@ -27,7 +27,13 @@ CEC §2276-2279: la eutanasia directa es moralmente inaceptable. Interrumpir pro
 
 ### Según Juan Pablo II (Evangelium Vitae)
 
-EV §64-67: la eutanasia es una grave violación de la ley de Dios, eliminación de una persona inocente, «falsa piedad» y «perversa compasión». El sufrimiento humano tiene un significado redentor. EV §73: no hay obligación de usar medios «extraordinarios» para prolongar la vida.
+EV §64-67: la eutanasia es una grave violación de la ley de Dios, eliminación de una persona inocente, presentada a veces como falsa piedad o compasión perversa. El sufrimiento humano tiene un significado redentor. EV §73: no hay obligación de usar medios «extraordinarios» para prolongar la vida.
+
+### Según *Explícame la bioética* (ELB)
+
+Ramón Lucas Lucas define la eutanasia como la acción u omisión que, por su naturaleza o en sus intenciones, produce la muerte con el objetivo de eliminar todo dolor; distingue dos niveles —las intenciones (hay eutanasia cuando se pretende poner fin a la vida o acelerar la muerte) y los métodos (sustancias mortales u omisión de terapias normales)— y tres sujetos: suicidio, homicidio y suicidio asistido (ELB, Parte 5, cap. 1). Es siempre ilícita, también con fines piadosos y a solicitud del paciente, porque es la supresión de un ser humano y la violación del principio de defensa de la vida.
+
+El autor añade el análisis de la **intersubjetividad asimétrica** médico-enfermo: o el enfermo convierte al médico en instrumento de su designio, o el médico se erige en señor de la vida del enfermo; el presunto «derecho a morir» no genera un «deber de matar». Concluye que con la eutanasia no se defiende la libertad y autonomía que hipotéticamente se pretende garantizar. Se distinguen también el [[encarnizamiento_terapéutico]] —lógica de la vida a cualquier precio— y los [[cuidados_paliativos]], tercera vía.
 
 ## Distinciones importantes
 

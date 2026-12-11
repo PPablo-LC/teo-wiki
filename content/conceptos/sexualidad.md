@@ -96,6 +96,12 @@ Su blanco polémico es el neognosticismo contemporáneo, que hace de la libertad
 
 El criterio último no es la prohibición sino la vocación: el cuerpo está ordenado a la entrega, y su sentido «nupcial» —su ordenación al don— es lo que la moral sexual católica protege (cap. 5).
 
+### Según *Explícame la bioética* (ELB)
+
+Ramón Lucas Lucas afronta la sexualidad desde la persona, no solo desde la biología (ELB, Parte 2, cap. 1). Distingue los componentes biológicos —sexo cromosómico (XX/XY), gonádico, ductual y genital— y subraya que la sexualidad **toca a toda la persona**: no es un ejercicio temporal de funciones ni un dato anatómico aislado, sino una dimensión constitutiva de la identidad, polivalente e integradora de lo corpóreo (*eros*), lo psíquico (*filia*) y lo espiritual (*ágape*).
+
+La sexualidad es **complementariedad y comunión**: el «yo» se constituye en relación con el «tú», y la sexualidad manifiesta la comunión del «nosotros». Es además una **alteridad fecunda**: la fecundidad no es solo predisposición biológica, sino dimensión interpersonal. De ahí la tesis central: el acto conyugal tiene dos dimensiones **inseparables**, la unitiva y la procreadora, y separarlas perjudica la verdad íntima de la sexualidad. La **paternidad responsable** consiste en asumir la sexualidad en su verdad, decidiendo los momentos de posible o no concepción sin alterar la verdad objetiva del acto.
+
 ## Distinciones importantes
 
 - **Sexualidad ≠ genitalidad.** Afecta al núcleo íntimo de la persona y no a una función aislada (FC §11); de ahí que el acto conyugal tenga un significado personal y no solo biológico.

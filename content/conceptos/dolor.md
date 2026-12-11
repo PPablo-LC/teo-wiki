@@ -57,6 +57,10 @@ jóvenes, en el casco de la motonave *Elisabetta Montanari* por un incendio en l
 - **El dolor y la esperanza en Cristo.** Cristo «era la fonte, il luogo della sua speranza» aun con los pecados pasados y futuros: «Chiunque ha questa speranza in lui, purifica se stesso, come egli è puro» (1 Gv 3,3; 03, 225-227).
 - **Las víctimas del mal del mundo.** El cristiano no solo es cómplice de la connivencia con el odio a Cristo, sino que puede ser «vittime dell'odio del mondo» (03, 131-133).
 
+### Según *Explícame la bioética* (ELB)
+
+Ramón Lucas Lucas afronta el dolor al tratar la eutanasia (ELB, Parte 5, cap. 1). En el plano biológico el dolor es **señal de alarma** de que algo no va bien en el organismo; la sociedad del bienestar busca eliminarlo con medicinas o analgésicos y, cuando estos no bastan, recurre a la eutanasia o al suicidio. Frente a esa lógica, la **aceptación del dolor** es una actitud madura ante una enfermedad insuperable o una muerte inexorable: también el que sufre así puede realizarse y vivir su dignidad. Para entender su sentido hay que estar seguros de que algo resiste más allá del dolor y de que, ante un valor absoluto, el dolor es relativo. El sufrimiento del enfermo terminal no es solo físico, sino psicológico, y ante él caben tres actitudes: la eutanasia, el encarnizamiento terapéutico y los [[cuidados_paliativos]].
+
 ## Distinciones importantes
 
 - **Dolor sensible (lesión corporal percibida)** ≠ **tristeza (mal aprehendido interiormente por la razón)**: el dolor sensible sigue al tacto; la tristeza, a la aprehensión interior.

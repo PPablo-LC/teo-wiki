@@ -25,6 +25,12 @@ Pío XII estableció la doctrina fundamental: la esterilización directa viola l
 
 **Pío XII** — Decreto del Santo Oficio (24 de febrero de 1940, D‑2283): Respondió negativamente a si es lícita la esterilización directa, ya temporal, ya perpetua, tanto del hombre como de la mujer. Decretó que está prohibida por la ley natural y que en cuanto a la esterilización eugénica fue reprobada por Decreto de esta Congregación el 21 de marzo de 1931.
 
+### Según *Explícame la bioética* (ELB)
+
+Ramón Lucas Lucas define la esterilización como la privación temporal o permanente de la capacidad procreadora por una intervención quirúrgica, voluntaria o forzosa, y la distingue de la **esterilidad natural**, condición patológica involuntaria (ELB, Parte 2, cap. 5). Distingue cuatro tipos según su finalidad —punitiva, eugenésica, anticonceptiva y terapéutica o curativa— y describe las técnicas: vasectomía quirúrgica o mecánica y extirpación de testículos en el varón; ligadura de trompas, anillos y oclusivos intratubáricos en la mujer.
+
+Todo tipo de esterilización es ilícito salvo la provocada indirectamente por una intervención curativa: la forzosa viola la libertad; la voluntaria o forzosa viola la inviolabilidad, la no disponibilidad y la unidad total de la persona; la terapéutica es lícita por el [[principio_de_totalidad]] y el doble efecto.
+
 ## Distinciones importantes
 
 - **Esterilización directa** (fin pretendido) — siempre ilícita.

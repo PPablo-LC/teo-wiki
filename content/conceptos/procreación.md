@@ -52,6 +52,12 @@ La procreación es **fin principal del matrimonio**: el acto conyugal como colab
 
 Tóth presenta la procreación como el fin primario y santísimo de la vida conyugal. Dios ha comunicado al hombre una «fuerza en cierto modo creadora», una capacidad de participar en su obra divina llamando a la existencia nuevas generaciones: «Quería que éstos participasen en su función divina de Hacedor, y compensasen la brecha abierta en nuestro linaje por la muerte, dando vida a nuevas y nuevas generaciones» [PyH, cap. 1]. La transmisión de la vida debe realizarse únicamente dentro del matrimonio indisoluble, porque solo allí la satisfacción del instinto sexual deja de ser una mera caza de placeres para convertirse en la procreación y educación de los hijos. «Tan sólo en el matrimonio la satisfacción de esta tendencia deja de ser mera caza de placeres para trocarse en el germinar de nuevos capullos humanos, la procreación de nuevos seres, cuya esmerada educación sólo puede realizarse dentro del matrimonio indisoluble» [PyH, cap. 1]. Por ello, afirma tajantemente que Dios no permite la unión de ambos sexos sino en el matrimonio indisoluble y «sólo con el fin primario de dar vida al hijo» [PyH, cap. 1].
 
+### Según *Explícame la bioética* (ELB)
+
+Ramón Lucas Lucas describe la procreación natural como cooperación con la obra creadora (ELB, Parte 2, cap. 2): las gónadas producen los **gametos** y cumplen una función endocrina; la **fecundación** es la fusión del espermatozoide y el óvulo, que da origen al **cigoto**, célula de 46 cromosomas con un patrimonio genético nuevo. El fruto de la fecundación no es una célula más de la madre o del padre ni los gametos: es **un organismo nuevo**.
+
+El autor inscribe este dato biológico en la antropología personalista: la procreación no es un hecho puramente biológico, sino una dimensión interpersonal, y el acto conyugal tiene dos dimensiones inseparables, la **unitiva** y la **procreadora**. La paternidad responsable consiste en asumir la sexualidad en su verdad, sin manipular el acto para que exprese solo una de sus dimensiones. Desde esta base juzga la fecundación artificial, que separa el acto sexual unitivo del procreativo (cf. [[fecundación_artificial]]).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[matrimonio]], [[paternidad_responsable]], [[familia]], [[anticoncepción]], [[clonación]], [[amor_conyugal]]

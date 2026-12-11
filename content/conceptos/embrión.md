@@ -59,6 +59,15 @@ Lucas Lucas afronta la cuestión en el capítulo XI, al tratar el momento de la 
 - **El derecho a la vida no depende del término.** «Todo hombre tiene derecho a la vida por ser hombre, individuo humano, individuo de nuestra especie humana, no importa qué significado queramos dar al término *persona*» (cap. XI).
 - **Creación inmediata y con el cuerpo.** El espíritu es creado de la nada por Dios y es creado **con** el cuerpo, porque como forma sustancial no puede comenzar a existir sin la materia que lo limita e individualiza (cap. XI, «La creación del espíritu humano»).
 
+### Según *Explícame la bioética* (ELB)
+
+El mismo autor, en su manual de bioética, sintetiza la cuestión con cuatro hechos de la ciencia y una conclusión filosófica (ELB, Parte 4, cap. 1):
+
+- **Cuatro hechos**: el embrión es un organismo (1) **nuevo** —el cigoto no es ninguno de los gametos ni una célula más de los padres, porque su genoma es distinto—, (2) **humano** —de la especie biológica humana—, (3) **programado** —su genoma es un proyecto único que nunca antes ha existido— y (4) de desarrollo **coordinado, continuo y gradual** —unidad biológica, coordinación, continuidad sin saltos cualitativos y gradualidad—.
+- **«Pre-embrión»**: el término carece de fundamento biológico y filosófico y se usa solo por motivos ideológicos; lo que precede al embrión son los gametos y lo que sigue es el niño nacido.
+- **Persona**: el embrión es persona porque la persona se constituye por la posesión de la naturaleza racional, no por el ejercicio actual de sus capacidades; no hay «prepersona», «pospersona» o «subpersona». La razón metafísica es que el alma espiritual es la única forma sustancial y el único principio de vida, de modo que la vida vegetativa del embrión es ya vida personal humana.
+- **Contexto cultural**: el capítulo recuerda la tabla «los nombres del hombre» y el preámbulo de la Convención de la ONU sobre los derechos del niño (1989), que pide tutela «tanto antes como después del nacimiento».
+
 ## Juicio antropológico y moral
 
 **El Catecismo.** La doctrina se enuncia sin ambigüedad: «La vida humana debe ser respetada y protegida de manera absoluta desde el momento de la concepción. Desde el primer momento de su existencia, el ser humano debe ver reconocidos sus derechos de persona, entre los cuales está el derecho inviolable de todo ser inocente a la vida» (CEC 2270). De ahí la consecuencia práctica: «Puesto que debe ser tratado como una persona desde la concepción, el embrión deberá ser defendido en su integridad, cuidado y atendido médicamente en la medida de lo posible, como todo otro ser humano» (CEC 2274). El derecho a la vida es constitutivo de la sociedad civil y de su legislación (CEC 2273), y «desde su concepción, el niño tiene el derecho a la vida. El aborto directo, es decir, buscado como un fin o como un medio, es una práctica infame, gravemente contraria a la ley moral» (CEC 2322).
