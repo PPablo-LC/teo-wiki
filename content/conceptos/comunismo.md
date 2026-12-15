@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Comunismo
 tags: ["doctrina_social", "teología_de_la_historia"]
 
-timestamp: 2026-06-21
+timestamp: 2026-12-15
 description: "Sistema ideológico, político y económico fundado en el materialismo dialéctico e histórico, caracterizado por la abolición de la propiedad privada."
 ---
 # Comunismo
 
 > Área: Doctrina social / Teología de la historia
-> Última actualización: 2026-06-21
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -45,6 +45,14 @@ En la primera serie añade el argumento antropológico: el hombre no es un produ
 
 (LIWL, 09_the_philosophy_of_communism 41_the_philosophy_of_communism)
 
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+Los caps. 20 y 22 desplazan el análisis de LIWL —genealogía intelectual del sistema— a la receptividad del convertidor. El cap. 20 formula la raíz en una frase: «every flight from responsibility is a flight from liberty and every denial of personal guilt is also a denial of freedom». La búsqueda del rey que dé pan interpreta el episodio evangélico: tras alimentar a las multitudes, «they “sought to make Him King”», y Cristo responde: «You seek Me because you did eat bread and were filled». Los buscaban «not for His morality, but for their economics; not for His saving grace, but because of the dormancy of the spiritual in their souls». «Our hopes and our liberties are sold too cheap when they are bartered away to him who feeds the body and leaves the soul naked».
+
+El cap. 22 reduce a cinco clases a quienes tragan el anzuelo comunista: (1) los que odian —quienes, incapaces de exonerarse, colectivizan su resentimiento: «Communism socializes that hate»—; (2) los que se refugian en lo social para no reformarse —«Failing in individual justice, they compensate for it by espousing social justice» y «escape the need of personal reformation by going hog-wild about social reformation»—; (3) la intelectualidad aburrida que compra unidad sin pensar —«They no longer have to think; the Party does the thinking for them»—; (4) los neuróticos antisociales, para quienes el caos comunista es su elemento; (5) los «Satellite Men», ingenuos que firman cualquier manifiesto. La conclusión reconoce el remedio: los neuróticos «gain stability and sanity» abandonan el movimiento. En su conjunto: no se entra por razones, sino por intenciones —«Instead of a “reason” for becoming Communists, they have only an “intention,” namely the desire to escape boredom».
+
+(WIW-U, caps. 20 y 22)
+
 ## Distinciones importantes
 
 - Comunismo (ateísmo militante, materialismo dialéctico) vs. socialismo democrático (puede ser compatible con principios cristianos)
@@ -64,3 +72,4 @@ Se relaciona con [[doctrina_social_de_la_iglesia]], [[providencia_divina]], [[re
 - UDE, Cap. XX
 - León XIII, *Rerum Novarum* (1891)
 - Juan Pablo II, *Slavorum Apostoli* (1985)
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), caps. 20 y 22.

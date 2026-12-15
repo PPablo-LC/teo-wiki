@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Esperanza
 tags: ["moral", "dogmática"]
 
-timestamp: 2026-11-04
+timestamp: 2026-12-15
 description: "La esperanza es la virtud teologal que espera de Dios la vida eterna; la vida como promesa que remite al Misterio según Giussani."
 ---
 
 # Esperanza
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-11-04
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -49,7 +49,7 @@ La esperanza cristiana confiere una fuerte determinación al compromiso en campo
 
 ### Según el Vocabulario de Teología Bíblica (VocTeoBib)
 
-La esperanza expresa el lugar del porvenir en la vida religiosa del pueblo de Dios: un porvenir de felicidad al que están llamados todos los hombres (1Tim 2,4), una «patria mejor, es decir, celestial» (Heb 11,16) [VocTeoBib, «Esperanza»]. La fe garantiza la realidad de este porvenir; la esperanza, enraizada en la fe, se despliega hacia el futuro. En el AT, la esperanza de Israel comenzó con Abraham —una tierra y una posteridad— y fue purificada por los profetas, que denunciaron la falsa esperanza del culto formalista y anunciaron que Yahveh mismo es «la esperanza de Israel» (Jer 14,8). La esperanza se hizo personal y se orientó al más allá con los mártires (Dan 12,1ss; 2Mac 7) y los sabios (Sab 3,4). Jesús realizó la esperanza de Israel proclamando el Reino, aunque manteniéndola como espera de la vida eterna (Mt 18,8s). Pablo fórmula la tríada fe, esperanza y caridad (1Tes 1,3; 1Cor 13,13); su esperanza personal consiste en estar con Cristo (Flp 1,23). El Apocalipsis recoge el grito de la Iglesia: «¡Ven, Señor Jesús!» (Ap 22,20).
+La esperanza expresa el lugar del porvenir en la vida religiosa del pueblo de Dios: un porvenir de felicidad al que están llamados todos los hombres (1Tim 2,4), una patria mejor, la celestial (Heb 11,16) [VocTeoBib, «Esperanza»]. La fe garantiza la realidad de este porvenir; la esperanza, enraizada en la fe, se despliega hacia el futuro. En el AT, la esperanza de Israel comenzó con Abraham —una tierra y una posteridad— y fue purificada por los profetas, que denunciaron la falsa esperanza del culto formalista y anunciaron que Yahveh mismo es «la esperanza de Israel» (Jer 14,8). La esperanza se hizo personal y se orientó al más allá con los mártires (Dan 12,1ss; 2Mac 7) y los sabios (Sab 3,4). Jesús realizó la esperanza de Israel proclamando el Reino, aunque manteniéndola como espera de la vida eterna (Mt 18,8s). Pablo fórmula la tríada fe, esperanza y caridad (1Tes 1,3; 1Cor 13,13); su esperanza personal consiste en estar con Cristo (Flp 1,23). El Apocalipsis recoge el grito de la Iglesia: «¡Ven, Señor Jesús!» (Ap 22,20).
 
 ### Según la Summa Theologiae (SmTh)
 
@@ -107,19 +107,15 @@ Cristo desde el primer instante de su concepción gozó de la fruición plena de
 
 ### Según Royo Marín (TPCr)
 
-La esperanza es el motor de la vida cristiana:
+La esperanza es el motor de la vida cristiana: la fe ilumina el camino, la esperanza impulsa a caminar por él y la caridad une al término. Sin esperanza, el camino resultaría demasiado largo y difícil, y pronto nos cansaríamos; la esperanza da fuerza para perseverar hasta el fin.
 
-«La fe nos ilumina el camino, la esperanza nos impulsa a caminar por él, y la caridad nos une al término. Sin esperanza, el camino sería demasiado largo y difícil, y nos cansaríamos pronto. La esperanza nos da fuerza para perseverar hasta el fin.»
-
-Y se apoya en la misericordia de Dios:
-
-«La esperanza cristiana no se apoya en nuestras propias fuerzas, sino en la misericordia infinita de Dios y en sus promesas. Es una confianza filial en un Padre bueno que no nos abandonará. Santo Tomás dice que el acto propio de la esperanza es la confianza, no el miedo. Tememos a Dios como Señor justo, pero esperamos en Él como Padre misericordioso.»
+Se apoya en la misericordia de Dios: la esperanza cristiana no se funda en nuestras propias fuerzas, sino en la misericordia infinita de Dios y en sus promesas. Es una confianza filial en un Padre bueno que no nos abandonará. Santo Tomás enseña que el acto propio de la esperanza es la confianza, no el miedo: tememos a Dios como Señor justo, pero esperamos en Él como Padre misericordioso.
 
 ### Según la Dives in Misericordia (DM)
 
 La esperanza cristiana se funda en la misericordia de Dios. La resurrección de Cristo es la garantía de que «el amor es más fuerte que la muerte» [DM §8] y, por tanto, fundamento de la esperanza. La encíclica eleva una oración confiada para que «en esta etapa de la historia se revele una vez más aquel Amor que está en el Padre y que por obra del Hijo y del Espíritu Santo se haga presente en el mundo contemporáneo como más fuerte que el mal: más fuerte que el pecado y la muerte» [DM §15].
 
-La Iglesia implora la misericordia divina guiada por la [[fe]], la **esperanza** y la [[caridad]] «que Cristo ha injertado en nuestros corazones» [DM §15]. El grito de la Iglesia a la misericordia es expresión de esperanza: «Dios es fiel a sí mismo, a su paternidad y a su amor» [DM §15].
+La Iglesia implora la misericordia divina guiada por la [[fe]], la **esperanza** y la [[caridad]] «que Cristo ha injertado en nuestros corazones» [DM §15]. El grito de la Iglesia a la misericordia es expresión de esperanza: Dios es fiel a sí mismo, a su paternidad y a su amor [DM §15].
 
 ### Según el Enchiridion Symbolorum (Denzinger)
 
@@ -127,9 +123,9 @@ La Iglesia implora la misericordia divina guiada por la [[fe]], la **esperanza**
 
 **D‑1331**: «En el mismo estado de santa indiferencia no queremos nada para nosotros, sino todo para Dios. Nada queremos para ser perfectos y bienaventurados por propio interés; sino que toda la perfección y bienaventuranza la queremos en cuanto place a Dios hacer que queramos estas cosas por la impresión de su gracia.» Condenada. La condena afirma que la perfección cristiana no excluye el deseo de la propia bienaventuranza como motivo legítimo; la virtud de la esperanza incluye el deseo de la salvación personal.
 
-**D‑1332**: «En este estado de santa indiferencia no queremos ya la salvación como salvación propia, como liberación eterna, como paga de nuestros merecimientos, como nuestro máximo interés; sino que la queremos con voluntad plena, como gloria y beneplácito de Dios, como cosa que El quiere, y quiere que la queramos a causa de El mismo.» Condenada. La condena afirma que la salvación propia es objeto legítimo del deseo cristiano; quererla no es imperfección sino acto de la virtud de la esperanza.
+**D‑1332**: En este estado de santa indiferencia el alma ya no quiere la salvación como salvación propia, como liberación eterna, como paga de sus merecimientos o como su máximo interés; la quiere con voluntad plena como gloria y beneplácito de Dios, como cosa que Él quiere y quiere que queramos por Él mismo. Condenada. La condena afirma que la salvación propia es objeto legítimo del deseo cristiano; quererla no es imperfección sino acto de la virtud de la esperanza.
 
-**D‑1337**: «En este estado, el alma pierde toda esperanza de su propio interés; pero en su parte superior, es decir, en sus actos directos e íntimos, nunca pierde la esperanza perfecta, que es el deseo desinteresado de las promesas.» Condenada. La condena afirma que la esperanza incluye esencialmente el deseo de la propia bienaventuranza; no hay una «esperanza desinteresada» que excluya el interés por la propia salvación.
+**D‑1337**: «En este estado, el alma pierde toda esperanza de su propio interés; pero en su parte superior, es decir, en sus actos directos e íntimos, nunca pierde la esperanza perfecta, que es el deseo desinteresado de las promesas.» Condenada. La condena afirma que la esperanza incluye esencialmente el deseo de la propia bienaventuranza; no hay una esperanza desinteresada que excluya el interés por la propia salvación.
 
 ### Según los Ejercicios Espirituales 2026 a la Curia Romana (EjEsp2026)
 
@@ -137,47 +133,47 @@ Mons. Erik Varden dedica la meditación final (capítulo 11) a comunicar la **es
 
 Varden diagnostica cuatro falacias que la Cruz desmantela: la falacia política de la perfectibilidad humana; la falacia antropológica que divide vidas «dignas» e «indignas»; la falacia cultural que atribuye a las heridas un poder determinista; y la falacia psicológica que se rinde a la desesperanza. La respuesta es la Pasión de Cristo, que permite lamentarse sin ira y abre a la [[compasión]].
 
-Retoma a San Bernardo: «la gloria se esconde ahora en la tribulación; la eternidad se esconde en el tiempo». La esperanza se funda en la Benevolencia transformadora que ha saturado el sufrimiento humano hasta las profundidades del infierno, de modo que ninguna desolación es definitiva.
+Retoma a San Bernardo: la gloria se esconde ahora en la tribulación y la eternidad en el tiempo. La esperanza se funda en la Benevolencia transformadora que ha saturado el sufrimiento humano hasta las profundidades del infierno, de modo que ninguna desolación es definitiva.
 
 ### Según Juan Pablo II (JPII-JovCh)
 
-Juan Pablo II anima a los jóvenes a estar «dispuestos a dar razón de vuestra esperanza» [JPII-JovCh]. La esperanza cristiana se funda en la fe en Cristo vivo, de modo que «un optimismo cristiano probará desde modo el terreno al pesimismo exterio y os dará confianza en el Señor» [JPII-JovCh]. Esta esperanza no es ingenua: nace de la experiencia de fe que descubre a Cristo como aquel que «no solo da la vida, sino que es la vida misma» [JPII-JovCh].
+Juan Pablo II anima a los jóvenes a estar dispuestos a dar razón de vuestra esperanza [JPII-JovCh]. La esperanza cristiana se funda en la fe en Cristo vivo, de modo que «un optimismo cristiano probará desde modo el terreno al pesimismo exterio y os dará confianza en el Señor» [JPII-JovCh]. Esta esperanza no es ingenua: nace de la experiencia de fe que descubre a Cristo como aquel que no solo da la vida, sino que es la vida misma [JPII-JovCh].
 
 ### Según el Viaje Apostólico a España 2026 (L_XIV-ViajeEspaña-2026)
 
-La esperanza fue un tema constante a lo largo del viaje apostólico de León XIV a España. En diversos discursos afirmó: «En un mundo que parece haber perdido la esperanza, los cristianos estamos llamados a ser testigos de la esperanza que no defrauda» [L_XIV-ViajeEspaña-2026, varios discursos]. En la Vigilia de Madrid (3 de junio) dijo a los jóvenes: «Vosotros, jóvenes, sois la esperanza de la Iglesia y del mundo» [L_XIV-ViajeEspaña-2026, Vigil Madrid 03 — discurso a los jóvenes]. En la visita a la prisión, proclamó: «La esperanza es lo último que se pierde, pero nosotros creemos que la esperanza cristiana no defrauda porque está fundada en Cristo resucitado» [L_XIV-ViajeEspaña-2026, visita a la prisión — discurso a los presos].
+La esperanza fue un tema constante a lo largo del viaje apostólico de León XIV a España. En la Vigilia de Madrid (3 de junio), al hablar a los jóvenes, recordó el testimonio de fe de una gente «llena de esperanza» [L_XIV-ViajeEspaña-2026, Vigil Madrid 03 — discurso a los jóvenes]. En la visita a la prisión afirmó que Cristo «nos invita continuamente a la esperanza» y nos muestra un horizonte que ninguna barrera física puede impedir alcanzar [L_XIV-ViajeEspaña-2026, visita a la prisión — discurso a los presos].
 
 ### Según Evangelization & Culture, Issue 6 — Hope (EcC6)
 
 El número 6 de *Evangelization & Culture* está enteramente dedicado a la esperanza como virtud teológica, ofreciendo múltiples perspectivas complementarias:
 
-**La esperanza en gestos silenciosos** (Tod Worner, §01): La esperanza se manifiesta en actos imperceptibles y momentáneos. El ejemplo paradigmático es el gesto del protestante que sostiene la mano del católico en una fila de fusilamiento en Irlanda del Norte: «The hand let go, but never truly did. You are one of us. A child of God.» La esperanza no always se presenta como algo grandioso; a menudo se esconde en la pequeñez de la bondad cotidiana, en la presencia silenciosa de quien acompaña al otro.
+**La esperanza en gestos silenciosos** (Tod Worner, §01): La esperanza se manifiesta en actos imperceptibles y momentáneos. El ejemplo paradigmático es el gesto del protestante que sostiene la mano del católico en una fila de fusilamiento en Irlanda del Norte: la mano se soltó, pero no del todo: el otro seguía siendo uno de nosotros, hijo de Dios. La esperanza no siempre se presenta como algo grandioso; a menudo se esconde en la pequeñez de la bondad cotidiana, en la presencia silenciosa de quien acompaña al otro.
 
-**La esperanza y María** (Tod Worner, §01): La Virgen María es presentada como modelo de esperanza en la oscuridad. Su sufrimiento durante la Pasión —desde la Anunciación hasta el Gólgota— no la llevó a la desesperanza, sino que fue una esperanza activa: «She loved, prayed, and pondered. She held fast to incontrovertible truth, even when it seemed imposible.» El Magníficat (Lc 1,46-55) es descrito como «la poesía de la esperanza»: María confía en que Dios cumple sus promesas.
+**La esperanza y María** (Tod Worner, §01): La Virgen María es presentada como modelo de esperanza en la oscuridad. Su sufrimiento durante la Pasión —desde la Anunciación hasta el Gólgota— no la llevó a la desesperanza, sino que fue una esperanza activa: amó, oró y meditó; se aferró a la verdad incontrovertible incluso cuando parecía imposible. El Magníficat (Lc 1,46-55) es descrito como la poesía de la esperanza: María confía en que Dios cumple sus promesas.
 
 **La esperanza en la infancia** (Tod Worner, §01; Sr. Josephine Garrett, §17): La esperanza se asocia con la niñez espiritual. Mr. Rogers es presentado como ejemplo de presencia y bondad que nutre la esperanza. La pregunta terapéutica de la «varita mágica» revela que los niños responden con claridad y sinceridad a la esperanza, mientras que los adultos pierden esta capacidad. San Agustín describe a todos en el vientre de María, quien «labura hasta que nacemos a la eternidad».
 
-**San Judas Tadeo y la esperanza en la desesperación** (Matthew Becklo, §02): San Judas es invocado como patrón de las causas desesperadas. La confusión con Judas Iscariote lo hizo ser olvidado por siglos, pero precisamente su abandono lo hizo «muy deseoso de ayudar» cuando alguien finalmente recurría a él. Ejemplos de Danny Thomas, Aaron Neville y Brian Setzer muestran su poder intercesor.
+**San Judas Tadeo y la esperanza en la desesperación** (Matthew Becklo, §02): San Judas es invocado como patrón de las causas desesperadas. La confusión con Judas Iscariote lo hizo ser olvidado por siglos, pero precisamente su abandono lo hizo muy deseoso de ayudar cuando alguien finalmente recurría a él. Ejemplos de Danny Thomas, Aaron Neville y Brian Setzer muestran su poder intercesor.
 
-**La esperanza en la infancia perdida y la eternidad** (Paul Maher Jr., §03): Jack Kerouac escribe sobre la muerte de su hermano Gerard como meditación sobre la inocencia y la eternidad. Gerard percibe el cielo como presente: «La esperanza para la eternidad comienza a menudo en la oscuridad.» La muerte de un inocente plantea el misterio del sufrimiento y la confianza en que la vida eterna ya ha comenzado para él.
+**La esperanza en la infancia perdida y la eternidad** (Paul Maher Jr., §03): Jack Kerouac escribe sobre la muerte de su hermano Gerard como meditación sobre la inocencia y la eternidad. Gerard percibe el cielo como presente: la esperanza para la eternidad comienza a menudo en la oscuridad. La muerte de un inocente plantea el misterio del sufrimiento y la confianza en que la vida eterna ya ha comenzado para él.
 
-**La esperanza en la creación y la cooperación** (Elizabeth Scalia, §04): En *Amadeus*, Mozart piensa en el Dies Irae como meditación sobre misericordia y justicia. Salieri representa la desesperanza nacida de la envidia: su negativa a cooperar con los dones de Dios lo condena a un infierno de olvido. La esperanza se vive en la cooperación con la creación de Dios: «To promote the giftedness of others is to assist in creation itself.»
+**La esperanza en la creación y la cooperación** (Elizabeth Scalia, §04): En *Amadeus*, Mozart piensa en el Dies Irae como meditación sobre misericordia y justicia. Salieri representa la desesperanza nacida de la envidia: su negativa a cooperar con los dones de Dios lo condena a un infierno de olvido. La esperanza se vive en la cooperación con la creación de Dios: promover los dones de los demás es cooperar con la creación misma.
 
 **La esperanza en la fe y la conversión** (Andrew Petiprin, §05): La evangelización depende de la esperanza de que el Evangelio puede transformar la cultura. Sin los fundamentos de la fe, es difícil llegar a la cultura con el Evangelio. El «quizá» (*maybe*) puede ser una semilla de fe que abre la puerta a la esperanza.
 
-**La esperanza en la bondad cotidiana** (Gary Saul Morson, §06): Tolstoy muestra que la esperanza se vive en los pequeños actos de bondad. El perdón de Karenin a Anna se construye con pasos diminutos: «los grandes hechos se realizan en pasos pequeños.» La prosaica (pequeños cambios de conciencia) es el antídoto contra la desesperanza.
+**La esperanza en la bondad cotidiana** (Gary Saul Morson, §06): Tolstoy muestra que la esperanza se vive en los pequeños actos de bondad. El perdón de Karenin a Anna se construye con pasos diminutos: los grandes hechos se realizan en pasos pequeños. La prosaica (pequeños cambios de conciencia) es el antídoto contra la desesperanza.
 
-**La esperanza como virtud vivida** (Dr. William Havlicek, §09): Van Gogh ve el Evangelio escrito en el paisaje. Su definición de esperanza es: «la aprehensión de las tinieblas con visión de la luz que las atraviesa.» *La Noche Estrellada* nace de «una terrible necesidad de religión». San Maximiliano Kolbe ofrece su vida en Auschwitz como ejemplo de esperanza heroica.
+**La esperanza como virtud vivida** (Dr. William Havlicek, §09): Van Gogh ve el Evangelio escrito en el paisaje. Su definición de esperanza es: la aprehensión de las tinieblas con visión de la luz que las atraviesa. *La Noche Estrellada* nace de una terrible necesidad de religión. San Maximiliano Kolbe ofrece su vida en Auschwitz como ejemplo de esperanza heroica.
 
-**La intuición ilativa como herramienta de esperanza** (Jared Zimmerer, §10): La intuición ilativa de Newman permite al evangelizador reconocer las rutas por las que Dios obra en el alma del otro. Es una «agilidad socrática impulsada por el Espíritu Santo» que trasciende la mera argumentación racional.
+**La intuición ilativa como herramienta de esperanza** (Jared Zimmerer, §10): La intuición ilativa de Newman permite al evangelizador reconocer las rutas por las que Dios obra en el alma del otro. Es una agilidad socrática impulsada por el Espíritu Santo que trasciende la mera argumentación racional.
 
-**La esperanza como niña** (Haley Stewart, §11): Charles Péguy describe la esperanza como «esta niña pequeña» que camina entre sus hermanas Fe y Caridad: «Ella sola, cargando con las otras, cruzará mundos enteros.» La esperanza sobrenatural se distingue de la natural: la natural apunta a bienes temporales que pasan; la sobrenatural, sostenida por la [[gracia_santificante]], se dirige a la visión beatífica. La [[iglesia_doméstica]] es un símbolo de esperanza desafiante: «Casas llenas de cosas pero vacías de hijos» (Papa Francisco) es una forma de desesperanza.
+**La esperanza como niña** (Haley Stewart, §11): Charles Péguy describe la esperanza como «esta niña pequeña» que camina entre sus hermanas Fe y Caridad: ella sola, cargando con las otras, cruzará mundos enteros. La esperanza sobrenatural se distingue de la natural: la natural apunta a bienes temporales que pasan; la sobrenatural, sostenida por la [[gracia_santificante]], se dirige a la visión beatífica. La [[iglesia_doméstica]] es un símbolo de esperanza desafiante: «Casas llenas de cosas pero vacías de hijos» (Papa Francisco) es una forma de desesperanza.
 
-**La esperanza nunca muere** (Peter Seewald, §12): Benedicto XVI nace en Sábado Santo, día de espera entre la muerte y la resurrección. Su vida entera es un testimonio de esperanza: «La esperanza no es un asunto teórico para Ratzinger. Enfrentó el riesgo de la caída, pero al mismo tiempo experimentó nuevas oportunidades.» En Spe Salvi, «el hecho de que este futuro exista cambia el presente»: la oración es la «escuela de esperanza». «Todos pueden estar seguros de que soy definitivamente amado, y lo que me suceda — estoy esperado por este amor.»
+**La esperanza nunca muere** (Peter Seewald, §12): Benedicto XVI nace en Sábado Santo, día de espera entre la muerte y la resurrección. Su vida entera es un testimonio de esperanza: la esperanza no es un asunto teórico para Ratzinger. Enfrentó el riesgo de la caída, pero al mismo tiempo experimentó nuevas oportunidades. En Spe Salvi, el hecho de que este futuro exista cambia el presente: la oración es la «escuela de esperanza». Todos pueden estar seguros de que soy definitivamente amado, y lo que me suceda — estoy esperado por este amor.
 
-**La esperanza frente al faccionalismo** (Dr. Jessica Hooten Wilson, §13): Dante en el Infierno: «Los que entran aquí abandonan toda esperanza.» El faccionalismo político es una forma de idolatría que destruye la esperanza al sustituirla por ideologías. Los poetas y profetas ofrecen una «conciencia alternativa» que desafía el statu quo mentiroso. La verdadera esperanza se dirige a la visión escatológica: «El león acunará al cordero».
+**La esperanza frente al faccionalismo** (Dr. Jessica Hooten Wilson, §13): Dante en el Infierno: los que entran aquí abandonan toda esperanza. El faccionalismo político es una forma de idolatría que destruye la esperanza al sustituirla por ideologías. Los poetas y profetas ofrecen una «conciencia alternativa» que desafía el statu quo mentiroso. La verdadera esperanza se dirige a la visión escatológica: «El león acunará al cordero».
 
-**La esperanza y la hospitalidad** (Haley Stewart, §11): La Iglesia como familia debe tener puertas abiertas: «Nadie está sin familia en este mundo: la Iglesia es hogar y familia para todos, especialmente los que laburan y están cansados.» La hospitalidad es expresión de esperanza encarnada.
+**La esperanza y la hospitalidad** (Haley Stewart, §11): La Iglesia como familia debe tener puertas abiertas: nadie está sin familia en este mundo: la Iglesia es hogar y familia para todos, especialmente los que laburan y están cansados. La hospitalidad es expresión de esperanza encarnada.
 
 **La esperanza encarnada** (Haley Stewart, §11; Sr. Josephine Garrett, §17): El Niño Jesús en el hogar es fuente de gracia sobrenatural. «Tomad valor, Yo he vencido al mundo» (Jn 16,33). La esperanza se encarna en la relación: «Es la relación que sana» (Yalom). La Encarnación es el «Misterio Magnífico»: Jesús mismo como sacramento que cumple nuestros mayores anhelos.
 
@@ -191,9 +187,9 @@ El número 6 de *Evangelization & Culture* está enteramente dedicado a la esper
 ### Según Evangelization & Culture n.º 11 «The Four Last Things» (EAC-11)
 
 - **La esperanza entre desesperación y presunción** (Richard DeClue): CEC 1817; la esperanza se vicia por defecto —desesperación: creer los pecados demasiado grandes para ser perdonados, endureciéndose en ellos— y por exceso —presunción: dar por segura la salvación sin conversión verdadera (CEC 2091-2092). La esperanza auténtica posibilita la conversión real: confía en las promesas de Cristo tomando en serio el arrepentimiento.
-- **La esperanza como niña de Péguy** (Roland Millare): *Le Porche du Mystère de la deuxième vertu*: la esperanza es niña pequeña que debe apoyarse en sus dos madres mayores, fe y caridad; «no es fácil no creer... lo difícil es esperar». Nació «en Navidad»: entra en el mundo con la Encarnación visible; Jesús solo es fuente de nuestra esperanza. Véase [[charles_péguy]].
-- **La esperanza litúrgica** (Millare sobre Ratzinger): la liturgia es «fiesta de presencia llena de esperanza dirigida hacia Cristo»: anticipa lo que espera («ya/no todavía»); la esperanza nunca es virtud individualista: en la liturgia el yo entra en el nosotros del Cuerpo de Cristo y adora al eterno Tú.
-- **Amor como esperanza eterna** (Millare citando *Of Gods and Men*): Fr. Christian de Chergé a sus monjes: «Somos mártires del amor... Recordad que el amor es esperanza eterna. El amor lo soporta todo».
+- **La esperanza como niña de Péguy** (Roland Millare): *Le Porche du Mystère de la deuxième vertu*: la esperanza es niña pequeña que debe apoyarse en sus dos madres mayores, fe y caridad; no es fácil no creer... lo difícil es esperar. Nació «en Navidad»: entra en el mundo con la Encarnación visible; Jesús solo es fuente de nuestra esperanza. Véase [[charles_péguy]].
+- **La esperanza litúrgica** (Millare sobre Ratzinger): la liturgia es fiesta de presencia llena de esperanza dirigida hacia Cristo: anticipa lo que espera (ya/no todavía); la esperanza nunca es virtud individualista: en la liturgia el yo entra en el nosotros del Cuerpo de Cristo y adora al eterno Tú.
+- **Amor como esperanza eterna** (Millare citando *Of Gods and Men*): Fr. Christian de Chergé a sus monjes: Somos mártires del amor... Recordad que el amor es esperanza eterna. El amor lo soporta todo.
 - **Contra la falsa esperanza política** (D.C. Schindler sobre Hegel; Whittington sobre Voegelin): toda [[imanentización_del_escatón]] — hacer el cielo con medios políticos — es una falsificación de la esperanza teologal; termina en hastío (Kojève) o terror. Véase [[imanentización_del_escatón]].
 - **«¡Ven, Señor Jesús!»** (Barron; Petiprin): Ap 22,20 como síntesis de la actitud escatológica cristiana frente a la certeza de la muerte y del fin.
 
@@ -201,45 +197,45 @@ El número 6 de *Evangelization & Culture* está enteramente dedicado a la esper
 
 **La esperanza en la ELA de Gehrig (12_science.md):** La enfermedad terminal de Lou Gehrig, interpretada con C.S. Lewis, muestra la esperanza que trasciende el diagnóstico: su famoso discurso («el hombre más afortunado») no nace de la negación, sino de la virtud teologal que ve más allá del sufrimiento presente. Lewis enseña que el dolor es el «megáfono de Dios para despertar a un mundo sordo»; Gehrig responde con gratitud y esperanza, no con desesperación. La esperanza deportiva —la creencia de que el próximo juego puede ser diferente— se convierte en icono de la esperanza cristiana: la certeza de que la cruz no tiene la última palabra.
 
-**La fe como ancla de esperanza de Mike Piazza (20_special_feature_piazza.md):** Tod Worner narra cómo la Misa diaria y el Rosario fueron la «ancla de esperanza» de Piazza durante lesiones, slumps y dudas. La esperanza no era optimismo deportivo («vamos a ganar»), sino confianza teologal: «la fe me dio la fuerza para seguir cuando el cuerpo quería rendirse». La carrera de Piazza —draft en la ronda 62, convertido en leyenda— es parábola de la esperanza cristiana: Dios escribe recto con líneas torcidas.
+**La fe como ancla de esperanza de Mike Piazza (20_special_feature_piazza.md):** Tod Worner narra cómo la Misa diaria y el Rosario fueron la ancla de esperanza de Piazza durante lesiones, slumps y dudas. La esperanza no era optimismo deportivo (vamos a ganar), sino confianza teologal: la fe me dio la fuerza para seguir cuando el cuerpo quería rendirse. La carrera de Piazza —draft en la ronda 62, convertido en leyenda— es parábola de la esperanza cristiana: Dios escribe recto con líneas torcidas.
 
-**La esperanza como entrega vocacional (21_spotlight_masters.md):** Fr. Burke Masters describe su transición de aspirante a ejecutivo de Grandes Ligas a sacerdote como un acto de esperanza: «la batalla continúa». La Adoración eucarística fue el espacio donde la esperanza se hizo concreta: no saber el futuro, pero confiar en quien lo tiene. El deporte enseña que «no ha terminado hasta que termina» (Yogi Berra), y la esperanza cristiana lleva esa verdad a la eternidad.
+**La esperanza como entrega vocacional (21_spotlight_masters.md):** Fr. Burke Masters describe su transición de aspirante a ejecutivo de Grandes Ligas a sacerdote como un acto de esperanza: la batalla continúa. La Adoración eucarística fue el espacio donde la esperanza se hizo concreta: no saber el futuro, pero confiar en quien lo tiene. El deporte enseña que no ha terminado hasta que termina (Yogi Berra), y la esperanza cristiana lleva esa verdad a la eternidad.
 
 ### Según Las siete lámparas de la vida cristiana (7_Lamps)
 
 Juan Pablo I presenta la esperanza como la segunda de las «siete lámparas de la santificación». La virtud es obligatoria para todo cristiano, pero no por ello dura o fea: quien la vive viaja en un «clima de confianza y abandono», pudiendo decir con el salmista: «Señor, tú eres mi roca, mi escudo, mi fortaleza, mi refugio» [7_Lamps, JPI La esperanza — Audiencia general, 20-IX-1978].
 
-El modelo de esta esperanza es [[abraham]], de quien San Pablo dice: «Creyó esperando contra toda esperanza» (Rom 4,18). El cristiano espera firmemente porque se agarra a tres verdades: «Dios es omnipotente, Dios me ama inmensamente, Dios es fiel a las promesas». Es el Dios de la misericordia quien enciende la confianza; el cristiano no se siente solo ni abandonado, sino «comprometido en un destino de salvación, que desembocará un día en el [[paraíso]]» [7_Lamps].
+El modelo de esta esperanza es [[abraham]], de quien San Pablo dice: «Creyó esperando contra toda esperanza» (Rom 4,18). El cristiano espera firmemente porque se agarra a tres verdades: «Dios es omnipotente, Dios me ama inmensamente, Dios es fiel a las promesas». Es el Dios de la misericordia quien enciende la confianza; el cristiano no se siente solo ni abandonado, sino comprometido en un destino de salvación que desembocará un día en el [[paraíso]] [7_Lamps].
 
-Frente a quienes —como [[friedrich_nietzsche]]— tildan la esperanza de «virtud de los débiles» o de «alienación», el Papa cita *Gaudium et spes* 34: «El mensaje cristiano, lejos de apartar a los hombres de la tarea de edificar el mundo…, les compromete más bien a ello con una obligación más exigente». La esperanza cristiana no se identifica con la mera [[promoción_humana]]; «es un error afirmar que la liberación política, económica y social coincide con la [[salvación]] en Jesucristo; que el *Regnum Dei* se identifica con el *Regnum hominis*; que *Ubi Lenin, ibi Jerusalem*». La esperanza cristiana se abre a la [[eternidad]] [7_Lamps].
+Frente a quienes —como [[friedrich_nietzsche]]— tildan la esperanza de «virtud de los débiles» o de «alienación», el Papa cita *Gaudium et spes* 34: el mensaje cristiano, lejos de apartar a los hombres de la tarea de edificar el mundo, les compromete más bien a ello con una obligación más exigente. La esperanza cristiana no se identifica con la mera [[promoción_humana]]; es un error afirmar que la liberación política, económica y social coincide con la [[salvación]] en Jesucristo, que el *Regnum Dei* se identifica con el *Regnum hominis* y que *Ubi Lenin, ibi Jerusalem*. La esperanza cristiana se abre a la [[eternidad]] [7_Lamps].
 
 El Papa evoca el episodio de una mujer pecadora arrepentida a quien aconsejó, citando a [[san_francisco_de_sales]], que considerara sus faltas como «nuestras queridas imperfecciones»: «Dios detesta las faltas, porque son faltas. Pero, por otra parte, ama, en cierto sentido, las faltas en cuanto le dan ocasión a Él de mostrar su misericordia y a nosotros de permanecer humildes» [7_Lamps].
 
 ### Evangelization & Culture n.º 23 «Prayer» (EAC-23)
 
-Fr. Jacques Philippe, en su artículo especial «Prayer as an Act of Hope» [EAC-23, 18_special_feature_philippe.md], presenta la oración como un acto fundamental de las virtudes teologales —fe, esperanza y amor— y vincula la perseverancia en la oración con la virtud de la esperanza, tema del Año Jubilar 2025 («Peregrinos de Esperanza»).
+Fr. Jacques Philippe, en su artículo especial «Prayer as an Act of Hope» [EAC-23, 18_special_feature_philippe.md], presenta la oración como un acto fundamental de las virtudes teologales —fe, esperanza y amor— y vincula la perseverancia en la oración con la virtud de la esperanza, tema del Año Jubilar 2025 (Peregrinos de Esperanza).
 
-**Oración y esperanza como vínculo inseparable:** Philippe enseña que toda oración es esencialmente un acto de esperanza: «nos apoyamos en Dios y esperamos con confianza algo de él: la felicidad eterna en el Reino, pero también el sostén que necesitamos en esta vida». La práctica de la esperanza es necesaria porque «en toda vida de oración hay cierta experiencia de pobreza», y todos los santos la han vivido.
+**Oración y esperanza como vínculo inseparable:** Philippe enseña que toda oración es esencialmente un acto de esperanza: nos apoyamos en Dios y esperamos con confianza algo de él: la felicidad eterna en el Reino, pero también el sostén que necesitamos en esta vida. La práctica de la esperanza es necesaria porque en toda vida de oración hay cierta experiencia de pobreza, y todos los santos la han vivido.
 
-**La oración no es técnica:** a diferencia de las técnicas mundanas, en la oración no hay método que garantice el éxito: «No se puede manipular a Dios, no se puede obligar a que se manifieste». Permanecemos dependientes de su libertad: a veces se hace presente, a veces calla. Esta dependencia es precisamente lo que la oración de esperanza abraza.
+**La oración no es técnica:** a diferencia de las técnicas mundanas, en la oración no hay método que garantice el éxito: no se puede manipular a Dios, no se puede obligar a que se manifieste. Permanecemos dependientes de su libertad: a veces se hace presente, a veces calla. Esta dependencia es precisamente lo que la oración de esperanza abraza.
 
-**La luz divina revela la pobreza espiritual:** cuanto más entramos en la luz de Dios, más vemos nuestra miseria. Philippe usa la imagen de una casa bajo un sol brillante con un pequeño orificio: la luz intensa revela el polvo que normalmente no vemos. «A veces sentimos que retrocedemos, pero no es que vayamos hacia atrás; es que vemos más claramente en la luz de Dios lo que realmente somos».
+**La luz divina revela la pobreza espiritual:** cuanto más entramos en la luz de Dios, más vemos nuestra miseria. Philippe usa la imagen de una casa bajo un sol brillante con un pequeño orificio: la luz intensa revela el polvo que normalmente no vemos. A veces sentimos que retrocedemos, pero no es que vayamos hacia atrás; es que vemos más claramente en la luz de Dios lo que realmente somos.
 
-**La oración del pobre:** Philippe cita el Salmo 34,6: «Este pobre clamó, y el Señor lo escuchó». La oración de los pobres, hecha de humildad y esperanza, «atraviesa los cielos y toca el corazón de Dios». Invita a orar como Bernadette de Lourdes: «Tú querrías orar como un santo, pero yo te invito a orar como un pobre».
+**La oración del pobre:** Philippe cita el Salmo 34,6: este pobre clamó, y el Señor lo escuchó. La oración de los pobres, hecha de humildad y esperanza, atraviesa los cielos y toca el corazón de Dios. Invita a orar como Bernadette de Lourdes: Tú querrías orar como un santo, pero yo te invito a orar como un pobre.
 
-**La parábola del publicano y el fariseo (Lc 18,9-14):** el fariseo se presenta ante Dios con autoconfianza; el publicano, de lejos, golpeándose el pecho, dice: «Dios mío, ten piedad de este pecador». Jesús enseña que fue el último quien fue escuchado. Philippe comenta: «Jesús nos invita a hacer de nuestra oración verdaderamente la oración de los pobres, los que no confían en sus propios méritos sino que ponen toda su esperanza en la misericordia de Dios».
+**La parábola del publicano y el fariseo (Lc 18,9-14):** el fariseo se presenta ante Dios con autoconfianza; el publicano, de lejos, golpeándose el pecho, dice: «Dios mío, ten piedad de este pecador». Jesús enseña que fue el último quien fue escuchado. Philippe comenta: Jesús nos invita a hacer de nuestra oración verdaderamente la oración de los pobres, los que no confían en sus propios méritos sino que ponen toda su esperanza en la misericordia de Dios.
 
-**Santa Teresa de Lisieux y la sequedad:** desde su ingreso en el Carmelo, la oración de Teresa estuvo marcada por gran sequedad, que aceptó con fe. Cada día se dormía durante la oración mental y las gracias después de la Comunión —no por pereza, sino por las noches cortas del Carmelo—. Teresa escribió: «Debería estar desolada por haber dormido durante mis horas de oración; bien, no estoy desolada. Recuerdo que los niños pequeños son tan agradables para sus padres cuando están dormidos como cuando están despiertos». Philippe comenta: «Teresa no se centra en sí misma (preocupada por hacer una oración bonita que la satisfaga), sino que es receptiva a Dios. Orar es dejarse amar en nuestra pobreza, en la esperanza de que Dios convierta esa pobreza en riquezas».
+**Santa Teresa de Lisieux y la sequedad:** desde su ingreso en el Carmelo, la oración de Teresa estuvo marcada por gran sequedad, que aceptó con fe. Cada día se dormía durante la oración mental y las gracias después de la Comunión —no por pereza, sino por las noches cortas del Carmelo—. Teresa escribió: debería estar desolada por haber dormido durante mis horas de oración; bien, no estoy desolada. Recuerdo que los niños pequeños son tan agradables para sus padres cuando están dormidos como cuando están despiertos. Philippe comenta: Teresa no se centra en sí misma (preocupada por hacer una oración bonita que la satisfaga), sino que es receptiva a Dios. Orar es dejarse amar en nuestra pobreza, en la esperanza de que Dios convierta esa pobreza en riquezas.
 
-**Dios siempre responde:** «Los momentos de gran pobreza en la oración son momentos de gracia porque son momentos de verdad e invitaciones a poner toda nuestra esperanza en Dios. Él sabrá visitarnos, darnos su paz, su consuelo y su misericordia. ¡La esperanza no defrauda!» Philippe cita Hebreos 10,23: «Mantengámonos firmes en la confesión de nuestra esperanza sin vacilar, porque el que prometió es fiel».
+**Dios siempre responde:** Los momentos de gran pobreza en la oración son momentos de gracia porque son momentos de verdad e invitaciones a poner toda nuestra esperanza en Dios. Él sabrá visitarnos, darnos su paz, su consuelo y su misericordia. ¡La esperanza no defrauda! Philippe cita Hebreos 10,23: mantengámonos firmes en la confesión de nuestra esperanza sin vacilar, porque el que prometió es fiel.
 
 ### Según ¡El amor es más fuerte! (LC-2015)
 
 El P. Álvaro Corcuera presenta la esperanza como **ancla en la eternidad que sostiene la vida presente**:
 
-- **Virtud teologal central**: junto con fe y caridad, «creemos en Dios, esperamos en Él, y a Él lo amamos... tienen al mismo Dios como objeto» (cap. 11, §69).
+- **Virtud teologal central**: junto con fe y caridad, creemos en Dios, esperamos en Él y a Él lo amamos; las tres virtudes tienen al mismo Dios como objeto (cap. 11, §69).
 - **Gratitud y memoria**: «considerar más a menudo cómo, en los sucesos de nuestra vida, el Señor nos ha protegido, guiado, ayudado y así alabarlo por todo lo que ha hecho por nosotros... Esta atención, que se convierte en gratitud, es muy importante para nosotros y nos crea un recuerdo del bien que nos ayuda también en las horas de oscuridad» (Benedicto XVI, Audiencia 12 oct 2011; cap. 11, §75).
-- **Cruz y esperanza**: «las dificultades y tristezas... tienden a quitarnos la paz y la alegría. Pero la esperanza nos transmite una fuerza capaz de afrontar esos momentos como oportunidades de oro para unirnos más a Dios y para caminar con mayor decisión hacia el cielo» (cap. 11, §77).
+- **Cruz y esperanza**: las dificultades y tristezas tienden a quitarnos la paz y la alegría, pero la esperanza nos transmite una fuerza capaz de afrontar esos momentos como oportunidades de oro para unirnos más a Dios y caminar con mayor decisión hacia el cielo (cap. 11, §77).
 - **Santa Teresa**: «Quien a Dios tiene, nada le falta… Sólo Dios basta» (cap. 11, §77).
 - **Benedicto XVI**: «Donde está Dios, hay futuro, hay esperanza» (viaje a Alemania; cap. 11, §77).
 - **Consolar al triste**: «Sin esperanza, el dolor es insufrible. Pero gracias a la esperanza, podemos convertir el dolor en oración y en la oración hallamos consuelo» (cap. 10, §67).
@@ -251,11 +247,11 @@ El P. Álvaro Corcuera presenta la esperanza como **ancla en la eternidad que so
 
 ### Según Il senso religioso (SR)
 
-**La vida como promesa (cap. V).** Giussani, recogiendo la expresión de Cesare Pavese —«la vita promette»—, describe la esperanza como la estructura profunda de la conciencia: la vida se presenta como promesa de plenitud. Esperar es la postura de quien se fía de esa promesa inscrita en la realidad (SR, `12_capitolo_quinto.md`, §81-95).
+**La vida como promesa (cap. V).** Giussani, recogiendo la expresión de Cesare Pavese —la vida promete—, describe la esperanza como la estructura profunda de la conciencia: la vida se presenta como promesa de plenitud. Esperar es la postura de quien se fía de esa promesa inscrita en la realidad (SR, `12_capitolo_quinto.md`, §81-95).
 
 **Esperanza impotente y desesperación (cap. VII).** La «esperanza sin fundamento» es una de las reducciones irracionales de la pregunta: esperar solo de las propias fuerzas o de la historia sin referencia al Misterio queda impotente. La esperanza auténtica, en cambio, se fundamenta en la coincidencia entre la exigencia del corazón y el Misterio que la sostiene (SR, `14_capitolo_settimo.md`, §61-72).
 
-**Esperanza y signo (cap. XI).** El carácter «esigerencial» de la vida —la exigencia de justicia, de felicidad y de amor— es la esperanza elemental del hombre: no puede prescindir de la respuesta última sin traicionar su propia naturaleza (SR, `18_capitolo_undicesimo.md`, §25-45).
+**Esperanza y signo (cap. XI).** El carácter exigente de la vida —la exigencia de justicia, de felicidad y de amor— es la esperanza elemental del hombre: no puede prescindir de la respuesta última sin traicionar su propia naturaleza (SR, `18_capitolo_undicesimo.md`, §25-45).
 
 ### Giussani — All'origine della pretesa cristiana (ODPC)
 
@@ -268,7 +264,7 @@ DLV vincula la esperanza a la fe como reconocimiento de la Presencia y a la vict
 - **Memoria y certeza: esperanza** — la vida del cristiano es memoria y certeza (esperanza): Lc 18,8; la fe en Cristo es reconocimiento de la Presencia, fundamento de la esperanza — también frente a la muerte (1Ts 5,9-11.16-21) (DLV 15, 89-113).
 - **La esperanza como respuesta al dolor** — «Donna, non piangere!» (Lc 7,11-17): la compasión de Cristo ante el llanto de la viuda de Naín; «non piangere, perché non è per la morte, ma per la vita che ti ho fatto!» (DLV 20, 3-25).
 - **La positividad de la vida y la victoria** — «La condizione della vita è positiva comunque»; «La vita è bella: è una promessa fatta da Dio con la vittoria di Cristo»; el perdón como esperanza más allá del poder (Chieffo, «Ballata del potere»: «come può sperare un uomo che ha in mano tutto, ma non ha il perdono») (DLV 21; DLV 18, 35).
-- **El Resucitado como bien** — «il bene che è Cristo risorto»: la positividad que hace razonable continuar viviendo (DLV 21, 33-35).
+- **El Resucitado como bien** — el bien que es Cristo resucitado: la positividad que hace razonable continuar viviendo (DLV 21, 33-35).
 - **Abramo: la nascita dell'io** — el io definido por la conciencia del rapporti con el infinito; el orar como scongiurare a Quien pertenecemos, «perché non ci abbia chiamati invano» (DLV 19, 7-11).
 
 ### Attraverso la compagnia dei credenti (TACDC)
@@ -282,7 +278,7 @@ DLV vincula la esperanza a la fe como reconocimiento de la Presencia y a la vict
 
 En *Realtà e giovinezza. La sfida*, la esperanza es coextensiva con la
 juventud: la vida es esencialmente **promesa** y el joven es el que vive
-de esa promesa. «La vita promette» ([[c_s_pavese]]); la juventud, en cuanto
+de esa promesa. La vida promete ([[c_s_pavese]]); la juventud, en cuanto
 *atteggiamento del cuore*, es la **tensión** hacia el cumplimiento de esa
 promesa (REG, 01; 13).
 
@@ -321,7 +317,7 @@ Melina (Cap. VII, Introducción) presenta la esperanza como respuesta a la despr
 
 ### Según *Living the Truth in Love* (LTL)
 
-Eve Tushnet titula su testimonio «En este nuestro exilio»: la condición
+Eve Tushnet titula su testimonio *In This Our Exile*: la condición
 cristiana es un destierro habitado por la promesa del retorno, y esa promesa
 es la **[[esperanza]]**. Robert y Susan Cavera citan a Léon Bloy —la esperanza
 es la certeza del bien futuro— y a Mons. Charles Chaput para mostrar que la
@@ -348,9 +344,17 @@ Su horizonte es escatológico y cristológico: la resurrección de Cristo, pues 
 ### Según *Vivendo nella carne* (VNC)
 
 - **La esperanza es tensión hacia el futuro.** «Spe erecti»: los apóstoles caminaban «diritto nella speranza» (Rm 12,12); Cristo es el objeto de la fe, el futuro el de la esperanza (cap. 14).
-- **La intensidad es el ansia de su gloria.** «L'intensità è lo struggimento per la gloria di Cristo»: una vida sin esa tensión se vuelve lánguida, sin densidad (cap. 14).
-- **Lo que falta en las casas es la esperanza.** «Quello che manca di più nelle case del Gruppo Adulto è proprio la virtù della speranza, che riguarda un futuro, che deve apparire» (cap. 14).
+- **La intensidad es el ansia de su gloria.** La intensidad es el anhelo de la gloria de Cristo: una vida sin esa tensión se vuelve lánguida, sin densidad (cap. 14).
+- **Lo que falta en las casas es la esperanza.** Lo que más falta en las casas del Grupo Adulto es la virtud de la esperanza, que se refiere a un futuro que debe aparecer (cap. 14).
 - **La alegría se funda en la esperanza.** La letizia vive «nella certezza di un futuro»: sin la esperanza de la gloria, la alegría presente se agota y sobreviene la tristeza (cap. 17).
+
+### Según *You* (YOU)
+
+Sheen funda la esperanza en tres consideraciones. La primera es que todo lo que ocurre ha sido previsto por Dios y es querido o al menos permitido, pero **prever no es causar**: que Dios sepa cómo actuará un hombre no es la causa inmediata de que actúe así, como el conocimiento de que uno está sentado no lo obliga a seguir sentado. María pudo rechazar la dignidad de ser Madre de Dios y Judas pudo resistir la tentación, sin que la presciencia divina los determinara (YOU, cap. 9).
+
+La segunda es que Dios permite el mal por un bien mayor: «This is your hour» (Lc 22,53), pero Dios tiene su día. El mal es inseparable de la libertad, y suprimirlo costaría suprimir la libertad; además, el poder de hacer el mal es nuestro, pero sus efectos quedan fuera de nuestro control y en manos de Dios, como muestra José con sus hermanos (Gn 50,20). El mal permitido se juzga por sus efectos últimos y no por los inmediatos (YOU, cap. 9).
+
+La tercera es operativa y anticipa la doctrina del abandono: hay que cumplir la voluntad de Dios manifestada en los mandamientos, en la Iglesia y en los deberes del propio estado, y abandonar lo que está fuera de nuestro poder. No es fatalismo, porque dentro de ciertos límites la voluntad influye en los acontecimientos; pero cuando no se puede, la respuesta es la resignación activa: «An act of thanksgiving when things go against our will means more than a thousand acts of thanksgiving when things go according to our will». De ahí la fórmula final: «Pray not to change God's will; pray rather to change your own» (YOU, cap. 9).
 
 ## Distinciones importantes
 

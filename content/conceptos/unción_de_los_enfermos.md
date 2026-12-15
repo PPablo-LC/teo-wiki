@@ -4,13 +4,13 @@ title: Unción de los enfermos
 aliases: ["sacramento_de_la_unción_de_los_enfermos"]
 tags: ["sacramental"]
 
-timestamp: 2026-08-09
+timestamp: 2026-12-13
 description: "La unción de los enfermos es el sacramento instituido por Cristo nuestro Señor, confiado a la Iglesia por el apóstol Santiago."
 ---
 # Unción de los enfermos
 
 > Área: Sacramental
-> Última actualización: 2026-08-09
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -64,6 +64,14 @@ Juan Pablo II presenta la Unción de Enfermos como sacramento que «sana cuerpo 
 
 La infografía de la carta de Santiago del PdB señala que es el único lugar del Nuevo Testamento donde se habla expresamente de la Unción de los enfermos: «¿Está enfermo alguno de vosotros? Que llame a los presbíteros de la Iglesia, y que oren sobre él, ungiéndole con aceite en el nombre del Señor. Y la oración de la fe salvará al enfermo, y el Señor le hará levantarse, y si hubiera cometido pecados, le serán perdonados» (St 5, 14-15). El PdB subraya que se enseña así que «la oración sobre el enfermo y la unción por las autoridades reconocidas constituye una acción sagrada que continúa la de Jesús» [PdB, Santiago].
 
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen empieza por lo que hace la enfermedad antes de hablar del sacramento: la fiebre debilita la voluntad de pecar, rompe la escala de valores y obliga a mirar el fin. El contraste que le interesa es el del hombre ante la muerte: «The pagan fears the loss of the body; the Christian fears the loss of the soul» [YLIWL, cap. 34]. El cristiano no camina hacia el abismo sino de espaldas a él, con la cuenta ya echada, y por eso puede decir que «The worst thing that can happen to a Christian is not death. The greatest tragedy is not to have loved enough».
+
+El fundamento es evangélico: Cristo curó a los enfermos y mandó a los apóstoles ungir con óleo, y Santiago describe el rito con los presbíteros. El óleo, dice, es materia adecuada porque servía para fortalecer el cuerpo de los atletas, y el obispo lo bendice el Jueves Santo junto con los otros dos óleos. La razón de ser del sacramento es que hay dos males distintos: para la herida está la penitencia; para la enfermedad del cuerpo, la unción. Y como el pecado entra por los sentidos y deja rastro —humo en la chimenea, sarro en la nave, lodo en la alcantarilla—, «The Church purifies the avenues of sin: the eyes, ears, nose, hands, lips, and feet».
+
+Su fórmula resume la doctrina: el cuerpo es templo de Dios, no solo organismo, y por eso la gracia pasa del alma al cuerpo; de ahí que podamos llamarlo «we might call it the psychosomatic sacrament, the sacrament of body and soul», que busca aliviar el cuerpo para que no estorbe el amor de Dios. Corrige además el uso deformado: el sacramento no anuncia la muerte ni se reserva al moribundo, pues «The Council of Trent refused to consider Extreme Unction only as a sacrament for the dying»; se da en peligro de muerte por enfermedad, no en cualquier peligro, y no se retrasa hasta que el enfermo ya no puede rezar. Cuando la muerte llega, el sacramento propio es el viático: «“Viaticum” means on the way you take the Lord with you».
+
 ## Analizado para
 
 - [[jeff_lacour_true_freedom_through_prayer]]
@@ -74,6 +82,7 @@ La infografía de la carta de Santiago del PdB señala que es el único lugar de
 
 ## Referencias
 
+- YLIWL, *Your Life Is Worth Living* (Sheen), cap. 34 — «Sacrament of the Sick»
 - [CEC §1499-1532]
 - [St 5,14-15]
 - [SmTh, Suppl. q.29-33]

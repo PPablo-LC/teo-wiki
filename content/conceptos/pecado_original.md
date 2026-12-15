@@ -252,6 +252,12 @@ Barron aplica al decreto tridentino (DS 788) un criterio terapéutico. La pérdi
 
 De ahí la conclusión: la **auto-salvación es imposible**, porque el ego no puede curarse con más ego. Lutero es el ejemplo clásico del esfuerzo heroico y fracasado, y el símil de la familia disfuncional —quien nace en ella no puede salir por sus fuerzas— explica por qué la salvación solo puede venir de una irrupción desde fuera: la gracia.
 
+### Según *You* (YOU)
+
+Sheen llega al pecado original por el camino de la experiencia: el hombre se siente «a bundle of contradictions», quiere el bien y hace el mal (Rm 7,19), y de ahí las cuatro explicaciones falsas que rechaza. La **psicológica** reduce el desorden a un trauma personal; la **biológica** lo atribuye a un defecto de la evolución, y Sheen responde con una tesis que separa al hombre del animal: el animal no puede pecar porque no puede rebelarse contra su naturaleza, mientras el hombre sí, porque solo **debe** seguirla. «We did not evolve from the beast; we devolved to the beast»: la imagen divina no se destruye, se deforma. La **educativa** confunde perversión con ignorancia, y produce «clever devils instead of stupid devils». La **socialista** hace de la pobreza la causa del mal, contra la evidencia de que ni todos los pobres son malos ni todos los ricos virtuosos (YOU, cap. 3).
+
+Descartadas las cuatro, queda la explicación teológica: una desobediencia irremediable, como beber veneno y no como romper un cristal. «God made us one way; in virtue of our freedom, we made ourselves another way». En el capítulo siguiente precisa el alcance de la herida: la caída debilitó la voluntad y oscureció el entendimiento **sin corromper la naturaleza** —el desorden es como tierra en el ojo, que sigue siendo órgano de la vista aunque vea entre lágrimas—, y no hubo injusticia, porque la gracia de la filiación era gratuita: «What Adam lost was gifts, not a right» (YOU, cap. 4).
+
 ## Distinciones importantes
 
 - Pecado original contraído ≠ pecado personal cometido.

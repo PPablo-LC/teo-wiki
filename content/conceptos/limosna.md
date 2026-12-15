@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Limosna
 tags: ["moral"]
 
-timestamp: 2026-10-02
+timestamp: 2026-12-14
 description: "La limosna es la obra por la que, movidos por compasión, se da algo al indigente por amor de Dios. Es acto de misericordia imperado por la caridad."
 ---
 # Limosna
 
 > Área: Moral
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-14
 
 ## Definición
 
@@ -80,6 +80,14 @@ La limosna se presenta como la tercera de las prácticas cuaresmales, pero el vo
 
 En 2024 la limosna vuelve a enmarcarse en las tres prácticas que se hacen, con el acento puesto en la corporalidad y en la exterioridad de la vida cuaresmal. El juicio de las naciones (Mt 25,31-46) repite la lista de las obras de misericordia y la identificación de Cristo con los pequeños. La parábola del rico y Lázaro (Lc 16,19-31) recibe un matiz propio: el rico no tiene nombre, y el detalle es significativo, porque en el mundo antiguo eran los poderosos quienes merecían ser nombrados; la inversión del más allá —Lázaro en el seno de Abraham, el rico en el abismo— subvierte la expectativa de que la prosperidad sea bendición y la miseria castigo. La pregunta que la meditación deja abierta es directa: ¿cuánto nos importan los pobres? El comentario al hijo pródigo aporta además la «ley del don» de Juan Pablo II —el ser crece en la medida en que se entrega—, que da a la limosna su fundamento antropológico: frente al *chora makra*, el gran vacío de la posesión, la casa del Padre es el lugar donde los bienes están permanentemente ofrecidos.
 
+### Según *Way to Inner Peace* (WIW)
+
+WIW (cap. 9) funda la limosna en una escala de derechos: tener completa la persona, pero el derecho a poseer disminuye a medida que el objeto se aleja de la necesidad. «Our rights to own property, to have things, decrease as the objects are farther and farther removed from our personal necessities»; no hay derecho a un yate, sí a lo necesario para vivir (WIW, cap. 9).
+
+El obstáculo es psicológico: el que vive apegado a tener mira el dar como pérdida. Sheen responde con una imagen de sentido común —«if you give away half a loaf, another half-loaf remains to you»— y con el caso del rico que no toca su capital porque se le ha vuelto «another self»: para él dar limosna es como cortarse un brazo. El modelo contrario es la viuda del templo, que dio de lo necesario y no de lo superfluo: «She emptied herself to fill the emptiness of others», y «the jingle of her two small coins as they fell cried out to refute the whole base philosophy of materialism» (WIW, cap. 9).
+
+La consecuencia es doble. Cristo pide todo el corazón y, con él, todo el capital: «He was the first "Totalitarian" of the spirit: He asks that we hold nothing back from Him». Y lo dado no se pierde: «Nothing that is given in such a spirit of generosity is ever lost», porque «he who keeps everything he has for himself, must lose it all at death; he who has given it away will get it back in the coin of immortality and joy» (WIW, cap. 9).
+
 ## Distinciones importantes
 
 - **Limosna de precepto vs. de consejo:** La primera obliga en necesidad extrema con lo superfluo; la segunda es voluntaria.
@@ -97,3 +105,4 @@ Se relaciona con la [[beneficencia]] (de la que es especie), con la [[misericord
 ## Referencias
 
 - [SmTh II-II q.32 a.1-10]
+- WIW, *Way to Inner Peace* (Fulton J. Sheen, 1954): `08_the_problem_of_giving.md` («The Problem of Giving», cap. 9).

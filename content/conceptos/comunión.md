@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Comunión
 tags: ["sacramental", "eclesiología"]
 
-timestamp: 2026-11-02
+timestamp: 2026-12-14
 description: "La comunión designa tanto la recepción sacramental del Cuerpo y la Sangre de Cristo en la Eucaristía como la participación en la vida divina y la unidad de los fieles entre sí y con Dios."
 ---
 # Comunión
 
 > Área: Sacramental / Eclesiología
-> Última actualización: 2026-11-02
+> Última actualización: 2026-12-14
 
 ## Definición
 
@@ -70,7 +70,7 @@ Un segundo aspecto de la Eucaristía es la Comunión, por la que el cristiano se
 
 ### Según la conferencia «La catedral interior del sacerdote» (CIS)
 
-Mons. Munilla propone las capillas laterales de la catedral como imagen de la comunión de los carismas: «todas comparten una misma orientación, ninguna está girada hacia sí misma, ninguna rompe la armonía del conjunto». La comunión exige «admirarse mutuamente entre los carismas», superando «particularismos exacerbados», y «ser hijos de un carisma no tiene que incapacitarnos para valorar los demás carismas». La corrección fraterna solo es posible en la comunión: «la importancia de amar para poder corregir», porque «si la gente no se siente amada, las correcciones que le hagas se van a sentir agredidas». Los espacios de comunión sacerdotal —coro, claustro, sala capitular— hacen de la fraternidad presbiteral una experiencia concreta de comunión [CIS, 2026].
+Mons. Munilla propone las capillas laterales de la catedral como imagen de la comunión de los carismas, leyendo la carta de León XIV: «A pesar de ser distintas en arte y composición, todas comparten una misma orientación. Ninguna está girada hacia sí misma, ninguna rompe la armonía del conjunto». La comunión exige «admirarse mutuamente entre los carismas», superando «particularismos exacerbados», y «ser hijos de un carisma no tiene que incapacitarnos para valorar los demás carismas». La corrección fraterna solo es posible en la comunión: «la importancia de amar para poder corregir», porque, como advierte el conferenciante, si la gente no se siente amada, en las correcciones que se le hacen se siente agredida [CIS, 2026]. Los espacios de comunión sacerdotal —coro, claustro, sala capitular— hacen de la fraternidad presbiteral una experiencia concreta de comunión [CIS, 2026].
 
 ### Attraverso la compagnia dei credenti (TACDC)
 
@@ -79,6 +79,20 @@ La comunión, en Giussani, tiene un carácter tangible y orgánico: «Quello che
 ### Según *The Epiphany of Love* (EPL)
 
 Melina (Cap. II) presenta la comunión como fin intrínseco, don original y verdad de la acción: actuar *para* la comunión (fin), actuar *desde* la comunión (don y promesa) y actuar *en* la comunión (verdad y regla). La comunión con Dios es el fin último de la acción. La desproporción entre la acción humana y su fin se supera por el encuentro con Cristo y el don de la Eucaristía.
+
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen llega a la comunión por una ley natural que llama **ley de la comunión**: todo viviente se nutre de otra vida, de modo que «life grows only by life» [YLIWL, cap. 28]. La cadena va de lo mineral a la planta, de la planta al animal y del animal al hombre, y el alma espiritual pide un alimento que no existe en la tierra; por eso Cristo puede decir: «Unless you eat Me, you shall not have life in you», y la serie se cierra con una transformación que llega más lejos que las anteriores: «Chemicals are transformed into plants, plants into animals, animals into man, and man into Christ» [YLIWL, cap. 28].
+
+La comunión, en el capítulo del sacrificio eucarístico, se expone como **triple incorporación**: a la vida de Cristo, a su muerte y a los demás miembros del Cuerpo místico [YLIWL, cap. 29].
+
+**A la vida.** La fórmula es de intercambio: «In Holy Communion, we surrender our humanity; we get back His divinity. We give up time; He gives us His eternity. We give up our sin; we die to it; He gives us His grace. We surrender our self-will and receive the divine will» [YLIWL, cap. 29]. La promesa que la sostiene es Jn 6,58 («He that eateth Me, the same shall live by Me»), y Sheen la comenta con la imagen de la transfusión: «Actually, He receives us and we become incorporated to Him. There's a kind of transfusion» [YLIWL, cap. 29]. De ahí el sentimiento de indignidad que la Iglesia pone en labios del comulgante, el *Domine, non sum dignus*: «In human love the beloved is always on the pedestal, the lover always on his knees», y si la fe fuera fuerte, «we would crawl on our hands and knees to the Communion rail» [YLIWL, cap. 29].
+
+**A la muerte.** La comunión no solo incorpora a la vida: incorpora a la muerte de Cristo, porque todavía no hemos pasado a la gloria. Lo dice 1 Cor 11,26: «It is the Lord's death you are heralding whenever you eat of this bread and drink of this cup» [YLIWL, cap. 29]. El viejo Adán —pecados, concupiscencia, soberbia, codicia— tiene que morir; la imagen es agrícola: «The condition of having the life of the corn is to bring death to the weeds. The condition of having the life of Christ is to bring death to the old Adam» [YLIWL, cap. 29]. En el Evangelio ve Sheen dos escenas complementarias: a Magdalena se le dice «Do not touch Me» (Jn 20,17), mientras a Tomás se le invita a tocar las manos y el costado (Jn 20,27), como si la comunión con la muerte fuera el camino para reconocer la vida resucitada; el ayuno eucarístico se entiende como incorporación mínima a esa muerte antes de recibir la vida.
+
+**A los miembros del Cuerpo místico.** La comunión une con todos los miembros de la Iglesia: lo que el plasma sanguíneo hace con las células del cuerpo, lo hace el Señor con las personas de su Cuerpo místico [YLIWL, cap. 29]. El texto de 1 Cor 10,17 —«The one bread makes us one body. Though we be many in number, the same bread is shared by all»— le permite concluir: «The Eucharist makes the Church one». La aplicación concreta que propone es misionera: cada comunión debe hacer más consciente la ayuda a la Propagación de la Fe, para que el Cuerpo de Cristo crezca, y la comunión con los gozos y los dolores de la Iglesia entera; por eso llama al comulgatorio «the most democratic institution in the face of all history» [YLIWL, cap. 29].
+
+Cierra el capítulo con la presencia real y el sagrario: sin la lámpara roja del sagrario las iglesias serían «just be meeting houses or prayer halls», como si un ángel dijera «He is not here»; con ella, «the Eucharist is the window between heaven and earth» [YLIWL, cap. 29].
 
 ## Distinciones importantes
 
@@ -114,3 +128,4 @@ Melina (Cap. II) presenta la comunión como fin intrínseco, don original y verd
 - Ele_Xto_Stos, Cap. III, §4b
 - [CIS, «La catedral interior del sacerdote», 2026]
 - EPL, *The Epiphany of Love* (Livio Melina, Eerdmans, 2010), índice en `raw/Bases_doctrinales-raw/The_Epiphany_of_Love/índice.md`.
+- YLIWL, *Your Life Is Worth Living* (Fulton J. Sheen), caps. 28-29 — «Holy Eucharist» y «The Eucharistic Sacrifice».

@@ -4,17 +4,17 @@ title: Eucaristía
 aliases: ["sacramento_de_la_redención"]
 tags: ["sacramental"]
 
-timestamp: 2026-11-23
+timestamp: 2026-12-13
 description: "La eucaristía es el sacramento y sacrificio del Cuerpo y Sangre de Nuestro Señor Jesucristo, realmente, verdadera y sustancialmente presente bajo las especies de pan y vino."
 ---
 # Eucaristía
 
 > Área: Sacramental
-> Última actualización: 2026-11-23
+> Última actualización: 2026-12-13
 
 ## Definición
 
-La eucaristía es el sacramento y sacrificio del Cuerpo y Sangre de Nuestro Señor Jesucristo, realmente, verdadera y sustancialmente presente bajo las especies de pan y vino, instituido para ser el alimento espiritual del alma, el sacrificio propiciatorio por los pecados, y el centro y fin de todos los demás [[sacramento|sacramentos]].
+La eucaristía es el sacramento y sacrificio del Cuerpo y Sangre de Nuestro Señor Jesucristo, realmente, verdadera y sustancialmente presente bajo las especies de pan y vino, instituido para ser el alimento espiritual del alma, el sacrificio propiciatorio por los pecados, y el fin y el centro de todos los demás [[sacramento|sacramentos]].
 
 ## Desarrollo doctrinal
 
@@ -38,7 +38,7 @@ Ninguna criatura puede lograr esta conversión maravillosa; sólo Dios, que es e
 
 ### Institución
 Nuestro Señor Jesucristo instituyó la eucaristía:
-1. **Como sacramento** el Jueves Santo, durante la cena pascual, cuando dijo a sus apóstoles: «Tomad y comed: esto es mi Cuerpo... Bebed de él todos: porque ésta es mi Sangre del nuevo testamento, que se derrama por muchos para remisión de los pecados» (Mateo 26,26-28)
+1. **Como sacramento** el Jueves Santo, durante la cena pascual, cuando dijo a sus apóstoles: «este es mi cuerpo, que por vosotros es entregado» y «esta es mi sangre, que será el sello del nuevo testamento, la cuál será derramada por muchos para remisión de los pecados» (Mateo 26,26-28)
 
 2. **Como sacrificio** cuando ordenó a los apóstoles que lo repitieran en su memoria: «Haced esto en conmemoración mía» (Lucas 22,19)
 
@@ -47,7 +47,7 @@ Nuestro Señor Jesucristo instituyó la eucaristía:
 
 **Forma**:
 - Para el pan: «Esto es mi Cuerpo»
-- Para el vino: «Éste es mi Cáliz de mi Sangre, nueva y eterna, misterio de fe, que se derramará por vosotros y por muchos para remisión de los pecados»
+- Para el vino: «Porque éste es el cáliz de mi sangre, del nuevo y eterno testamento, misterio de fe, que por vosotros y por muchos será derramada en remisión de los pecados»
 
 ### Ministro
 El ministro de la consagración es el sacerdote o el obispo, ya que sólo ellos tienen el carácter del orden que los capacita para ofrecer el sacrificio y consagrar.
@@ -65,7 +65,7 @@ Son siete los efectos principales:
 1. **Aumento considerable de la gracia santificante y de la caridad**
    - Es alimento y conserva la vida de la gracia
    - Aumenta la virtud de la caridad de manera eminente
-   - Santo Tomás dice que este sacramento «no está ordenado a la primera infusión de la gracia, como los sacramentos de penitencia y bautismo, sino al aumento de la gracia, ya adquirida, y a su conservación y fortalecimiento»
+   - Los cinco sacramentos de vivos, y con ellos la eucaristía, «confieren de suyo la segunda infusión, o sea un aumento de la anterior» [TPCr, Parte III, Libro II, Cap. I]
 
 2. **Remisión de los pecados veniales y alivio de la pena temporal debida al pecado**
    - No perdona directamente los pecados mortales (por ser sacramento de vivos)
@@ -74,7 +74,7 @@ Son siete los efectos principales:
 3. **Unión mística con Cristo por la caridad**
    - Este es el efecto principal y específico
    - Como el alimento corporal se asimila y convierte en la naturaleza del que come, así la eucaristía transforma espiritualmente al hombre en Cristo
-   - «Qui comedit meam carnem et bibit meum sanguinem, in me manet et ego in illo» — el que come mi carne y bebe mi sangre, en mí permanece y yo en él (Juan 6,57)
+   - El que come mi carne y bebe mi sangre permanece en Cristo y Cristo en él (Juan 6,57)
 
 4. **Preservación del alma de la caída futura**
    - Fortalece el alma contra las tentaciones
@@ -82,7 +82,7 @@ Son siete los efectos principales:
 
 5. **Consuelo espiritual y alegría del corazón**
    - «Pan de los ángeles», que confiere consuelo y alegría interior
-   - Por eso la Iglesia canta en el Pange Lingua: «Panem de caelo præstitisti eis; omne delectamentum in se habentem» — les diste el pan del cielo, que tiene en sí todo deleite
+   - Por eso la Iglesia canta en el Pange Lingua el pan del cielo que tiene en sí todo deleite
 
 6. **Pignus y prenda de la gloria futura**
    - Es prenda y anticipo de la bienaventuranza eterna
@@ -90,7 +90,7 @@ Son siete los efectos principales:
 
 7. **Unión de los fieles entre sí y con toda la Iglesia**
    - Es sacramento de la caridad fraterna
-   - «Uno sólo pan, muchos un cuerpo» (I Cor. 10,17)
+   - Todos los que comemos de un solo pan formamos un cuerpo (I Cor. 10,17)
    - Todos los que comemos de un mismo pan nos convertimos en un mismo cuerpo místico de Cristo
 
 ### Eucaristía como sacrificio
@@ -117,7 +117,7 @@ Efectos del sacrificio de la misa:
 
 La Sagrada Eucaristía fue instituida por Cristo en la Última Cena, el jueves santo, para perpetuar el sacrificio de la cruz y confiar a la Iglesia el memorial de su muerte y resurrección (§1323). Culmina la iniciación cristiana (§1322). Es «fuente y culmen de toda la vida cristiana» (§1324). «Los demás sacramentos, como también todos los ministerios eclesiales y las obras de apostolado, están unidos a la Eucaristía y a ella se ordenan» (§1324).
 
-Cristo está presente en el sacrificio de la misa, en la persona del ministro y, sobre todo, bajo las especies eucarísticas (§1373-1374). La transubstanciación es el cambio de toda la sustancia del pan y del vino en el Cuerpo y Sangre de Cristo, permaneciendo solo las especies o accidentes (§1376). La Eucaristía es el memorial de la Pascua de Cristo, que lo hace presente sacramentalmente. El sacrificio de Cristo y el sacrificio de la Eucaristía son un único sacrificio: «la misma víctima, que se ofrece ahora por ministerio de los sacerdotes, el mismo que entonces se ofreció en la cruz» (§1367).
+Cristo está presente en el sacrificio de la misa, en la persona del ministro y, sobre todo, bajo las especies eucarísticas (§1373-1374). La transubstanciación es el cambio de toda la sustancia del pan y del vino en el Cuerpo y Sangre de Cristo, permaneciendo solo las especies o accidentes (§1376). La Eucaristía es el memorial de la Pascua de Cristo, que lo hace presente sacramentalmente. El sacrificio de Cristo y el sacrificio de la Eucaristía son un único sacrificio: «ofreciéndose ahora por ministerio de los sacerdotes el mismo que entonces se ofreció en la cruz» (§1367).
 
 Efectos: aumento de la unión con Cristo, separación del pecado (borra veniales, preserva de mortales), unidad del Cuerpo Místico, y prenda de la gloria futura (§1391-1402). La comunión eucarística es el momento en que los fieles reciben el Cuerpo y la Sangre del Señor, con la condición de estar en gracia y el ayuno eucarístico (§§1384-1389). El fruto de la comunión es la unión íntima con Cristo, la separación del pecado, el aumento de la gracia y la prenda de la gloria (§§1391-1395). La Eucaristía es el sacrificio de la cruz ofrecido sacramentalmente por la Iglesia (§§1413-1419).
 
@@ -166,23 +166,23 @@ El Obispo, revestido de la plenitud del sacramento del orden, es el administrado
 **a.4 — Si se hubiera reservado el sacramento durante la muerte de Cristo:** El cuerpo es idéntico en la sustancia, pero no en el modo: en su naturaleza estaba en contacto con los cuerpos por sus propias dimensiones, lo que no ocurre en el sacramento. Por eso no habría estado muerto en él. (SmTh IIIa q.81 a.4)
 ### Según Royo Marín (TPCr)
 
-La eucaristía es «el centro y fin de todos los sacramentos». Es la cima de toda la vida cristiana.
+La eucaristía es el centro y el fin de todos los sacramentos, y la cima de toda la vida cristiana.
 
-«Todos los demás sacramentos nos ordenan a la eucaristía como a su fin. El bautismo nos introduce en la Iglesia y nos prepara para recibirla. La confirmación nos fortalece para profesar nuestra fe en ella. La penitencia nos purifica de las manchas que nos impiden acercarnos con dignidad. El orden nos capacita para celebrarla. El matrimonio es figura de la unión mística de Cristo con su Iglesia, que se realiza sacramentalmente en la eucaristía.»
+«Todos los otros sacramentos están ordenados a la eucaristía como a su fin»: el orden tiene por fin la consagración, el bautismo la recepción, la penitencia prepara para recibirla y el matrimonio es figura de la unión de Cristo con la Iglesia [TPCr, Parte III, Libro II, Cap. I].
 
 La eucaristía realiza la unión transformante:
 
-«Como el alimento corporal se asimila y convierte en la naturaleza del que come, así la eucaristía transforma espiritualmente al hombre en Cristo. Es el sacramento de la unión más íntima con Dios por medio de la caridad.»
+Como el alimento corporal se asimila y se convierte en la naturaleza del que come, así la eucaristía «transforma espiritualmente al hombre en Cristo por la caridad» [TPCr, Parte III, Libro II, Cap. I].
 
 ### Según la Dives in Misericordia (DM)
 
 La Eucaristía es uno de los sacramentos mediante los cuales la Iglesia dispensa la misericordia del Salvador. En ella «nos acerca siempre a aquel amor que es más fuerte que la muerte: en efecto, "cada vez que comemos de este pan o bebemos de este cáliz", no solo anunciamos la muerte del Redentor, sino que además proclamamos su resurrección, mientras esperamos su venida en la gloria» [DM §13].
 
-El rito eucarístico «atestigua el amor inagotable en virtud del cual desea siempre Él unirse e identificarse con nosotros, saliendo al encuentro de todos los corazones humanos» [DM §13]. Junto con el sacramento de la penitencia, la Eucaristía es fuente de la misericordia divina para la Iglesia [DM §13].
+El rito eucarístico «atestigua el amor inagotable, en virtud del cual desea siempre el unirse e identificarse con nosotros, saliendo al encuentro de todos los corazones humanos» [DM §13]. Junto con el sacramento de la penitencia, la Eucaristía es fuente de la misericordia divina para la Iglesia [DM §13].
 
 ### Según la Vida de Jesús (VJ)
 
-La Vida de Jesús (VJ) presenta la institución de la Eucaristía en la Última Cena, el Jueves Santo, como el «sacramento de la ocultación más profunda de Dios». Cristo ofrece su Cuerpo y Sangre bajo las especies de pan y vino. Con el mandato «Haced esto en conmemoración mía» instituye el sacerdocio. La Iglesia vive de la Eucaristía, «misterio de la fe». La presencia real es afirmada con fuerza: Cristo «no deja un símbolo, sino la realidad de Sí mismo». La Eucaristía es el «corazón de la Iglesia», «raíz y culmen de la vida cristiana». Se vincula con el discurso de Cafarnaún (Juan 6) y con el don del Espíritu Santo mediante la Eucaristía.
+La Vida de Jesús (VJ) presenta la institución de la Eucaristía en la Última Cena, el Jueves Santo, como el «sacramento de la ocultación más profunda de Dios». Cristo ofrece su Cuerpo y Sangre bajo las especies de pan y vino. Con el mandato «Haced esto en conmemoración mía» instituye el sacerdocio. La Iglesia vive de la Eucaristía, «misterio de la fe». La presencia real es afirmada con fuerza: Cristo «no deja a sus amigos un símbolo, sino la realidad de sí mismo». La Eucaristía es el «corazón de la Iglesia», «raíz y culmen de la vida cristiana». Se vincula con el discurso de Cafarnaún (Juan 6) y con el don del Espíritu Santo mediante la Eucaristía.
 
 [VJ, Cap. V]
 
@@ -213,15 +213,15 @@ Benedicto XVI dedica los capítulos 6 al 8 de *Jesús de Nazaret II* a la Últim
 El P. Álvaro Corcuera presenta la Eucaristía como **centro vital de la vida legionario y fuente de toda fecundidad apostólica**:
 
 - **Centro de la vida**: «La vida eucarística intensa... incrementar nuestra unión con Cristo» (cap. 11, §65; cap. 12, §47).
-- **Sagrario**: «el sagrario, el encuentro con Cristo» (cap. 11, §65); «en la capilla privada en el último Vía Crucis, cuando ya no pudo estar en el Coliseo. Abrazado a la cruz... buscaba los tiempos para rezar... 'Salve, oh cruz, esperanza única'» (cap. 11, §209).
+- **Sagrario**: el sagrario, el encuentro con Cristo (cap. 11, §65); lo vieron «en su capilla privada en el último Vía Crucis, cuando ya no pudo estar en el Coliseo», abrazado a la cruz y buscando tiempos para rezar la oración de aquel día (cap. 11, §209).
 - **Transforma el corazón**: «que la Eucaristía vaya trasformando nuestros corazones, y los llene de un santo celo por la salvación de las almas» (cap. 11, §81).
 - **Beber del agua**: «beber del agua que Cristo nos quiere dar, en la oración y el contacto personal con Él en la Eucaristía» (cap. 12, §153).
 - **Consolar al triste**: «No hay problema que no se pueda resolver ante la Eucaristía. No hay tristeza que no se pueda consolar en el Sagrario» (cap. 10, §65).
 - **María de Betania**: «El Maestro está aquí y te llama» (Jn 11, 28); llevar al que sufre a Jesús (cap. 10, §65).
-- **Sacerdocio**: «el sacerdote... poder de consagrar y absolver... El sacerdote es algo grande... poder de perdonar» (cap. 8, §15-16; cap. 13, §159).
+- **Sacerdocio**: el sacerdote tiene poder de consagrar y absolver, y es algo grande por ese poder de perdonar (cap. 8, §15-16; cap. 13, §159).
 - **P. Alfredo Márquez**: experiencia en clínica Las Condes visitando a alumnos heridos (cap. 10, §135).
 - **Adoración**: «adoración eucarística» como medio de perseverancia (cap. 7, §§61-62; cap. 12, §47).
-- **Cruz y Eucaristía**: «el Viernes por la mañana... pidió que le leyeran las estaciones del Vía Crucis para unirse a la Pasión de Nuestro Señor» (cap. 11, §199).
+- **Cruz y Eucaristía**: el Viernes por la mañana... pidió que le leyeran las estaciones del Vía Crucis para unirse a la Pasión de Nuestro Señor (cap. 11, §199).
 
 ### Según la Guía de Liturgia (GLit-2024)
 
@@ -233,19 +233,19 @@ Ofrece indicaciones detalladas para las diversas partes de la misa: ritos inicia
 
 ### Según el Viaje Apostólico a España 2026 (L_XIV-ViajeEspaña-2026)
 
-León XIV predicó la Misa de Corpus Christi en la Plaza de Cibeles (Madrid) y la Misa en la Sagrada Familia (Barcelona), presentando la Eucaristía como misterio no solo contemplado sino vivido: «La Eucaristía no es un rito para ser contemplado, sino un misterio para ser vivido» [L_XIV-ViajeEspaña-2026, 04 — Misa de Corpus Christi]. Vinculó la procesión del Corpus a la misión cristiana: «No se trata únicamente de sacar la custodia, sino de dejarnos sacar nosotros mismos del egoísmo, de la indiferencia» [L_XIV-ViajeEspaña-2026, 04 — Misa de Corpus Christi]. La adoración eucarística es «escuela de caridad»: quien contempla a Cristo eucarístico «sale transformado para amar» [L_XIV-ViajeEspaña-2026, 04 — Misa de Corpus Christi]. En Barcelona definió cada Eucaristía como «una Pascua: paso de la muerte a la vida, del egoísmo al amor, de la esclavitud a la libertad» [L_XIV-ViajeEspaña-2026, 14 — Misa en la Sagrada Familia]. En Tenerife vinculó la Eucaristía con el dinamismo misionero [L_XIV-ViajeEspaña-2026, 23 — Misa en Tenerife]. Consistentemente presentó la Eucaristía como el centro de la vida cristiana e inseparable de la caridad.
+León XIV predicó la Misa de Corpus Christi en la Plaza de Cibeles (Madrid) y la Misa en la Sagrada Familia (Barcelona), presentando la Eucaristía como misterio no solo contemplado sino vivido: no es un rito para ser contemplado, sino un misterio para ser vivido [L_XIV-ViajeEspaña-2026, 04 — Misa de Corpus Christi]. Vinculó la procesión del Corpus a la misión cristiana: «No se trata únicamente de sacar la custodia, sino de dejarnos sacar nosotros mismos del egoísmo, de la indiferencia» [L_XIV-ViajeEspaña-2026, 04 — Misa de Corpus Christi]. La adoración eucarística es escuela de caridad: quien contempla a Cristo eucarístico sale transformado para amar [L_XIV-ViajeEspaña-2026, 04 — Misa de Corpus Christi]. En Barcelona definió cada Eucaristía como una Pascua: paso de la muerte a la vida, del egoísmo al amor, de la esclavitud a la libertad [L_XIV-ViajeEspaña-2026, 14 — Misa en la Sagrada Familia]. En Tenerife vinculó la Eucaristía con el dinamismo misionero [L_XIV-ViajeEspaña-2026, 23 — Misa en Tenerife]. Consistentemente presentó la Eucaristía como el centro de la vida cristiana e inseparable de la caridad.
 
 ### Según Don y Misterio (DyM)
 
-Juan Pablo II testimonia que la [[eucaristía]] es «el momento más importante y sagrado de la jornada y el centro de la vida» del sacerdote [DyM, VIII]. En la consagración, el sacerdote «actúa verdaderamente *in persona Christi*», renovando el sacrificio de Cristo con la fuerza del Espíritu Santo [DyM, VIII]. Tras la consagración, las palabras *Mysterium fidei* —«¡Misterio de la fe!»— se refieren a la Eucaristía, pero «en cierto modo, conciernen también al sacerdocio. No hay Eucaristía sin sacerdocio, como no hay sacerdocio sin Eucaristía» [DyM, VIII]. En la Eucaristía se consuma el [[admirabile_commercium]]: «Cristo devuelve al Padre todo lo que de Él proviene» [DyM, VIII]. Su primera Misa fue en la cripta de San Leonardo en Cracovia [DyM, IV].
+Juan Pablo II testimonia que la [[eucaristía]] es el momento más importante y sagrado de la jornada y el centro de la vida del sacerdote [DyM, VIII]. En la consagración, el sacerdote «actúa verdaderamente *in persona Christi*», renovando el sacrificio de Cristo con la fuerza del Espíritu Santo [DyM, VIII]. Tras la consagración, las palabras *Mysterium fidei* —«¡Misterio de la fe!»— se refieren a la Eucaristía, pero «en cierto modo, conciernen también al sacerdocio. No hay Eucaristía sin sacerdocio, como no hay sacerdocio sin Eucaristía» [DyM, VIII]. En la Eucaristía se consuma el [[admirabile_commercium]]: «Cristo devuelve al Padre todo lo que de Él proviene» [DyM, VIII]. Su primera Misa fue en la cripta de San Leonardo en Cracovia [DyM, IV].
 
 ### Según la *Redemptor Hominis* (RH)
 
 La Eucaristía es «fuente de vida y de santidad» [RH §7]. En el misterio de la Redención, la Iglesia participa de la fuerza de la acción redentora «en forma sacramental, sobre todo en la Eucaristía» [RH §20]. Es «el centro y el vértice de toda la vida sacramental, por medio de la cual cada cristiano recibe la fuerza salvífica de la Redención» [RH §20].
 
-La Eucaristía presenta tres dimensiones inseparables: «Sacramento-Sacrificio, Sacramento-Comunión, Sacramento-Presencia» [RH §20]. Como Sacramento-Sacrificio, renueva continuamente «el misterio del sacrificio que Él hizo de sí mismo al Padre sobre el altar de la Cruz» [RH §20]. Como Sacramento-Comunión, «es el Sacramento más perfecto» de la unión con Cristo, por quien «hemos sido comprados a precio» [RH §20]. Como Sacramento-Presencia, exige «una rigurosa observancia de las normas litúrgicas y de todo lo que atestigua el culto comunitario tributado a Dios mismo» [RH §20].
+La Eucaristía presenta tres dimensiones inseparables: «Sacramento-Sacrificio, Sacramento-Comunión, Sacramento-Presencia» [RH §20]. Como Sacramento-Sacrificio, renueva continuamente el misterio del sacrificio que Él hizo de sí mismo al Padre sobre el altar de la Cruz [RH §20]. Como Sacramento-Comunión, «es el Sacramento más perfecto» de la unión con Cristo, por quien «hemos sido comprados a precio» [RH §20]. Como Sacramento-Presencia, exige «una rigurosa observancia de las normas litúrgicas y de todo lo que atestigua el culto comunitario tributado a Dios mismo» [RH §20].
 
-La Eucaristía «construye la Iglesia, y la construye como auténtica comunidad del Pueblo de Dios» [RH §20]. «La Iglesia vive de la Eucaristía, vive de la plenitud de este Sacramento» [RH §20]. La Eucaristía y la Penitencia están íntimamente vinculadas: «Cristo, que invita al banquete eucarístico, es siempre el mismo Cristo que exhorta a la penitencia» [RH §20]. La Iglesia debe ser «la Iglesia de la Eucaristía y de la Penitencia» [RH §20].
+La Eucaristía construye la Iglesia, y la construye como auténtica comunidad del Pueblo de Dios [RH §20]. «La Iglesia vive de la Eucaristía, vive de la plenitud de este Sacramento» [RH §20]. La Eucaristía y la Penitencia están íntimamente vinculadas: «Cristo, que invita al banquete eucarístico, es siempre el mismo Cristo que exhorta a la penitencia» [RH §20]. La Iglesia debe ser «la Iglesia de la Eucaristía y de la Penitencia» [RH §20].
 
 ### Según San Juan Pablo II (EA)
 
@@ -263,7 +263,7 @@ Juan Pablo II afirma la presencia especial de Cristo en cada sacerdote que actú
 
 ### Según CJeS (1987-1989)
 
-Juan Pablo II trata la institución de la Eucaristía en la Última Cena como el sacramento de la Nueva Alianza, en el contexto de la institución de la Iglesia. La Eucaristía es fuente de unidad: «un solo pan, un solo cuerpo, somos muchos uno solo» (1 Cor 10,17). Cristo está presente en la Eucaristía de modo real y sustancial. El sacrificio de la Cruz se hace presente sacramentalmente en la Eucaristía. La sangre y el agua que brotan del costado traspasado de Cristo (Jn 19,34) simbolizan los sacramentos del [[bautismo]] y la Eucaristía, y el don del Espíritu Santo (CJeS, segunda parte: venida del Reino y fundación de la Iglesia; cuarta parte: palabras de Cristo en la Cruz).
+Juan Pablo II trata la institución de la Eucaristía en la Última Cena como el sacramento de la Nueva Alianza, en el contexto de la institución de la Iglesia. La Eucaristía es fuente de unidad: un solo pan, un solo cuerpo, somos muchos uno solo (1 Cor 10,17). Cristo está presente en la Eucaristía de modo real y sustancial. El sacrificio de la Cruz se hace presente sacramentalmente en la Eucaristía. La sangre y el agua que brotan del costado traspasado de Cristo (Jn 19,34) simbolizan los sacramentos del [[bautismo]] y la Eucaristía, y el don del Espíritu Santo (CJeS, segunda parte: venida del Reino y fundación de la Iglesia; cuarta parte: palabras de Cristo en la Cruz).
 
 ### Según la IGMR (2000)
 
@@ -273,15 +273,15 @@ La celebración eucarística es la acción de Cristo y del Pueblo de Dios, reuni
 
 San Francisco de Asís muestra una devoción eucarística profunda y teológicamente rica en sus escritos:
 
-**Presencia Real y fe eucarística:** En las Admoniciones, San Francisco desarrolla una argumentación trinitaria sobre la presencia real: «Dios es espíritu y nadie ha visto a Dios en ningún momento. Como Dios es espíritu, sólo por el espíritu puede ser visto» (Adm. 1). La fe en la presencia real requiere ver «con los ojos del espíritu y la Divinidad que es verdaderamente el Santísimo Cuerpo y Sangre de Nuestro Señor Jesucristo» (Adm. 1). Los que reciben sin el Espíritu del Señor «comen y beben su propia condenación» (Adm. 1; cf. 1 Cor 11,29).
+**Presencia Real y fe eucarística:** En las Admoniciones, San Francisco desarrolla una argumentación trinitaria sobre la presencia real: Dios es espíritu y nadie ha visto a Dios en ningún momento. Como Dios es espíritu, sólo por el espíritu puede ser visto (Adm. 1). La fe en la presencia real requiere ver con los ojos del espíritu y la Divinidad que es verdaderamente el Santísimo Cuerpo y Sangre de Nuestro Señor Jesucristo (Adm. 1). Los que reciben sin el Espíritu del Señor «comen y beben su propia condenación» (Adm. 1; cf. 1 Cor 11,29).
 
-**Humildad eucarística de Cristo:** «Cristo se humilla diariamente, como cuando desde su trono real vino al seno de la Virgen; diariamente Él mismo viene a nosotros con la misma humildad; diariamente desciende del seno de su Padre sobre el altar en las manos del sacerdote» (Adm. 1). La Eucaristía es la continuación de la encarnación.
+**Humildad eucarística de Cristo:** Cristo se humilla diariamente, como cuando desde su trono real vino al seno de la Virgen; diariamente Él mismo viene a nosotros con la misma humildad; diariamente desciende del seno de su Padre sobre el altar en las manos del sacerdote (Adm. 1). La Eucaristía es la continuación de la encarnación.
 
-**Reverencia eucarística:** En la Instrucción sobre la reverencia al Cuerpo del Señor, San Francisco exige cuidado extremo: «los vasos sagrados, corporales y lienzos dondequiera que se encuentren» deben ser recogidos y venerados (P1_03). Quien no observe estas cosas «rendirá cuentas en el día del juicio» (P1_03).
+**Reverencia eucarística:** En la Instrucción sobre la reverencia al Cuerpo del Señor, San Francisco exige cuidado extremo: los vasos sagrados, corporales y lienzos dondequiera que se encuentren deben ser recogidos y venerados (P1_03). Quien no observe estas cosas «rendirá cuentas en el día del juicio» (P1_03).
 
-**Dignidad sacerdotal eucarística:** En la Carta a todos los hermanos, exhorta a los sacerdotes: «Considerad vuestra dignidad, hermanos, y sed santos porque Él es santo» (CFr. 25-26). La celebración debe hacerse «con pureza, con reverencia, con santa y limpia intención, no por cosa terrenal alguna» (CFr. 19-20).
+**Dignidad sacerdotal eucarística:** En la Carta a todos los hermanos, exhorta a los sacerdotes: «Considerad vuestra dignidad, hermanos, y sed santos porque Él es santo» (CFr. 25-26). La celebración debe hacerse con pureza, con reverencia, con santa y limpia intención, no por cosa terrenal alguna (CFr. 19-20).
 
-**Comunión como necesidad de salvación:** «Nadie puede salvarse si no recibe el Santísimo Cuerpo y Sangre del Señor» (Cust. 14-15). En la Carta a todos los fieles: «Quien no come su Carne y bebe su Sangre no puede entrar en el Reino de Dios» (CFi. 27).
+**Comunión como necesidad de salvación:** «Nadie puede salvarse si no recibe el Santísimo Cuerpo y Sangre del Señor» (Cust. 14-15). En la Carta a todos los fieles advierte que quien no come su Carne y bebe su Sangre no puede entrar en el Reino de Dios (CFi. 27).
 
 **Eucaristía y adoración:** En las Alabanzas, la paráfrasis del Padrenuestro define el pan cotidiano como Cristo mismo: «Danos hoy, por memoria y reverencia del amor que Él tuvo por nosotros... nuestro pan cotidiano, tu Amado Hijo» (Laud. 21). Los «verdaderos adoradores adorarán al Padre en espíritu y en verdad» (CFi. 25; cf. Jn 4,23).
 
@@ -299,7 +299,7 @@ San Francisco de Asís muestra una devoción eucarística profunda y teológicam
 
 ### Según la conferencia «La catedral interior del sacerdote» (CIS)
 
-Mons. Munilla desarrolla el elemento del altar y el sagrario de la carta de León XIV como centro de la vida sacerdotal. En el altar, por las manos del sacerdote, «se actualiza el sacrificio de Cristo en la más alta acción confiada a manos humanas»; en el sagrario permanece «aquel que habéis ofrecido». El Papa pide «hombres adoradores, hombres de profunda oración». La Eucaristía es «la piedra fundamental» que identifica al sacerdote: el obispo confiesa que su «momento favorito del día» es celebrar la Misa, incluso en soledad en su capilla, porque «no hay nada más fundante». Munilla contrapone esta centralidad a la causa de abandono del sacerdocio citada por el sacerdote secularizado de Milán: la «pérdida del sentido de la misa», que gestionaba «un rito que ya veía que no hablaba a las personas». La respuesta es que la Eucaristía «no es un rito que haces ante un público», sino que «lo central es que te estás configurando con Cristo»: el sacerdote no habla como el mismo Cristo («este es mi cuerpo que se entrega por vosotros») para buscar un público, sino para configurarse. «Si la vida sacerdotal no es eso, todo es decoración»; si no hay vida interior ante el sagrario, «todo se vuelve autorreferencial, todo es fugaz y provisional». Los sacerdotes están llamados a ser «primero adoradores y después administradores». La pregunta clave de la vida sacerdotal es «¿en dónde tengo yo mi descanso?»: «si un día no me encuentran, ¿por dónde empiezan a buscarme?» El pasaje del discípulo amado reclinando su cabeza en el costado de Cristo —corazón del Evangelio de Juan, que Orígenes llama «el tesoro, el corazón de la Escritura»— es la imagen de la Eucaristía como descanso y clave para configurar la vida: «ser Cristo para la vida del mundo» [CIS, 2026].
+Mons. Munilla desarrolla el elemento del altar y el sagrario de la carta de León XIV como centro de la vida sacerdotal. En el altar, por las manos del sacerdote, «se actualiza el sacrificio de Cristo en la más alta acción confiada a manos humanas»; en el sagrario permanece «aquel que habéis ofrecido». El Papa pide «hombres adoradores, hombres de profunda oración». La Eucaristía es «la piedra fundamental» que identifica al sacerdote: el obispo confiesa que su «momento favorito del día» es celebrar la Misa, incluso en soledad en su capilla, porque no hay nada más fundante. Munilla contrapone esta centralidad a la causa de abandono del sacerdocio citada por el sacerdote secularizado de Milán: la «pérdida del sentido de la misa», que gestionaba un rito que ya veía que no hablaba a las personas. La respuesta es que la Eucaristía no es un rito que haces ante un público, sino que «lo central es que te estás configurando con Cristo»: el sacerdote no habla como el mismo Cristo («este es mi cuerpo que se entrega por vosotros») para buscar un público, sino para configurarse. Si la vida sacerdotal no es eso, todo es decoración; si no hay vida interior ante el sagrario, todo se vuelve autorreferencial, todo es fugaz y provisional. Los sacerdotes están llamados a ser «primero adoradores y después administradores». La pregunta clave de la vida sacerdotal es «¿en dónde tengo yo mi descanso?»: «si un día no me encuentran, ¿por dónde empiezan a buscarme?» El pasaje del discípulo amado reclinando su cabeza en el costado de Cristo —corazón del Evangelio de Juan, que Orígenes llama «el tesoro, el corazón de la Escritura»— es la imagen de la Eucaristía como descanso y clave para configurar la vida: «ser Cristo para la vida del mundo» [CIS, 2026].
 
 ### Según Catholicism — Word on Fire (WoF-4)
 
@@ -319,9 +319,9 @@ Mons. Munilla desarrolla el elemento del altar y el sagrario de la carta de Leó
 
 ### Según Mons. Tihámer Tóth (JvC-Rel)
 
-Tóth presenta la comunión como «el centro de la vida cristiana» y complemento educador de la confesión: «la confesión frecuente y bien hecha asegura los frutos de la santa comunión, y la santa comunión aviva el fuego del amor y ayuda a extirpar la raíz de los pecados» [JvC-Rel, archivo 17]. En la comunión «Jesucristo, el divino Maestro, el primer educador de todos los tiempos, entra en el alma y ejerce su tarea educadora»: en los instantes que siguen, «la voluntad se robustece y se afirman los buenos propósitos»; es «la savia que corre de la vid a los sarmientos para santificarlos» [archivo 17]. Recuerda a San Pío X, «el gran Papa de la Eucaristía», que aconsejó la comunión temprana y frecuente [archivo 17].
+Tóth presenta la comunión como «el centro de la vida cristiana» y complemento educador de la confesión: la confesión frecuente y bien hecha asegura los frutos de la santa comunión, y la santa comunión aviva el fuego del amor y ayuda a extirpar la raíz de los pecados [JvC-Rel, archivo 17]. En la comunión «Jesucristo, el divino Maestro, el primer educador de todos los tiempos, entra en el alma y ejerce su tarea educadora»: en los instantes que siguen, «la voluntad se robustece y se afirman los buenos propósitos»; es «la savia que corre de la vid a los sarmientos para santificarlos» [archivo 17]. Recuerda a San Pío X, «el gran Papa de la Eucaristía», que aconsejó la comunión temprana y frecuente [archivo 17].
 
-Los efectos mayores de la comunión es hacernos semejantes a Jesucristo, «que ya no seamos nosotros quienes actuemos sino Cristo en nosotros»; en ella «percibimos el amor inmenso que Jesucristo nos tiene», fuente que elimina «el desaliento ni la baja autoestima» [archivo 17]. Tóth propone una pedagogía concreta: acción de gracias fervorosa tras comulgar, conversación con el Divino Huésped («El Señor está conmigo… ¡No hay cosa más hermosa que poder tener al Señor en la propia alma permanentemente!»), ofrecer la comunión por intenciones apostólicas (los padres, los enfermos, los misioneros), lo cual despierta «el espíritu apostólico»; y unir pequeñas mortificaciones a la preparación [archivo 17]. La comunión frecuente purifica de los defectos cotidianos, refrena las malas inclinaciones y fortalece para no pecar; sus únicos requisitos son «vivir en estado de gracia y hacerlo con buena intención» (véase [[estado_de_gracia]], [[comunión_frecuente]]) [archivo 17]. Aparecida confirma esta centralidad: «La Eucaristía es el lugar privilegiado del encuentro del discípulo con Jesucristo… fuente inagotable de la vocación cristiana e inextinguible del impulso misionero», que da forma eucarística a toda la existencia [archivo 38].
+Los efectos mayores de la comunión es hacernos semejantes a Jesucristo, «que ya no seamos nosotros quienes actuemos sino Cristo en nosotros»; en ella «percibimos el amor inmenso que Jesucristo nos tiene», fuente que elimina «el desaliento ni la baja autoestima» [archivo 17]. Tóth propone una pedagogía concreta: acción de gracias fervorosa tras comulgar, conversación con el Divino Huésped («El Señor está conmigo… ¡No hay cosa más hermosa que poder tener al Señor en la propia alma permanentemente!»), ofrecer la comunión por intenciones apostólicas (los padres, los enfermos, los misioneros), lo cual despierta «el espíritu apostólico»; y unir pequeñas mortificaciones a la preparación [archivo 17]. La comunión frecuente purifica de los defectos cotidianos, refrena las malas inclinaciones y fortalece para no pecar; sus únicos requisitos son «vivir en estado de gracia y hacerlo con buena intención» (véase [[estado_de_gracia]], [[comunión_frecuente]]) [archivo 17]. Aparecida confirma esta centralidad: la Eucaristía es el lugar privilegiado del encuentro del discípulo con Jesucristo, fuente inagotable de la vocación cristiana e impulso misionero que da forma eucarística a toda la existencia [JvC-Rel, archivo 38].
 
 ### Giussani — Affezione e dimora (AED)
 
@@ -331,9 +331,9 @@ Hacer la comunión es estar en la posición de la Madalena —«adorare vuol dir
 
 ### Según Ritratti di santi (RdS)
 
-El capítulo 6 (S. Francisco de Asís) muestra la Eucaristía como uno de los «punti di riferimento esclusivi» que legan concreta y perpetuamente Cristo a la Iglesia, junto con la Escritura:
+El capítulo 6 (S. Francisco de Asís) muestra la Eucaristía como uno de los punti di riferimento esclusivi que legan concreta y perpetuamente Cristo a la Iglesia, junto con la Escritura:
 
-- **«Tanta fede nelle Chiese»**: del Testamento franciscano: «Ti adoriamo, Signore Gesù, in tutte le tue chiese che sono nel mondo intero»; quiso ir él mismo a Francia «perché l'Eucarestia era particolarmente onorata» allí, y aconsejó a todos los gobernantes «di posporre ogni altra cura... e di ricevere di buon grado il Santissimo Corpo e Sangue di Gesù Cristo». Hubiera querido que sus frates viajaran con cálices y copones preciosos para los lugares donde el Sacramento era conservado con poco honor.
+- **«Tanta fede nelle Chiese»**: del Testamento franciscano: «Ti adoriamo, Signore Gesù, in tutte le tue chiese che sono nel mondo intero»; quiso ir él mismo a Francia porque la Eucaristía era allí particularmente honrada, y aconsejó a todos los gobernantes «di posporre ogni altra cura... e di ricevere di buon grado il Santissimo Corpo e Sangue di Gesù Cristo». Hubiera querido que sus frates viajaran con cálices y copones preciosos para los lugares donde el Sacramento era conservado con poco honor.
 - **La Eucaristía funda la reverencia al sacerdote**: «dell'Altissimo Figlio di Dio null'altro io vedo corporalmente in questo mondo se non il santissimo Corpo e Sangue suo che essi soli consacrano»: por eso besa las manos del prete concubinario — «le tue mani possono toccare il Verbo di Dio» — y corrige la veneración debida a las palabras divinas escritas incluso en papeles caídos («tutte le lettere possono comporre quel Nome santissimo»).
 - **La Eucaristía como referencia de la vida mística** (cap. 3, Benedetta Bianchi Porro): pierde la vista durante la elevación de la Misa — y precisamente entonces confiesa: «Padre, sono serena e ho tanta luce in me». Su vida interior se alimenta del Señor cercano: «Con Lui mi pare d'essere in una cella chiusa, ma in cammino».
 - **El hospital como extensión del culto** (cap. 4): en S. Spirito, quien entra por la mañana a escuchar la Misa puede después «servire quel Gesù che ha adorato nella Eucarestia, nel corpo malato dei suoi fratelli»: la adoración eucarística desemboca en la caridad hacia los enfermos.
@@ -346,7 +346,7 @@ La Eucaristía es el sacramento principal porque contiene al mismo Cristo, «lle
 
 Tóth organiza todo el misterio eucarístico en **tres relaciones de Cristo**: por nosotros (la misa), en nosotros (la comunión) y entre nosotros (la adoración) [EMA, cap. 14]. La obra, escrita para el Congreso Eucarístico de Budapest (1938), se propone «despertar el asombro eucarístico».
 
-**La abnegación del amor divino.** Si Cristo no hubiera dejado la Eucaristía, habría sido «el Cristo olvidado»: «¿A quién quiso dejarnos? ¿Un recuerdo, una imagen? A nadie: a sí mismo» [EMA, cap. 3]. La Eucaristía es el modo de quedarse: «Yo estaré con vosotros todos los días» (Mt 28,20). La ley básica del amor —estar juntos, ser uno, vivir el uno por el otro— encuentra su realización suprema en la unión eucarística, que supera la unión del esposo y la esposa [EMA, cap. 2].
+**La abnegación del amor divino.** Si Cristo no hubiera dejado la Eucaristía, habría sido «el Cristo olvidado»: ¿A quién quiso dejarnos? ¿Un recuerdo, una imagen? A nadie: a sí mismo [EMA, cap. 3]. La Eucaristía es el modo de quedarse: «Yo estaré con vosotros todos los días» (Mt 28,20). La ley básica del amor —estar juntos, ser uno, vivir el uno por el otro— encuentra su realización suprema en la unión eucarística, que supera la unión del esposo y la esposa [EMA, cap. 2].
 
 **Argumento desde la adoración.** Si Cristo no estuviera realmente presente en la Hostia, la adoración de la Iglesia sería idolatría; y Cristo no pudo dejar a su Iglesia en error durante veinte siglos [EMA, cap. 2]. La interpretación literal de Jn 6 queda confirmada porque Cristo no corrigió el escándalo de sus oyentes, como corrigió otros malentendidos.
 
@@ -354,32 +354,26 @@ Tóth organiza todo el misterio eucarístico en **tres relaciones de Cristo**: p
 
 **La doble transformación en la Consagración.** «En este momento se cifra toda la misa»: la hostia se transforma en el Cuerpo de Cristo y el hombre viejo debe transformarse en imagen viva de Jesucristo (Rom 6,3-4) [EMA, cap. 10]. La comunión bien hecha exige avivar fe, esperanza y amor antes de recibir, y acción de gracias después: «Somos dos: Jesús y yo»; el mejor acto de gratitud es hacer la voluntad de Dios todo el día [EMA, cap. 13]. El que comulga es Cristóforo: «llevas en hombros a quien lleva el universo».
 
-**La espera de Cristo.** En la adoración se invierte la relación: «antes el hombre esperaba a Dios; ahora es Dios quien espera al hombre» [EMA, cap. 15]. El Santísimo es «central eléctrica del cristianismo» y la visita al Sagrario, acumulador matinal y válvula nocturna; san Alfonso María de Ligorio la llama «la primera de las devociones». Concluye Tóth: «desde la institución de la Eucaristía no estamos a oscuras, no estamos solos» — la Iglesia sin Eucaristía serían «casas vacías, monstruos de piedra» [EMA, cap. 16].
+**La espera de Cristo.** En la adoración se invierte la relación: «antes el hombre esperaba a Dios; ahora es Dios quien espera al hombre» [EMA, cap. 15]. El Santísimo es «central eléctrica del cristianismo» y la visita al Sagrario, acumulador matinal y válvula nocturna; san Alfonso María de Ligorio la llama la primera de las devociones. Concluye Tóth: «desde la institución de la Eucaristía no estamos a oscuras, no estamos solos» — la Iglesia sin Eucaristía serían «casas vacías, monstruos de piedra» [EMA, cap. 16].
 
 ### Según La convenienza umana della fede (CUDF)
 
-Giussani lee la Misa como anticipación de la plenitud del Reino: «“Hemos contemplado,
-oh Dios, las maravillas de tu amor”; hemos contemplado, hemos visto, hemos
-experimentado. “Jesús hizo muchos otros signos en presencia de los discípulos”
-(Jn 20,30); hubo muchos otros signos, muchas otras experiencias excepcionales, de
-modo que los discípulos tuvieron que decir: “¡Es Él! ¡Es verdadero!”» (02, 265).
+Giussani lee la Misa como anticipación de la plenitud del Reino. El texto de la Misa, que proclama ante Dios las maravillas de su amor, le sirve para mostrar la lógica de la fe: los discípulos vieron muchos signos y tuvieron que reconocer que era Él, que era verdadero (02, 265).
 
-**La comunidad que cree.** El texto de la Misa continúa con «la multitud de los que
-habían llegado a creer tenía un solo corazón» (Hch 4,32; 02, 265).
+**La comunidad que cree.** El texto de la Misa continúa con «la muchedumbre de los que habían creído tenía un solo corazón y una sola alma» (Hch 4,32; 02, 265).
 
-**Como criterio que hace verdadero el gesto.** «Nuestra vocación es pertenecer a
-Cristo», recuerda Madre Teresa, y ese criterio es lo que da a cada gesto una música
+**Como criterio que hace verdadero el gesto.** Nuestra vocación es pertenecer a Cristo, recuerda Madre Teresa, y ese criterio es lo que da a cada gesto una música
 distinta (03, 141-155).
 
 ### Según León XIV (UFGF)
 
-La Carta Apostólica *Una fidelidad que genera futuro* (2025) presenta la Eucaristía como centro y raíz de toda la vida del presbítero. El sacerdote celebra el sacrificio de Cristo, «se nutre del misterio que celebra en la santa liturgia» y está llamado a «desaparecer para que permanezca Cristo» (UFGF §25). La Eucaristía es el lugar eminente donde el sacerdote renueva su «sí» al Señor, como Pedro en el lago de Galilea (UFGF §7). El documento concluye con una afirmación cumbre: «El sacerdocio es el amor del corazón de Jesús. Un amor tan fuerte que disipa las nubes de la rutina, el desánimo y la soledad, un amor total que se nos da en plenitud en la Eucaristía. Amor eucarístico, amor sacerdotal» (UFGF §29) [UFGF, 22.12.2025].
+La Carta Apostólica *Una fidelidad que genera futuro* (2025) presenta la Eucaristía como centro y raíz de toda la vida del presbítero. El sacerdote celebra el sacrificio de Cristo, se nutre del misterio que celebra en la santa liturgia y está llamado a «desaparecer para que permanezca Cristo» (UFGF §25). La Eucaristía es el lugar eminente donde el sacerdote renueva su «sí» al Señor, como Pedro en el lago de Galilea (UFGF §7). El documento concluye con una afirmación cumbre: El sacerdocio es el amor del corazón de Jesús. Un amor tan fuerte que disipa las nubes de la rutina, el desánimo y la soledad, un amor total que se nos da en plenitud en la Eucaristía. Amor eucarístico, amor sacerdotal (UFGF §29) [UFGF, 22.12.2025].
 
 ### Según el Enchiridion Symbolorum (Denzinger)
 
-El **IV Concilio de Letrán** (1215), en D-430, define la transustanciación: «Cuerpo y Sangre de Jesucristo se contienen verdaderamente bajo las especies de pan y vino, habiéndose convertido el pan (transubstantiatis) en el Cuerpo y el vino en la Sangre por el poder divino». Afirma también que solo el sacerdote debidamente ordenado puede realizar este sacramento: «Nadie puede efectuar este sacramento sino el sacerdote que ha sido debidamente ordenado según las llaves de la Iglesia que el mismo Jesucristo otorgó a los Apóstoles y a sus sucesores».
+El **IV Concilio de Letrán** (1215), en D-430, define la transustanciación: Cuerpo y Sangre de Jesucristo se contienen verdaderamente bajo las especies de pan y vino, habiéndose convertido el pan (transubstantiatis) en el Cuerpo y el vino en la Sangre por el poder divino. Afirma también que solo el sacerdote debidamente ordenado puede realizar este sacramento: Nadie puede efectuar este sacramento sino el sacerdote que ha sido debidamente ordenado según las llaves de la Iglesia que el mismo Jesucristo otorgó a los Apóstoles y a sus sucesores.
 
-**Inocencio III** (D-410–416) enseñó, a partir del canon de la Misa, que «el sacerdote, elevando el cáliz, dice: *Elevación del cáliz de la vida eterna* et reliqua», indicando que en el cáliz se contiene el Cuerpo y la Sangre de Cristo. Quien recibe bajo una sola especie recibe a Cristo todo entero, pues donde está una parte está el todo por conmixtión. La [[confirmación]] y la [[extremaunción]] son, como la Eucaristía, sacramentos de vivos que requieren gracia habitual.
+**Inocencio III** (D-410–416) enseñó, a partir del canon de la Misa, que el sacerdote, al elevar el cáliz, dice *Elevación del cáliz de la vida eterna* y lo que sigue, indicando que en el cáliz se contiene el Cuerpo y la Sangre de Cristo. Quien recibe bajo una sola especie recibe a Cristo todo entero, pues donde está una parte está el todo por conmixtión. La [[confirmación]] y la [[extremaunción]] son, como la Eucaristía, sacramentos de vivos que requieren gracia habitual.
 
 **Honorio III** (1266, D-441) confirmó la costumbre de que en la misa se mezcle agua con el vino, significando la unión de Cristo con el pueblo fiel.
 
@@ -409,17 +403,17 @@ El **IV Concilio de Letrán** (1215), en D-430, define la transustanciación: «
 
 ### Según Thomas O'Loughlin (Rites_wrongs-Liturgia)
 
-Thomas O'Loughlin (2017) trata la Eucaristía como el caso paradigmático de lo que su Principio I llama la «grieta» (*chasm*) entre el lenguaje litúrgico y la experiencia. Ejemplos que cita: «decimos "Bebed", pero no bebemos; decimos "Lo partió", pero usamos hostias individuales precortadas». Critica la pérdida de la dimensión de comensalidad [[comensalidad]] que ha sufrido la celebración: durante siglos la Eucaristía fue concebida casi exclusivamente como «altar» (lectura sacrificial) en lugar de como «mesa» (lectura convivial), perdiendo así su vínculo con las mesas cotidianas de los hogares. Subraya que la Eucaristía debe recuperar visiblemente el carácter de banquete compartido: el pan partido y compartido, el cáliz compartido (no retenido sólo por el sacerdote), la colecta en favor de los pobres como gesto litúrgico constitutivo. En el cap. 6 (Princ. VI), O'Loughlin argumenta que el fundamento creador de la Eucaristía está en la comensalidad humana misma: «si Jesús es Dios viniendo entre nosotros, entonces podemos estar codo a codo con lo divino cuando comemos». En el cap. 11 (Princ. IX), propone que la Eucaristía siga el «patrón de la Encarnación»: Cristo se revela codo a codo en la mesa (Lc 24,30-31 en Emaús; Lc 19,1-10 en casa de Zaqueo).
+Thomas O'Loughlin (2017) trata la Eucaristía como el caso paradigmático de lo que su Principio I llama la «grieta» (*chasm*) entre el lenguaje litúrgico y la experiencia. Ejemplos que cita: decimos «Bebed» y no bebemos, decimos «Lo partió» y usamos hostias individuales precortadas. Critica la pérdida de la dimensión de comensalidad [[comensalidad]] que ha sufrido la celebración: durante siglos la Eucaristía fue concebida casi exclusivamente como «altar» (lectura sacrificial) en lugar de como «mesa» (lectura convivial), perdiendo así su vínculo con las mesas cotidianas de los hogares. Subraya que la Eucaristía debe recuperar visiblemente el carácter de banquete compartido: el pan partido y compartido, el cáliz compartido (no retenido sólo por el sacerdote), la colecta en favor de los pobres como gesto litúrgico constitutivo. En el cap. 6 (Princ. VI), O'Loughlin argumenta que el fundamento creador de la Eucaristía está en la comensalidad humana misma: si Jesús es Dios viniendo entre nosotros, entonces podemos estar codo a codo con lo divino cuando comemos. En el cap. 11 (Princ. IX), propone que la Eucaristía siga el «patrón de la Encarnación»: Cristo se revela codo a codo en la mesa (Lc 24,30-31 en Emaús; Lc 19,1-10 en casa de Zaqueo).
 
 ### Según Elegidos en Cristo para ser santos (Ele_Xto_Stos)
 
-El ápice de la vida sacramental es la Eucaristía. El amor de Jesús a los hombres, manifestado sobre todo en su Pasión y Muerte, lo llevó a instituir un sacramento que fuese memorial de su Pasión, presencia entre los hombres y alimento de una singular identificación: «Nuestro Salvador, en la última Cena, la noche que fue entregado, instituyó el sacrificio eucarístico de su cuerpo y su sangre, para perpetuar por los siglos, hasta su vuelta, el sacrificio de la cruz y confiar a su Esposa amada, la Iglesia, el memorial de su muerte y resurrección, sacramento de piedad, signo de unidad, vínculo de amor, banquete pascual en el que se recibe a Cristo, el alma se llena de gracia y se nos da la prenda de la gloria futura» (CEC, n. 1323). En la Eucaristía está encerrado todo el bien espiritual de la Iglesia; se configura como el centro y la raíz de la evangelización y de toda la vida cristiana.
+El ápice de la vida sacramental es la Eucaristía. El amor de Jesús a los hombres, manifestado sobre todo en su Pasión y Muerte, lo llevó a instituir un sacramento que fuese memorial de su Pasión, presencia entre los hombres y alimento de una singular identificación: Nuestro Salvador, en la última Cena, la noche que fue entregado, instituyó el sacrificio eucarístico de su cuerpo y su sangre, para perpetuar por los siglos, hasta su vuelta, el sacrificio de la cruz y confiar a su Esposa amada, la Iglesia, el memorial de su muerte y resurrección, sacramento de piedad, signo de unidad, vínculo de amor, banquete pascual en el que se recibe a Cristo, el alma se llena de gracia y se nos da la prenda de la gloria futura (CEC, n. 1323). En la Eucaristía está encerrado todo el bien espiritual de la Iglesia; se configura como el centro y la raíz de la evangelización y de toda la vida cristiana.
 
 El Santo Sacrificio no es solo el recuerdo de un acontecimiento pasado, sino un memorial, una representación —re-presentar: hacer de nuevo presente— del acontecimiento salvífico de la cruz, que se renueva y se aplica a lo largo de la historia. Finalmente, Jesús se encuentra verdadera, real y substancialmente presente en las especies eucarísticas. Esto explica que la Iglesia haya multiplicado los actos de culto eucarístico: visitas al Santísimo Sacramento, exposiciones y bendiciones, procesiones, congresos eucarísticos. «La Iglesia y el mundo tienen una gran necesidad del culto eucarístico. Jesús nos espera en este Sacramento del Amor. No escatimemos tiempo para ir a encontrarlo en la adoración, en la contemplación llena de fe y abierta a reparar las graves faltas y delitos del mundo. No cese nunca nuestra adoración» (San Juan Pablo II, *Dominicae cenae*, n. 3) (Ele_Xto_Stos, Cap. III, §4b).
 
 ### Según el Pórtico de la Biblia (PdB)
 
-La infografía de la primera carta a los Corintios del PdB señala que san Pablo transmite un contenido doctrinal importante «acerca de la institución de la Eucaristía, su carácter sacrificial y su relación con la Iglesia, y la presencia real de Cristo bajo las especies del pan y del vino». En el material de Tierra Santa que acompaña a la obra, la Eucaristía —la «Fracción del Pan»— aparece junto a la Sagrada Escritura como lugar privilegiado del encuentro con Jesús resucitado, al hilo del episodio de los discípulos de Emaús (Lc 24) [PdB, Presentación].
+La infografía de la primera carta a los Corintios del PdB señala que san Pablo transmite un contenido doctrinal importante acerca de la institución de la Eucaristía, su carácter sacrificial y su relación con la Iglesia, y la presencia real de Cristo bajo las especies del pan y del vino. En el material de Tierra Santa que acompaña a la obra, la Eucaristía —la «Fracción del Pan»— aparece junto a la Sagrada Escritura como lugar privilegiado del encuentro con Jesús resucitado, al hilo del episodio de los discípulos de Emaús (Lc 24) [PdB, Presentación].
 
 ### Según Evangelization & Culture n.º 10 «Freedom» (EAC-10)
 
@@ -427,7 +421,7 @@ El testimonio de Rachel Bulman añade la dimensión existencial de la adoración
 
 - **La mirada del amor auténtico:** citando al campesino del Cura de Ars (CEC 2715): «Yo lo miro y él me mira». La mirada del amor auténtico es simultáneamente invitante y alarmante: ¿cómo puede el Dios del universo amarme tanto y pedirme tan poco?
 - **Diagnóstico de la duda eucarística:** a quien duda sobre la Eucaristía hay que invitarle a orar por la razón de su incertidumbre: «o dudas de tu capacidad para creerlo o del amor que contiene».
-- **Fuente y cumbre:** es la manera en que nuestra humanidad queda unida a la divinidad de Cristo; de ella recibimos sustanto y fuerza, y hacia ella caminamos: «En cada tabernáculo del mundo te espera. Permanece con nosotros, como prometió, hasta el fin de los siglos».
+- **Fuente y cumbre:** es la manera en que nuestra humanidad queda unida a la divinidad de Cristo; de ella recibimos sustento y fuerza, y hacia ella caminamos: en cada tabernáculo del mundo nos espera y permanece con nosotros, como prometió, hasta el fin de los siglos.
 - **La reverencia sigue a la verdad:** si esto es realmente el Cuerpo de Cristo, entonces nuestro acercamiento, postura y culto deben reflejar esta verdad.
 - **El anhelo como pedagogía:** durante el RCIA, sentada en el banco llorando porque aún no podía recibir; la primera vez apenas pudo pronunciar el «Amén», sobrecogida.
 
@@ -438,14 +432,14 @@ El Feature central de Nicholas Healy Jr. («The Eucharist and the Beatific Visi�
 - **Medicina de inmortalidad**: los Padres llaman así a la Eucaristía (Ignacio de Antioquía, *Ad Eph.* 20,2): prenda y promesa de la resurrección para vida eterna.
 - **Viático que contiene la meta**: la Eucaristía es «pan para el camino» cuyo contenido es la meta misma del camino — comunión con Dios (Aquino: SmTh III q.73 a.4); no medio instrumental que se descarta al llegar. Véase [[viático]].
 - **Cristo simul viator et comprehensor en su Cuerpo Místico**: quien muere en gracia entra inmediatamente en la comunión que ya vivía eucarísticamente (*Benedictus Deus* leído cristológicamente); no hay disyuntiva entre unión perfecta y misión continua.
-- **Anticipo del banquete final**: Benedicto XVI (*Sacramentum Caritatis* 31-32): «La celebración eucarística realiza sacramentalmente la reunión escatológica del Pueblo de Dios... anticipo real del banquete final, "las bodas del Cordero"» (Ap 19,7-9).
-- **Digestión del secreto de la resurrección**: Juan Pablo II (*Ecclesia de Eucharistia* 18): quienes se alimentan de Cristo ya poseen en la tierra la vida eterna como primicias; «con la Eucaristía digerimos, por así decirlo, el 'secreto' de la resurrección».
-- **Solidaridad escatológica**: Cabasilas: la Eucaristía es «la meta última de todo deseo humano»; Thérèse quiere «pasar su cielo haciendo bien en la tierra»: los bienaventurados participan más perfectamente en la misión continua de Cristo.
-- **Escatología litúrgica de Ratzinger** (Millare): «cada Eucaristía es Parusía»; la liturgia anticipa el escatón sin imanentizarlo: «tensada expectativa de que revele su Gloria oculta»; una Eucaristía sin caridad concreta está «intrínsecamente fragmentada» (*Deus Caritas Est* 14). Véase [[imanentización_del_escatón]].
+- **Anticipo del banquete final**: Benedicto XVI (*Sacramentum Caritatis* 31-32): la celebración eucarística realiza sacramentalmente la reunión escatológica del Pueblo de Dios y es anticipo real del banquete final, las bodas del Cordero (Ap 19,7-9).
+- **Digestión del secreto de la resurrección**: Juan Pablo II (*Ecclesia de Eucharistia* 18): quienes se alimentan de Cristo ya poseen en la tierra la vida eterna como primicias, y puede decirse que con la Eucaristía se digiere el secreto de la resurrección.
+- **Solidaridad escatológica**: Cabasilas: la Eucaristía es «la meta última de todo deseo humano»; Thérèse quiere pasar su cielo haciendo bien en la tierra: los bienaventurados participan más perfectamente en la misión continua de Cristo.
+- **Escatología litúrgica de Ratzinger** (Millare): «cada Eucaristía es Parusía»; la liturgia anticipa el escatón sin imanentizarlo: tensada expectativa de que revele su Gloria oculta; una Eucaristía sin caridad concreta está «intrínsecamente fragmentada» (*Deus Caritas Est* 14). Véase [[imanentización_del_escatón]].
 
 ### Según Evangelization & Culture n.º 13 «The Eucharist» (EAC-13)
 
-El número 13 de *Evangelization & Culture* está dedicado íntegramente a la Eucaristía, en el marco del *National Eucharistic Revival* de EE.UU. Barron abre el número con la alarmante cifra del Pew 2019: solo el 31% de los católicos cree en la presencia real; el 69% dice que Jesús está solo simbólicamente presente. La Eucaristía es «la fuente y la cumbre de la vida cristiana… el Alfa y la Omega» de la fe católica; si la teología eucarística falla, «todo el proyecto cristiano se descarrila».
+El número 13 de *Evangelization & Culture* está dedicado íntegramente a la Eucaristía, en el marco del *National Eucharistic Revival* de EE.UU. Barron abre el número con la alarmante cifra del Pew 2019: solo el 31% de los católicos cree en la presencia real; el 69% dice que Jesús está solo simbólicamente presente. La Eucaristía es la fuente y la cumbre de la vida cristiana, el Alfa y la Omega de la fe católica; si la teología eucarística falla, todo el proyecto cristiano se descarrila.
 
 **Presencia real y transubstanciación (Barron, Salkeld, O'Malley):** véase [[presencia_real]] y [[transubstanciación]]. Barron defiende el realismo joánico (*trogein* en Juan 6), la confesión petrina ligada a la fe eucarística, el modo de la presencia según la *especie sacramental*, y el efecto de la Eucaristía: causa gracia, remite los pecados veniales (SmTh 3.79 a.4) y deleita como anticipo del banquete celestial; no debe recibirse en pecado mortal (1 Cor 11,29). El Papa Urbano IV (1264, bula *Transiturus*) instauró la fiesta del Corpus Christi y encargó a Santo Tomás sus himnos eucarísticos.
 
@@ -455,11 +449,11 @@ El número 13 de *Evangelization & Culture* está dedicado íntegramente a la Eu
 
 **Adoración, hora santa y misión (Worner, Becklo, Johnson):** véase [[adoración_eucarística]] y [[hora_santa]]. La adoración es el primer mandato (Getsemaní, Mt 26,36-38) y fundamento de la misión universal (Mt 28,19); la hora santa diaria de Madre Teresa duplicó las vocaciones.
 
-**Eucaristía y sanación de la identidad (Torres):** la verdadera sanación es «ser transformados en otro Cristo»; la certeza de ser «hijos amados del Padre» recibida en la Eucaristía purifica y profundiza los vínculos humanos. El «milagro de Navidad» de Santa Teresita ilustra cómo la comunión con Jesús eucarístico capacita para «ser su presencia» para el prójimo.
+**Eucaristía y sanación de la identidad (Torres):** la verdadera sanación es ser transformados en otro Cristo; la certeza de ser hijos amados del Padre recibida en la Eucaristía purifica y profundiza los vínculos humanos. El «milagro de Navidad» de Santa Teresita ilustra cómo la comunión con Jesús eucarístico capacita para ser su presencia para el prójimo.
 
 **Viático (Whittington):** véase [[viático]]. La Eucaristía como alimento para el paso de la muerte: la etimología pagana del *viaticum* (el óbolo de Caronte) es «reescrita» por la economía de la gracia; el comulgante se vuelve imagen del Arca, como María al encarnar al Verbo; Cristo es el Nuevo Moisés/Josué en el cruce del Jordán.
 
-**Corrientes diversas:** cosmovisión sacramental en *Babette's Feast* (Petiprin) — «Babette simplemente vive una cosmovisión sacramental»; liturgia de las horas como oración pública de Cristo con su Cuerpo (SC 84) en la iniciativa editorial de Word on Fire (Vogt/Stevens); teología sacramental como punto de partida de la dogmática en José Granados — «el cristianismo del futuro será sacramental o no será cristiano»; la Eucaristía como raíz de la Iglesia en Henri de Lubac y la *ressourcement* (De Clue); milagros eucarísticos como signos en un mundo científico (Nelson) y en la compilación del beato Carlo Acutis (Bulman).
+**Corrientes diversas:** cosmovisión sacramental en *Babette's Feast* (Petiprin) — Babette simplemente vive una cosmovisión sacramental; liturgia de las horas como oración pública de Cristo con su Cuerpo (SC 84) en la iniciativa editorial de Word on Fire (Vogt/Stevens); teología sacramental como punto de partida de la dogmática en José Granados — «el cristianismo del futuro será sacramental o no será cristiano»; la Eucaristía como raíz de la Iglesia en Henri de Lubac y la *ressourcement* (De Clue); milagros eucarísticos como signos en un mundo científico (Nelson) y en la compilación del beato Carlo Acutis (Bulman).
 
 ### Según EAC-18 — Word on Fire Institute
 
@@ -479,11 +473,11 @@ Todo converge en la persona de Cristo vivo: «La persona de Jesucristo no es un 
 
 ### Según Tomás de Kempis (*La imitación de Cristo*)
 
-El *Libro Cuarto* —«Del Santísimo Sacramento. Exhortación devota a la sagrada comunión»— es el único de la obra con un tema único. Su tono, como señala el estudio preliminar de Baldomero Jiménez Duque, es el de una ternura poco frecuente en los espirituales del final de la Edad Media, más atentos a la reverencia debida a la presencia real; y su límite, el mismo que el introductor señala: apenas desarrolla el aspecto sacrificial, porque trata el misterio «en cuanto sacramento de la comunión».
+El *Libro Cuarto* —Del Santísimo Sacramento. Exhortación devota a la sagrada comunión— es el único de la obra con un tema único. Su tono, como señala el estudio preliminar de Baldomero Jiménez Duque, es el de una ternura poco frecuente en los espirituales del final de la Edad Media, más atentos a la reverencia debida a la presencia real; y su límite, el mismo que el introductor señala: apenas desarrolla el aspecto sacrificial, porque trata el misterio «en cuanto sacramento de la comunión».
 
-Los efectos de la comunión se enumeran en IV, 4 con precisión escolástica: es «la salud del alma y del cuerpo, medicina de toda enfermedad espiritual, con la cual se curan mis vicios, refrenándose mis pasiones, las tentaciones se vencen o disminuyen, dase mayor gracia, la virtud comenzada crece, confírmase la fe, esfuérzase la esperanza y se enciende y dilata la caridad». El capítulo describe también el cambio observable: «los que antes de la comunión estaban inquietos y sin devoción, después, recreados con este manjar y bebida celestial, se hallan muy mejorados», y su finalidad pedagógica: que el hombre conozca «cuánta flaqueza tiene de sí mismo, y cuán grande bondad y gracia alcanza de tu clemencia» (IV, 4).
+Los efectos de la comunión se enumeran en IV, 4 con precisión escolástica: es «la salud del alma y del cuerpo, medicina de toda enfermedad espiritual, con la cual se curan mis vicios, refrenándose mis pasiones, las tentaciones se vencen o disminuyen, dase mayor gracia, la virtud comenzada crece, confírmase la fe, esfuérzase la esperanza y se enciende y dilata la caridad». El capítulo describe también el cambio observable: «los que antes de la comunión estaban inquietos y sin devoción, después, recreados con este manjar y bebida celestial, se hallan muy mejorados», y su finalidad pedagógica: que el hombre conozca cuánta flaqueza tiene de sí mismo, y cuán grande bondad y gracia alcanza de tu clemencia (IV, 4).
 
-La frecuencia se defiende con el argumento de la medicina: el alma «tan presto se entibia y desmaya» y «si no lo socorre la medicina celestial, al punto va de mal en peor» (IV, 3, con Gén 8,21); de ahí la sentencia que resume su utilidad: «la santa comunión retrae de lo malo y conforta en lo bueno» (IV, 3). El libro corona la obra con la imagen de las dos mesas: el alma necesita «mantenimiento y luz», y por eso Dios le dio «tu sagrado cuerpo para alimento» y «tu divina palabra, para que sirviese de luz a mis pasos» (Sal 118,105): «Estas se pueden llamar dos mesas colocadas a uno y otro lado en el tesoro de la santa Iglesia. Una es la mesa del sagrado altar... Otra es la de la Ley divina» (IV, 11).
+La frecuencia se defiende con el argumento de la medicina: el alma tan presto se entibia y desmaya y «si no lo socorre la medicina celestial, al punto va de mal en peor» (IV, 3, con Gén 8,21); de ahí la sentencia que resume su utilidad: «la santa comunión retrae de lo malo y conforta en lo bueno» (IV, 3). El libro corona la obra con la imagen de las dos mesas: el alma necesita «mantenimiento y luz», y por eso Dios le dio «tu sagrado cuerpo para alimento» y «tu divina palabra, para que sirviese de luz a mis pasos» (Sal 118,105): «Estas se pueden llamar dos mesas colocadas a uno y otro lado en el tesoro de la santa Iglesia. Una es la mesa del sagrado altar... Otra es la de la Ley divina» (IV, 11).
 
 ### Según *Priests—What Lies Ahead?* (PWL)
 
@@ -495,19 +489,19 @@ Melina (Cap. II, Introducción) presenta la Eucaristía como don original que nu
 
 ### Según *Advent Gospel Reflections 2021* (AGR21)
 
-**Los banquetes sagrados.** Barron lee la vida pública de Jesús a la luz del banquete pascual: Dios manda a su pueblo compartir una comida para recordar la liberación de la esclavitud, y esa cena es el contexto del más profundo teologizar de Israel (AGR21, 10 de diciembre). Desde el principio Jesús fue acostado en un pesebre, «porque sería alimento para un mundo hambriento», y buena parte de su ministerio se centró en comidas sagradas a las que todos estaban invitados: ricos y pobres, santos y pecadores, enfermos y marginados. «Él encarna el deseo de Yahvé de comer un banquete de convivencia con su pueblo.»
+**Los banquetes sagrados.** Barron lee la vida pública de Jesús a la luz del banquete pascual: Dios manda a su pueblo compartir una comida para recordar la liberación de la esclavitud, y esa cena es el contexto del más profundo teologizar de Israel (AGR21, 10 de diciembre). Desde el principio Jesús fue acostado en un pesebre, porque sería alimento para un mundo hambriento, y buena parte de su ministerio se centró en comidas sagradas a las que todos estaban invitados: ricos y pobres, santos y pecadores, enfermos y marginados. Él encarna el deseo de Yahvé de comer un banquete de convivencia con su pueblo.
 
-**El tiempo intermedio.** La vida y enseñanza de Jesús culminan en la Última Cena: «La Eucaristía es lo que hacemos en el tiempo intermedio, entre la muerte del Señor y su venida en gloria. Es la comida que ya ahora anticipa el banquete perfecto de comunión con Dios.»
+**El tiempo intermedio.** La vida y enseñanza de Jesús culminan en la Última Cena: la Eucaristía es lo que hacemos en el tiempo intermedio, entre la muerte del Señor y su venida en gloria. Es la comida que ya ahora anticipa el banquete perfecto de comunión con Dios.
 
-**Palabras que obran.** La Eucaristía se apoya en la *exousia* de Cristo, «la que procede del ser»: la noche antes de morir toma el pan y dice «Esto es mi cuerpo», «y lo que dice, es» (13 de diciembre).
+**Palabras que obran.** La Eucaristía se apoya en la *exousia* de Cristo, la que procede del ser: la noche antes de morir toma el pan y dice «Esto es mi cuerpo», y lo que dice, es (13 de diciembre).
 
-**El gesto del don.** En la multiplicación de los panes, Jesús «tomó los panes y los peces, dio gracias, los partió y los dio»: el mismo gesto de acción de gracias y entrega que realiza el «circuito de la gracia» (1 de diciembre).
+**El gesto del don.** En la multiplicación de los panes, Jesús tomó los panes y los peces, dio gracias, los partió y los dio: el mismo gesto de acción de gracias y entrega que realiza el circuito de la gracia (1 de diciembre).
 
 ### Según Word on Fire (WOF)
 
-Barron lee Jn 6,1-15 como «teología implícita de la Misa». El monte es lugar de encuentro entre Dios y la humanidad —Ararat, Sinaí, Tabor, Calvario—, de modo que la liturgia es experiencia de cumbre y comunión con el Dios vivo, no simple celebración de la comunidad. Jesús se sienta, postura del maestro: la primera parte de la Misa, la liturgia de la palabra, en la que Cristo mismo enseña por la boca de los lectores. La cercanía de la Pascua —cuando se degollaban los corderos— enlaza la Eucaristía con la muerte del Señor: la segunda parte es re-presentación sacramental del sacrificio del Calvario.
+Barron lee Jn 6,1-15 como teología implícita de la Misa. El monte es lugar de encuentro entre Dios y la humanidad —Ararat, Sinaí, Tabor, Calvario—, de modo que la liturgia es experiencia de cumbre y comunión con el Dios vivo, no simple celebración de la comunidad. Jesús se sienta, postura del maestro: la primera parte de la Misa, la liturgia de la palabra, en la que Cristo mismo enseña por la boca de los lectores. La cercanía de la Pascua —cuando se degollaban los corderos— enlaza la Eucaristía con la muerte del Señor: la segunda parte es re-presentación sacramental del sacrificio del Calvario.
 
-Los cinco panes y dos peces del muchacho representan lo que el hombre puede aportar, como los dones del ofertorio; «tomó los panes y dio gracias» remite al sacerdote que actúa *in persona Christi* y a la plegaria eucarística. Los cinco mil saciados simbolizan a los comulgantes, y los doce cestos de fragmentos, a las doce tribus y a la asamblea escatológica, que comulga con ángeles y santos. En la homilía sobre Jn 6,48-66 desarrolla la Presencia Real y la transustanciación: la palabra de Dios no describe, hace, y quien la pronuncia es el Logos encarnado; por eso la Eucaristía es el quicio de la vida de la Iglesia (*Ecclesia de Eucharistia*).
+Los cinco panes y dos peces del muchacho representan lo que el hombre puede aportar, como los dones del ofertorio; tomó los panes y dio gracias remite al sacerdote que actúa *in persona Christi* y a la plegaria eucarística. Los cinco mil saciados simbolizan a los comulgantes, y los doce cestos de fragmentos, a las doce tribus y a la asamblea escatológica, que comulga con ángeles y santos. En la homilía sobre Jn 6,48-66 desarrolla la Presencia Real y la transustanciación: la palabra de Dios no describe, hace, y quien la pronuncia es el Logos encarnado; por eso la Eucaristía es el quicio de la vida de la Iglesia (*Ecclesia de Eucharistia*).
 
 ### Según Lenten Gospel Reflections 2022 (LGR22)
 
@@ -515,7 +509,7 @@ La Eucaristía aparece en el corazón de la Semana Santa. Al hacer de su Última
 
 ### Según Lenten Gospel Reflections 2024 (LGR24)
 
-La fuente de 2024 ordena tres meditaciones a la Eucaristía. La purificación del templo (Jn 2,13-25) identifica a Cristo con el lugar donde habita Dios y donde se obtienen el perdón, la enseñanza y la curación: el templo de su cuerpo sustituye al de piedra. La multiplicación de los panes (Jn 6,1-15) muestra el gesto que anticipa el sacramento: ante la multitud hambrienta, Jesús ordena «dadles vosotros de comer», toma lo que hay, lo bendice, lo parte y lo reparte hasta que sobra. La Última Cena pascual, finalmente, hace presente el sacrificio del Cordero en cada Misa, «no por necesidad de Dios, sino por nosotros». La meditación de la religión transfigurada en sacramentos —la Pascua en la Eucaristía, el agua en el Bautismo, el aceite en la unción— da a estas reflexiones su marco: la economía sacramental no es un añadido piadoso, sino la forma concreta en que la religión de Israel se cumple en Cristo.
+La fuente de 2024 ordena tres meditaciones a la Eucaristía. La purificación del templo (Jn 2,13-25) identifica a Cristo con el lugar donde habita Dios y donde se obtienen el perdón, la enseñanza y la curación: el templo de su cuerpo sustituye al de piedra. La multiplicación de los panes (Jn 6,1-15) muestra el gesto que anticipa el sacramento: ante la multitud hambrienta, Jesús ordena «dadles vosotros de comer», toma lo que hay, lo bendice, lo parte y lo reparte hasta que sobra. La Última Cena pascual, finalmente, hace presente el sacrificio del Cordero en cada Misa, no por necesidad de Dios, sino por nosotros. La meditación de la religión transfigurada en sacramentos —la Pascua en la Eucaristía, el agua en el Bautismo, el aceite en la unción— da a estas reflexiones su marco: la economía sacramental no es un añadido piadoso, sino la forma concreta en que la religión de Israel se cumple en Cristo.
 
 ### Según Centered (CEN)
 
@@ -529,9 +523,9 @@ El discurso de Cafarnaún prueba el realismo: si fuera solo simbólico, ¿por qu
 
 Sheen une la institución eucarística a la Muerte de Cristo con una fórmula de Maurice de la Taille, SJ: en la Última Cena, con la consagración separada del pan y del vino, «in an unbloody symbol of the parting of the Blood from the Body», el Redentor empeñó su muerte y contrajo la deuda que pagaría en el Calvario. «There were not two distinct and complete sacrifices offered by Christ, one in the Cenacle, the other on Calvary»: Cena y Cruz constituyen «one complete sacrifice» (CAM, prólogo).
 
-La consagración es el momento en que el «Tengo sed» del Calvario se hace alimento: el Señor tiene sed de almas y deja la Hostia como comida y bebida. Los dos sentidos de las palabras —«This is the Body of Christ» y «This is my body»— permiten el co-ofrecimiento: el fiel entrega su humanidad y recibe la divinidad, «we give Him our humanity; He gives us His divinity. We give Him our nothingness; He gives us His all» (CAM, cap. 5). La recepción exige la muerte a la vida inferior —«there can be no ascent to a higher life without death to a lower one»— y es inseparable del sacrificio: «there is no Communion without a Consecration» (1 Cor 11,26) y «you must bring a spirit of sacrifice to the Eucharistic table» (Col 1,24).
+La consagración es el momento en que el «Tengo sed» del Calvario se hace alimento: el Señor tiene sed de almas y deja la Hostia como comida y bebida. Los dos sentidos de las palabras —«This is the Body of Christ» y «This is my body»— permiten el co-ofrecimiento: el fiel entrega su humanidad y recibe la divinidad, «we give Him our humanity; He gives us His divinity. We give Him our nothingness; He gives us His all» (CAM, cap. 5). La recepción exige la muerte a la vida inferior —«there can be no ascent to a higher life without death to a lower one»— y es inseparable del sacrificio: «there is no Communion without a Consecration» (1 Cor 11,26) y you must bring a spirit of sacrifice to the Eucharistic table (Col 1,24).
 
-Sheen subraya la paradoja de la **felix culpa** —«He made our very crime a happy fault; He turned a Crucifixion into a Redemption»— y el lenguaje de la **divinización** como participación en la vida divina por gracia, no como identidad de sustancia. El pan y el vino son «of all things in nature, those which most represent the substance of life», y al ofrecerlos el cristiano se ofrece a sí mismo con Cristo (CAM, cap. 5).
+Sheen subraya la paradoja de la **felix culpa** —«He made our very crime a happy fault; He turned a Crucifixion into a Redemption»— y el lenguaje de la **divinización** como participación en la vida divina por gracia, no como identidad de sustancia. El pan y el vino son of all things in nature, those which most represent the substance of life, y al ofrecerlos el cristiano se ofrece a sí mismo con Cristo (CAM, cap. 5).
 
 ### Según *Life of Christ* (LCh, caps. 14-15)
 
@@ -546,11 +540,11 @@ Su aportación exegética más útil es el **criterio de interpretación** que d
 
 ### Según *Life of Christ* (LCh, caps. 34, 36, 38-39)
 
-En la Última Cena Sheen subraya el contraste entre las dos palabras que instituyen el sacramento y las que lo explican. Ante el pan dice «This **is** My Body» (Lc 22,19), sin parábola ni comparación (cap. 36); y al mandar repetirlo añade la razón: «Do this for a commemoration of Me». El Memorial no nace de una ideología religiosa sino de una muerte anunciada: Cristo lo instituye «because He was to die», de modo que la Cena es el testamento de quien se sabe ejecutado al día siguiente.
+En la Última Cena Sheen subraya el contraste entre las dos palabras que instituyen el sacramento y las que lo explican. Ante el pan dice «This **is** My Body» (Lc 22,19), sin parábola ni comparación (cap. 36); y al mandar repetirlo añade la razón: «Do this for a commemoration of Me». El Memorial no nace de una ideología religiosa sino de una muerte anunciada: Cristo lo instituye because He was to die, de modo que la Cena es el testamento de quien se sabe ejecutado al día siguiente.
 
-La **separación de las especies** recibe en LCh una lectura sacrificial precisa: el pan y el vino ofrecidos por separado significan la separación del Cuerpo y de la Sangre, y por tanto la muerte violenta; en el mismo gesto Cristo es a la vez «Priest and Victim» (cap. 36), y así lo que Malaquías anunció —«una oblación limpia en todo lugar» (Ml 1,11)— queda cumplido antes del Calvario. La presencia que resulta es cualitativamente nueva: «a new manner of Presence», la del Cristo glorificado, que no repite la Cruz sino que la hace memorialmente presente.
+La **separación de las especies** recibe en LCh una lectura sacrificial precisa: el pan y el vino ofrecidos por separado significan la separación del Cuerpo y de la Sangre, y por tanto la muerte violenta; en el mismo gesto Cristo es a la vez «Priest and Victim» (cap. 36), y así lo que Malaquías anunció —una oblación limpia en todo lugar (Ml 1,11)— queda cumplido antes del Calvario. La presencia que resulta es cualitativamente nueva: «a new manner of Presence», la del Cristo glorificado, que no repite la Cruz sino que la hace memorialmente presente.
 
-Su aportación más original es la **escala de la comunión**: comulgar es recibir a una Persona, no asimilar una doctrina; los fundadores de religiones dejaron escritos que se leen, mientras que Cristo dejó un alimento que se come, y por eso sus discípulos son «actors, not readers» (cap. 36). De ahí que la Eucaristía sea también el punto de quiebre de Judas: el anuncio del Pan de Vida es «the beginning of his disillusionment» (cap. 38), y en la despedida del cap. 39 la carne que no se recibe «en espíritu y vida» (Jn 6,63) deja de aprovechar.
+Su aportación más original es la **escala de la comunión**: comulgar es recibir a una Persona, no asimilar una doctrina; los fundadores de religiones dejaron escritos que se leen, mientras que Cristo dejó un alimento que se come, y por eso sus discípulos son actors, not readers (cap. 36). De ahí que la Eucaristía sea también el punto de quiebre de Judas: el anuncio del Pan de Vida es the beginning of his disillusionment (cap. 38), y en la despedida del cap. 39 la carne que no se recibe en espíritu y vida (Jn 6,63) deja de aprovechar.
 
 - **Figura del grano de trigo** (cap. 34): el Pan de Vida sólo lo es después de caer en tierra y morir; la Eucaristía presupone el Calvario.
 - **Comunión y caridad** (cap. 36): el mandato de repetir el gesto une en un solo acto la unidad de los fieles, el sufrimiento ofrecido y el alimento del camino.
@@ -558,7 +552,7 @@ Su aportación más original es la **escala de la comunión**: comulgar es recib
 
 ### Según *The Priest Is Not His Own* (PINO)
 
-**Sacramento y sacrificio inseparables.** Para Sheen la «herejía última de la Reforma» consistió en divorciar sacrificio y sacramento, convirtiendo la Misa en un «servicio de comunión», como si pudiera haber donación de vida sin muerte (cap. 1). El proceso es doble: junto al anabólico hay un catabólico; antes de ser nuestra vida, Cristo tuvo que morir, y por eso la consagración precede a la comunión. La fórmula que recoge de la tradición —la Eucaristía como *fons et caput* de todos los bienes espirituales de la Iglesia, de la que reciben su eficacia los demás sacramentos— es la razón por la que el sacerdote no puede negarse a ser encendido por ella una hora al día (cap. 14).
+**Sacramento y sacrificio inseparables.** Para Sheen la herejía última de la Reforma consistió en divorciar sacrificio y sacramento, convirtiendo la Misa en un servicio de comunión, como si pudiera haber donación de vida sin muerte (cap. 1). El proceso es doble: junto al anabólico hay un catabólico; antes de ser nuestra vida, Cristo tuvo que morir, y por eso la consagración precede a la comunión. La fórmula que recoge de la tradición —la Eucaristía como *fons et caput* de todos los bienes espirituales de la Iglesia, de la que reciben su eficacia los demás sacramentos— es la razón por la que el sacerdote no puede negarse a ser encendido por ella una hora al día (cap. 14).
 
 **El pan de la presencia.** El santuario antiguo tenía dos elementos significativos, el candelabro y el pan de la presencia; Juan aplica ambos a Cristo, Luz del mundo (Jn 8,12) y Pan de vida (Jn 6) (Hb 9,2). Aquel pan, literalmente «pan de la faz», era memorial colocado continuamente ante Dios (Lv 24,7) y renovado cada sábado en doce panes, uno por tribu: representaba la **presencia del pueblo ante el Señor**. El Pan del Nuevo Testamento invierte el sentido: es la **Presencia del Señor ante el pueblo**, y desde entonces una lámpara anuncia esa Presencia (cap. 12).
 
@@ -576,7 +570,17 @@ El criterio hermenéutico de Levering es que el libro de Barron sobre la eucaris
 
 ### Según *The Way of Love* (TWL)
 
-Reali muestra, con los discípulos de Emaús, que la Eucaristía es el punto donde se unifican culto, fe y caridad: los hechos de la Pasión, con ser públicos y concretos, resultan ilegibles sin la autohermenéutica del Logos, y sólo se entienden cuando la Escritura se cumple en la fracción del pan (Lc 24,13-35; cap. 17). De ahí su tesis: la caridad no compensa una falta de concreción del culto, sino que nace de su exceso, pues «una Eucaristía que no se traduce en la práctica concreta del amor está intrínsecamente fragmentada» (DCE 14). El volumen añade que la Eucaristía es el lugar donde se cruzan la formación vertical y horizontal del corazón (cap. 26) y el anticipo de la «comunión de los santos» que hace de la Iglesia un «nosotros» (DCE 18; cap. 22).
+Reali muestra, con los discípulos de Emaús, que la Eucaristía es el punto donde se unifican culto, fe y caridad: los hechos de la Pasión, con ser públicos y concretos, resultan ilegibles sin la autohermenéutica del Logos, y sólo se entienden cuando la Escritura se cumple en la fracción del pan (Lc 24,13-35; cap. 17). De ahí su tesis: la caridad no compensa una falta de concreción del culto, sino que nace de su exceso, pues una Eucaristía que no se traduce en la práctica concreta del amor está intrínsecamente fragmentada (DCE 14). El volumen añade que la Eucaristía es el lugar donde se cruzan la formación vertical y horizontal del corazón (cap. 26) y el anticipo de la «comunión de los santos» que hace de la Iglesia un «nosotros» (DCE 18; cap. 22).
+
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen llama a la eucaristía el sacramento de la nutrición y el centro de todos los demás: «The Eucharist is the greatest of all the sacraments because it contains in a substantial way the person of Christ, the Author of life» [YLIWL, 36_cap_28.md]. La figura es astronómica: «The Eucharist is the sun around which the other sacraments revolve as planets», y los otros seis sacramentos son flechas que apuntan a ese centro. El punto de partida del capítulo es la sed humana de Dios, que Agustín formula en las *Confesiones*.
+
+Su argumento sigue la ley biológica de la comunión, porque «life grows only by life». La planta, el animal y el hombre viven comiendo de otra vida; si el alma es espiritual, pide un alimento espiritual, y ese alimento no existe en la tierra. De ahí la lectura de Jn 6: la multiplicación de los panes, la comparación con el maná, la promesa de la carne y la sangre, la deserción de los discípulos y la confesión de Pedro. La conclusión es un acto de fe sin selección: «We do not pick and choose among the words of our blessed Lord».
+
+El capítulo 29 desarrolla el sacrificio en sus tres partes. En el ofertorio el fiel ofrece pan y vino —«Bread is the marrow of the earth; wine, its very blood»— y con ellos se ofrece a sí mismo, pues «Wheat and grapes have to suffer a great deal to become bread and wine». En la consagración, la doble fórmula y la separación de las especies significan la muerte del Calvario: «The whole substance of the bread becomes the whole substance of the body of Christ», y el sacerdote solo presta a Cristo «his voice and his hands». En la comunión se invierte lo ofrecido: «In Holy Communion, we surrender our humanity; we get back His divinity. We give up time; He gives us His eternity».
+
+Dos consecuencias eclesiales cierran la exposición. La comunión incorpora al Cuerpo místico, de modo que «The Eucharist makes the Church one», y la presencia real convierte el sagrario en el punto de unión de los dos mundos: «the Eucharist is the window between heaven and earth». Sin el lampadario rojo, las iglesias serían «just be meeting houses or prayer halls».
 
 ## Distinciones importantes
 
@@ -621,6 +625,8 @@ Reali muestra, con los discípulos de Emaús, que la Eucaristía es el punto don
 - [[hora_santa]]
 
 ## Referencias
+
+- YLIWL, *Your Life Is Worth Living* (Sheen), caps. 28-29 — «Holy Eucharist», «The Eucharistic Sacrifice»
 
 - TPCr, Tercera Parte, Libro II, Cap. I
 - PS §10

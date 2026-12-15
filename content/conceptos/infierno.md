@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Infierno
 tags: ["escatología"]
 
-timestamp: 2026-08-23
+timestamp: 2026-12-13
 description: "El infierno es el estado de autoexclusión definitiva de la comunión con Dios y con los bienaventurados, en el que se incurre por la muerte en pecado mortal sin arrepentimiento."
 ---
 # Infierno
 
 > Área: Escatología
-> Última actualización: 2026-08-23
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -87,6 +87,24 @@ Se guía por Balthasar, que, «without going so far as to embrace Origen's *apok
 
 La tradición ofrece indicios en ambas direcciones, y los santos mismos no coinciden: muchas santas —Catalina de Siena, Teresa de Lisieux— piden a Dios que a nadie le toque el infierno, mientras otros santos afirman claramente que algunos se condenarán. Barron concluye que la vida espiritual se guía mejor dejando la cuestión sin resolver y ocupándose de la propia salvación «with fear and trembling» (Flp 2,12) (cap. 6).
 
+### Según *You* (YOU)
+
+Sheen afronta el tema en 1945, cuando ya era impopular, y enlaza su negación con la del pecado: si se niega la culpa, hay que negar también el derecho del Estado a juzgar y encarcelar. De ahí su tesis más citada: «The existence of hell is God's eternal guarantee of the inviolability of human freedom». No se puede creer en un mundo libre sin juicio y sin infierno, como no se puede tener una nación libre sin jueces y prisiones (YOU, cap. 11).
+
+La **doble pena** corresponde al doble movimiento del pecado mortal: apartarse de Dios y volverse a las criaturas. La pena de daño es la ausencia del Amor, la Belleza y la Verdad de Dios; la pena de sentido alcanza al hombre por las mismas criaturas que pervirtió, según el principio de que «Punishment for sin takes the same form as the sin itself» (Sab 11,16). Sheen describe la pena de daño desde tres ángulos: «Hell is the hatred of the things you love» —el náufrago que odia el agua que desea—; el odio a sí mismo por haber herido al Amor, que hace del infierno «the house of incurables who hate themselves for hating Love»; y el sometimiento al Amor bajo la justicia, porque ser forzado a amar es la negación del amor (YOU, cap. 11).
+
+La conclusión desplaza la pregunta del juicio a la antropología: Dios no cambia de humor entre los salvados y los condenados, como el sol no cambia al ablandar la cera y endurecer el barro. El alma en estado de pecado se arroja al infierno como la piedra suelta cae al suelo: se condena a sí misma. Y el infierno está al pie del Calvario (YOU, cap. 11).
+
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen afronta el tema por la incredulidad moderna: pocos creen hoy en el diablo y en el infierno, y la razón es que no creen en la libertad ni en la responsabilidad. «The existence of hell is one of the strongest arguments in the world for the reality of freedom» [YLIWL, 56_cap_47.md]. La observación que ordena el capítulo es de diagnóstico espiritual: «saints fear hell but never deny it, and great sinners deny hell, but they do not fear it».
+
+El infierno empieza en esta vida, porque el alma en gracia lleva en sí la semilla de la gloria y la que está en pecado mortal, la semilla del infierno: «Hell begins here; so does heaven; and neither ends here». Sheen lee el gusano que no muere de Mc 9,48 como la memoria del pasado que roe la conciencia —«the memory of the past which is always gnawing at the conscience of the impenitent»— y el fuego como la corrupción exterior. La tesis moral es tajante: «Why do souls go to hell? Simply because they refuse to love; that's the only reason».
+
+El castigo tiene la doble forma del pecado: la pérdida de Dios, que es la pena más terrible, y el tormento por las mismas criaturas idolatradas, pues el alcohol castiga al alcohólico. Sus tres descripciones son tres paradojas: el infierno como odio de lo que se ama, como mente furiosa consigo misma y como sumisión al amor bajo la justicia. De ahí «Hell is eternal suicide for hating love» y la precisión sobre el remordimiento: «It is not that God will not forgive them, but they will not forgive themselves».
+
+Cierra con la imagen del sol y la cera: «the sun which shines on wax softens it; the sun which shines on mud hardens it». Dios no cambia; cambia lo que recibe su luz, y el infierno no es un arrebato de ira divina sino el estado de un alma que ha rechazado definitivamente el amor.
+
 ## Distinciones importantes
 
 - Infierno de los condenados: estado eterno de separación de Dios
@@ -107,6 +125,8 @@ Se relaciona con el [[pecado_mortal]], la [[justicia_divina]], el [[juicio_parti
 [[pecado_mortal]], [[juicio_particular]], [[juicio_final]], [[justicia_divina]], [[conversión]], [[demonio]], [[jorge_loring]], [[cuerpos_de_los_condenados]], [[incurvatus_in_se]], [[evangelization_and_culture_issue_11_four_last_things]]
 
 ## Referencias
+
+- YLIWL, *Your Life Is Worth Living* (Sheen), cap. 47 — «The Hell There Is»
 
 - [CEC §1033-1037, §1056-1057, §631-637]
 - [TPCr, Tercera Parte, Libro I, Cap. I]

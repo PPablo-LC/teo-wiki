@@ -31,6 +31,14 @@ El CEC (§§601-618) explica que Cristo «fue entregado por nuestros pecados» (
 ### Según San Pablo
 Pablo desarrolla magistralmente la teología de la redención: «Cristo nos redimió de la maldición de la ley, hecho maldición por nosotros» (Gal 3,13); «siendo rico, se hizo pobre por vosotros a fin de enriqueceros con su pobreza» (2 Cor 8,9); «Dios estaba en Cristo reconciliando el mundo consigo» (2 Cor 5,19).
 
+### Según *You* (YOU)
+
+Sheen expone la **necesidad de las dos condiciones** de la redención con la imagen del reloj de cuerda rota: la cuerda debe venir de fuera y ser colocada dentro. De **fuera**, porque la naturaleza humana contrajo una deuda mayor de la que puede pagar —se puede destruir la vida, no crearla; cegar la vista, no devolverla—; de **dentro**, porque una reparación exterior a la humanidad no tendría relación con ella. De ambas condiciones se sigue que el Redentor sea Dios y hombre: como hombre actúa en nuestro nombre, y como Dios su obra tiene valor infinito (YOU, cap. 5).
+
+La consecuencia cristológica es neta: Cristo no es solo un buen hombre, es el nuevo Adán, y es Redentor antes que maestro de ética. «Everyone else came into this world to live; he came into it to die». La redención consistió en que el Cristo sin pecado fue hecho pecado, como el médico sano se deja inocular la enfermedad; por eso su vida es inseparable de la cruz. La imagen que cierra la conferencia es la del cáliz consagrado, robado y batido hasta convertirse en pitillera: para volver al altar debe pasar por el fuego y el martillo, como la naturaleza humana fue hundida en el horno del Calvario y rehecha en la mañana de Pascua (YOU, cap. 5).
+
+La aplicación antropológica distingue a Sheen de las teorías de la sustitución puramente jurídica: la obra es suficiente, pero no se aplica sin el hombre. «Whether we do it and thus become regenerated depends on our will»; quien la acepta deja de ser criatura y comienza a ser, «in the awful literalness of the phrase», hijo adoptivo de Dios (YOU, cap. 5).
+
 ## Distinciones importantes
 
 - **Redención vs. liberación meramente política:** La redención es ante todo liberación del pecado y de la muerte, aunque incluye también el deseo de justicia en este mundo.

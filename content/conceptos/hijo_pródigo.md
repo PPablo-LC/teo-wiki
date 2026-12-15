@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Hijo pródigo
 description: "Parábola de Lc 15,11-32 cuyo centro no es el hijo que se marcha sino el padre que sale a su encuentro: revela la estructura de toda conversión."
 tags: ["teología_bíblica", "ascética", "sacramentos"]
-timestamp: 2026-11-06
+timestamp: 2026-12-15
 ---
 
 # Hijo pródigo
 
 > Área: Teología bíblica / Ascética
-> Última actualización: 2026-11-06
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -23,7 +23,7 @@ La parábola tiene tres figuras y ninguna es decorativa. El hijo menor represent
 
 El Catecismo lee la parábola como descripción del proceso penitencial completo, rasgo por rasgo: «la fascinación de una libertad ilusoria, el abandono de la casa paterna; la miseria extrema en que el hijo se encuentra tras haber dilapidado su fortuna; la humillación profunda de verse obligado a apacentar cerdos...; la reflexión sobre los bienes perdidos; el arrepentimiento y la decisión de declararse culpable ante su padre, el camino del retorno; la acogida generosa del padre; la alegría del padre» (CEC 1439). Y añade la clave sacramental: «el mejor vestido, el anillo y el banquete de fiesta son símbolos de esta vida nueva, pura, digna, llena de alegría que es la vida del hombre que vuelve a Dios y al seno de su familia, que es la Iglesia» (ibíd.).
 
-De ahí que el mismo Catecismo aplique la figura al confesor: al celebrar la Penitencia, el sacerdote ejerce «el ministerio del Buen Pastor que busca la oveja perdida..., del Padre que espera al hijo pródigo y lo acoge a su vuelta» (CEC 1465). Y la incorpora a la oración: al pedir «perdona nuestras ofensas», el cristiano «se vuelve a Él, como el hijo pródigo, y se reconoce pecador ante Él como el publicano» (CEC 2839).
+De ahí que el mismo Catecismo aplique la figura al confesor: al celebrar la Penitencia, el sacerdote ejerce «el ministerio del Buen Pastor que busca la oveja perdida..., del Padre que espera al hijo pródigo y lo acoge a su vuelta» (CEC 1465). Y la incorpora a la oración: al pedir «perdona nuestras ofensas», el cristiano vuelve a Él como el hijo pródigo y se reconoce pecador ante Él como el publicano (CEC 2839).
 
 ## Perspectivas por fuente
 
@@ -33,19 +33,19 @@ Además de los números citados, el Catecismo subraya que solo Cristo podía con
 
 ### Según el Vocabulario de Teología Bíblica (VocTeoBib)
 
-El Vocabulario ofrece la lectura teológica más precisa del pasaje, y conviene retenerla entera. En la voz «Pecado» explica que el pecado, más que una transgresión aislada, es «la negativa del hombre a dejarse amar por un Dios que sufre de no ser amado», y que la parábola manifiesta «en qué sentido el pecado es una ofensa de Dios y cuán absurdo sería concebir un perdón de Dios que no implicara el retorno del pecador». Lo que contrista al padre «es la partida de su hijo, esa voluntad de no ser ya hijo»; y por eso «fuera de tal retorno no se puede concebir perdón alguno; o más bien el padre había ya perdonado desde el principio, pero el perdón no afecta eficazmente al pecado del hijo sino en el retorno y por el retorno de éste».
+El Vocabulario ofrece la lectura teológica más precisa del pasaje, y conviene retenerla entera. En la voz «Pecado» explica que el pecado, más que una transgresión aislada, es «la negativa del hombre a dejarse amar por un Dios que sufre de no ser amado», y que la parábola manifiesta «en qué sentido el pecado es una ofensa de Dios»; sería absurdo concebir un perdón de Dios que no implicara el retorno del pecador. Lo que contrista al padre «es la partida de su hijo, esa voluntad de no ser ya hijo»; y por eso «fuera de tal retorno no se puede concebir perdón alguno; o más bien el padre había ya perdonado desde el principio, pero el perdón no afecta eficazmente al pecado del hijo sino en el retorno y por el retorno de éste».
 
 Esta distinción —el perdón ofrecido siempre, el perdón que se vuelve eficaz en el retorno— evita dos errores simétricos: imaginar un Dios rencoroso que hay que aplacar, y un Dios indiferente para quien da igual que el hombre vuelva. La voz «Penitencia-conversión» añade que la respuesta humana a la gracia «se analiza concretamente en la parábola del hijo pródigo, que pone en estupendo relieve la misericordia del Padre» (Lc 15,11-32), en el contexto de un Evangelio que implica «esta revelación desconcertante: hay más alegría en el cielo por un pecador que se convierte...» (Lc 15,7.10).
 
-La voz «Misericordia» describe la escena del encuentro: «el Padre está acechando el regreso de su hijo pródigo y cuando lo descubre de lejos "siente compasión" y corre a su encuentro» (Lc 15,20). La voz «Confesión» repara en un detalle que suele pasarse por alto: Jesús, «al describir el arrepentimiento del hijo pródigo, hace intervenir en él la confesión del pecado» (Lc 15,21), que es ya «condición normal del perdón». Y la voz «Comida» recuerda que el banquete del regreso (Lc 15,22-32) pertenece al lenguaje bíblico del gozo: la comida como «señal de regocijo a la llegada de un pariente».
+La voz «Misericordia» describe la escena del encuentro: el Padre «está acechando el regreso de su hijo pródigo y cuando lo descubre de lejos "siente compasión" y corre a su encuentro» (Lc 15,20). La voz «Confesión» repara en un detalle que suele pasarse por alto: Jesús, «al describir el arrepentimiento del hijo pródigo, hace intervenir en él la confesión del pecado» (Lc 15,21), que es ya «condición normal del perdón». Y la voz «Comida» recuerda que el banquete del regreso (Lc 15,22-32) pertenece al lenguaje bíblico del gozo: la comida como «señal de regocijo a la llegada de un pariente».
 
 ### Según la Introducción al Antiguo Testamento
 
-La parábola no nace de la nada: hunde sus raíces en Oseas 11, donde Dios se conmueve por su hijo Israel. El autor sagrado lo formula con una lógica que sorprende: si Dios fuese hombre, «se dejaría llevar por la cólera»; «precisamente porque es Dios y santo, se le revuelven las entrañas y decide perdonar». Esa imagen paterna, transmitida por Jeremías (Jr 31,20), «llega al NT, donde encuentra su expresión más perfecta en la parábola del hijo pródigo (Lc 15,11-32)». La introducción al AT llega a afirmar que la parábola «se inspira plenamente en Os 11».
+La parábola no nace de la nada: hunde sus raíces en Oseas 11, donde Dios se conmueve por su hijo Israel. El autor sagrado lo formula con una lógica que sorprende: si Dios fuese hombre, «se dejaría llevar por la cólera»; «precisamente porque es Dios y santo, se le revuelven las entrañas y decide perdonar». Esa imagen paterna, transmitida por Jeremías (Jr 31,20), «llegará al NT, donde encuentra su expresión más perfecta en la parábola del hijo pródigo (Lc 15,11-32)». La introducción al AT llega a afirmar que la parábola «se inspira plenamente en Os 11».
 
 ### Según San Juan Pablo II (Levantaos, vamos)
 
-Juan Pablo II repara en las palabras finales del padre al hermano mayor y las pone en relación con la oración sacerdotal de Jesús: «este es el contenido de las palabras que el padre dirige al hermano mayor del hijo pródigo: "todo lo mío es tuyo" (Lc 15,31). Es significativo que estas palabras vuelvan a aparecer en la oración sacerdotal de Jesús... "Todo lo mío es tuyo y lo tuyo es mío" (Jn 17,10)». El hermano mayor no recibe menos, sino que nunca había entendido que la casa se posee por comunión y no por salario.
+Juan Pablo II repara en las palabras finales del padre al hermano mayor y las pone en relación con la oración sacerdotal de Jesús: «Este es el contenido de las palabras que el padre dirige al hermano mayor del hijo pródigo: todo lo mío es tuyo (Lc 15, 31)». Y comenta que «es significativo que estas palabras vuelvan a aparecer en la oración sacerdotal de Jesús, palabras del Hijo dirigidas al Padre»; allí se dice: «Todo lo mío es tuyo y lo tuyo es mío» (Jn 17, 10). El hermano mayor no recibe menos, sino que nunca había entendido que la casa se posee por comunión y no por salario.
 
 ### Según Álvaro Corcuera, L.C. (El amor es más fuerte)
 
@@ -53,11 +53,21 @@ Corcuera predica la parábola como experiencia del perdón recibido: «al hijo p
 
 ### Según Luigi Giussani (Attraverso la compagnia dei credenti)
 
-Giussani comenta el cuadro de Rembrandt *El regreso del hijo pródigo* para mostrar que la misericordia desborda toda medida racional: «Misericordia es idéntica a Misterio: es el Misterio, aquello que no se comprende». El perdón proporcional «es concebible incluso por la razón», pero no «este perdón sin límite»; la vida de Dios «es amor gratis: *caritas*, sin motivo». El cuadro le sirve para describir «la misericordia que invadía y penetraba la vida de aquel joven».
+Giussani comenta el cuadro de Rembrandt *El regreso del hijo pródigo* para mostrar que la misericordia desborda toda medida racional: es idéntica al Misterio, aquello que no se comprende. El perdón proporcional es concebible incluso por la razón, pero no este perdón sin límite; la vida de Dios es amor gratis —*caritas*—, sin motivo. El cuadro le sirve para describir la misericordia que invadía y penetraba la vida de aquel joven.
 
 ### Según el obispo Robert Barron (Catholicism)
 
 Barron se detiene en el efecto histórico de la parábola sobre los resentimientos humanos: «cuántos atrapados en una lucha de resentimiento y orgullo herido han cambiado por la historia de Jesús sobre el padre del hijo pródigo». La parábola no solo consuela al que se fue; desarma también al que se quedó, que es el destinatario inmediato del relato en Lucas.
+
+### Según *Show Us the Father* — Magdalen Lawler (SUFL)
+
+Lawler no comenta la parábola como exégesis sino como **contemplación del cuadro de Rembrandt**, y de ahí extrae los rasgos que el texto de Lucas deja ver: `03_i_knew_you_would_come_home.md` (meditación 3) lee Lc 15,11-32 entero y después se detiene en el grupo central. El hijo aparece «in an attitude of complete peace and rest on the bosom of his father, like a ship in harbour after a severe storm, or a sleeping child at its mother’s breast». Los harapos son como velas de un barco maltratado por el viento; la cabeza rapada, como la de un preso o un enfermo; las sandalias cuelgan inútiles, «one discarded in the dust». Los dos cuerpos forman un solo haz de luz: «The two figures form one shaft of glowing light and their breath is mingled», dentro de una tienda de techo carmesí y columnas de oro que remite a Gn 18,1-15. El hijo no mira a los curiosos: «His eyes are closed to savour this intimate time of mutual love».
+
+La meditación insiste en que el cuadro no es decoración: se reza **con la imaginación**, como en la tradición ignaciana, y con los sentidos interiores, pues «sight, hearing, taste and smell all have parallels in our hearts». El lector puede ponerse en la escena, mirar a los otros personajes y descansar en la paz del rostro del hijo.
+
+**El hijo mayor** ocupa `04_the_elder_son.md` (meditación 4): es «the elder son who also represents each of us», receloso de un amor tan pródigo, y sin embargo «his cloak reflects the colours of the central group». Su envidia y su amargura no se resuelven con un reproche sino con la misma caricia del padre que necesitó el menor: «Bitterness can result which needs the healing touch of the father». Lawler une ese perdón al de la mujer pecadora (Lc 7,47-50), a la mirada del Señor a Pedro tras la negación (Lc 22,60-62) y al perdón repetido siete veces (Lc 17,4).
+
+**Cautela de lectura:** la idea de que Dios pueda apoyarse en nosotros para recibir fuerza y consuelo aparece en la meditación 4 como concepto nuevo que considerar; es una expresión afectiva del amor de Dios y no una necesidad divina. La obra, además, no es fuente de doctrina: los datos doctrinales que usa se apoyan en la Escritura y en autores espirituales, no en la pintura.
 
 ## Distinciones importantes
 
@@ -79,7 +89,7 @@ Barron se detiene en el efecto histórico de la parábola sobre los resentimient
 - Con la [[gracia]]: el retorno es respuesta a una iniciativa que lo precede.
 - Con la [[confesión]] y el sacramento de la Reconciliación: el rito hace presente la acogida del padre.
 - Con la [[eucaristía]]: el banquete del regreso anticipa la mesa del Reino.
-- Con la [[iglesia]]: la casa del padre es figura de la comunidad eclesial, «el seno de su familia» (CEC 1439).
+- Con la [[iglesia]]: la casa del padre es figura de la comunidad eclesial, «al seno de su familia, que es la Iglesia» (CEC 1439).
 - Con la [[caridad]]: quien se sabe perdonado puede perdonar; el resentimiento del hermano mayor es su contrario.
 
 ## Ver también

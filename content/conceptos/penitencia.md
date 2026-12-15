@@ -2,13 +2,13 @@
 type: Concepto Teológico
 title: "Penitencia"
 tags: ["ascética", "moral", "sacramental"]
-timestamp: 2026-10-19
+timestamp: 2026-12-13
 description: "Acto de reparar el mal cometido con un gesto de sacrificio: virtud y práctica ascética que se distingue del sacramento de la reconciliación, del que es disposición y prolongación."
 ---
 # Penitencia
 
 > Área: Ascética / Moral
-> Última actualización: 2026-10-19
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -112,6 +112,16 @@ Sicari insiste en que la reparación no se limita a la oración: puede incluir
 reparadoras» ([[satisfacción]], [[obras_de_misericordia]]).
 
 
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen ordena la materia en dos capítulos. El primero parte de los efectos del pecado: «Every sin has a triple effect: It divides a person from himself, his neighbor, and God»; el alma queda como un campo de batalla y el hombre no puede convivir con otros porque no convive consigo [YLIWL, 40_cap_32.md]. El pecado mortal, en el orden sobrenatural, no es solo una transgresión: «grace is killed and divine life is extinguished», y con ella se pierden los méritos anteriores, recuperables en la confesión como el árbol reverdece en primavera. El venial hiere sin matar, y el amor no hace cálculos: quien ama no distingue entre la bofetada y el degüello.
+
+Sobre la institución del sacramento, Sheen subraya que lo instituyó Cristo y no la Iglesia, y que el poder de perdonar se ejerció siempre a través de una naturaleza humana: primero la suya, después la de los Apóstoles. La razón de confesar a un hombre y no solo a Dios en el silencio es doble. Sin juez no hay prueba del dolor, y «Sin is pride; telling of it is the humiliation and reparation for the sin». Añade el argumento psicológico —«A suppressed sin comes out in complexes»— y el eclesial: «No sin is individual», porque cada pecado disminuye el Cuerpo místico.
+
+El capítulo 33 compara la confesión sacramental con la literaria y la psicoanalítica. La de Rousseau busca exhibirse; la de Agustín se avergüenza y solo pretende mostrar la misericordia de Dios. Frente al psicoanálisis, la confesión «is an avowal not of a state of mind but of a state of conscience; it is an avowal of guilt», y se hace a un representante del orden moral, no del orden emocional [YLIWL, 41_cap_33.md]. El ministro es instrumento: «the priest does not absolve you», presta su voz a Cristo, y lo que oye no le pertenece.
+
+La segunda parte trata la contrición y la satisfacción. Distingue el remordimiento de Judas, que «repented unto himself», del dolor de Pedro, que «repented unto our Lord»; y advierte que «Under no condition is absolution effective without sorrow». El dolor imperfecto basta para la absolución; el perfecto remite el pecado con el propósito de confesarse. El propósito de enmienda, precisa, no es la certeza de no volver a caer: «The purpose of amendment is not the certitude of amendment. That would be presumption». La satisfacción obliga a reparar: devolver lo robado, rectificar la calumnia, evitar las ocasiones.
+
 ## Distinciones importantes
 
 - **Penitencia (virtud y acto) vs. sacramento de la reconciliación**: la penitencia en sentido estricto es la reparación con sacrificio; el sacramento (también llamado de la penitencia) es el medio instituido por Cristo para el perdón de los pecados. La penitencia dispone al sacramento y lo prolonga en obras de satisfacción.
@@ -140,6 +150,8 @@ reparadoras» ([[satisfacción]], [[obras_de_misericordia]]).
 - [[acto_penitencial]]
 
 ## Referencias
+
+- YLIWL, *Your Life Is Worth Living* (Sheen), caps. 32-33 — «Sin and Penance», «Penance»
 
 - SmTh IIIª q.85, q.90
 - CEC §1423-1424

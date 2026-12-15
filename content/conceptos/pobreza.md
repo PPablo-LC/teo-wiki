@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Pobreza
 tags: ["moral", "ascética"]
 
-timestamp: 2026-11-26
+timestamp: 2026-12-15
 description: "Desprendimiento de los bienes terrenos por amor a Cristo, que constituye la primera bienaventuranza (\"pobreza de espíritu\") y uno de los consejos evangélicos."
 ---
 # Pobreza
 
 > Área: Moral / Ascética
-> Última actualización: 2026-11-26
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -114,6 +114,12 @@ El fundamento antropológico que añade es la distinción entre libertad interio
 - La pobreza de espíritu se verifica en la Pasión: el que la predicó «will be so poor that during life he will have nowhere to lay his head», y morirá sin nada, con sepulcro ajeno como tuvo establo ajeno (cap. 11).
 - El ciento por uno se promete «with persecution», y la persecución no se añade como pérdida sino como ganancia (Mc 10,29-30; cap. 16).
 - «Thus did the Master brand Calvary into their flesh and their possessions».
+
+### Según *Way to Inner Peace* (WIW)
+
+El capítulo 9 (`08_the_problem_of_giving.md`) parte de una constatación: el derecho a poseer bienes disminuye cuanto más lejos están de la necesidad. «Our rights to own property, to have things, decrease as the objects are farther and farther removed from our personal necessities» (WIW, cap. 9). Por eso la pobreza cristiana no se mide por la cantidad, sino por la calidad del desprendimiento y de la entrega.
+
+La viuda del templo es el modelo. «They gave of their superfluity: she gave all she had», dice Sheen contrastando a los ricos con ella; y añade: «She was poor, yet she gave to the poor». Su gesto refuta el materialismo porque muestra que el Reino no se compra con lo que sobra, sino que se recibe con el corazón entero: Cristo pide todo el corazón y, con él, todo el capital (WIW, cap. 9). La pobreza de la viuda es así figura de la [[pobreza_de_espíritu]] y de la [[limosna]] que agrada a Dios.
 
 ## Distinciones importantes
 

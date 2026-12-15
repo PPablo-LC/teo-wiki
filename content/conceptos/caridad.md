@@ -426,6 +426,14 @@ but see that when we have the sun, we need not the candle».
 
 El comentario del Instituto Juan Pablo II dedica su segunda parte a precisar la caridad frente a sus sucedáneos. Reali sostiene que la caridad no suple un déficit de concreción del culto, sino que brota del «exceso» del don eucarístico: «fe, culto y *ethos* están entrelazados como una sola realidad que se configura en el encuentro con el ágape de Dios» (DCE 14; cap. 17). Pérez-Soba muestra la unidad de la virtud con dos objetos —Dios y el prójimo— amados «con el mismo amor, aunque de modo distinto» (STh II-II, 23, 5 y 25, 1), y su dinamismo: el amor al prójimo verifica la respuesta al amor divino (cap. 22). Belardinelli enumera los cuatro elementos de la caridad eclesial —respuesta a la necesidad concreta, competencia profesional, formación del corazón, independencia de ideologías y ausencia de proselitismo— y advierte que «no debe convertirse en otra forma de asistencia social» (DCE 31; cap. 23). Gattamorta y Anderson cierran el círculo: la caridad no se reduce al bien común ni a la justicia, pero los genera y los completa (caps. 24-25). Di Pietro describe su forma madura: un «corazón que ve» que reconoce su propia historia y al otro (DCE 31; cap. 26).
 
+### Según *You* (YOU)
+
+Sheen precisa la caridad por contraste con sus sucedáneos: no es amabilidad, filantropía ni generosidad, sino «a supernatural gift of God by which we are enabled to love Him above all things for His own sake alone, and in that love, to love all that He loves». De ahí sus tres notas (YOU, cap. 10).
+
+La primera es que reside en la **voluntad**, no en las emociones: «Charity does not mean to like, but to love». No se puede evitar que repugne una comida o un temperamento, pero el amor, al estar en la voluntad, se manda; por eso se puede amar a quien no se soporta, recordando que uno mismo, que no merece ser amado, es amado por el Amor (Mt 5,46-48). La segunda es que es **hábito, no acto aislado**: «Charity is a habit, not an isolated act». El contraste entre el marido solícito con una desconocida y áspero con su mujer muestra la diferencia entre el acto y la virtud; un malvado puede hacer una obra buena, pero en él el mal es la regla y el bien la excepción.
+
+La tercera es la **universalidad**, que llega al enemigo. Sheen responde a la objeción mostrando cómo uno se ama a sí mismo: ama la persona que Dios hizo y rechaza la que él mismo estropeó. Así se ama al enemigo —la imagen bajo el desenfoque—, sin alegrarse del castigo ajeno («There but for the grace of God go I») y con un remedio práctico: hacerle un favor. «Where you do not find love, put it there» (YOU, cap. 10).
+
 ## Analizado para
 
 [[pascasio_quesnel]], [[unigenitus]]

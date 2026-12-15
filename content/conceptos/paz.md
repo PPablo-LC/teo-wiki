@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Paz
 tags: ["moral"]
 
-timestamp: 2026-06-10
+timestamp: 2026-12-15
 description: "Fruto del Espíritu Santo que consiste en la tranquilidad del orden (tranquillitas ordinis): orden del hombre con Dios, consigo mismo y con el prójimo."
 ---
 # Paz
 
 > Área: Moral
-> Última actualización: 2026-06-10
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -116,6 +116,14 @@ Sheen lee la Sexta Palabra, «It is consummated» (Jn 19,30), como la paz consum
 
 Esta paz interior no es la paz que da el mundo (Jn 14,27; 16,33). Por eso la bienaventuranza de los pacificadores convive con la espada evangélica: Cristo trae guerra contra el pecado, la falsa paz y la autocomplacencia, pero esa guerra es temporal y ordenada a la victoria final. La tentación es bajar de la Cruz para pactar una paz falsa; la fidelidad consiste en permanecer hasta el «consummatum est» (cap. 44).
 
+### Según *Way to Inner Peace* (WIW)
+
+WIW (cap. 18) presenta la paz como **efecto del orden moral**, no como equilibrio de fuerzas. «The more morality and decency and virtue there are in mankind, the more peace there will be in the world» (WIW, cap. 18). La razón es que la guerra nace de la desordenada afirmación de sí: «War is the final logic of self-will» (WIW, cap. 18). Por eso la paz no se fabrica primero con tratados o con política, sino con conversión: «As man eliminates sin, he eliminates suffering; as he loves God, he ceases to hate his fellowman and therefore engages in fewer wars» (WIW, cap. 18).
+
+Sheen aplica esta ley a la vida social. Cuando los pueblos se interesan por la familia, las virtudes y la salvación, actúan como contrapeso del poder político; cuando la política lo absorbe todo, se pierde el estabilizador social y aparecen la discordia y la guerra (WIW, cap. 18). La paz duradera no viene de fuera, sino del hombre renovado y de su retorno a Dios (WIW, cap. 18).
+
+No se trata de un optimismo histórico. Sheen cita las estadísticas de Sorokin para mostrar que la civilización moderna no se ha vuelto más pacífica, y concluye que los falsos profetas del progreso indefinido se equivocaron (WIW, cap. 18). La paz es posible, pero como fruto de la gracia y de la libertad, no como resultado automático de la técnica o de la política.
+
 ## Distinciones importantes
 
 - La paz cristiana no es pasividad o indiferencia, sino fruto de la victoria sobre el pecado.
@@ -136,3 +144,4 @@ Se relaciona con [[frutos_del_espíritu_santo]], [[caridad]], [[don_de_sabidurí
 - TPCr, Parte II; Parte III, Libro II, Cap. 2
 - CJC (Fulton J. Sheen, *The Cries of Jesus from the Cross. A Fulton Sheen Anthology*, comp. Al Smith), cap. 44
 - [EjEsp2026, cap. 1: «Entrar en la Cuaresma»]
+- WIW, *Way to Inner Peace* (Fulton J. Sheen, 1954): `13_wars_and_rumors_of_wars.md` («Wars and Rumors of Wars», cap. 18).

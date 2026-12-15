@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Santificación del trabajo
 aliases: ["santificar el trabajo", "trabajo santificado"]
 tags: ["ascética", "moral", "espiritualidad"]
-timestamp: 2026-12-09
+timestamp: 2026-12-15
 description: "Doctrina según la cual el trabajo ordinario, ofrecido a Dios y hecho con rectitud, se convierte en medio de santificación personal y de transformación cristiana del mundo."
 ---
 # Santificación del trabajo
 
 > Área: Ascética
-> Última actualización: 2026-12-09
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -43,6 +43,14 @@ La figura de san Josemaría Escrivá ilustra esta doctrina en la historia recien
 
 La exhortación al seglar es concreta: santificar el trabajo haciendo las cosas lo mejor posible por amor de Dios, porque el seglar no puede santificarse a base de largos rezos y tremendas penitencias; lo constante es hacer bien lo que se hace y eso para complacer a Dios (06).
 
+### Según *Way to Inner Peace* (WIW)
+
+WIW (cap. 33) sitúa la santificación del trabajo en la **caridad**, no en el cálculo del deber. El que trabaja para Dios no busca un premio extraordinario ni se presenta como mártir de su tarea; sabe que «everything that is done belongs to God» (WIW, cap. 33). Por eso el trabajo ofrecido no se cuenta como sacrificio: «Those who love the master never even think of sacrifice»; lo que se devuelve no es una dádiva, sino el pago de una deuda impagable (WIW, cap. 33). La gratuidad nace de reconocer esa deuda.
+
+La santificación no depende de la cantidad, sino de la **rectitud y alegría** con que se trabaja: «Honesty of intention, purity and sincerity of motives, the cheerfulness with which we address ourselves to our work counts more before God than the amount of work that we do» (WIW, cap. 33). El trabajo se vuelve así expresión de amor y no simple ejecución: «the moment the work becomes the expression of the great idea and the instrument of sympathy and affection, above all, when it takes on the character of a passion or an enthusiasm, it overlaps all mechanical bounds» (WIW, cap. 33). Sheen añade que la complacencia lo echa a perder: «The very moment we grow complacent about our work, our work spoils in our hands» (WIW, cap. 33).
+
+El modelo es el hijo que sirve por amor, no el asalariado que cumple órdenes. Y la tarea concreta —por pequeña que sea— es el lugar que Dios ha dado para santificarse: «We are all workers of this world and regardless of the lot in which we are cast, the duty is ever the same—to adorn it» (WIW, cap. 33).
+
 ## Distinciones importantes
 
 - **Trabajo y cruz**: el trabajo no es santo por el sufrimiento que causa, sino por la caridad con que se ofrece. El pecado añade fatiga; la gracia le da valor redentor.
@@ -64,3 +72,4 @@ La santificación del trabajo se apoya en la [[creación]] y en la [[encarnació
 - *Historia de la Iglesia*, P. Antonio Rivero L.C., cap. 7
 - *Así mueren los santos*, cap. 7
 - *Para Salvarte*, 06
+- WIW, *Way to Inner Peace* (Fulton J. Sheen, 1954): `24_for_those_who_work_for_god.md` («For Those Who Work for God», cap. 33).

@@ -2,13 +2,13 @@
 type: Concepto Teológico
 title: "Fariseísmo"
 description: "Vicio de la religión vuelta exterior, máscara de santidad y pecado contra el Espíritu Santo; antagonista de Cristo y raíz de la religión desecada."
-timestamp: 2026-11-23
+timestamp: 2026-12-15
 tags: ["moral", "espiritualidad", "cristología", "fariseísmo", "pecado"]
 ---
 # Fariseísmo
 
 > Área: Moral / Cristología
-> Última actualización: 2026-11-23
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -35,6 +35,14 @@ El Catecismo trata la hipocresía y la blasfemia contra el Espíritu entre los p
 ### SmTh — Summa Theologiae
 Santo Tomás analiza la blasfemia contra el Espíritu como pecado por certa malicia y la hipocresía como simulación de la virtud (*S. Th.* II-II, q. 14; q. 111); la justicia y la misericordia son virtudes-cardinales y no se excluyen.
 
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+Sheen ofrece una lectura psicológica del fariseísmo a partir del hijo mayor del hijo pródigo. La bondad de los «“good” people» es «narrow in their goodness, therefore, those who were not fundamentally good»: la estrechez, no la observancia rigurosa, es la nota del vicio. El hijo mayor «complained to the father that he had obeyed him but received no reward», y Sheen interpreta que «His good conduct evidently was not born of honest affections, but rather of self-interest»; la prueba es que «If he were interested in the goodness, he would have rejoiced in the reformation of his brother». El fariseísmo aparece así como celo retributivo: la virtud se practica para cobrar y el pecado ajeno se resiente porque priva al virtuoso de una superioridad.
+
+La forma religiosa queda descrita con precisión: «There are those who think of religion as made up of obediences and commandments, without ever entering into the joys of sonship with the Heavenly Father». Es la misma exterioridad que Castellani denuncia, pero vista desde la motivación: «it is not servile attentiveness to duty that wins God’s love». La queja «Have I kept my hands clean and have I cleansed my heart in vain?» delata la lógica del salario; por eso «If Christian people want feasts as their wages for virtue, it will not be God that pays them, but the devil». El remedio no es aflojar la observancia sino cambiar el motivo: reconocer al que vuelve como hermano para entrar en la «full possession» de la herencia del Padre.
+
+(WIW-U, cap. 10)
+
 ## Distinciones importantes
 
 - **Secta y vicio**: los fariseos como grupo pudieron ser sinceros; el fariseísmo es la corrupción interior de la religión, posible también dentro de la Iglesia (CyF, apéndice V: «¿entrará a reinar el fariseísmo en la Iglesia, como antaño en la Sinagoga?»).
@@ -53,3 +61,4 @@ Se opone a [[religión_viva]], [[misericordia]] y [[caridad]]; se relaciona con 
 
 - CyF, `00_portada.md`; `03_i_cristo_y_los_fariseos.md`; `04_ii_el_dulce_nazareno.md`; `07_v_la_sociologia_de_los_fariseos.md`; `09_vii_elenchus_contra_pharisaeos.md`; `19_apendice_v_el_retiro_de_la_iglesia.md`.
 - Catecismo de la Iglesia Católica, 2084, 2148. Santo Tomás, *S. Th.* II-II, q. 14 y q. 111.
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 10 («The Goody-Good People»).

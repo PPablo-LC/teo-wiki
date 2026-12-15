@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Mansedumbre
 tags: ["moral"]
 
-timestamp: 2026-06-11
+timestamp: 2026-12-13
 description: "La mansedumbre es una virtud especial, parte potencial de la templanza, que tiene por objeto moderar la pasión de la ira según la recta razón."
 ---
 # Mansedumbre
 
 > Área: Moral
-> Última actualización: 2026-06-11
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -17,7 +17,7 @@ La mansedumbre es una virtud especial, parte potencial de la templanza, que tien
 
 ## Desarrollo doctrinal
 
-La mansedumbre es una virtud profundamente cristiana, de la que Cristo mismo se puso por supremo modelo: «Aprended de mí, que soy manso y humilde de corazón» (Mt 11,29). Es uno de los frutos del Espíritu Santo (Gál 5,23) y corresponde a la segunda bienaventuranza: «Bienaventurados los mansos, porque ellos poseerán la tierra» (Mt 5,4).
+La mansedumbre es una virtud profundamente cristiana, de la que Cristo mismo se puso por supremo modelo: «Aprended de mí, que soy manso y humilde de corazón» (Mt 11,29). Es uno de los frutos del Espíritu Santo (Gál 5,23) y corresponde a la segunda bienaventuranza: «Dichosos los sufridos (mansos) porque heredarán la tierra» (Mt 5,4).
 
 Cristo es el modelo incomparable de mansedumbre: con sus apóstoles sufrió sus impertinencias e ignorancia; con los pecadores extremó su dulzura (Magdalena, adúltera, Zaqueo, samaritana); perdonó al buen ladrón y excusó a sus verdugos.
 
@@ -25,7 +25,7 @@ Cristo es el modelo incomparable de mansedumbre: con sus apóstoles sufrió sus 
 
 ### Según el Catecismo (CEC)
 
-La mansedumbre aparece en la lista de los frutos del Espíritu Santo (CEC §1832) y en las bienaventuranzas evangélicas (§1716). Es virtud recomendada por San Pablo: «Soportaos unos a otros en la caridad, en toda humildad, dulzura y paciencia» (Ef 4,2; §2219).
+La mansedumbre aparece en la lista de los frutos del Espíritu Santo (CEC §1832) y en las bienaventuranzas evangélicas (§1716). Es virtud recomendada por San Pablo, que pide soportarse unos a otros en la caridad, con toda humildad, dulzura y paciencia (Ef 4,2; §2219).
 
 ### Según el Vocabulario de Teología Bíblica (VocTeoBib)
 
@@ -57,6 +57,16 @@ A la mansedumbre se opone la ira desordenada o iracundia, vicio capital del que 
 [TPCr, Parte III, Libro II, Cap. II, n.460]
 
 
+### Según *Walk with God* (WALK)
+
+Sheen comienza por las bienaventuranzas del mundo, que son la contrafigura de la segunda del Sermón de la Montaña: «Blessed are the hard-boiled, for they never let life hurt them» o «Blessed are they who stand up for their rights and never take things lying down» [WALK, 54_blessed_are_the_meek.md]. Al oír «Bienaventurados los mansos» se tiende a entender debilidad, sumisión sin espina dorsal y disposición a que otros pasen por encima. El mismo que la predicó lo comprobó: acabó con los azotes en la espalda, la bofetada en el juicio y los clavos en la cruz, y respondió perdonando a sus verdugos.
+
+La palabra griega, *praotes*, descarta esa lectura: es «a gentleness which has its source in strength», la del gigante que lucha con un niño sin hacerle daño o la del rey que usa solo la fuerza necesaria. De ahí la fórmula del capítulo: «Meekness is disciplined strength, not cowardly weakness» [WALK, 54_blessed_are_the_meek.md]. Moisés, el más manso de los hombres, había sido antes violento: mató a un egipcio y rompió las tablas de la Ley. El manso no devuelve la injuria: «The meek man does not retaliate injuries, but rather forgives them», como Cristo en la cruz y como el mismo Señor que calló ante Pilato.
+
+Distingue con cuidado la mansedumbre natural de la cristiana. «Natural meekness may be no better than timidity or shyness or weakness of character»; la de la bienaventuranza es inspirada por Dios, fruto del Espíritu, y exige un gran dominio de sí. Es «a quiet strength which wins its way when violence fails», y por eso influye de hecho en los caracteres más rudos. Cita a Browning: «The meek man is the one who knows well what it is to have a giant's strength, but he also knows that it is tyrannous to use it as a giant». El manso recibe los dardos en el escudo de la fe y mira con amor a los que lo traicionan, como el Salvador miró a Pedro.
+
+La herencia de la tierra se entiende entonces en clave espiritual. Con Agustín pregunta: «Do you wish to possess the earth? Beware then lest you be possessed by it». El manso no tiene título civil sobre la tierra, pero sí un título espiritual, porque «having nothing, possess all things». La paradoja que cierra el capítulo es exacta: «We cannot take the whole earth in our hand, but we can wash our hands of the earth», y al no querer nada se posee todo, con tal de que el alma sea mansa y humilde de corazón.
+
 ## Distinciones importantes
 
 - **Mansedumbre vs. debilidad**: la mansedumbre no es debilidad de carácter; usa rectamente la ira cuando es necesaria
@@ -78,6 +88,8 @@ La mansedumbre se relaciona con la [[humildad]] (Cristo las une: «manso y humil
 [[humildad]], [[paciencia]], [[templanza]], [[ira]], [[don_de_temor]], [[don_de_piedad]], [[bienaventuranzas]], [[clemencia]]
 
 ## Referencias
+
+- WALK, *Walk with God* (Sheen), `54_blessed_are_the_meek.md` — «Blessed Are the Meek»
 
 - [CEC §1832, §1716]
 - [TPCr, Parte III, Libro II, Cap. II, n.460]

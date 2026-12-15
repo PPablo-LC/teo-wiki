@@ -4,13 +4,13 @@ title: Cultura
 aliases: ["culturas"]
 tags: ["doctrina_social"]
 
-timestamp: 2026-11-24
+timestamp: 2026-12-13
 description: "Todo aquello con lo que el hombre afina y desarrolla sus innumerables cualidades espirituales y corporales; procura someter el orbe terrestre con su conocimiento y trabajo."
 ---
 # Cultura
 
 > Área: Doctrina Social
-> Última actualización: 2026-11-24
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -40,13 +40,13 @@ GS 60-62: El derecho personal a la cultura, la educación para la cultura ínteg
 
 ### Según el Viaje Apostólico a España 2026 (L_XIV-ViajeEspaña-2026)
 
-En el Encuentro con el mundo de la cultura, el arte, la economía y el deporte (Movistar Arena, Madrid), León XIV propuso «tejer redes» entre las diversas esferas sociales y llamó a una «nueva síntesis entre fe, cultura y sociedad» [L_XIV-ViajeEspaña-2026, 05 — Encuentro con la cultura]. Afirmó: «La cultura es el ámbito donde el hombre despliega su creatividad y busca el sentido de la vida» [L_XIV-ViajeEspaña-2026, 05 — Encuentro con la cultura]. Subrayó que la Iglesia no teme a la cultura porque «todo lo humano es de Cristo» [L_XIV-ViajeEspaña-2026, 05 — Encuentro con la cultura].
+En el Encuentro con el mundo de la cultura, el arte, la economía y el deporte (Movistar Arena, Madrid), León XIV propuso «tejer redes» entre las diversas esferas sociales y llamó a una nueva síntesis entre fe, cultura y sociedad [L_XIV-ViajeEspaña-2026, 05 — Encuentro con la cultura]. Afirmó que la cultura es el ámbito donde el hombre despliega su creatividad y busca el sentido de la vida, y subrayó que la Iglesia no teme a la cultura porque todo lo humano es de Cristo [L_XIV-ViajeEspaña-2026, 05 — Encuentro con la cultura].
 
 ### Según Memoria e Identidad (MI)
 
-Juan Pablo II presenta la cultura como el elemento fundamental de la identidad nacional. «El hombre vive una vida verdaderamente humana gracias a la cultura. La cultura es un modo específico del existir y del ser del hombre. La cultura es aquello a través de lo cual el hombre, en cuanto hombre, se hace más hombre, "es" más» [MI, cap. 15, citando discurso a la UNESCO].
+Juan Pablo II presenta la cultura como el elemento fundamental de la identidad nacional. «El hombre vive una vida verdaderamente humana gracias a la cultura [...] La cultura es un modo específico del existir y del ser del hombre [...] La cultura es aquello a través de lo cual el hombre, en cuanto hombre, se hace más hombre, es más» [MI, cap. 15, citando discurso a la UNESCO].
 
-La cultura tiene su origen en el Génesis: «Someter la tierra significa descubrir y confirmar la verdad del propio ser humano. Dios ha confiado a este hombre, a su humanidad, todo el mundo visible como don y tarea a la vez; le ha asignado una misión concreta: realizar la verdad de sí mismo y del mundo» [MI, cap. 15].
+La cultura tiene su origen en el Génesis: «Someter la tierra significa descubrir y confirmar la verdad del propio ser humano [...] Dios ha confiado a este hombre, a su humanidad, todo el mundo visible como don y tarea a la vez; le ha asignado una misión concreta: realizar la verdad de sí mismo y del mundo» [MI, cap. 15].
 
 Cristo inició «una cultura totalmente nueva. Cultura significa cultivo. Cristo, con sus enseñanzas, con su vida, muerte y resurrección, ha vuelto a "cultivar" en cierto sentido este mundo creado por el Padre» [MI, cap. 11]. La cultura cristiana se ha «hecho presente de alguna manera en toda cultura de la humanidad» [MI, cap. 11].
 
@@ -56,55 +56,44 @@ Cristo inició «una cultura totalmente nueva. Cultura significa cultivo. Cristo
 
 La *Redemptor Hominis* sitúa la cultura en el contexto del progreso humano, advirtiendo que el desarrollo de la técnica y la civilización «exigen un desarrollo proporcional de la moral y de la ética», el cual «parece, por desgracia, haberse quedado atrás» [RH §15]. La pregunta fundamental es si el progreso «hace la vida del hombre sobre la tierra, en todos sus aspectos, 'más humana'» y si el hombre «se hace de veras mejor, es decir, más maduro espiritualmente, más consciente de la dignidad de su humanidad» [RH §15].
 
-La encíclica reconoce el valor de las diversas culturas como espacios de diálogo: la Iglesia se acerca a todas las culturas «con aquella estima, respeto y discernimiento que, desde los tiempos de los Apóstoles, distinguía la actitud misionera» [RH §12]. Al mismo tiempo, denuncia que una civilización con perfil puramente materialista «condena al hombre a tal esclavitud» [RH §16]. La verdadera cultura de los pueblos nace de las fuerzas más profundas del hombre, no de los instintos de dominio o interés [RH §16].
+La encíclica reconoce el valor de las diversas culturas como espacios de diálogo: la Iglesia se acerca a todas las culturas con aquella estima, respeto y discernimiento que, desde los tiempos de los Apóstoles, distinguía la actitud misionera [RH §12]. Al mismo tiempo, denuncia que una civilización con perfil puramente materialista «condena al hombre a tal esclavitud» [RH §16]. La verdadera cultura de los pueblos nace de las fuerzas más profundas del hombre, no de los instintos de dominio o interés [RH §16].
 
-Juan Pablo II afirma que la fe en Cristo revela al hombre su dignidad y el «sentido de su existencia» [RH §11]. Las religiones testimonian «la búsqueda de Dios y al mismo tiempo la búsqueda [...] del pleno sentido de la vida humana» [RH §11].
+Juan Pablo II afirma que la fe en Cristo revela al hombre su dignidad y el «sentido de su existencia» [RH §11]. Las religiones testimonian «la búsqueda de Dios y al mismo tiempo [...] el pleno sentido de la vida humana» [RH §11].
 
 ### Según Evangelization & Culture (EAC-19)
 
-**Civilización vs. cultura (Dietrich von Hildebrand).** En su conferencia «Technology & Its Dangers», von Hildebrand distingue dos tipos principales de actividad creadora del hombre: la civilización y la cultura. La civilización «abarca todas las contribuciones de la inteligencia del hombre para alcanzar fines prácticos más fácilmente, más rápidamente, más eficientemente», ya sea en la vivienda, la alimentación, el viaje o la organización de la vida comunitaria [EAC-19, 11_minds]. La cultura, por el contrario, «no apunta a alcanzar resultados prácticos más fácilmente, más rápida o más eficientemente. Es el resultado de una superabundancia espiritual del hombre. Dota a cada objeto de una nota espiritual, es decir, de belleza». Es algo superfluo desde el punto de vista de cualquier fin práctico, pero que «dota al objeto de una nueva significación, elevándolo por encima de su función práctica».
+**Civilización vs. cultura (Dietrich von Hildebrand).** En su conferencia «Technology & Its Dangers», von Hildebrand distingue dos tipos principales de actividad creadora del hombre: la civilización y la cultura. La civilización «embraces all the contributions of man's intelligence, in order to attain practical ends more easily, more quickly, more efficiently», ya sea en la vivienda, la alimentación, el viaje o la organización de la vida comunitaria [EAC-19, 11_minds]. La cultura, en cambio, «does not aim at attaining practical results more easily, more quickly, more efficiently. It is the result of a spiritual superabundance of man. It endows every object with a spiritual note, that is with beauty». Es algo superfluo desde el punto de vista de cualquier fin práctico, pero «it endows the object with a new significance, elevating it above its practical function».
 
-Von Hildebrand enumera las características que distinguen la cultura de la civilización: (1) la civilización tiene un carácter pragmático; «la cultura es esencialmente independiente de consideraciones utilitarias»; (2) «la civilización es artificial, reemplaza a la naturaleza. La cultura es congénita a la naturaleza: sigue el patrón de la *natura naturans*»; (3) la civilización conduce a una especialización siempre mayor; «la cultura, por el contrario, unifica; enlaza los niveles más bajos de la vida del hombre con los más altos, dirigiéndose a la persona entera»; (4) la civilización se rige por el principio de indispensabilidad respecto de un fin específico; «la cultura, por el contrario, se rige por la plenitud superabundante»; (5) la civilización procede inalterablemente, «la cultura, por el contrario, está gobernada por un misterioso ritmo de altibajos»; y (6) «la civilización tiene un carácter puramente racional; la cultura crece desde la misteriosa profundidad de la persona» [EAC-19, 11_minds]. Ambas están profundamente interconectadas: un cierto grado de civilización es necesario para el desarrollo de la cultura, «pero una sobre-énfasis de la civilización puede tener efectos desastrosos sobre la cultura».
+Von Hildebrand enumera seis rasgos que distinguen la cultura de la civilización: (1) «Civilization has a pragmatic character; culture is essentially independent of utilitarian considerations»; (2) «Civilization is artificial, it replaces nature. Culture is congenial to nature: it follows the pattern of the natura naturans»; (3) frente a la especialización creciente, «Culture, on the contrary, unifies; it links the lower levels of man's life with the higher, addressing itself to the entire person»; (4) frente al principio de indispensabilidad, «culture, on the contrary, is ruled by the superabundant plenitude»; (5) frente al proceso inalterable, «Culture, on the contrary, is governed by a mysterious rhythm of ups and downs»; y (6) «Civilization has a purely rational character; culture grows out of the mysterious depth of the person» [EAC-19, 11_minds]. Ambas están profundamente interconectadas: un cierto grado de civilización es necesario para el desarrollo de la cultura, «but an over-emphasis of civilization can have disastrous effects on culture».
 
-**Progreso tecnológico y declive cultural.** El progreso inmanente de la tecnología «va de la mano del terrible declive de la cultura. En muchos aspectos el mundo ha perdido su belleza y espiritualidad» [EAC-19, 11_minds]. La producción mecánica tornó el trabajo «incomparablemente más mecánico, aburrido y monótono» y los bienes producidos por máquinas, aunque «más exactos y perfectos desde el punto de vista de la utilidad», son «definitivamente inferiores desde un punto de vista cultural; llevan la marca de la mecanización y de la monótona uniformidad». Solo un hombre desprovisto de sentido artístico podría hablar de un progreso automático en el arte: «El Partenón es artísticamente un clímax que nunca ha sido superado»; comparada con Giotto, Piero della Francesca, Giorgione, Leonardo da Vinci o Miguel Ángel, el arte moderno no representa «en absoluto progreso, sino un enorme declive»; y «la música de Bach, Mozart, Beethoven se eleva incomparablemente sobre la de Stravinski o Shostakóvich». La conclusión es grave: «el triunfo de la tecnología ha mecanizado el mundo, privándolo de toda poesía». Von Hildebrand sitúa esta reflexión como barrera contra la [[tecnocracia_espiritual]]: es preciso distinguir los bienes sobre los que el hombre debe tener dominio —meros instrumentos— de aquellos —la amistad, el amor esponsal, la vida del espíritu— a los que el espíritu de la tecnología «nunca debe aplicarse», pues hacerlo es «una grave forma de despersonalización e instrumentalización de la persona», un fruto de la negación de la propia condición de criatura. Esta distinción profunda entre civilización y cultura se sintetiza en el artículo [[civilización_y_cultura]].
+**Progreso tecnológico y declive cultural.** El progreso inmanente de la tecnología «goes hand in hand with the terrific decline of culture. In many respects the world has lost its beauty and spirituality» [EAC-19, 11_minds]. La producción mecánica tornó el trabajo «incomparably more mechanical, boring and dull», y los bienes fabricados por máquinas, aunque «more exact and perfect from the point of view of utility», son «definitely inferior from a cultural point of view; they bear the mark of mechanization and dull uniformity». Solo un hombre desprovisto de sentido artístico podría hablar de un progreso automático en el arte: «The Parthenon is artistically a climax which has never been surpassed»; comparada con Giotto, Piero della Francesca, Giorgione, Leonardo da Vinci o Miguel Ángel, el arte moderno no representa progreso alguno, sino «an enormous decline»; y «the music of Bach, Mozart, Beethoven towers incomparably over Stravinski or Shostakovich». La conclusión es grave: «The triumph of technology has mechanized the world, deprived it of all poetry». Von Hildebrand sitúa esta reflexión como barrera contra la [[tecnocracia_espiritual]]: hay bienes que son meros instrumentos y otros —la amistad, el amor esponsal, la vida del espíritu— a los que el espíritu de la tecnología «never should be applied», pues hacerlo es «a grave form of depersonalization and instrumentalization of the person», fruto de la negación de la propia condición de criatura. Esta distinción profunda entre civilización y cultura se sintetiza en el artículo [[civilización_y_cultura]].
 
-**Platón, la escritura y el temor a la tecnología (Tom Hoopes).** Tom Hoopes recuerda que ya Platón alzó la alarma sobre una tecnología clave: la palabra escrita. En el *Fedro*, Sócrates transmite esta advertencia: «Este descubrimiento tuyo creará el olvido en las almas de los aprendices. No usarán sus memorias; confiarán en los caracteres escritos externos y no recordarán de sí mismos» [EAC-19, 22_peripheries]. Y de hecho ha sucedido: la palabra escrita se ha vuelto «una extensión del hombre», como dijo Marshall McLuhan, por lo que ya no podemos recitar la *Ilíada* ni la *Odisea* —«lo cual es una pérdida»—, pero también tenemos todavía la *Ilíada* y la *Odisea*: y «eso es un gran beneficio». Cada tecnología tiene su pérdida y su ganancia; la Iglesia, de la imprenta al radio y al internet, ha abrazado las tecnologías para dar al mundo «la alegría de escuchar la voz del Santo Padre».
+**Platón, la escritura y el temor a la tecnología (Tom Hoopes).** Tom Hoopes recuerda que ya Platón alzó la alarma sobre una tecnología clave: la palabra escrita. En el *Fedro*, Sócrates transmite la advertencia del rey: «This discovery of yours will create forgetfulness in the learners' souls. They will not use their memories; they will trust to the external written characters and not remember of themselves» [EAC-19, 22_peripheries]. Y de hecho ha sucedido: la palabra escrita se ha vuelto «an extension of man», como dijo Marshall McLuhan, por lo que ya no podemos recitar la *Ilíada* ni la *Odisea* —«which is a loss»—, pero también conservamos ambos poemas —«that is a great gain»—. Cada tecnología tiene su pérdida y su ganancia; la Iglesia, de la imprenta a la radio y al internet, ha abrazado las tecnologías para dar al mundo «the joy of listening to the voice of the Holy Father».
 
 ### Il senso di Dio e l'uomo moderno — Luigi Giussani (SDL)
 
-- **Parte seconda (archivo `07_parte_seconda_o_è_la_chiesa_che_ha_abbandonato_l_umanità.md`)** — «La fede diventa cultura»: «si la fe invierte cada inflexión de la vida humana, la fe deviene fuente de cultura y de una cultura nueva: de lo contrario no se encarna, y sería como si no comenzara la redención del presente histórico»; Juan Pablo II al MEIC: «una fe que no se haga cultura será una fe no plenamente acogida, no enteramente pensada, no fielmente vivida».
-- **Parte seconda** — definición de cultura: «conciencia crítica y sistemática de la experiencia humana en desarrollo»; la cultura es la respuesta del sujeto a la realidad que «lo problematiza» (responsabilidad); los valores que definen la personalidad «fluyen en el yo de la historia vivida a la que el yo mismo pertenece», por eso «el pueblo de Dios deviene un horizonte cultural nuevo para cada sujeto que le pertenezca» y «la educación a la fe es educación a una capacidad cultural».
+- **Parte seconda (archivo `07_parte_seconda_o_è_la_chiesa_che_ha_abbandonato_l_umanità.md`)** — «La fede diventa cultura»: si la fe invierte cada inflexión de la vida humana, deviene fuente de cultura y de una cultura nueva; de lo contrario no se encarna y sería como si no comenzara la redención del presente histórico. Cita a Juan Pablo II ante el MEIC: una fe que no se haga cultura será una fe no plenamente acogida, no enteramente pensada, no fielmente vivida.
+- **Parte seconda** — definición de cultura: conciencia crítica y sistemática de la experiencia humana en desarrollo; la cultura es la respuesta del sujeto a la realidad que lo problematiza (responsabilidad); los valores que definen la personalidad fluyen en el yo de la historia vivida a la que el yo mismo pertenece; por eso el pueblo de Dios deviene un horizonte cultural nuevo para cada sujeto que le pertenezca, y la educación a la fe es educación a una capacidad cultural.
 ### Según La convenienza umana della fede (CUDF)
 
-Giussani sitúa la cultura en el criterio de la gloria de Cristo: «La mayor división en la
-historia de la cultura humana y en el fenómeno de la socialidad humana es la producida
-por la fórmula “gloria de Cristo”. Todos los tipos de cultura y todos los tipos de
-socialidad se pueden reconducir a las mismas categorías, a las mismas premisas y a los
-mismos contenidos, pero una vida mirada y afrontada, una socialidad vivida por la gloria
-de Cristo, esto establece una posición que no tiene iguales, irreductible a cualquier
-otra» (03, 209; cfr. 00, 87).
+Giussani sitúa la cultura en el criterio de la gloria de Cristo: la mayor división en la historia de la cultura y de la socialidad humanas la produce esa fórmula, porque todos los tipos de cultura se pueden reconducir a las mismas categorías, premisas y contenidos, pero una vida mirada y afrontada, una socialidad vivida por la gloria de Cristo, establece una posición que no tiene iguales y es irreductible a cualquier otra (03, 209; cfr. 00, 87).
 
-**La vida dada para la gloria de Cristo.** «La vida nos ha sido dada para la gloria de
-Cristo. “Caminad, pues” —dice Pablo a los Colosenses (2, 9; 3, 15)— “en el Señor
-Jesucristo, como la habéis recibido, bien enraizados, edificados en él» (03, 211).
+**La vida dada para la gloria de Cristo.** La vida nos ha sido dada para la gloria de Cristo, y con Pablo a los Colosenses (2, 9; 3, 15) se puede decir que caminamos en el Señor Jesucristo tal como lo recibimos, bien enraizados y edificados en él (03, 211).
 
-**La fe como reconocimiento.** «Reconocer a Cristo es el contenido de la fe. La fe es
-reconocer esta gran Presencia que es la realidad de todo, el sentido de todo lo que
-hacemos. La fe es dada a algunos para que fluya sobre los demás. Por esto la fe en
-nosotros debe convertirse en un movimiento dentro de la sociedad» (03, 213).
+**La fe como reconocimiento.** Reconocer a Cristo es el contenido de la fe: reconocer esa gran Presencia que es la realidad de todo y el sentido de lo que hacemos. La fe se da a algunos para que fluya sobre los demás, y por eso en nosotros debe convertirse en un movimiento dentro de la sociedad (03, 213).
 
 ### Según Word on Fire (WOF)
 
 «Ser americano, ser católico» parte de que toda cultura es evangelicamente ambigua. La estadounidense lo es de modo especialmente denso, porque la formaron el racionalismo ilustrado y el protestantismo, ambos a la vez emparentados con el catolicismo y opuestos a la Iglesia. Barron distingue dos conceptos de libertad: la libertad como elección y autodeterminación —que tensa con la ley y la verdad objetiva, y que expresó el Tribunal Supremo en *Casey*— y la libertad «para la excelencia», la disciplinación del deseo que hace primero posible y luego fácil el bien, que requiere la ley y el bien en lugar de padecerlos. Pablo se presenta a la vez como liberado por Cristo y como «esclavo de Cristo Jesús»: la correlación entre libertad y verdad que la Biblia da por supuesta.
 
-Del lado positivo, la Declaración de Independencia afirma que los hombres son iguales y tienen derechos inalienables porque son «creados» y dotados por su «Creador»; sin esa referencia, como mostraron los totalitarismos del siglo XX, los derechos dejan de ser evidentes. La actitud justa es, pues, «afecto condicionado por la inteligencia crítica»: asimilar lo que se pueda y resistir lo que se deba, siendo católicos primero. Las homilías sobre Nehemías y sobre Ap 21,22 completan la visión: los muros que definen la identidad son condición de la misión —«buenas vallas hacen buenos vecinos»— y la religión no puede ser un compartimento privado, porque Dios no es un ser entre otros y la ciudad entera ha de ser lugar de culto.
+Del lado positivo, la Declaración de Independencia afirma que los hombres son iguales y tienen derechos inalienables porque son «creados» y dotados por su «Creador»; sin esa referencia, como mostraron los totalitarismos del siglo XX, los derechos dejan de ser evidentes. La actitud justa es, pues, un afecto condicionado por la inteligencia crítica: asimilar lo que se pueda y resistir lo que se deba, siendo católicos primero. Las homilías sobre Nehemías y sobre Ap 21,22 completan la visión: los muros que definen la identidad son condición de la misión —porque unas buenas vallas hacen buenos vecinos— y la religión no puede ser un compartimento privado, porque Dios no es un ser entre otros y la ciudad entera ha de ser lugar de culto.
 
 ### Según *Building a Culture of the Family* (BCF)
 
-Melina toma como punto de partida la convicción de Juan Pablo II de que «por la
-cultura el hombre se hace más hombre, existe más plenamente y tiene más ser».
-La cultura necesita una morada: un lugar «donde se nos acepta por lo que
-somos», unido al culto —«Where there is no temple there shall be no homes»
+Melina toma como punto de partida la convicción de Juan Pablo II de que por la
+cultura el hombre se hace más hombre, existe más plenamente y tiene más ser.
+La cultura necesita una morada: un lugar donde se nos acepta por lo que
+somos, unido al culto —«Where there is no temple there shall be no homes»
 (T. S. Eliot)—. Por eso «no hay cultura sin lenguaje ni lenguaje sin verdad»:
 la cultura de la familia se promueve donde se aprende el lenguaje auténtico del
 amor según la verdad del «principio» que Dios escribió en los corazones y en
@@ -121,9 +110,9 @@ civilización cristiana, sino de la cultura humana misma. Se ofrece, en efecto,
 razón natural y del cristianismo, pero sus iniciativas carecen de «fundamento
 antropológico y ético».
 
-El método propuesto es «una reflexión orgánica sobre el fundamento del plan de
-Dios sobre el matrimonio y la familia», en el que «la síntesis precede al
-análisis y lo guía». Frente al relativismo —resultado cultural de un uso
+El método propuesto es una reflexión orgánica sobre el fundamento del plan de
+Dios sobre el matrimonio y la familia, en el que la síntesis precede al
+análisis y lo guía. Frente al relativismo —resultado cultural de un uso
 incoherente y desordenado de las ciencias humanas que ha perdido la visión
 integral del ser humano—, la antropología teológica desde el misterio nupcial
 ofrece la vía para redescubrir la unidad originaria de la persona y las ciencias
@@ -133,8 +122,8 @@ de la verdad sobre el amor humano, necesario para promover una auténtica
 cultura de la familia. Según [[angelo_scola]], la unidad orgánica de diferencia
 sexual, amor y fecundidad se extiende por analogía desde la relación conyugal
 hasta todas las formas de amor y hasta la Trinidad; lo original de Wojtyla es
-«la circulación continua entre contenido teológico y experiencias humanas
-originarias».
+la circulación continua entre contenido teológico y experiencias humanas
+originarias.
 
 ### Según *Seeds of the Word* (SW)
 

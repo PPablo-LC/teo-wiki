@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Memoria
 tags: ["antropología"]
 
-timestamp: 2026-10-02
+timestamp: 2026-12-15
 description: "Potencia del alma humana que tiene la capacidad de retener y evocar experiencias pasadas."
 ---
 # Memoria
 
 > Área: Antropología
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -99,6 +99,20 @@ En la nota editorial se destaca que la transmisión del pensamiento de Giussani 
 
 Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/19_capitulo_15_darse_cuenta.md`, `20_capitulo_16_donde_esta.md`.
 
+### Según *Way to Inner Peace* (WIW)
+
+El capítulo 31 (`23_memory.md`) reivindica la memoria como factor educativo descuidado y como autobiografía infalible. «Memory is one of the most neglected factors in modern education»; a la vez, «what is memory but an infallible autobiography?»: al final de la vida la memoria ofrece la base del juicio (WIW, cap. 31).
+
+Sheen diagnostica también la huida del recuerdo. El recurso a los somníferos y al diván forma parte, con frecuencia, de la fuga ante la culpa no expiada: «What is driving people to sleeping tablets is to some extent driving them to psychoanalytical couches—they are in flight from what is distasteful and what cannot be blotted out—and most often it is unrequited guilt». El remedio no es olvidar, sino «consciously confronting our guilt and asking the pardon of God», y vivir rectamente para no tener que intentar olvidar (WIW, cap. 31).
+
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+El cap. 37 desplaza el acento desde la culpa a la educación: hay hoy «a conspiracy against the noble faculty of memory» por «poor educational theory and bad medical practice». La escuela ya no pide memorizar y enseña que «it is only important to know where to find it». Sheen responde con la analogía del dinero: «One knows that money is in the bank, but it does little good to know that, when you want to buy a paper». Aprender de memoria lo antiguo —«the soliloquies of Shakespeare, the great battles of history and the line of English Kings»— no era erudición muerta sino posesión interior; en cambio, «Pragmatism and Marxism ignore the memory of the human race». El dato que cita —que según Hutchins el 50 % de varones de Chicago serían «functionally illiterate»: leen sin entender— es una estadística de época y se recoge como tal.
+
+La raíz moral es la repudiación de la tradición: «Modern man is alienating himself from the past under the false assumption that nothing that was ever thought before or done before is worth preserving». Y la conclusión vuelve a la conciencia: «Since memory contains the material on which our conscience passes judgment, it follows that the best way to rid ourselves of bad memory is to cleanse consciences», de modo que «the record which was once a shame begins to be our glory». El recuerdo que duele puede ser «evidence of the mercy of God, Who shows us the wound, that we can call Him in as Physician of our souls».
+
+(WIW-U, cap. 37)
+
 ## Relaciones doctrinales
 
 [[entendimiento]], [[voluntad]], [[potencias_del_alma]], [[alma_espiritual]], [[noche_oscura]]
@@ -109,3 +123,4 @@ Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/19_capitulo_15_darse_cuenta
 - TPCr, II Parte, Cap. 5
 - San Juan de la Cruz, Subida del Monte Carmelo, Libro III
 - [UPC, caps. 14-16 y 19] Mt 12,33; Lc 2,19; Jn 1,35-39; 1 Cor 10,31
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 37.

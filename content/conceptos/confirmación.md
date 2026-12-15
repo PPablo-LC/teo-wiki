@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Confirmación
 tags: ["sacramental"]
 
-timestamp: 2026-10-28
+timestamp: 2026-12-13
 description: "La confirmación es el segundo sacramento de la vida cristiana, instituido por Nuestro Señor Jesucristo, que imprime el [[carácter_sacramental]]."
 ---
 # Confirmación
 
 > Área: Sacramental
-> Última actualización: 2026-10-28
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -138,6 +138,14 @@ PS presenta la confirmación como el sacramento que fortalece la gracia recibida
 
 **Benedicto XIV** (1742, D‑1458) — Constitución *Etsi pastoralis* para los italo-griegos. Estableció que los obispos latinos confirmen absolutamente, signando con crisma en la frente, a los niños u otros bautizados en sus diócesis por los presbíteros griegos, pues ni por sus predecesores ni por él había sido concedida a los presbíteros griegos de Italia e islas adyacentes la facultad de conferir la confirmación. Esta disposición confirma la reserva episcopal como ministro ordinario de la confirmación.
 
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen llega a la confirmación por el problema de la fuerza del laico en el mundo. El laico está en la frontera entre la fe y el mundo, y si se le deja solo es tan débil como los apóstoles: «nine of them away from the garden, and three in the garden sleeping». Por eso hace falta un sacramento de la fuerza. La secuencia que propone es la del crecimiento natural: «We must be born to that divine, supernatural life, and that is the sacrament of Baptism», y después «The sacrament inducting us into the higher supernatural life is the sacrament of Confirmation» [YLIWL, cap. 27]. Nacer da la vida; confirmarse da la ciudadanía y el uniforme: «we are drafted into God's spiritual Army into the lay priesthood of believers».
+
+El sacramento se modela en la doble unción de Cristo: la Encarnación lo hizo víctima capaz de sufrir, y el Espíritu recibido en el Jordán lo ordenó para la predicación. «The Holy Spirit prepared Him for combat and for preaching the Kingdom of God»; el mismo Espíritu bajó sobre los apóstoles en Pentecostés. De ahí los efectos: «This sacrament may be received only once, because it leaves an indelible mark upon the soul, as do the sacraments of Baptism and Holy Orders».
+
+La lección de Eliseo y las vasijas vacías le sirve para explicar la medida del don: no hay límite en el amor ni en el poder de Dios, pero «the spirit we receive depends upon our emptiness». El sacramento se recibe vaciándose de sí, y así la bofetada ritual recuerda que hay que estar dispuesto a sufrirlo todo por Cristo. La conclusión es la dimensión social: «Confirmation is the great social sacrament. It binds us to the world, our neighbor, and humanity», hasta el punto de obligar a amar al que parece imposible de amar. Sheen lo ilustra con su propio fracaso ante un leproso, al que primero tendió el crucifijo sin tocar la mano, y cierra con el fuego, que tiene luz y calor: «I have come to cast fire upon the earth, and what will I but that it be enkindled».
+
 ## Distinciones importantes
 
 - **Bautismo vs. confirmación**: bautismo da nacimiento, confirmación da mayoría de edad espiritual
@@ -175,6 +183,7 @@ PS presenta la confirmación como el sacramento que fortalece la gracia recibida
 
 ## Referencias
 
+- YLIWL, *Your Life Is Worth Living* (Sheen), cap. 27 — «Confirmation»
 - TPCr, Tercera Parte, Libro II, Cap. I
 - PS §13
 - Concilio de Florencia, decreto para los armenios

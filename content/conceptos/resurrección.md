@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Resurrección
 tags: ["escatología", "cristología"]
 
-timestamp: 2026-11-30
+timestamp: 2026-12-15
 description: "El misterio central de la fe cristiana: la vuelta a la vida de Jesucristo, verdadero Dios y verdadero hombre, al tercer día después de su muerte en cruz, con su mismo cuerpo glorificado."
 ---
 # Resurrección
 
 > Área: Escatología / Cristología
-> Última actualización: 2026-11-30
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -111,6 +111,22 @@ Levering señala el rendimiento teológico de esa insistencia: la resurrección 
 - **Engendra un hombre nuevo.** La resurrección, reconocida, «genera un tipo nuovo, una figura nuova di uomo»; no repite lo viejo, inaugura una experiencia (cap. 12).
 - **El Resucitado vuelve a la experiencia.** La fe de los apóstoles no se apoya en una idea: es «la percezione di una Presenza dentro il presente» (cap. 12).
 
+### Según *You* (YOU)
+
+La conferencia de Pascua de 1945 no argumenta la historicidad del sepulcro vacío: expone la resurrección como **victoria sobre el mal** y como clave del orden moral. Sheen parte de una confesión incómoda: si la segunda guerra mundial no hubiera estallado, le habría costado creer en Dios, porque el derrumbe de las naciones tras el colapso de la familia muestra que el universo es moral. Su fórmula es provocadora: el hombre moderno «is coming to God by way of the devil», pues el mal ha tomado tales proporciones que solo se explica por la infracción de una ley moral universal (YOU, cap. 18).
+
+De ahí la lectura de la Pascua: «We come to the glory of Easter Sunday through the evil of a Good Friday». El Calvario es un escándalo momentáneo; la Bondad puede usar el sufrimiento como condición para vencer el mal, porque el mal, que no pudo hacer nada peor que crucificar la Bondad, ya no puede vencer de verdad. Las apariciones confirman el sentido: el ángel pregunta a la mujer que busca un sepulcro por qué busca entre los muertos al que vive (Lc 24,5), y el Desconocido del camino explica que era necesario que el Cristo padeciera para entrar en su gloria (Lc 24,26) (YOU, cap. 18).
+
+La consecuencia práctica es una regla de esperanza: «all the darkness in the world cannot put out the light of a single candle». Ninguna espada puede matar la vida de un alma inmortal y ningún mal puede apagar definitivamente esa luz, de modo que no hay que perder la esperanza en ninguna persona ni en ninguna nación (YOU, cap. 18).
+
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+El cap. 58 refuerza la sección LCh con un argumento psicológico preciso: los discípulos «were not expecting a Resurrection and, therefore, did not imagine they saw something of which they were ardently hoping». María Magdalena —que una semana antes había visto resucitar a su hermano Lázaro— va el domingo «with spices to anoint a body—not to greet a Risen Saviour», y la pregunta de las mujeres es logística: «Who will roll us back the stone?». Su problema «was how they could get in; not whether the Saviour would get out». La regla que Sheen extrae es la que invalida la explicación alucinatoria: «Belief and expectancy are two factors that are absolutely essential for the production of psychological visions or imaginings, but both were lacking in the case of the disciples».
+
+El capítulo añade el caso de Frank Morison, escéptico que en *Who Moved the Stone* emprendió una «kind of detective story» sobre el robo del cuerpo y acabó en la fe: su ventura «never came to port, but foundered on the rocks, and landed him on an “unexpected shore”». Y da al acontecimiento una lectura antropológica propia: «The Resurrection is the only answer to the question of the breach that we all feel psychologically in ourselves between the body and the soul», frente a quienes sacrifican el cuerpo al alma o el alma al cuerpo. El Resucitado, además, «lifts Him out of history» y hace posible la comunión: «He became not an example to be copied, or a fact to be remembered, but a life to be lived and a communion to be shared».
+
+(WIW-U, cap. 58)
+
 ## Distinciones importantes
 
 - No es una reanimación (como la de Lázaro, que volvió a morir)
@@ -139,3 +155,4 @@ Levering señala el rendimiento teológico de esa insistencia: la resurrección 
 - LGR21, *Lenten Gospel Reflections 2021*, reflexiones 47–48 y estación XIV (`wiki/Resúmenes/Lenten Gospel Reflections/`)
 - LCh (Fulton J. Sheen, *Life of Christ*), caps. 54-57 (el sepulcro vacío, Magdalena, Emaús, las puertas cerradas y Tomás)
 - TBRB, *The Theology of Robert Barron* (Matthew Levering, 2023), cap. 3
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 58.

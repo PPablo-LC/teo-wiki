@@ -238,6 +238,14 @@ La fuente añade dos precisiones que completan el tratado clásico. La primera e
 - **La fe dice sobre la experiencia palabras más verdaderas.** La fe no se opone a la experiencia: le dice «parole sulla esperienza più vere» y es «l'aspetto più alto e profondo dell'esperienza» (cap. 2).
 - **El acto de fe.** «Riconoscere Cristo come presenza che ci costituisce, questo è l'atto di fede» (cap. 14).
 
+### Según *You* (YOU)
+
+Sheen no vuelve sobre la definición —ya expuesta en CJC— sino sobre los **frutos** de la fe, que ordena en cuatro. La fe perfecciona la razón, no la sustituye: «Faith is to your reason what a telescope is to your eye», porque abre campos de visión que antes estaban cerrados. Más aún: «Faith is an education», y por eso un niño que sabe que Dios lo hizo y que está hecho para Dios es más sabio que el profesor que explica un átomo sin saber de dónde viene ni a dónde va (YOU, cap. 8).
+
+La fe perfecciona también la libertad: «…the truth shall make you free» (Jn 8,32). La parábola de la isla lo ilustra: los niños derribaron los muros que los protegían y quedaron en el centro sin atreverse a jugar, por miedo al mar. En tercer lugar, la fe funda la igualdad: todos los hombres llevan la imagen de Dios y fueron comprados con su sangre, y cuando esto se olvida se los valora por lo que hacen y no por lo que son. Sheen aplica el argumento al racismo de su tiempo: la superioridad de Occidente no es racial sino cristiana (YOU, cap. 8).
+
+El cuarto fruto es la paz: la fe no explica por qué ocurren las tragedias —si lo hiciera, no habría mérito—, pero da fuerza para soportarlas. Su fórmula resume el conjunto: «Anything in life can be borne if there is someone you love» (YOU, cap. 8).
+
 ## Relaciones doctrinales
 
 Ver artículo principal: [[virtud_de_la_fe]]

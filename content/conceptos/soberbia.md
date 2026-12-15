@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Soberbia
 tags: ["moral"]
 
-timestamp: 2026-11-25
+timestamp: 2026-12-15
 description: "La soberbia es el apetito desordenado de la propia excelencia."
 ---
 # Soberbia
 
 > Área: Moral
-> Última actualización: 2026-11-25
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -110,6 +110,12 @@ Fernanda Psihas descubre en la misión que los rechazos hieren el orgullo y lo p
 Sheen define la soberbia como «an inordinate love of one's own excellence, either of body or mind, or the unlawful pleasure we derive from thinking we have no superiors» (CJC, `30_pride.md`) y despliega un catálogo de formas que precisa el del artículo: ateísmo, vanidad intelectual, superficialidad —juzgar por la ropa, el acento o la cuenta bancaria—, esnobismo, vanagloria, presunción y susceptibilidad exagerada, que impide mejorar porque no soporta oír las propias faltas. Su gravedad se mide en la Cruz: la soberbia hizo caer a Satanás y al hombre, y solo podía curarse con la humillación de quien se humilló «even to the death of the cross».
 
 La aportación más original es la tesis de que «humility is truth» (CJC, `30_pride.md`): no es subestimar los dones ni exagerarlos, sino reconocerlos como recibidos, de modo que la humildad es dependencia de Dios y la soberbia independencia de Él. De ahí la paradoja del apostolado: «the less we think we are, the more good we do», ilustrada con la pajita —no succionamos, creamos un vacío y la presión atmosférica empuja el líquido—: así el alma que se vacía de sí deja sitio a la gracia. Y la soberbia intelectual tiene su retrato en los letrados que se burlan del Crucificado: la intelligentsia no son «the educated, but those who have been educated beyond their intelligence» (CJC, `32_a_word_to_the_intelligentsia.md`), cuyo lenguaje es el de la burla, pues «Mockery is the greeting of hell».
+
+### Según *Way to Inner Peace* (WIW)
+
+El capítulo 1 (`02_way_to_inner_peace.md`) presenta el egoísmo como enemigo de la paz interior. Sheen resume la humildad en cinco consignas prácticas: «Never brag; never talk about yourself; never rush to first seats at table or in a theatre; never use people for your own advantage; never lord it over others as if you were better than they». La raíz es el olvido de la grandeza de Dios: «Pride is the child of ignorance, humility the offspring of knowledge» (WIW, cap. 1).
+
+El soberbio se hace una medida falsa de sí mismo. «A proud man thinks himself better than he is, and when criticized always believes his neighbor is jealous or has a grudge against him»; el humilde, en cambio, «knows himself as he really is, for he judges himself as he judges time, by a standard outside himself, namely, God and His Moral Law». Por eso el orgullo no solo daña la relación con los demás: encierra en una independencia ilusoria, pues todo lo recibido es don. Citando a Pablo, Sheen pregunta: «What have you that you have not received? If so, then why glory as if you had not received» (WIW, cap. 1).
 
 ## Distinciones importantes
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Humildad
 tags: ["moral", "ascética"]
 
-timestamp: 2026-11-25
+timestamp: 2026-12-15
 description: "La humildad es la virtud fundamental que cohibe el apetito desordenado de excelencia; hacerse como niños ante la realidad y ante el Misterio según Giussani."
 ---
 # Humildad
 
 > Área: Moral / Ascética
-> Última actualización: 2026-11-25
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -256,6 +256,20 @@ Sheen enmarca todo esto en un diagnóstico cultural: la tendencia moderna a la a
 
 Para Schadt, la humildad es «el fundamento de todas las virtudes» y casi sinónimo de magnanimidad (cap. 6). Su argumento literario: Tolkien no eligió a Aragorn, a Legolas ni a Faramir para llevar el Anillo porque, siendo valientes, les faltaba la humildad; quien cree poder manejar el poder de Dios por sí mismo es como Boromir, que acaba consumido por él. La humildad se obtiene abrazando humillaciones, que suelen llegar precisamente en la vida familiar: «la iglesia doméstica no es refugio frente a las humillaciones, sino lugar de purificación por ellas» (cap. 6). Y su paradoja culminante es José: el padre más oculto, del que no se conserva una palabra, es hoy quizá el padre más conocido de la historia.
 
+### Según *Way to Inner Peace* (WIW)
+
+Donde FTH subraya que la humildad es verdad, WIW (cap. 19) insiste en su condición **receptiva**: la raíz del aprendizaje no es el método sino la disposición a dejarse enseñar. «The child is humble before a fact; he loses himself in admiration of it», mientras el adulto se pregunta qué partido puede sacar de lo que ve. De ahí la tesis: «The willingness to learn, to change, to grow is a quality of self-forgetfulness, of real humility» (WIW, cap. 19).
+
+El obstáculo mayor no es la ignorancia sino la **competencia**: «The capacity for wonder is killed in many universities», donde el interés se desplaza de la cosa conocida al puesto que se ocupa en la clase. Sheen opone a ese ambiente el ejemplo del único maestro plenamente humilde: «The world has never known a humbler teacher than the Word of God Himself, who taught in simple parables and homely examples» (WIW, cap. 19). La humildad queda así unida a la transmisión de la verdad: solo la mente que se inclina ante lo que enseña puede pasarlo a otras mentes.
+
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+El cap. 55 define la humildad por negaciones antes de definirla por afirmación. No es pasividad ni auto-desprecio: «Humility does not mean letting other people walk over you; humility is not passivity, submissiveness, nor underestimation of oneself». Tampoco es falsa modestia: el hombre de seis pies y tres pulgadas elogiado por su estatura no es humilde cuando dice «I am really only four feet four», ni la cantante excelente cuando dice «I can’t sing a note». La definición positiva es sobria y tomista en su forma: «Humility is truth about ourselves; it is a virtue by which one does not esteem himself to be more than he really is», evitando «an inordinate love of one’s own excellence, and an inordinate pleasure in seeing others inferior to self». Su operación central es distinguir el yo imaginario del real: «we must never mistake the imaginary self for the *real self*». La cantante humilde reconoce el don de su voz y lo agradece, pero también «her limitations»: porque canta bien no es necesariamente buena acróbata, y «Humility holds her soul back lest she attempt the impossible».
+
+Sheen distingue además dos lados: el positivo, «living up to one’s capacities and abilities», y el negativo, que impide pasarse de la propia medida —«morticians will not be comedians at funerals, theologians will not be scientists, and scientists will not be theologians». La humildad «moderates our appetite for perfection, but it does not destroy it». Y cierra con el criterio teologal: «No man is humble who does not believe in God», porque el hombre humilde «accepts praise to return it to God», en las palabras de María: *Fecit mihi magna, qui potens est, et sanctum nomen ejus*.
+
+(WIW-U, cap. 55)
+
 ## Distinciones importantes
 
 - **Humildad vs. magnanimidad**: no son opuestas sino complementarias; una inclina hacia abajo (conteniendo el apetito desordenado), la otra hacia arriba (empujando a empresas grandes por Dios)
@@ -304,3 +318,5 @@ La humildad se opone directamente a la [[soberbia]], primer pecado capital. Es r
 - [EAC-20, 23_soul.md (Gadberry), 11_minds.md (Scully)]
 - [SJC, podcast «San José de Cupertino», Augustine Institute, 2026]
 - Tomás de Kempis, *La imitación de Cristo*, I, 2, 7; II, 2; III, 8, 40, 58 (ImC)
+- WIW, *Way to Inner Peace* (Fulton J. Sheen, 1954): `14_pride_and_humility.md` («Pride and Humility», cap. 19).
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 55.

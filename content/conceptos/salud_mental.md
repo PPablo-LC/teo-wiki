@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Salud mental
 tags: ["moral"]
 
-timestamp: 2026-11-15
+timestamp: 2026-12-15
 description: "La salud mental designa el estado de bienestar emocional, psicológico y social que permite a la persona desarrollar sus capacidades, afrontar las tensiones normales de la vida."
 ---
 # Salud mental
 
 > Área: Moral
-> Última actualización: 2026-11-15
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -44,6 +44,12 @@ La Guía del Dicasterio para el Servicio del Desarrollo Humano Integral (2026) n
 **Cristo, modelo de la presencia que sana.** El fundamento teológico de esa mirada es la compasión de Cristo: «si él curaba a alguien, prefería acercarse», con compasión y amor tierno (*Dilexit Nos*, 36). Las relaciones se convierten en cauces de sanación «precisamente cuando son constantes, humildes y acogedoras», y la tarea pastoral consiste en crear espacios relacionales donde «la vulnerabilidad es recibida con ternura, las heridas son honradas en lugar de ser ocultadas y una presencia fiel responde al abandono».
 
 **Consecuencia para el acompañamiento.** De ahí se sigue un criterio práctico que afecta a todo el artículo: la salud mental no se promueve solo con recursos técnicos ni con la sola vida interior, sino con espacios de vínculo. La atención pastoral «reconoce en cada persona la capacidad para acompañar y dejarse acompañar» y promueve entornos donde «la dignidad se afirme a través de vínculos de solidaridad, paciencia y un sentido de pertenencia compartido». Las conclusiones de la Guía lo resumen: el cuidado de la salud mental «radica en las relaciones interpersonales, en la confianza reconstruida y en las comunidades que preservan, integran y protegen la dignidad humana», y la salud mental es «una expresión esencial de nuestra humanidad común», no «una preocupación secundaria».
+
+### Según *Way to Inner Peace* (WIW)
+
+El capítulo 32 (`23_memory.md`) presenta la salud mental y moral como un proceso que va del pensamiento a la emoción y al acto. Sheen advierte que «unless we have a clear idea of what it is to be normal, we shall never know when we have departed from the standard of mental and moral health», y describe la secuencia: «Every single human movement passes through three stages. First, there is a thought. Next, an emotional response. Finally, an act» (WIW, cap. 32).
+
+De ahí la importancia de vigilar las ideas: «we act on our beliefs, and if our ideas are wrong, so will our actions be». No se trata de reprimir las emociones ni de expresarlas en el mal, sino de reorientarlas: «We can express the emotional energy the idea has given us, but in the opposite direction, so that it becomes a force of good», porque «Evil thoughts are best destroyed by good thoughts that crowd them, evil loves by stronger loves of the good» (WIW, cap. 32). La salud psíquica aparece así unida a la verdad y a la dirección moral de la libertad.
 
 ## Relaciones doctrinales
 

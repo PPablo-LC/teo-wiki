@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Guerra
 tags: ["moral"]
 
-timestamp: 2026-09-12
+timestamp: 2026-12-15
 description: "La guerra es un conflicto armado entre comunidades políticas. No toda guerra es pecado: la guerra justa requiere tres condiciones: autoridad legítima del príncipe, causa justa y recta intención."
 ---
 # Guerra
 
 > Área: Moral
-> Última actualización: 2026-09-12
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -61,6 +61,14 @@ Barron ofrece una reflexión teologalmente profunda sobre la guerra y la violenc
 
 Este tratamiento de la guerra en 2 Samuel ofrece una vía católica para pensar la just-war theory con un fuerte énfasis en la evitación de la violencia cuando es posible, y en la redención del agresor a través del amor y el perdón.
 
+### Según *Way to Inner Peace* (WIW)
+
+WIW (cap. 18) no empieza por las condiciones de la guerra justa, sino por su **raíz moral**. Sheen distingue dos males, el pecado y el sufrimiento, y subordina el segundo al primero: «Sin is moral, suffering is physical, and the latter is a result of the former» (WIW, cap. 18). La imagen es la de la rueda grande agrietada que desordena las pequeñas: cuando falla el orden moral, se desordenan la sociedad y la política.
+
+De ahí su tesis: «Wars are consequences of a moral rebellion», y «War is the final logic of self-will» (WIW, cap. 18). La guerra mundial es un océano formado por millones de guerras interiores: «Every world war is a turbulent ocean made up of the confluent streams of millions of little wars inside the minds and hearts of unhappy people» (WIW, cap. 18). Por eso no basta cambiar primero la política o la economía: «It is not our politics and our economics which have to be changed first; it is man. It is the wars within that have to be stopped. The remaking of the world is the remaking of man» (WIW, cap. 18).
+
+Sheen añade un diagnóstico histórico. Nietzsche, tras proclamar la muerte de Dios, anunció un siglo de guerras; y cuando la política se convierte en el interés principal, la guerra se vuelve la consecuencia principal (WIW, cap. 18). Los datos de Sorokin —227 años de paz frente a 3.130 de guerra entre 1496 a.C. y 1861 d.C., y 8.000 tratados de paz con una duración media de dos años— desmienten la fe ilustrada en el progreso indefinido (WIW, cap. 18). La conclusión no es pesimista, sino penitencial: hay una tendencia al mal que, sin moral ni gracia, «will devolve more rapidly than it will evolve» (WIW, cap. 18).
+
 ## Distinciones importantes
 
 - **Guerra justa vs. guerra injusta:** La primera tiene autoridad, causa y intención rectas; la segunda carece de alguna de estas condiciones.
@@ -78,3 +86,4 @@ Se relaciona con la [[paz_cristiana]] (fin de toda guerra justa), con la [[justi
 ## Referencias
 
 - [SmTh II-II q.40 a.1-4]
+- WIW, *Way to Inner Peace* (Fulton J. Sheen, 1954): `13_wars_and_rumors_of_wars.md` («Wars and Rumors of Wars», cap. 18).

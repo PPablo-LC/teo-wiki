@@ -37,6 +37,12 @@ Su justificación psicológica es característica: el Rosario es «la mejor tera
 
 > «El Rosario invita a nuestros dedos, a nuestros labios y a nuestro corazón a una vasta sinfonía de oración, y por eso es la mejor oración jamás compuesta» (IFT, cap. II).
 
+### Según *You* (YOU)
+
+En la conferencia sobre la maternidad de María, Sheen presenta el rosario como el medio por el que la Virgen cumple su oficio de llevar a Cristo a los hombres, y formula tres promesas para quien lo rece: no se perderá el alma de quien lo rece cada día y coopere con la gracia; la familia será bendecida en paz y en guerra si se reza todas las noches en familia; y quien quiera llevar un alma a la fe y la caridad le enseñe a rezar el rosario, porque «he will either stop saying the Rosary or will receive the gift of Faith» (YOU, cap. 14).
+
+El fin que le asigna no es la devoción en sí misma, sino el encuentro: el rosario lleva a Dios, y María, dice con una expresión de Francis Thompson, es «treacherous» en el sentido de que nos entregará en las manos de su Hijo. La imagen completa la idea que recorre el capítulo: como la Virgen llevó a Cristo a Isabel y a Caná, así lo lleva a quien reza con ella (YOU, cap. 14).
+
 ## Distinciones importantes
 
 - El rosario es oración vocal pero debe ir acompañada de meditación de los misterios

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Orgullo
 tags: ["moral", "ascética"]
 
-timestamp: 2026-11-25
+timestamp: 2026-12-14
 description: "El orgullo es el apetito desordenado de la propia excelencia, por el cual el hombre se atribuye a sí mismo lo que es de Dios, o se considera superior a lo que realmente es."
 ---
 # Orgullo
 
 > Área: Moral / Ascética
-> Última actualización: 2026-11-25
+> Última actualización: 2026-12-14
 
 ## Definición
 
@@ -45,6 +45,12 @@ Sheen recoge además la sentencia clásica que el artículo ya enuncia —«Prid
 
 Su aportación más polémica es de orden psicológico-pastoral: nada ha contribuido tanto al egotismo «as the assumption that an "inferiority complex" is always wrong». Si no afirmarse fuera siempre señal de enfermedad, «entonces el orgullo satánico estaría en el trono». En el capítulo 10 lo formula como diagnóstico: quien es voluntarioso no tiene complejo de inferioridad, sino **complejo de superioridad**; sus sentimientos heridos pueden parecer inferioridad, pero no se sentiría herido sin un orgullo que trataría como Pilato a quien no lo halague [FTH, 11_10_mental_cases_are_increasing.md].
 
+### Según *Way to Inner Peace* (WIW)
+
+WIW (cap. 19) añade al retrato de FTH una distinción histórica: el orgullo intelectual cambia de forma según la época. En tiempos que premiaban el saber, el orgulloso fingía una ciencia que no tenía; hoy, cuando el saber no da fama, «the commoner form of intellectual pride is negative» (WIW, cap. 19). El cínico no se exalta: rebaja al otros, y así logra lo mismo. «The proud man does not exalt himself; he tears the others down and thus accomplishes the same goal in the end—that of finding himself raised high above his fellows», y el ignorante que se jacta de su ignorancia «tries to establish himself as the superior of all those who know more than he» (WIW, cap. 19).
+
+Las dos imágenes finales del capítulo describen el daño: el orgullo es «a watchdog of the mind, which keeps out wisdom and the joy of life», y puede reducir «the whole vast universe to the compass of a single ego, self-contained, unwilling to expand» (WIW, cap. 19). No es solo un vicio moral: es una pérdida de mundo.
+
 ## Distinciones importantes
 
 - Orgullo espiritual (el más peligroso, bajo apariencia de virtud) vs. orgullo mundano.
@@ -63,3 +69,4 @@ Se relaciona con [[soberbia]], [[humildad]], [[pecado_capital]], [[vanidad]], [[
 
 - [CEC §2540, §391-395, §2090-2092]
 - [TPCr, Tercera Parte, Libro I, Cap. 1]
+- WIW, *Way to Inner Peace* (Fulton J. Sheen, 1954): `14_pride_and_humility.md` («Pride and Humility», cap. 19).

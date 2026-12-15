@@ -37,6 +37,14 @@ El hombre es por naturaleza y por vocación un ser religioso: «Viniendo de Dios
 
 Barron y Trent Horn usan el deseo de Dios para responder a Ludwig Feuerbach. El deseo humano de plenitud no prueba que Dios sea una proyección, sino que la criatura está orientada a su Creador. La guía desarrolla el [[argumento_del_deseo]] con Kreeft y Tacelli y cita a San Agustín: el corazón inquieto apunta a un bien capaz de colmarlo. El deseo se vuelve así un indicio antropológico que converge con los argumentos racionales de la existencia de Dios [TMO, 01, lín. 67-108].
 
+### Según *You* (YOU)
+
+Sheen formula el deseo de Dios como una **doble búsqueda**: «Every human heart in the world without exception is on the quest of God». No todos lo saben, pero es tan natural para el alma querer a Dios como para el cuerpo querer comida; era natural que el pródigo tuviera hambre y antinatural que viviera de algarrobas. Y a la búsqueda del hombre corresponde la de Dios, «not because He needs us, but because we need Him» (YOU, cap. 16).
+
+Las dos direcciones se revelan en dos palabras bíblicas: el «I thirst» de Cristo en la cruz (Jn 19,28), que no era solo sed física, sino sed de almas, y la pregunta de María al encontrar al Niño en el Templo (Lc 2,48). Si ambos se buscan, ¿por qué no se encuentran? Porque el hombre es libre y puede esconderse, como Adán; el pecado crea la distancia, y Dios llama pero no fuerza. Y porque el hombre abandona la búsqueda demasiado pronto: a Dios se le encuentra «on the third day», que en el lenguaje del Señor es el día de la perfección (YOU, cap. 16).
+
+De ahí su regla pastoral: suponer siempre que todos quieren a Dios y que Dios ama a todos, incluso al que combate a la Iglesia, que odia solo lo que cree que es la Iglesia, y al que perdió la fe, que la añora de modo oblicuo (YOU, cap. 16).
+
 ## Distinciones importantes
 
 - **Deseo natural vs. búsqueda sobrenatural**: el deseo de Dios es natural al hombre, pero su cumplimiento pleno requiere la gracia y la revelación divina.

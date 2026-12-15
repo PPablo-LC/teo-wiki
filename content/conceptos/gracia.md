@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Gracia
 tags: ["dogmática"]
 
-timestamp: 2026-11-02
+timestamp: 2026-12-13
 description: "Don gratuito que Dios nos da para responder a su llamada: llegar a ser hijos de Dios, partícipes de la naturaleza divina y de la vida eterna; el creer mismo es ya obra de la gracia."
 ---
 
 # Gracia
 
 > Área: Dogmática
-> Última actualización: 2026-11-02
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -229,6 +229,16 @@ En el camino espiritual, la gracia es lo que permite reconocerse pecador sin des
 - **La gracia es la genialidad del artista.** «Il quadro di Dio è il mondo; la grazia è la genialità, è la forza con cui Dio conduce a compimento il suo disegno» (cap. 18).
 - **«Con la grazia operante del disegno di Dio».** El trabajo «riempie lo spazio tra la resurrezione di Cristo e la resurrezione finale»: la gracia opera en las acciones concretas (cap. 18).
 
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen expone la gracia con la imagen de los renacuajos: uno se niega a sacar la cabeza porque «There's only what we know, just water». Contra ese naturalismo cerrado, «Grace is not the name of a girl»: viene de *gratis*, y «Since it is free, we cannot merit it in the strict sense» [YLIWL, 31_cap_24.md]. La comparación que ordena el capítulo es la casa de tres pisos: la bodega de los sentidos —lo que Sorokin llama cultura sensorial—, el piso de la razón, la ciencia y el arte, y el piso de la gracia, con «a higher intellect, stronger will, new powers, new loves». La tragedia no es lo que el hombre sufre sino lo que se pierde: «The tragedy of life is not so much what people suffer; it's what they miss».
+
+Define lo sobrenatural con dos ficciones: unas flores que caminan y un perro que razona. Es sobrenatural lo que excede la naturaleza, las fuerzas y las necesidades de la criatura; aplicado al hombre, es que la vida de Dios entre en él, de modo que la razón reciba otra luz y la voluntad otras fuerzas. «As the life of the body is the soul, so the life of the soul is grace, or the partaking of the divine life». El signo de que esa vida ha llegado es el cambio de dirección: Pablo persiguiendo, el pecador pecando, el agnóstico dudando, hasta que «some superior power intervenes».
+
+Sus efectos se reparten entre el entendimiento y la voluntad. En el entendimiento la gracia es luz: la fe respecto de la razón es como el telescopio respecto del ojo, y «It does not destroy the eye, it perfects it»; da una certeza que ningún argumento destruye. En la voluntad da fuerza contra la esclavitud del vicio, con una ley ascética precisa —«we can never drive out a vice; we can only crowd it out»— y la imagen militar «Grace has its D-day». La medida de la santidad queda así formulada: «a saint is one who is as available to God as a pencil is to my hand». El resumen del capítulo es el resumen de todo el tratado: «It changes you from a creature into a child of God, and most of all it enables you to call God, Father».
+
+El capítulo 25 distingue gracia actual y habitual con dos historias, la del inglés de París que rechaza la gracia tras pasar la noche en Montmartre —«I would, thou wouldst not»— y la de la actriz de Soho que entra en el confesionario y acaba monja. «Grace divides the world into two kinds of humanity: the once born, and the twice born»; las gracias actuales no son privilegio cristiano, pues «We receive millions of these graces called actual graces» y las recibe también el que no cree. La gracia habitual, en cambio, crea una semejanza permanente, y se comunica por los sacramentos.
+
 ## Distinciones importantes
 
 - Gracia santificante (habitual) vs. gracias actuales
@@ -253,6 +263,8 @@ En el camino espiritual, la gracia es lo que permite reconocerse pecador sin des
 ## Ver también
 
 ## Referencias
+
+- YLIWL, *Your Life Is Worth Living* (Sheen), caps. 24-25 — «Sanctifying Grace», «Grace and the Sacraments»
 
 - CEC §1996-2026
 - TPCr, Parte II, Cap. 1

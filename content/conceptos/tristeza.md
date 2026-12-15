@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Tristeza
 tags: ["moral", "ascética"]
 
-timestamp: 2026-11-25
+timestamp: 2026-12-15
 description: "La tristeza espiritual —y particularmente la [[acedia]]— es una aflicción del alma que nace de la percepción del mal presente o de la ausencia del bien, especialmente del bien espiritual."
 ---
 # Tristeza
 
 > Área: Moral / Ascética
-> Última actualización: 2026-11-25
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -87,6 +87,12 @@ El remedio que propone es el de Sant 5,13: «If you are suffering, pray!», porq
 La distinción decisiva del capítulo es esta: «It is one thing to discover one's nothingness, and to rest there—that is sadness. It is quite another thing to discover that one is nothing, and from there to make use of the Divine Energies—that is joy». La mediocridad, en ese marco, es «a sin against ourselves, a kind of sacrilege», y el *ennui* no es sino la reacción de posibilidades grandes sin desarrollar ante una vida trivial. Pasar de la tristeza al gozo exige «a birth, a moment of travail and labor», y los grandes gozos se hallan «in the recesses of a contrite, broken heart».
 
 En el capítulo 9 añade la tesis más rotunda, apoyada en Mt 6,16: «Sadness is atheistic; it is not Christian», porque muestra falta de fe y roba la esperanza [FTH, 10_9_moods.md]. Y precisa que el mal humor no viene del tiempo ni de las circunstancias —«The fault…is not in our stars, but in ourselves»—, sino del estado del alma; su remedio son la buena conciencia y el gozo del bien ajeno.
+
+### Según *Way to Inner Peace* (WIW)
+
+El capítulo 13 (`10_our_moods.md`) permite precisar la tristeza que Sheen llama melancolía moderna. No es el remordimiento que implica conciencia: «melancholy, unlike remorse, is devoid of conscious ethical considerations; it is an emptiness that comes from having spent too riotously the honeyed pleasures of the body; it is a horrifying sense of barren activity, romantic nothingness, and the futility of life itself» (WIW, cap. 13).
+
+El melancólico busca salir de ese vacío por excitantes y experiencias que lo devuelven a sí mismo: «The self is confronted with self». La salida no está en huir hacia dentro, porque «peace cannot come from within, for that is the source of all the trouble», sino en buscar fuera de sí la paz que el propio yo no puede dar. Esa salida de la tristeza se abre cuando el hombre reconoce su vacío y se vuelve a Dios (WIW, cap. 13).
 
 ## Distinciones importantes
 

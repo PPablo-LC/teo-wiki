@@ -6,11 +6,11 @@ tags:
   - antropología_cristiana
   - espiritualidad
   - sentido_religioso
-timestamp: 2026-10-11
+timestamp: 2026-12-15
 ---
 
 > Área: Antropología cristiana / Espiritualidad / Sentido religioso
-> Última actualización: 2026-10-11
+> Última actualización: 2026-12-15
 
 # Melancolía
 
@@ -55,6 +55,12 @@ reconocida y llevada al Tú es camino de comunión y de paz
 - Promesa y Presencia; el «tu» al Misterio inaugura el caminar (11).
 - La oración como primer modo de reconocer a Dios; la paz como fruto moral
   de la melancolía compartida (11).
+
+### Según *Way to Inner Peace* (WIW)
+
+El capítulo 13 (`10_our_moods.md`) distingue la melancolía del remordimiento. La melancolía es «a strictly modern phenomenon, made by the wings of the soul beating against the bars of the cage of time»; a diferencia del remordimiento, «melancholy, unlike remorse, is devoid of conscious ethical considerations; it is an emptiness that comes from having spent too riotously the honeyed pleasures of the body; it is a horrifying sense of barren activity, romantic nothingness, and the futility of life itself» (WIW, cap. 13).
+
+El melancólico intenta huir de sí mismo por los excitantes y rebota contra sí: «The self is confronted with self». Sheen describe el círculo de esa huida y el camino de salida: «peace cannot come from within, for that is the source of all the trouble», y por eso «the melancholic mind looks outside self for help and deliverance». Sartre y Kierkegaard encarnan las dos salidas de ese drama: la desesperación y el grito de luz. La melancolía puede convertirse así en puerta hacia Dios (WIW, cap. 13).
 
 ## Distinciones importantes
 

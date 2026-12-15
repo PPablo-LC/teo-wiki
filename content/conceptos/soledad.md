@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Soledad
 tags: ["ascética", "mística"]
 
-timestamp: 2026-11-25
+timestamp: 2026-12-15
 description: "La soledad es la condición de quien permanece apartado de la compañía humana; lugar de la pregunta por el sentido y apertura al Tú absoluto según Giussani."
 ---
 
 # Soledad
 
 > Área: Ascética / Mística
-> Última actualización: 2026-11-25
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -26,7 +26,7 @@ La tradición monástica ha valorado la soledad (eremitismo) como medio de unió
 
 ### Según el Catecismo (CEC)
 
-Dios es único pero no solitario: la Trinidad expresa la comunión trinitaria (CEC §254). La soledad de Jesús en el desierto durante cuarenta días es tiempo de tentación y victoria sobre Satanás (§538). El «gran silencio y gran soledad» del Sábado Santo describen el descenso de Cristo a los infiernos (§635).
+Dios es único pero no solitario: la Trinidad expresa la comunión trinitaria (CEC §254). La soledad de Jesús en el desierto durante cuarenta días es tiempo de tentación y victoria sobre Satanás (§538). En el Sábado Santo hay «un gran silencio y una gran soledad» (§635), que describen el descenso de Cristo a los infiernos.
 
 ### Según el Vocabulario de Teología Bíblica (VocTeoBib)
 
@@ -38,15 +38,15 @@ En el NT, la soledad por el Reino es vocación (1 Cor 7,32-34). Pablo habla de l
 
 ### Según Royo Marín (TPCr)
 
-La soledad es condición necesaria para el trato íntimo con Dios. En la vía unitiva el alma experimenta «amor a la soledad, espíritu de desasimiento» (TPCr, n. 99). San Juan de la Cruz advierte que la afición desordenada a conversaciones puede hacer «caer de la alegría y entereza en los ejercicios espirituales… guardándose en soledad para Dios» (n. 353). El don de entendimiento requiere «recogimiento interior y soledad»: el Espíritu Santo «sólo allí habla en silencio a las almas» (n. 156).
+La soledad es condición necesaria para el trato íntimo con Dios. En la vía unitiva el alma experimenta «amor a la soledad, espíritu de desasimiento» (TPCr, n. 99). San Juan de la Cruz advierte que la afición desordenada a conversaciones puede hacer «caer de la alegría y entereza en los ejercicios espirituales… guardándose en soledad para Dios» (n. 353). El don de entendimiento pide recogimiento: «El Espíritu Santo es amigo del recogimiento y de la soledad», y «Sólo allí habla en silencio a las almas» (n. 156).
 
 ### Según Evangelization & Culture n.º 3 «The Digital Age» (EAC-3)
 
-Fr. Blake Britton describe una epidemia de soledad en la era digital: aunque cada generación anhela comunidad, «el anhelo es particularmente fuerte entre los millennials», y por una razón simple: la tecnología. El 22 % de los millennials estadounidenses dice no tener amigos y el 30 % reporta soledad constante o frecuente; el uso creciente del smartphone ha producido torpeza e incomodidad en los encuentros sociales reales. La soledad digital tiene además una raíz espiritual que Elizabeth Scalia precisa: quien busca en los «me gusta» un sustituto del amor descubre, cuando ese flujo se corta, que se sentía amado solo químicamente: «no solo me sentí atacada, o rodeada de lobos sedientos de sangre: me sentí no amada. Y cuando nos sentimos no amados, nos sentimos invisibles, no sostenidos, no aceptados y cortados. No solo de los demás, sino de Dios, quien es todo Amor y su misma Fuente y Ser». Esa experiencia, «aunque el sentimiento sea ilusorio, como suele serlo», revela que la soledad contemporánea no se cura con más conexión sino reencontrando al Amor en su fuente.
+Fr. Blake Britton describe una epidemia de soledad en la era digital: aunque cada generación anhela comunidad, «the yearning is particularly strong among millennials», y por una razón simple: la tecnología. El 22 % de los millennials estadounidenses dice no tener amigos y el 30 % reporta soledad constante o frecuente; el uso creciente del smartphone ha producido torpeza e incomodidad en los encuentros sociales reales. La soledad digital tiene además una raíz espiritual que Elizabeth Scalia precisa: quien busca en los «me gusta» un sustituto del amor descubre, cuando ese flujo se corta, que se sentía amado solo químicamente: «I didn’t just feel targeted, or surrounded by bloodthirsty wolves: I felt unloved. And when we feel unloved, we feel unseen, unsupported, unaccepted, and cut-off. Not just from others, but from God, who is All-Love and its very Source and Being». Esa experiencia, «even if the feeling is illusory, as it usually is», revela que la soledad contemporánea no se cura con más conexión sino reencontrando al Amor en su fuente.
 
 ### Según Il senso religioso (SR)
 
-**La soledad ante el misterio (cap. V).** Giussani recoge la intuición de Whitehead: la religión es «lo que el hombre hace con su soledad»; el sentido religioso se despierta en la conciencia solitaria del individuo enfrentado a la pregunta última. La soledad es el lugar natural de la pregunta por el sentido (SR, `12_capitolo_quinto.md`, §96-110).
+**La soledad ante el misterio (cap. V).** Giussani recoge la intuición de Whitehead: la religión es «Quello che l’uomo fa nella sua solitudine»; el sentido religioso se despierta en la conciencia solitaria del individuo enfrentado a la pregunta última. La soledad es el lugar natural de la pregunta por el sentido (SR, `12_capitolo_quinto.md`, §96-110).
 
 **La soledad como incomunicabilidad (cap. VIII).** La eliminación de la pregunta de fondo aísla al hombre: sin la referencia al Misterio, la soledad se vuelve incomunicabilidad (Solženicyn, Pavese) y la libertad pierde su capacidad de compimento. La soledad verdadera no es la ruptura sino la apertura al Tú absoluto (SR, `15_capitolo_ottavo.md`, §16-30).
 
@@ -54,37 +54,21 @@ Fr. Blake Britton describe una epidemia de soledad en la era digital: aunque cad
 
 ### Il senso di Dio e l'uomo moderno — Luigi Giussani (SDL)
 
-- **Parte prima (archivo `06_parte_prima_è_l_umanità_che_ha_abbandonato_la_chiesa.md`)** — la soledad como consecuencia del yo-misura-de-la-realidad: «si el hombre es medida de todo, es solitario, como un dios sin compañía»; Sartre: «¿mis manos, qué son mis manos? La distancia inconmensurable que me divide del mundo de los objetos y me separa de ellos para siempre» — «cada apretón aleja del objeto que se retira… una soledad abisal»; el hombre «condenado a una cierta concepción de la libertad descubre que la libertad es extrañeza: está libre para nada».
-- **Parte prima** — a esa soledad solo responde un amor al destino del otro: comentando a Pavese —«todos quieren decir: sé cómo estás hecho, y servirse de ello, pero nadie le concede un día de simpatía total»— «para conceder crédito de simpatía total a un hombre es necesario un amor a su destino».
+- **Parte prima (archivo `06_parte_prima_è_l_umanità_che_ha_abbandonato_la_chiesa.md`)** — la soledad como consecuencia del yo-misura-de-la-realidad: «Se l’uomo è misura di tutto, è solitario, come un dio senza compagnia»; Sartre: «Le mie mani, cosa sono le mie mani? La distanza incommensurabile che mi divide dal mondo degli oggetti e mi separa da essi per sempre» — «Ogni stretta allontana dall’oggetto che si ritira e che diviene così sempre più irraggiungibile: una solitudine abissale»; el hombre «condannato ad una certa concezione della libertà si accorge che la libertà è estraneità. E allora è libero per nulla».
+- **Parte prima** — a esa soledad solo responde un amor al destino del otro: comentando a Pavese —«Tutti lo cercano uno che scrive, tutti gli vogliono parlare, tutti vogliono poter dire: so come sei fatto, e servirsene, ma nessuno gli fa credito di un giorno di simpatia totale, da uomo a uomo»— «Per fare credito di simpatia totale ad un uomo occorre un amore al suo destino».
 ### Según La convenienza umana della fede (CUDF)
 
-Giussani describe la soledad como **consecuencia del olvido de Dios**: «Hemos
-individualizado en la pérdida total de la libertad la consecuencia del olvido de Dios
-en la vida» (02, 143).
+Giussani describe la soledad como **consecuencia del olvido de Dios**: «Noi abbiamo
+individuato nella perdita totale della libertà la conseguenza della dimenticanza di Dio
+nella vita» (02, 143).
 
-**La alternativa dramática.** «Todo eso lleva a una inconsistencia del hombre. La
-nuestra se convierte así en una época de gente alienada. La alternativa, por tanto, es
-dramática: o se tiene como parámetro a Cristo o se tiene como parámetro lo que establece
-el poder, con las categorías de la cultura de moda» (02, 141).
+**La alternativa dramática.** «tutto ciò porta a una inconsistenza dell’uomo» y «La nostra diventa così un’epoca di gente alienata. L’alternativa, perciò, è tragica: o si ha come parametro Cristo o si ha come parametro quello che stabilisce il potere, con le categorie della cultura in voga» (02, 141).
 
-**El poder que decide por ti.** «Se puede llegar a una pérdida total de la libertad
-porque, cuanto más avanza la ciencia y cuanto más se afina la técnica, tanto más tiene
-el poder la capacidad de sorprender tus pensamientos y tus sentimientos desde su
-nacimiento: “te decide” él, mientras tú estás persuadido de decidir tú» (02, 143).
+**El poder que decide por ti.** «Si può arrivare a una perdita totale della libertà perché, quanto più la scienza va avanti e quanto più la tecnica si scaltrisce, tanto più il potere ha la capacità di sorprendere i tuoi pensieri e i tuoi sentimenti dalla nascita: “ti decide” lui, mentre sei persuaso di decidere tu!» (02, 143).
 
-**La abolición del pasado.** «A la pérdida de la libertad contribuye la abolición del
-pasado, la ruptura con el pasado. El hombre está ahí, solo como un perro, en sentido
-literal de la palabra: el perro no tiene sentido del pasado, un gato no tiene sentido
-del pasado. Lo que caracteriza al hombre, de inmediato y clamorosamente, frente a la
-realidad animal, es el sentido del pasado, que es la señal de que eres capaz de salir,
-de ser libre del presente y de abrazar lo que estaba antes» (02, 145).
+**La abolición del pasado.** «Alla perdita della libertà concorre l’abolizione del passato, la rottura col passato. L’uomo è lì, solo come un cane, nel senso letterale della parola»; el perro no tiene sentido del pasado, y lo que caracteriza al hombre frente a la realidad animal es el sentido del pasado, que es señal de que puede salir del presente y abrazar lo que estaba antes (02, 145).
 
-**La definición final.** «Abolición de la libertad, abolición del sentido del pasado y,
-por tanto, una soledad. Arrancado el valor de tu presente, porque te lo dicta el poder,
-arrancada la riqueza del pasado, quedas vacío como un saco. ¿Qué dices? Entonces las
-manos que se mueven o los labios que besan o el puño que alzas amenazante son todo.
-Es la abolición del hombre, que se reduce a ser “fragmento de la materia o ciudadano
-anónimo de la ciudad terrena”» (02, 147).
+**La definición final.** «Abolizione della libertà, abolizione del senso del passato e, perciò, una solitudine. Strappato via il valore del tuo presente, perché ti è dettato dal potere, strappata via la ricchezza del passato, rimani vuoto come un sacco. Che cosa dici? Allora, le mani che si muovono o le labbra che baciano o il pugno che alzi minaccioso sono tutto. È l’abolizione dell’uomo, che si riduce a essere «frammento della materia o cittadino anonimo della città terrena»» (02, 147).
 
 ### Según León XIV (L_XIV-ClerRom)
 
@@ -99,6 +83,12 @@ Recorre la soledad por edades: los niños, por las burlas, los favoritismos, los
 La ley espiritual que extrae es exacta: «To demand love is to lose love. A selfish heart creates its own vacuum». La respuesta no es más conexión sino vocación y amor recibido: la imagen del violín que no sabe para qué fue hecho, con el epitafio «Born a human person. Died a wholesale grocer», y la del amor que embellece: «Every woman is beautiful when she is loved… This is the way we are in relationship to God. We take on an inner glow with the consciousness that we are loved»; el alma del pecador, sin el amor de Dios, «aches, wrinkles and cracks», y rejuvenece al restaurar el vínculo.
 
 La fuente distingue así, sin nombrarla con el término técnico, la soledad **estéril** del aislamiento egoísta y la soledad **fecunda** que el capítulo 3 describe como lugar donde «the soul stands naked before its God» y donde nace el amor al prójimo [FTH, 04_3_silence.md].
+
+### Según *Walk with God* (WALK)
+
+La soledad moderna de WALK ya está recogida en este artículo a través de FTH: el capítulo 35 de WALK (`41_loneliness.md`) es el que FTH reproduce como capítulo 11, de modo que no se repite su contenido. Lo que WALK añade al concepto es la distinción entre **dos huidas del mundo**, la del ermitaño y la del *beatnik* [WALK, 08_beatniks_and_hermits.md]. Se parecen —barba, harapos, soledad, desprendimiento de lo material—, pero «the difference lies in the "why" each did what he did»: el ermitaño se retira de un mundo de persecución o corrupción que no le deja vivir para Dios, y su retiro es vocación positiva; el *beatnik* no tiene vocación sino «an avocation», huye de un mundo que no entiende y se fabrica un propósito que gira alrededor de sí mismo.
+
+El desenlace revela la raíz. El ermitaño, que sabe con san Agustín que hemos sido hechos para Dios y que el corazón está inquieto hasta descansar en Él, acaba «loving God in perfect peace»; el *beatnik*, que busca amor y encuentra goce, pasa de pareja en pareja «adding zero to zero» y termina «hating self in an agony of unanswered questions». La diferencia está en la dirección del amor, que Sheen formula así: «Love concentrates on the object, sex concentrates on the subject». La conclusión sirve para el tema de la soledad y para la vida en el mundo: «it is the world that has to be saved — not by flight from its paganism nor its affluence, but by supra-worldliness in the world».
 
 ## Distinciones importantes
 
@@ -121,3 +111,4 @@ Se relaciona con [[desierto]], [[retiro_espiritual]], [[vida_eremítica]], [[noc
 - Mc 1,35; Lc 6,12; Mc 15,34; Jn 16,32; Os 2,16
 - [L_XIV-ClerRom, 19.02.2026]
 - [EAC-3, Issue 3 «The Digital Age»: archivos 11 (Britton), 16 (Scalia)]
+- WALK, *Walk with God* (Fulton J. Sheen, 1965): `08_beatniks_and_hermits.md` («Beatniks and Hermits»).

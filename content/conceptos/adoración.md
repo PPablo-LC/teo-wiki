@@ -23,7 +23,7 @@ La adoración corresponde a Dios solo, por ser Él el único ser supremo, creado
 
 ### Según el Catecismo (CEC)
 
-La adoración se debe al único Dios verdadero (§2084-2086). Es el primer acto de la virtud de la religión, en el que reconocemos la excelencia de Dios y nuestra total dependencia de Él (§2096-2097). «Adorar a Dios es reconocer con gratitud y certeza que Él es el único Dios, nuestro Señor y nuestro dueño» (§2096). La adoración es la primera actitud del hombre ante Dios (§2628). Incluye también la adoración eucarística (§1378-1380).
+La adoración se debe al único Dios verdadero (§2084-2086). Es el primer acto de la virtud de la religión, en el que reconocemos la excelencia de Dios y nuestra total dependencia de Él (§2096-2097). «Adorar a Dios es reconocerle como Dios, como Creador y Salvador, Señor y Dueño de todo lo que existe, como Amor infinito y misericordioso» (§2096). La adoración es la primera actitud del hombre ante Dios (§2628). Incluye también la adoración eucarística (§1378-1380).
 
 [CEC §2096-2097, §2628, §1378-1380, §2084-2086, §2133-2135]
 
@@ -77,6 +77,12 @@ En la Tischrede 102 (AED, 22, 57-65), Giussani presenta la adoración como la fo
 ### Attraverso la compagnia dei credenti (TACDC)
 
 Giussani aproxima la adoración a la amistad: «L'amicizia è una parola che sta vicina alla parola "Ti adoro, mio Dio"». La amistad verdadera es, en este sentido, una forma de adoración: «l'amicizia vera adora l'altro, non perché ha un bel muso... ma perché è: perché è!». Adorar es reconocer y afirmar el ser del otro sin reducirlo a sus cualidades útiles o agradables —el mismo movimiento gratuito con que se ama al niño «non perché è tuo, ma perché c'è»—, allí donde el otro participa del Misterio del Ser (TACDC, 04).
+
+### Según *You* (YOU)
+
+Sheen parte de la etimología —«Worship» es contracción de «worthship»— para definir la adoración como el reconocimiento del valor del otro, el mismo gesto del público que aplaude a un actor o del hombre que se descubre ante una dama. De ahí su tesis: la adoración no se debe porque Dios se vuelva imperfecto sin ella, sino porque el hombre se perfecciona al darla. El don del hijo no enriquece al padre, pero lo hace mejor hijo; «Worship in like manner is our perfection, not God's». Dios sería perfectamente feliz aunque el hombre no existiera: no necesita el culto, y precisamente por eso adorarle no es servilismo sino cumplimiento de la propia naturaleza. «Worship is your opportunity to express devotion, dependence, and love, and in doing that you make yourself happy» (YOU, cap. 2).
+
+La alternativa a la adoración no es la indiferencia, porque el hombre siempre adora algo: «If you do not worship God, you worship something, and nine times out of ten it will be yourself». El ateísmo, dice Sheen con una fórmula abrupta, nace de la negativa a reconocerse criatura: quien niega a Dios se pone en su lugar y, en ese sentido, convierte en ateo a quien lo mira de frente (YOU, cap. 2). La adoración aparece así como el acto que impide la idolatría del yo.
 
 ## Distinciones importantes
 

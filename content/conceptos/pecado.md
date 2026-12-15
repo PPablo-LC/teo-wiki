@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Pecado
 tags: ["moral"]
 
-timestamp: 2026-10-19
+timestamp: 2026-12-13
 description: "El pecado es «una trasgresión voluntaria de la ley de Dios». Supone tres elementos esenciales: materia prohibida, advertencia del entendimiento y consentimiento de la voluntad."
 ---
 # Pecado
 
 > Área: Moral
-> Última actualización: 2026-10-19
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -226,6 +226,16 @@ Los siete pecados capitales son «various modes of willfulness, diverse ways in 
 
 Dante es su gran guía: el *Infierno* no es un relato vengativo sobre los pecados ajenos, sino el mapa de la propia pecaminosidad, que capacita para medir «the destructiveness that dwells within». El pecado se afronta en la confesión y en la verdad, sabiendo que Cristo, juez y Salvador, muestra las llagas como signo de misericordia y no de venganza (caps. 4 y 6).
 
+### Según *Walk with God* (WALK)
+
+Sheen describe el pecado antes por su forma de empezar que por su gravedad. Toma de Toynbee la expresión «Sense of Drift», que define como «carelessness about the loss of spiritual and moral growth», y la explica como castigo de la idolatría, el culto a la criatura en lugar del Creador [WALK, 04_drift.md]. Da tres rasgos de la deriva: apenas la nota el que deriva —«Others see it in us more quickly than we see it ourselves»—; va siempre de lo alto a lo bajo, de la fe a la razón, de la razón a los sentidos y de estos al animalismo; y es más trágica en quien tenía más talento, porque «*Corruptio optimi pessima*: The corruption of the best is the worst». De ahí la ley que resume el capítulo —«No one ever drifted into virtue, but anyone can drift into vice»— y su causa principal, la falta de meta: «The uncommitted mind is the drifting mind». Y añade el dato decisivo: «Nothing that drifts can reverse itself except by a force outside itself», es decir, «a Divine Power called "grace" is necessary to stop decay».
+
+Nadie se hace malo de una vez. Con un discurso de Burke sobre la decadencia del político, Sheen sostiene que entre el bien y el mal hay «a sort of middle tints and shades», una franja indeterminada que hace el paso «easy and imperceptible»; Sansón perdió la fuerza sin advertirlo [WALK, 07_gradual_decline.md]. El caso bíblico que elige es Meroz, maldita «because they have not come to the help of the Lord»: no traicionó ni ayudó al enemigo, se quedó en medio y no hizo nada. La sentencia que extrae: «Vice sometimes conquers because the virtuous are inactive». Aplica la ley a las naciones y a las personas, y saca de ella un remedio concreto, el examen de conciencia nocturno, que permite dar «two steps backward for the one we stepped forward to the abyss».
+
+La forma ordinaria del pecado es, por eso, la omisión. En la parábola de los talentos el siervo de uno no es un criminal: se excusa en que su don era pequeño y en que no hacía mal a nadie. Pero «negligence is inexcusable», y la condena no es por un delito sino «for idleness and omission of duty»; la indolencia espiritual se juzga tan grave como la maldad activa [WALK, 06_the_peril_of_the_second_best.md]. El premio se mide por el servicio y no por el resultado, de modo que «What is not increased, decreases» y «To do no harm is praise fit for a stone, but not for a man».
+
+El hábito explica el resto del proceso. Sheen distingue el instinto, que se infunde, del hábito, que se adquiere con la voluntad. «No man becomes bad at once. Evil is not native to the soul; it has to become domesticated»: cada acto malo recibe menos atención de la conciencia hasta volverse casi automático, y puede llegarse a conservar «a memory of the knowledge of morality» sin la fuerza para obrar [WALK, 25_habit_not_instinct.md]. Frente a eso Cristo no propone una supresión gradual sino un corte: «If your eye causes you to sin, tear it out and throw it away». Y como la voluntad sola no basta, añade la gracia: «A man becomes a permanent drunkard by separate drinks, and he becomes a permanent saint by separate acts of virtue».
+
 ## Distinciones importantes
 
 - Pecado mortal: muerte del alma (aversión del último fin)
@@ -252,5 +262,6 @@ Dante es su gran guía: el *Infierno* no es un relato vengativo sobre los pecado
 - TPCr, Tercera Parte, Libro I, Cap. I, n.197-206
 - SmTh Ia-IIae q.71-89
 - [San Juan de la Cruz, Subida I,11]
+- WALK, *Walk with God* (Sheen), caps. 1, 3, 4 y 20 — «Drift», «The Peril of the Second Best», «Gradual Decline», «Habit, Not Instinct»
 - [PS §11,56]
 - Ele_Xto_Stos, Cap. III, §3a; Cap. XI, §1a, §2

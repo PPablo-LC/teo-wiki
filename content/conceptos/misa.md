@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Misa
 tags: ["sacramental", "liturgia"]
 
-timestamp: 2026-11-23
+timestamp: 2026-12-13
 description: "El sacrificio eucarístico, también llamado Santo Sacrificio de la Misa, en el que se hace presente el único sacrificio de Cristo en la cruz bajo las especies eucarísticas."
 ---
 # Misa
 
 > Área: Sacramental / Liturgia
-> Última actualización: 2026-11-23
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -121,6 +121,14 @@ Este compañero de misal desarrolla la misma tesis de IFT con una arquitectura p
 
 > «Calvary is one with the Mass, and the Mass is one with Calvary, for in both there is the same Priest and Victim» (CAM, prólogo).
 
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen expone la Misa desde la distinción entre sacramento y sacrificio, y la explica por una ley de la naturaleza: antes de comer, el alimento tiene que morir. «Running through nature is the law that we live by what we slay» [YLIWL, cap. 30]. En la cruz esa ley se cumple al revés, porque somos nosotros los que matamos: la soberbia está en la corona de espinas y la avaricia en las manos clavadas; pero Él nos da su vida, y así «We live by what we have slain».
+
+Su argumento central es que Cristo no dejó su memoria al azar: «He is not going to leave the memory of His death to the chance recollection of men, because He knows men have short memories». Por eso, la víspera de morir, «He institutes not a Memorial Day, but a memorial act», con las palabras que la Iglesia repite: «What I have just done do you in your turn in commemoration of Me». La analogía del teatro lo aclara: si un dramaturgo escribiera la obra de la redención, no querría que se representara en una sola sala y un solo día; así Cristo organizó compañías que la repiten por el mundo, y «so our blessed Lord organized road companies».
+
+De ahí la definición que da: «The Mass then is not a souvenir. The Mass is a vision; it is an action in time and in eternity». No es un recuerdo sino la aplicación del mismo sacrificio: «In the Mass the Mystical Body of Christ offers through Him, and with Him, the sacrifice of Calvary». Las dos diferencias con el Calvario son el modo incruento y la compañía: en la cruz estaba solo; en la Misa estamos con Él, de modo que «If we at the Mass close our eyes and concentrate on that mystery, we would equivalently be with Mary, Magdalene, and John at the foot of the Cross». Y el sacerdote desaparece como protagonista: «we lend our Lord our tongue, we give Him the use of our hands, but the sacrifice is His».
+
 ## Distinciones importantes
 
 - La Misa no es una "repetición" del Calvario sino su actualización sacramental
@@ -138,6 +146,7 @@ Este compañero de misal desarrolla la misma tesis de IFT con una arquitectura p
 
 ## Referencias
 
+- YLIWL, *Your Life Is Worth Living* (Sheen), cap. 30 — «The Mass»
 - CEC §1345-1355
 - CEC §1382-1419
 - TPCr, Parte III, Libro II, Cap. I

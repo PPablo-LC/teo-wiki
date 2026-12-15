@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Hábito
 tags: ["moral"]
 
-timestamp: 2026-08-06
+timestamp: 2026-12-15
 description: "Disposición permanente y estable que perfecciona las facultades del alma (entendimiento y voluntad) para obrar con facilidad y prontitud."
 ---
 # Hábito
 
 > Área: Moral
-> Última actualización: 2026-08-06
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -61,6 +61,12 @@ Las virtudes, en cuanto hábitos operativos, se distinguen de los hábitos entit
 En el proceso de la acción libre, los hábitos morales son el quinto elemento: principal expresión de la [[libertad_humana|libertad personal]], mediante los cuales la libertad modifica, para bien o para mal, la propia estructura operativa. Este quinto elemento cierra el círculo y pasa a ser en realidad el primer elemento de la serie, ya que en la vida real las inclinaciones y tendencias no se encuentran en estado puro: han sido modificadas por los hábitos morales, es decir, por la conducta ética y la correspondencia a la acción santificadora del Espíritu Santo (Ele_Xto_Stos, Cap. IV, §1).
 
 Junto a los hábitos adquiridos, la antropología moral cristiana debe estudiar los hábitos infusos (las [[virtudes_morales_infusas]] y los [[dones_del_espíritu_santo]]), por los que el Espíritu Santo guía al cristiano hacia la vida de los hijos de Dios. Los hábitos infusos son dones que no proceden de la propia iniciativa, sino de la gracia del Espíritu Santo (Ele_Xto_Stos, Cap. IV, §1).
+
+### Según *Way to Inner Peace* (WIW)
+
+El capítulo 35 (`25_cares.md`) describe cuatro pasos para vencer un mal hábito. El primero es la introspección: «Introspection is necessary in order that we shall isolate the habit and see it clearly as a sin». El segundo, evitar las ocasiones: «Avoiding the occasions of sin is the easiest way of avoiding sin itself». El tercero, el acto de la voluntad: «An act of the will is vital to any accomplishment» (WIW, cap. 35).
+
+El cuarto paso es una filosofía de vida recta, porque «evil habits cannot be overcome by the will alone: love is required as well», y «They are crowded out by our love of something else». Solo el amor de Dios es suficientemente grande para ocupar el lugar del vicio: «The new love that takes possession of us must be bigger than ourselves . . . for it is our selves which need amendment» (WIW, cap. 35). La conversión del hábito tiene, así, una raíz de amor y no solo de esfuerzo.
 
 ## Distinciones importantes
 

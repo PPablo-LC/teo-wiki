@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Matrimonio
 tags: ["sacramental"]
 
-timestamp: 2026-11-03
+timestamp: 2026-12-15
 description: "El matrimonio es el sacramento instituido por Nuestro Señor Jesucristo que santifica la unión legítima entre un varón y una mujer."
 ---
 # Matrimonio
 
 > Área: Sacramental
-> Última actualización: 2026-11-03
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -20,11 +20,11 @@ El matrimonio es el sacramento instituido por Nuestro Señor Jesucristo que sant
 ### Institución
 El matrimonio fue instituido por Dios en el estado de inocencia, en el paraíso terrenal, como institución natural:
 
-«Por eso dejará el hombre a su padre y a su madre, y se unirá a su mujer, y los dos serán una sola carne» (Génesis 2,24).
+«Por eso dejará el hombre a su padre y a su madre y se unirá a su mujer, y serán los dos una sola carne» (Génesis 2,24).
 
 Pero Nuestro Señor Jesucristo lo elevó a la dignidad de sacramento de la Nueva Ley, cuando dijo:
 
-«Por tanto, ya no son dos, sino una sola carne. Lo que Dios juntó, no lo separe el hombre» (Mateo 19,6).
+«De manera que ya no son dos, sino una sola carne. Por tanto, lo que Dios unió no lo separe el hombre» (Mateo 19,6).
 
 ### Necesidad
 No es sacramente necesario para la salvación de ningún individuo, ya que el estado de virginidad o celibato por el reino de los cielos es más excelente. Pero es necesario para el bien del género humano y de la Iglesia.
@@ -63,12 +63,12 @@ Son tres los efectos principales:
    - Auxilios especiales en los momentos de prueba
 
 2. **Vínculo indisoluble**
-   - «Lo que Dios juntó, no lo separe el hombre» (Mateo 19,6)
+   - «lo que Dios unió no lo separe el hombre» (Mateo 19,6)
    - El matrimonio válido entre bautizados es indisoluble mientras ambos vivan
    - No hay divorcio vincular; sólo puede haber separación de cuerpo por causas graves, pero sin posibilidad de nuevo matrimonio mientras viva el otro cónyuge
 
 3. **Figura y sacramento de la unión de Cristo con su Iglesia**
-   - San Pablo escribe: «Maridos, amad a vuestras mujeres, así como Cristo amó a la Iglesia y se entregó a Sí mismo por ella... Este misterio es grande, y yo digo que se refiere a Cristo y a la Iglesia» (Efesios 5,25.32)
+   - San Pablo escribe: «Vosotros, los maridos, amad a vuestras mujeres, como Cristo amó a la Iglesia y se entregó por ella para santificarla» (Efesios 5,25); y añade que este misterio es grande y que se refiere a Cristo y a la Iglesia (Ef 5,32)
    - El matrimonio entre bautizados no es sólo contrato natural, sino signo sacramental de la unión mística entre Cristo y su Cuerpo místico
 
 ## Perspectivas por fuente
@@ -97,11 +97,11 @@ La familia, fundada en el matrimonio entre un hombre y una mujer, es la primera 
 
 ### Según el Concilio Vaticano II (ConcVatII)
 
-Lumen Gentium presenta el [[matrimonio]] cristiano en LG §11. Los cónyuges cristianos, «en virtud del sacramento del matrimonio, por el que significan y participan el misterio de unidad y amor fecundo entre Cristo y la Iglesia, se ayudan mutuamente a santificarse en la vida conyugal y en la procreación y educación de la prole, y por eso poseen su propio don, dentro del Pueblo de Dios, en su estado y forma de vida» [ConcVatII, LG §11].
+Lumen Gentium presenta el [[matrimonio]] cristiano en LG §11. Los cónyuges cristianos, «en virtud del sacramento del matrimonio, por el que significan y participan el misterio de unidad y amor fecundo entre Cristo y la Iglesia [...] se ayudan mutuamente a santificarse en la vida conyugal y en la procreación y educación de la prole, y por eso poseen su propio don, dentro del Pueblo de Dios, en su estado y forma de vida» [ConcVatII, LG §11].
 
-Del matrimonio procede la familia, que es «una especie de Iglesia doméstica» ([[iglesia_doméstica]]) [ConcVatII, LG §11]. Los esposos cristianos, siguiendo su propio camino, mediante la fidelidad en el amor deben sostenerse mutuamente en la gracia y educar a los hijos en la doctrina cristiana, ofreciendo a todos el ejemplo de un amor generoso [ConcVatII, LG §41].
+Del matrimonio procede la familia, que es «esta especie de Iglesia doméstica» ([[iglesia_doméstica]]) [ConcVatII, LG §11]. Los esposos cristianos, siguiendo su propio camino, mediante la fidelidad en el amor deben sostenerse mutuamente en la gracia y educar a los hijos en la doctrina cristiana, ofreciendo a todos el ejemplo de un amor generoso [ConcVatII, LG §41].
 
-*Gaudium et Spes* dedica el Capítulo I de la Segunda Parte a la dignidad del matrimonio y la familia (GS 47-52). GS 48: La íntima comunidad conyugal de vida y amor se establece sobre la alianza de los cónyuges, sobre su consentimiento personal e irrevocable. «Dios es el autor del matrimonio, al cual ha dotado con bienes y fines varios.» El matrimonio y el amor conyugal están ordenados por sí mismos a la procreación y educación de la prole. Cristo bendijo este amor y elevó el matrimonio a sacramento, haciéndolo imagen de su unión con la Iglesia. GS 49: El amor conyugal es «eminentemente humano, ya que va de persona a persona con el afecto de la voluntad, abarca el bien de toda la persona». GS 50: Los hijos son «el don más excelente del matrimonio». Los cónyuges son cooperadores del amor de Dios Creador. GS 51: El aborto y el infanticidio son crímenes abominables. «La vida desde su concepción ha de ser salvaguardada con el máximo cuidado.» [ConcVatII, GS §47-52].
+*Gaudium et Spes* dedica el Capítulo I de la Segunda Parte a la dignidad del matrimonio y la familia (GS 47-52). GS 48: La íntima comunidad conyugal de vida y amor se establece sobre la alianza de los cónyuges, sobre su consentimiento personal e irrevocable. «es el mismo Dios el autor del matrimonio, al cual ha dotado con bienes y fines varios» El matrimonio y el amor conyugal están ordenados por sí mismos a la procreación y educación de la prole. Cristo bendijo este amor y elevó el matrimonio a sacramento, haciéndolo imagen de su unión con la Iglesia. GS 49: El amor conyugal es «eminentemente humano, ya que va de persona a persona con el afecto de la voluntad, abarca el bien de toda la persona». GS 50: Los hijos son «el don más excelente del matrimonio». Los cónyuges son cooperadores del amor de Dios Creador. GS 51: El aborto y el infanticidio son crímenes abominables. «la vida desde su concepción ha de ser salvaguardada con el máximo cuidado» [ConcVatII, GS §47-52].
 
 ### Según la Summa Theologiae (SmTh)
 
@@ -113,7 +113,7 @@ Santo Tomás trata el matrimonio en el Suplemento (q.41-68). Las nueve primeras 
 
 **Los esponsales (Suppl. q.43).** Los esponsales son la promesa de matrimonio futuro (q.43 a.1). Requieren el uso de razón, que se da a partir de los siete años (q.43 a.2). Pueden cancelarse por impedimento sobrevenido o por mutuo disenso (q.43 a.3).
 
-**Definición (Suppl. q.44).** El matrimonio es una unión o relación que constituye el vínculo conyugal (q.44 a.1). Se define como «la unión marital del varón y la mujer que implica convivencia en sociedad indivisa» (q.44 a.3).
+**Definición (Suppl. q.44).** El matrimonio es una unión o relación que constituye el vínculo conyugal (q.44 a.1). Se define como la unión marital del varón y la mujer que implica convivencia en sociedad indivisa (q.44 a.3).
 
 **El consentimiento matrimonial (Suppl. q.45-48).** El consentimiento es la causa eficiente del matrimonio (q.45 a.1). Debe expresarse con palabras o signos equivalentes (q.45 a.2). Las palabras de futuro no hacen el matrimonio sino los esponsales; las palabras de presente hacen el matrimonio inmediatamente (q.45 a.3). El consentimiento interno es necesario para la validez; sin él, las palabras externas no producen verdadero matrimonio (q.45 a.4). El consentimiento secreto, aunque verdadero, es válido pero ilícito si falta la forma canónica (q.45 a.5).
 
@@ -127,15 +127,15 @@ El objeto del consentimiento no es la cópula carnal explícitamente, sino la po
 
 ### Según Royo Marín (TPCr)
 
-El matrimonio es «el sacramento del amor conyugal y de la sociedad natural».
+Royo Marín lo llama sacramento del amor conyugal y de la sociedad natural (TPCr, Tercera Parte, Libro II, Cap. I).
 
-«Aunque el estado de virginidad es más excelente y más perfecto absolutamente, el matrimonio tiene su propia excelencia y santidad cuando se vive según el espíritu de Cristo. Es el medio santísimo para muchos cristianos de alcanzar la perfección, cumpliendo los deberes de su estado con fidelidad y caridad.»
+Aunque el estado de virginidad es más excelente y más perfecto en absoluto, el matrimonio tiene su propia excelencia y santidad cuando se vive según el espíritu de Cristo: es el medio santísimo por el que muchos cristianos alcanzan la perfección, cumpliendo los deberes de su estado con fidelidad y caridad (TPCr, Tercera Parte, Libro II, Cap. I).
 
 Sobre la indisolubilidad:
-«Nuestro Señor restauró la indisolubilidad primitiva del matrimonio, que había sido relajada por Moisés por la dureza del corazón de los hombres. El matrimonio cristiano no es contrato revocable, sino vínculo sagrado que dura mientras vivan los cónyuges. Esta indisolubilidad es necesaria para la estabilidad de la familia y para la educación de los hijos.»
+Nuestro Señor restauró la indisolubilidad primitiva del matrimonio, que Moisés había relajado por la dureza del corazón de los hombres. El matrimonio cristiano no es un contrato revocable, sino un vínculo sagrado que dura mientras vivan los cónyuges, y esa indisolubilidad es necesaria para la estabilidad de la familia y para la educación de los hijos (TPCr, Tercera Parte, Libro II, Cap. I).
 
 Sobre la gracia sacramental:
-«El matrimonio da derecho a auxilios especiales. Los cónyuges cristianos no están abandonados a sus propias fuerzas en el cumplimiento de sus deberes. Tienen derecho a la gracia sacramental que les ayuda a amarse mutuamente, a ser fieles, a educar cristianamente a sus hijos, a soportar las dificultades, y a alcanzar juntos la santidad.»
+El matrimonio da derecho a auxilios especiales: los cónyuges cristianos no quedan abandonados a sus propias fuerzas, sino que reciben la gracia sacramental que los ayuda a amarse, a ser fieles, a educar cristianamente a sus hijos, a soportar las dificultades y a alcanzar juntos la santidad (TPCr, Tercera Parte, Libro II, Cap. I).
 
 ### Según la Familiaris Consortio (FC)
 
@@ -153,7 +153,7 @@ Tóth subraya que la vida sexual solo es santa cuando se ejercita en el matrimon
 
 ### Según Para Salvarte (PS)
 
-El P. Jorge Loring trata el matrimonio como sacramento en el capítulo 13 de *Para Salvarte*. El matrimonio es «un sacramento en el cual, contraído según las leyes de la Iglesia, por el mutuo consentimiento de los contrayentes expresado legítimamente con libertad y sinceridad, se les concede la gracia para santificar su unión conyugal y para cumplir bien los deberes matrimoniales» (PS §13,97,7). Sus propiedades esenciales son la unidad y la indisolubilidad: «uno con una y para siempre». El vínculo conyugal dura mientras viva cualquiera de los cónyuges.
+El P. Jorge Loring trata el matrimonio como sacramento en el capítulo 13 de *Para Salvarte*. Loring lo define como sacramento en el que, contraído según las leyes de la Iglesia y por el mutuo consentimiento de los contrayentes expresado con libertad y sinceridad, se les concede la gracia «para santificar su unión conyugal y para cumplir bien los deberes matrimoniales» (PS §13,97,7). Sus propiedades esenciales son la unidad y la indisolubilidad: «uno con una y para siempre». El vínculo conyugal dura mientras viva cualquiera de los cónyuges.
 
 En el capítulo 12, Loring desarrolla extensamente la preparación al matrimonio mediante el noviazgo. El amor verdadero es generoso y busca el bien de la persona amada, no la propia satisfacción. «El amor, al contrario que el dinero, cuanto más se da, más se tiene». El matrimonio requiere amor espiritual, no mera atracción carnal: «cuanto más pongas de carnal en tu cariño, menos sitio dejas para lo espiritual». La pureza en el noviazgo es garantía de felicidad futura: «Fieles hasta la muerte y puros hasta el altar» (PS §12,68,13-14).
 
@@ -161,11 +161,11 @@ En el capítulo 12, Loring desarrolla extensamente la preparación al matrimonio
 
 Juan Pablo II, en sus catequesis sobre la teología del cuerpo, desarrolla el significado del matrimonio a partir del «principio» (Gn 1-2), al que Cristo se remite en Mt 19,3-9. Gn 2,24 enuncia «el principio de la unidad e indisolubilidad del matrimonio como el contenido mismo de la Palabra de Dios, expresada en la revelación más antigua» (TdC 05.09.1979).
 
-El varón y la mujer, antes de ser esposos, surgen del misterio de la creación «sobre todo como hermano y hermana en la misma humanidad» (TdC 13.02.1980).
+El varón y la mujer, antes de ser esposos, surgen del misterio de la creación «ante todo como hermano y hermana en la misma humanidad» (TdC 13.02.1980).
 
 En la dimensión original se constituye un «sacramento primordial»: un signo que transmite eficazmente en el mundo visible el misterio invisible escondido en Dios desde la eternidad. «El cuerpo, y sólo él, es capaz de hacer visible lo que es invisible: lo espiritual y lo divino. Ha sido creado para transferir a la realidad visible del mundo el misterio escondido desde la eternidad en Dios» (TdC 20.02.1980).
 
-Cristo responde sobre la indisolubilidad: «Por tanto, lo que Dios unió no lo separe el hombre». La Encarnación y la redención «se han convertido en la fuente definitiva de la sacramentalidad del matrimonio» (TdC 02.04.1980).
+Cristo responde sobre la indisolubilidad: «Por tanto, lo que Dios unió no lo separe el hombre». La Encarnación y la redención «se ha convertido también en la fuente definitiva de la sacramentalidad del matrimonio» (TdC 02.04.1980).
 
 La respuesta de Cristo evoca la «visión integral del hombre» (cf. Humanae vitae 7), sin la cual no se puede dar una respuesta adecuada sobre el matrimonio y la procreación (TdC 02.04.1980).
 
@@ -193,7 +193,7 @@ El amor conyugal, a imagen de Cristo que «amó a la Iglesia y se entregó por e
 
 ### Según Las siete lámparas de la vida cristiana (7_Lamps)
 
-Juan Pablo I, en su audiencia general del 13 de septiembre de 1978, mencionó el [[matrimonio]] como «sacramento muy grande», en el contexto de la fe. Narra la anécdota de Federico Ozanam, insigne profesor de la Sorbona, que contrajo matrimonio con una señorita excelente. Su amigo Lacordaire exclamó: «¡Pobre Ozanam! ¡También él ha caído en la trampa!». Dos años después, Lacordaire fue recibido por Pío IX, quien le corrigió: «Venga, venga, padre; yo siempre había oído decir que Jesús instituyó siete sacramentos: ahora viene Ud., me revuelve las cartas y me dice que ha instituido seis sacramentos y una trampa. No, padre, el matrimonio no es una trampa, es un sacramento muy grande».
+Juan Pablo I, en su audiencia general del 13 de septiembre de 1978, mencionó el [[matrimonio]] como «sacramento muy grande», en el contexto de la fe. Narra la anécdota de Federico Ozanam, insigne profesor de la Sorbona, que contrajo matrimonio con una señorita excelente. Su amigo Lacordaire exclamó: «¡Pobre Ozanam! ¡También él ha caído en la trampa!». Dos años después, Lacordaire fue recibido por Pío IX, quien le corrigió: había oído siempre que Jesús instituyó siete sacramentos, y no seis sacramentos y una trampa, porque «el matrimonio no es una trampa, es un sacramento muy grande».
 
 La anécdota, incluida por JPI en su primera audiencia general, subraya la dignidad sacramental del matrimonio frente a la visión mundana que lo reduce a mero vínculo humano. El matrimonio es verdadero sacramento, instituido por Cristo, que confiere gracia a los esposos.
 
@@ -219,31 +219,31 @@ Asimismo, condenó el error de que «si uno toma una tercera o cuarta mujer o m�
 
 ### Según el Pórtico de la Biblia (PdB)
 
-La infografía de las cartas de la cautividad del PdB destaca la enseñanza paulina sobre el matrimonio cristiano en la carta a los Efesios: «Pablo explica la grandeza del matrimonio cristiano: el amor de los esposos refleja la unión de Cristo con la Iglesia» [PdB, Efesios]. En la primera carta a los Corintios, el PdB sitúa el matrimonio entre las «grandes cuestiones» planteadas por los fieles, que afectaban a su vida cotidiana: «el comportamiento de los esposos entre sí y la opción o no por el matrimonio» [PdB, Corintios].
+La infografía de las cartas de la cautividad del PdB destaca la enseñanza paulina sobre el matrimonio cristiano en la carta a los Efesios: explica la grandeza del matrimonio cristiano, pues el amor de los esposos refleja la unión de Cristo con la Iglesia [PdB, Efesios]. En la primera carta a los Corintios, el PdB sitúa el matrimonio entre las «grandes cuestiones» planteadas por los fieles, que afectaban a su vida cotidiana: el comportamiento de los esposos entre sí y la opción o no por el matrimonio [PdB, Corintios].
 
 ### Según Juan Pablo II (VocExp)
 
-En *La vocación explicada* (§3b, Vocación matrimonial), Juan Pablo II desarrolla la teología del cuerpo aplicada a la vocación matrimonial: el ser humano «es corporal, no es un objeto cualquiera... El cuerpo es una palabra, un lenguaje. ¡Qué maravilla y qué riesgo al mismo tiempo!». Por eso «la unión de los cuerpos ha sido siempre el lenguaje más fuerte con el que dos seres pueden comunicarse entre sí», lo cual exige que los gestos del amor no se realicen jamás sin las condiciones de una posesión total y definitiva, decidida públicamente mediante el matrimonio. La familia es «un misterio de amor, al colaborar directamente en la obra creadora de Dios», y los esposos son procreadores de nuevas vidas, «formadores de nuevos peregrinos hacia la ciudad celeste».
+En *La vocación explicada* (§3b, Vocación matrimonial), Juan Pablo II desarrolla la teología del cuerpo aplicada a la vocación matrimonial: el ser humano «no es un objeto cualquiera [...] El cuerpo es una palabra, un lenguaje. ¡Qué maravilla y qué riesgo al mismo tiempo!». Por eso «la unión de los cuerpos ha sido siempre el lenguaje más fuerte con el que dos seres pueden comunicarse entre sí», lo cual exige que los gestos del amor no se realicen jamás sin las condiciones de una posesión total y definitiva, decidida públicamente mediante el matrimonio. La familia es «un misterio de amor, al colaborar directamente en la obra creadora de Dios», y los esposos son procreadores de nuevas vidas, «formadores de nuevos peregrinos hacia la ciudad celeste».
 
-Frente a la cultura del hedonismo, el divorcio, el aborto y la anticoncepción —«en claro contraste con la Ley de Dios y las enseñanzas de la Iglesia»— el Papa pide defender el amor «a través del matrimonio indisoluble, que no es un mero contrato que se pueda romper arbitrariamente»: seguir fielmente a Cristo implica castidad, defensa de la vida e indisolubilidad del vínculo. Advierte que «no se puede alimentar un hogar con el fuego del placer que se consume rápidamente, como un puñado de hierba seca; los encuentros ocasionales son simples caricaturas del amor», porque «el amor es más fuerte que la muerte» [VocExp].
+Frente a la cultura del hedonismo, el divorcio, el aborto y la anticoncepción —«en claro contraste con la Ley de Dios y las enseñanzas de la Iglesia»— el Papa pide defender el amor a través del matrimonio indisoluble, que no es un mero contrato que se pueda romper arbitrariamente: seguir fielmente a Cristo implica castidad, defensa de la vida e indisolubilidad del vínculo. Advierte que «no se puede alimentar un hogar con el fuego del placer que se consume rápidamente, como un puñado de hierba seca. Los encuentros ocasionales son simples caricaturas del amor», porque «el amor es más fuerte que la muerte» [VocExp].
 
 ### Según Mons. Tihámer Tóth (JvC-Rel)
 
-Tóth recoge la doctrina del amor conyugal en su capítulo sobre el amor verdadero y la castidad. El matrimonio «no es efecto de la casualidad o producto de la evolución de fuerzas naturales inconscientes; es una sabia institución del Creador para realizar en la humanidad su designio de amor». Los esposos «mediante su recíproca donación personal… tienden a la comunión de sus seres en orden a un mutuo perfeccionamiento personal, para colaborar con Dios en la generación y en la educación de nuevas vidas. En los bautizados el matrimonio reviste, además, la dignidad de signo sacramental de la gracia» [JvC-Rel, archivo 22].
+Tóth recoge la doctrina del amor conyugal en su capítulo sobre el amor verdadero y la castidad. El matrimonio «no es, por tanto, efecto de la casualidad o producto de la evolución de fuerzas naturales inconscientes; es una sabia institución del Creador para realizar en la humanidad su designio de amor». Los esposos «mediante su recíproca donación personal… tienden a la comunión de sus seres en orden a un mutuo perfeccionamiento personal, para colaborar con Dios en la generación y en la educación de nuevas vidas. En los bautizados el matrimonio reviste, además, la dignidad de signo sacramental de la gracia» [JvC-Rel, archivo 22].
 
 La familia es una **comunión de personas** (*communio personarum*) que implica «una cierta semejanza entre la unión de las personas divinas y la unión de los hijos de Dios en la verdad y en la caridad»; su identidad íntima consiste en «la capacidad de vivir en la verdad y en el amor». El amor conyugal tiene cuatro características: «es amor humano (sensible y espiritual), es amor total, fiel y fecundo», fundadas en que los esposos vienen a ser «una sola carne» (Gn 2,24) [archivo 22]. La castidad conyugal ocupa el centro de la espiritualidad de los esposos: vivirán la donación sexual «en el respeto de Dios y de su designio de amor, con fidelidad, honor y generosidad hacia el cónyuge y hacia la vida que puede surgir», y necesitan «la iluminación continua del Espíritu Santo», pues el orden interior conyugal es fruto «no sólo de la virtud… sino también de los dones del Espíritu Santo» [archivo 22].
 
-El matrimonio es además vocación y camino de santidad: «el matrimonio comporta siempre una elección bien meditada, el mutuo compromiso ante Dios, y la constante petición de su ayuda en la oración»; «la formación en el amor verdadero es la mejor preparación para la vocación al matrimonio» [archivo 22]. Los padres viven su castidad conyugal como «el mejor presupuesto para educar a los hijos en el amor casto» (véase [[educación_a_la_castidad]]). En clave apologética-pedagógica, Tóth recuerda que la Iglesia «siempre ha estado a favor de la emancipación de la mujer», frente a la reducción luterana de su vocación al matrimonio [archivo 15], y que Aparecida presenta la familia fundada en el sacramento como imagen del Dios-Trinidad: «la familia es imagen de Dios que, en su misterio más íntimo no es una soledad, sino una familia» [archivo 42].
+El matrimonio es además vocación y camino de santidad: «comporta siempre una elección bien meditada», el mutuo compromiso ante Dios y la constante petición de su ayuda en la oración; «la formación en el amor verdadero es la mejor preparación para la vocación al matrimonio» [archivo 22]. Los padres viven su castidad conyugal como «el mejor presupuesto para educar a los hijos en el amor casto» (véase [[educación_a_la_castidad]]). En clave apologética-pedagógica, Tóth recuerda que la Iglesia «siempre ha estado en la vanguardia a favor de la emancipación de la mujer», frente a la reducción luterana de su vocación al matrimonio [archivo 15], y que Aparecida presenta la familia fundada en el sacramento como imagen del Dios-Trinidad: «la familia es imagen de Dios que, en su misterio más íntimo no es una soledad, sino una familia» [archivo 42].
 
 ### Giussani — Affezione e dimora (AED)
 
-Giussani interpreta el capítulo 19 de Mateo a la luz de la vocación: la relación hombre-mujer en su estabilidad «tiene como su razón de ser, es decir, como su fin, el reino de los cielos». Sin esta referencia, la unión «está cerrada en sí misma, sorda», incapaz de abrir la boca y los oídos del encuentro humano (AED, 33, 61-63).
+Giussani interpreta el capítulo 19 de Mateo a la luz de la vocación: la relación hombre-mujer tiene como razón de ser, es decir, como fin, el reino de los cielos. Sin esa referencia, la unión queda cerrada en sí misma y sorda, incapaz de abrir la boca y los oídos del encuentro humano (AED, 33, 61-63).
 
-La indisolubilidad —«la eternidad dentro de una relación humana»— es imposible al hombre «si no tiene delante a Dios» (AED, 33, 65). El reino de los cielos «hace resultar la belleza, la certeza, la permanencia y la libertad de esa relación» vista en su fin último (AED, 33, 75). De ahí la fórmula que resume la moralidad del amor: «que el amor haga fácil la fidelidad, para que la fidelidad haga cierto el amor»; la fidelidad es «el lazo entre el amor y la totalidad», la moralidad del amor (AED, 33, 83-85).
+La indisolubilidad, que es la eternidad dentro de una relación humana, resulta imposible al hombre si no tiene delante a Dios (AED, 33, 65). El reino de los cielos hace resultar la belleza, la certeza, la permanencia y la libertad de esa relación vista en su fin último (AED, 33, 75). De ahí la fórmula que resume la moralidad del amor: que el amor haga fácil la fidelidad, para que la fidelidad haga cierto el amor; la fidelidad es el lazo entre el amor y la totalidad (AED, 33, 83-85).
 
 ### Pontificio Consejo para la Familia — Sexualidad humana: verdad y significado (SHVS)
 
-El matrimonio no es «el resultado de conveniencias ni de una mera atracción sexual»: por ser una vocación «comporta siempre una elección bien meditada, el mutuo compromiso ante de Dios, y la constante petición de su ayuda en la oración» (SHVS 27). Es «una sabia institución del Creador para realizar en la humanidad su designio de amor»; en los bautizados reviste «la dignidad de signo sacramental de la gracia, en cuanto representa la unión de Cristo y de la Iglesia» (SHVS 28). Es «una *communio personarum*» con cierta semejanza a la unión de las Personas divinas (SHVS 28). El don del sacramento «es al mismo tiempo vocación y mandamiento para los esposos cristianos, para que permanezcan siempre fieles entre sí, por encima de toda prueba y dificultad» (SHVS 30). El documento enseña también el «sentido vocacional del matrimonio, que nunca debe ser considerado por un cristiano sólo como una aventura humana» (Ef 5, 32: «Gran misterio es éste, lo digo respecto a Cristo y a la Iglesia») (SHVS 101).
+El matrimonio no es «el resultado de conveniencias ni de una mera atracción sexual»: por ser una vocación «comporta siempre una elección bien meditada, el mutuo compromiso ante de Dios, y la constante petición de su ayuda en la oración» (SHVS 27). Es «una sabia institución del Creador para realizar en la humanidad su designio de amor»; en los bautizados reviste «la dignidad de signo sacramental de la gracia, en cuanto representa la unión de Cristo y de la Iglesia» (SHVS 28). Es una *communio personarum* con cierta semejanza a la unión de las Personas divinas (SHVS 28). El don del sacramento «es al mismo tiempo vocación y mandamiento para los esposos cristianos, para que permanezcan siempre fieles entre sí, por encima de toda prueba y dificultad» (SHVS 30). El documento enseña también el «sentido vocacional del matrimonio, que nunca debe ser considerado por un cristiano sólo como una aventura humana» (Ef 5, 32: «Gran misterio es éste, lo digo respecto a Cristo y a la Iglesia») (SHVS 101).
 
 
 
@@ -256,19 +256,11 @@ Tóth traza el arco completo del matrimonio: institución divina en la creación
 **El matrimonio feliz** descansa en **la mesa familiar, el crucifijo y la cuna**: dos columnas — **autoridad y amor** (Ef 5,22-26). La obediencia de la esposa no humilla: la mujer es «el corazón» de la familia, el esposo «la cabeza»; el amor evangélico del esposo es abnegado, dispuesto a dar la vida como Cristo con la Iglesia; «la alfombra persa» del hogar entrelaza hilos oscuros de sufrimiento, autoridad, disciplina, indulgencia y perdón; el matrimonio contraído ante el altar = lugar del sacrificio. El secreto: «dos caminos humanos que se encuentran en Dios» [EMC, cap. 12].
 ### Según La convenienza umana della fede (CUDF)
 
-Giussani lee Mt 19 como una «evidencia estrepitosa»: «Es un capítulo que hay que
-retomar siempre. Parte, como muchos ya sabréis, con el problema del divorcio, que
-plantean a Cristo no los divorcecistas, sino los fariseos, los radicales, los
-moralistas a ultranza» (01, 161).
+Giussani lee Mt 19 como una evidencia estrepitosa: un capítulo que hay que retomar siempre, que parte del problema del divorcio planteado a Cristo no por los partidarios del divorcio, sino por los fariseos, los radicales y los moralistas a ultranza (01, 161).
 
-**La indisolubilidad.** «Hay un capítulo del Evangelio que yo quería comentar también
-hoy […] es el decimonoveno capítulo de san Mateo, donde Jesús afirma que el hombre no
-puede nunca separarse de la mujer, no puede nunca abandonar la mujer que ha
-desposado. Porque en el principio era así, en el principio no había el divorcio» (02,
-155).
+**La indisolubilidad.** Giussani comenta también el capítulo decimonoveno de san Mateo, donde Jesús afirma que el hombre no puede nunca separarse de la mujer ni abandonar a la que ha desposado, porque en el principio no había divorcio (02, 155).
 
-**El valor de la vida.** El valor está «en ser función del designio de Dios, del reino
-de los cielos» (03, 233; cfr. Mt 19).
+**El valor de la vida.** El valor está en ser función del designio de Dios, del reino de los cielos (03, 233; cfr. Mt 19).
 
 ### Attraverso la compagnia dei credenti (TACDC)
 
@@ -300,8 +292,8 @@ hospitalidad:
 - **Es la «primera misión»**: en el capítulo sobre la cultura de la vida, el
   matrimonio aparece como la primera vocación y misión del cristiano, raíz
   de la vida como misión (*Jn* 10,10; *Ga* 3,27-28) (11, 39-47).
-- **La caridad conyugal se vive «sin medida»**: «non si deve misurare: la
-  "misura" è la negazione della carità»; sacrificio y letizia en el amor
+- **La caridad conyugal se vive sin medida**: medirla sería negarla, porque la
+  medida es la negación de la caridad; sacrificio y letizia en el amor
   conyugal («Se un sacrificio non lo potete fare… senza letizia, piuttosto
   non fatelo!») (06, 21; 06, 63-67).
 
@@ -329,7 +321,7 @@ matrimonio como bien público, no como preferencia religiosa.
 
 El capítulo 12 de la primera serie («For Better or Worse») es una fenomenología del amor conyugal construida sobre **tres tensiones** que no son defectos sino estructura: unidad y separación, persona y sociedad, anhelo y saciedad (12). La primera se explica por la composición humana: el amor quiere fundirse, pero «matter is the basis of impenetrability or division; spirit is the basis of unity» (12); por eso la unión corporal nunca realiza del todo la unidad que busca, y ese límite remite a Dios. La segunda: el amor es personal —«Sex is replaceable, but love is not»— y a la vez desemboca en lo social, la familia, cuya existencia prueba el amor mutuo y no lo estorba (12). La tercera: el corazón oscila entre ser amado poco y demasiado, entre el anhelo y la saciedad (12).
 
-Su diagnóstico de las soluciones falsas es exacto: quien intenta colmar el infinito sumando placeres finitos «is only adding zeros», y ninguna melodía se logra juntando violines en serie (12). El amor egoísta proyecta el yo en el otro y acaba en «a mutual exchange of egotisms», con contacto externo de bolas de billar pero sin afecto (12). La fórmula que resume el capítulo: «Love does not fail; we fail to understand love» (12). Las tensiones se resuelven solo en el cielo, donde «the chase and the capture will be one» (12).
+Su diagnóstico de las soluciones falsas es exacto: quien intenta colmar el infinito sumando placeres finitos, pues «all they are doing is adding zeros», y ninguna melodía se logra juntando violines en serie (12). El amor egoísta proyecta el yo en el otro y acaba en «a mutual exchange of egotisms», con contacto externo de bolas de billar pero sin afecto (12). La fórmula que resume el capítulo: «Love does not fail; we fail to understand love» (12). Las tensiones se resuelven solo en el cielo, donde «the chase and the capture will be one» (12).
 
 Para los **matrimonios difíciles** —alcoholismo, infidelidad, mal genio— la respuesta es una sola: «*Stick it out!* Remain faithful!» (12). El argumento es médico y teológico: si el marido tuviera neumonía, la esposa lo cuidaría; si es pecador, tiene «moral pneumonia» y está espiritualmente enfermo (12). Cita a Pablo —la esposa creyente santifica al marido no creyente— y sostiene que «there can be a transfusion of power from one to the other» (12). La historia de la joven alemana que permanece junto a un marido desganado porque divorciarse sería «contributing to the ruin of civilization» —sacar un dedo del dique no salva a nadie, pero si todas lo hacen el mar lo cubre todo— muestra que la fidelidad tiene un valor público, no solo privado (12). El amor, como el aire, no se puede recobrar: «If it is taken back, it suffocates and poisons us» (12). Y la clave última: cuando el amor carnal falla, el otro deja de ser condición de la felicidad para ser «the condition of one's salvation» (12).
 
@@ -349,7 +341,25 @@ Marengo lee el n. 11 de la encíclica como el lugar donde el amor varón-mujer a
 
 ### Según *Show Us the Father* (SUF)
 
-El secreto 2 define la esencia masculina como iniciativa en el amor que se entrega, y de ahí deduce la forma del matrimonio cristiano: el esposo «marca el paso» y es principal, aunque no exclusivamente, responsable del progreso de esa unión. Su criterio es el amor desinteresado: «un esposo debe amar a su mujer de modo desinteresado, buscando agradar a Dios y a ella», y testimoniar con su cuerpo que la dignidad de ella está por encima de su propio placer (cap. 2). Advierte que el interés desordenado del marido erosiona la sensibilidad de la esposa, que acaba viéndose a sí misma a través de las intenciones de él. La imagen del yugo —dos bueyes que tiran más que la suma de sus fuerzas— resume su visión de la corresponsabilidad conyugal.
+El secreto 2 define la esencia masculina como iniciativa en el amor que se entrega, y de ahí deduce la forma del matrimonio cristiano: el esposo «marca el paso» y es principal, aunque no exclusivamente, responsable del progreso de esa unión. Su criterio es el amor desinteresado: un esposo debe amar a su mujer buscando agradar a Dios y a ella, y testimoniar con su cuerpo que la dignidad de ella está por encima de su propio placer (cap. 2). Advierte que el interés desordenado del marido erosiona la sensibilidad de la esposa, que acaba viéndose a sí misma a través de las intenciones de él. La imagen del yugo —dos bueyes que tiran más que la suma de sus fuerzas— resume su visión de la corresponsabilidad conyugal.
+
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen expone el matrimonio como sacramento y vínculo indisoluble, y su punto de partida es la palabra del Génesis repetida por Cristo: los dos serán una sola carne, y lo que Dios unió no lo separe el hombre [YLIWL, 44_cap_36.md]. De ahí la tesis: «Marriage was instituted not by man, but by God. He made it a union, not a contract». El divorcio no deshace la unión, solo la rompe: los divorciados no vuelven a ser dos individuos, sino «fragments of a joint personality, like a babe cut in two».
+
+El amor mismo pide duración, porque «There are only two words in the vocabulary of love: "you" and "always"». Los tres términos del amor —amante, amado y amor— impiden que la relación se cierre sobre sí: los esposos se abrazan y en ese abrazo testifican un amor mayor que los abraza. La complementariedad de varón y mujer, tomada de Gn 1-2, no implica inferioridad: «A helpmate does not mean inferiority; differences complement one another, like a bow and a violin».
+
+El sacramento añade la significación: el matrimonio de los bautizados representa la unión de Cristo con la Iglesia, y de ahí su indisolubilidad, porque Cristo no tomó su Cuerpo por tres años sino para siempre. La cabeza del varón no es superioridad sino entrega: como Cristo, «He was the head by dying», y por eso «This becomes sacrifice, not superiority». Distingue el matrimonio rato y no consumado, que puede disolverse, del rato y consumado, que no puede.
+
+Cierra con la fidelidad como proyecto —«Fidelity is an eternal engagement with the future»— y con la función testimonial del hogar cristiano, que anuncia al mundo otro matrimonio. «Marriage becomes beautiful when this mysterious grace is conferred upon them».
+
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+El cap. 47 describe la complementariedad conyugal como correlación de diferencias, no como oposición. Su fórmula familiar es que «man governs the home, but the woman reigns in it»: «Government is related to justice and law; reigning, to love and feeling». Las órdenes del padre son «like written mandates from a king»; la influencia de la mujer es «more subtle, more felt and less aggressive», «constant, like the growth of a plant». Ambos son esenciales, porque «justice without love could become tyranny, and love without justice could become toleration of evil». En la crisis, la mujer recupera la razón cuando el hombre la pierde: «She can recover reason and good sense at the very moment the man seems to lose his», como el océano «ruffled on the surface but calm in the depths».
+
+Sheen enumera también diferencias de temperamento —la conclusión inmediata e intuitiva de la mujer frente al análisis secuencial del varón; la distinta reacción ante las bagatelas y ante las grandes crisis; la menor satisfacción femenina ante la mediocridad— y las cierra con una síntesis teológica: «The functional differences correspond with certain psychic differences, which make one in relation to the others like the violin and the bow, producing the music of a home». La tipología es psicología de 1955 y debe leerse como descripción del autor, no como doctrina: su valor permanente está en la correlación —«Differences are not irreconcilable; rather they are complimentary qualities»— y en la imagen final de la fusión conyugal como prolongación doméstica de la Encarnación.
+
+(WIW-U, cap. 47)
 
 ## Distinciones importantes
 
@@ -382,6 +392,8 @@ El secreto 2 define la esencia masculina como iniciativa en el amor que se entre
 - [[familiaris_consortio]]
 
 ## Referencias
+
+- YLIWL, *Your Life Is Worth Living* (Sheen), cap. 36 — «The Sacrament of Marriage»
 - LTL, *Living the Truth in Love: Pastoral Approaches to Same-Sex Attraction* (Janet E. Smith y Paul Check, eds., Ignatius Press, 2015).
 
 - TPCr, Tercera Parte, Libro II, Cap. I
@@ -412,3 +424,4 @@ El secreto 2 define la esencia masculina como iniciativa en el amor que se entre
 - EMC (Mons. Tihamér Tóth, *El matrimonio cristiano*), caps. 2-8, 12, 17.
 - [PyH, Cap. 1]
 - PWL, *Priests—What Lies Ahead?* (Carlos Granados, ed., Ignatius Press), índice en `raw/Bases_doctrinales-raw/Priests_What_Lies_Ahead/índice.md`.
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 47.

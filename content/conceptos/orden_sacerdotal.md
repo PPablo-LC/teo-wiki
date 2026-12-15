@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Orden sacerdotal
 tags: ["sacramental"]
 
-timestamp: 2026-06-15
+timestamp: 2026-12-13
 description: "El orden sacerdotal es el sacramento que imprime el [[carácter_sacramental]] indeleble de mayor grado, configura a Cristo sacerdote, y capacita para ejercer el ministerio sagrado en la [[iglesia]]."
 ---
 # Orden sacerdotal
 
 > Área: Sacramental
-> Última actualización: 2026-06-26
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -147,6 +147,14 @@ La colección incluye la Carta Apostólica *Ordinatio Sacerdotalis* (22-V-1994) 
 
 **D‑1557**: Condenó como derogativa de la moderación tridentina la prescripción que de modo general y sin discriminación rechazaba como abuso cualquier dispensa para conferir más de un beneficio residencial a un mismo sujeto.
 
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen abre el capítulo con dos historias de prisión: el obispo chino que celebraba la Misa con pan y vino que los comunistas le daban sin saber para qué, y el sacerdote que se quitó los zapatos antes de morir «because I want to die like our Lord». De ahí pasa a la tesis: el orden es el sacramento del gobierno de la Iglesia, y lo empareja con el matrimonio: «there are two social sacraments: Matrimony and Holy Orders» [YLIWL, cap. 35]. El matrimonio propaga la especie humana; el orden da gobierno al Cuerpo místico, con grados: «The division of these orders is principally three: diaconate, priesthood, and episcopacy».
+
+La pregunta que desarrolla es por qué Cristo eligió hombres y no ángeles. La respuesta es la compasión: un ángel no puede compadecerse de lo que no ha sufrido. Así lo formula: «He has sent forth for the ministry of reconciliation not angels, but men», y lo repite en primera persona: «We are not angels from heaven that speak to you, but men whom grace has made to differ from you». El sacerdote queda así en una situación extraña: todo es glorioso en la economía de la salvación excepto la persona del ministro, que es hijo de Adán. Su imagen es la escala de Jacob: «We are something like Jacob's ladder, which reaches up to the heavens and at the same time is placed on the earth».
+
+Del episcopado afirma la dimensión universal: «A bishop is consecrated, not just primarily for a diocese; he is consecrated primarily for the world», y la prueba es el mandato de ir a todo el mundo. Sobre el estilo del ministerio propone una ascesis sin autocomplacencia: «no self-pity, no pluming ourselves on our administrative talent; we are worthless servants when we have done our best», y una medida del trabajo que no admite cálculo: «we belong to a different union, where love is the standard of measure». La conclusión recoge las dos imágenes que ha usado: «we are the ambassadors of Christ, and we are the channels of His power».
+
 ## Distinciones importantes
 
 - **Tres grados**: episcopado, presbiterado, diaconado — cada uno con carácter propio
@@ -171,6 +179,7 @@ La colección incluye la Carta Apostólica *Ordinatio Sacerdotalis* (22-V-1994) 
 
 ## Referencias
 
+- YLIWL, *Your Life Is Worth Living* (Sheen), cap. 35 — «Holy Orders»
 - TPCr, Tercera Parte, Libro II, Cap. I
 - Lucas 22,19
 - Juan 20,22-23

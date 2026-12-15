@@ -280,6 +280,16 @@ Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/15_capitulo_11_comunionalid
 - **Libertad es amor.** «La libertà è amore, la vera libertà è l'amare»: la libertad se juega en acoger, no en pretender (cap. 9).
 - **La libertad se emplea en el encuentro.** «Usare tutta la sua libertà per l'incontro fatto»: usar la libertad es «accogliere, ricevere, accettare di ricevere» (cap. 14).
 
+### Según *You* (YOU)
+
+La distinción que ordena toda la conferencia de Sheen es la de la libertad **de** algo frente a la libertad **para** algo: casi todos piensan la libertad como ausencia de cadenas, rara vez como capacidad ordenada a un fin, y de ahí el error de interpretar la libertad para Dios como libertad respecto de Dios. Su análisis de los tres usos posibles de la libertad es el núcleo de la aportación (YOU, cap. 17).
+
+1. **Guardarla para el deseo propio.** Al no tener medida, degenera en autoafirmación desafiante: quien decide beber cuanto le place acaba perteneciendo a la bebida. «Boundless liberty is boundless tyranny»; el Señor lo formuló como ley: «Everyone who commits sin is a slave of sin» (Jn 8,34).
+2. **Fragmentarla en lealtades triviales.** Es el colibrí que liba de flor en flor sin vivir para ninguna: no se desea nada con todo el corazón porque el corazón está roto en mil pedazos, y el trato con los demás se vuelve interesado.
+3. **Entregarla a Dios.** Es la libertad perfecta, la de Cristo en la cruz y la de María en Caná —«Do whatever He tells you» (Jn 2,5)—: desplazar el yo como centro. Sheen lo resume en una fórmula clásica: «To serve God is to reign».
+
+La consecuencia es que la libertad no se conserva por neutralidad: se entrega a algo. Somos, dice, como lapas que solo viven adheridas a una roca, y la única adhesión que no esclaviza es la del Amor perfecto (YOU, caps. 13 y 17).
+
 ## Relaciones doctrinales
 
 La libertad se relaciona con el [[libre_albedrío]] (su fundamento ontológico), con el [[acto_humano]] (su ejercicio), con la [[gracia]] (su elevación), con la [[libertad_humana]] (su dimensión natural) y con la [[conciencia_moral]] (su regla próxima). Las reglas y la ley, lejos de coartarla, protegen y perfeccionan la [[libertad_cristiana]], en la línea de la [[ley_nueva_como_ley_de_libertad]].

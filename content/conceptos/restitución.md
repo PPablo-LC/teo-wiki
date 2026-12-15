@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Restitución
 tags: ["moral"]
 
-timestamp: 2026-06-09
+timestamp: 2026-12-15
 description: "La restitución es el acto de la [[virtud_de_la_justicia]] conmutativa por el que se restablece la igualdad de justicia."
 ---
 # Restitución
 
 > Área: Moral
-> Última actualización: 2026-06-09
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -68,6 +68,14 @@ La restitución pertenece a la justicia conmutativa como acto que restablece la 
 
 **Inocencio XI** (1679, D‑1189) condenó la proposición: «El que mueve o induce a otro a inferir un grave daño a un tercero, no está obligado a la reparación de este daño inferido.» Condenada como escandalosa. La condena reafirma la doctrina tomista de que todos los que cooperan causalmente al daño injusto (mandato, consejo, ayuda) están obligados a restitución.
 
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+El cap. 11 comienza con Zaqueo, el publicano «twenty-five per center» que sube a un sicómoro para ver al Señor. Sheen subraya dos detalles: «People that want for size must make up for it by sagacity» y «Whenever the Lord wants to give a favor, He often asks for one». La conversión se mide por obras: movida su conciencia —«for consciences only sleep, they never die»—, Zaqueo promete «giving half of his goods to the poor and restoring fourfold to anyone whom he had cheated». La restitución no es un gesto decorativo añadido al arrepentimiento, sino su verificación.
+
+El capítulo insiste en consecuencias prácticas ya presentes en Tomás pero aquí formuladas con crudeza: «If the person who was cheated cannot be found, there must be a donation of an equal amount to the poor», y «Time never cancels out the duty of restoring that which we have unjustly taken from another, regardless of how much sorrow we may have had for the theft». El traslado de los bienes a nombre de la esposa tampoco elimina la deuda, porque «such a person never owned the property lawfully, he never could make the transfer legally». «The proof that we are sorry is that we return the stolen goods». La restitución ha de hacerse al dueño, no al confesor, como ilustra la anécdota —que el propio Sheen presenta como «only a story»— del reloj robado durante la confesión.
+
+(WIW-U, cap. 11)
+
 ## Distinciones importantes
 
 - **Restitución vs. donación**: la restitución devuelve lo debido; la donación da de lo propio sin deuda
@@ -93,3 +101,4 @@ La restitución pertenece a la justicia conmutativa como acto que restablece la 
 - San Agustín: «Non dimittitur peccatum nisi restituatur ablatum»
 - Ex 22,1-4 (ley de restitución en el AT)
 - Lc 19,8 (Zaqueo)
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 11 («Restoring Stolen Goods»).

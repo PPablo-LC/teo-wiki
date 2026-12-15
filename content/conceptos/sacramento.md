@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Sacramento
 aliases: ["sacramentos", "los sacramentos", "siete sacramentos"]
 tags: ["sacramental"]
-timestamp: 2026-12-09
+timestamp: 2026-12-13
 description: "Signo sensible instituido por Cristo para significar y producir la gracia: qué es, cuántos son, cómo se ordenan y qué confiere cada uno."
 ---
 # Sacramento
 
 > Área: Sacramental
-> Última actualización: 2026-12-09
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -265,6 +265,22 @@ Pell: los sacramentos no son solo dones individuales; crean relaciones y generan
 
 Melina (Introducción) presenta los sacramentos como conductos de la gracia que transforman la acción. La Eucaristía es el pan para el camino. Los sacramentos introducen en el dinamismo de la acción la primacía del don.
 
+### Según *You* (YOU)
+
+Sheen ordena los siete sacramentos con un criterio **antropológico**: son siete porque son siete las condiciones de la vida, cinco referidas al individuo y dos a su vida social. Sin nacer no se vive —bautismo—; sin crecer y asumir responsabilidades no se madura —confirmación—; sin alimento no se sostiene la vida —eucaristía—; la herida pide curación —penitencia—; la enfermedad deja rastros que hay que borrar antes de ver a Dios —unción de los enfermos—; la vida natural se conserva por la propagación y la sobrenatural del Reino se perfecciona engendrando hijos de Dios —matrimonio—; la vida natural se vive bajo ley y gobierno, y la sobrenatural bajo un gobierno espiritual que prolonga el sacerdocio de Cristo —orden— (YOU, cap. 7).
+
+Su segunda aportación es el sentido de los **signos sensibles**. Como el hombre tiene cuerpo y alma, Dios no quiso comunicar la gracia de modo invisible: al ver el agua se entiende que algo se lava; al ver el pan, que algo se alimenta. Y al servirse de signos materiales, Dios devuelve la materia de un mundo caótico al orden divino (YOU, cap. 7).
+
+De aquí la tesis que enmarca toda su sacramentalidad: «Christianity is not a system of ethics; it is a life. It is not good advice, it is Divine adoption». Ser cristiano no consiste en hacer cosas buenas —también el que no es hijo puede hacerlas—, sino en haber nacido del Amor: el hacer es la externalización del ser. Por eso el sacramento no es una ceremonia que se añade a una moral, sino el cauce por el que una vida se recibe (YOU, cap. 7).
+
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen define el sacramento en sentido amplio y después lo estrecha. En su acepción general, «A sacrament is any material or visible thing used as a sign or a channel of spiritual communication»: la palabra, el apretón de manos y el beso son sacramentos naturales, y de ahí la «sacramental outlook on the universe», que ve la eternidad a través del tiempo y lo divino a través de lo humano [YLIWL, 33_cap_25.md]. La arquitectura moderna, plana y sin decoración, le sirve de contraprueba: «Our architects have no spiritual message to convey».
+
+Cristo es el sacramento supremo: «Christ is the supreme sacrament of history. His human nature was the sign of His divinity». Glorificado, no nos alcanza ya por su corporeidad, sino por cosas que son extensiones de su cuerpo glorioso: agua, pan y aceite. La razón de ser de los siete sacramentos se expresa con la imagen del prisma: «Our blessed Lord shoots His divine life through the prism of the Church and it splits up, not into the seven rays of the spectrum, but into the seven sacraments of the Church». Añade una segunda razón, la redención de las cosas: Dios no solo redime al hombre, consagra la materia para que sirva a sus fines.
+
+El paralelo con la vida natural es la columna del capítulo. Para vivir hay que nacer, crecer, alimentarse, curar las heridas y expulsar las huellas de la enfermedad; y como miembro de la sociedad, propagar la especie y tener gobierno. A esas siete condiciones corresponden bautismo, confirmación, eucaristía, penitencia, unción de los enfermos, matrimonio y orden. Dos consecuencias se siguen. La eficacia no depende del ministro, porque «Sunlight comes through a dirty window, yet the sunlight is not polluted» y «It is Christ who baptizes. It is Christ who forgives sins». Y la Iglesia acompaña al hombre entero, «from the cradle to the grave», sin que su santificación dependa de la predicación del que administra.
+
 ## Distinciones importantes
 
 - **Sacramento vs. sacramental**: el sacramento fue instituido por Cristo y produce la gracia *ex opere operato*; el sacramental, instituido por la Iglesia, dispone a recibirla y la obtiene por la oración de la Iglesia.
@@ -301,6 +317,8 @@ Todos los sacramentos están ordenados a la [[eucaristía]] como a su fin y plen
 - [[jorge_loring]]
 
 ## Referencias
+
+- YLIWL, *Your Life Is Worth Living* (Sheen), cap. 25 — «Grace and the Sacraments»
 
 - CEC §1113-1134, §1210-1211
 - CIC cc. 840-848

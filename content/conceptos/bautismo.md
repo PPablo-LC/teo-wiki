@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Bautismo
 tags: ["sacramental"]
 
-timestamp: 2026-10-28
+timestamp: 2026-12-13
 description: "El bautismo es el primer sacramento de la Nueva Ley, instituido por Nuestro Señor Jesucristo, que purifica al hombre del pecado original y de todos los pecados actuales."
 ---
 # Bautismo
 
 > Área: Sacramental
-> Última actualización: 2026-10-28
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -286,6 +286,16 @@ Su aportación más original es la tipología de los **tres «bautismos» del An
 
 Giussani dedica a este tema la Tischrede 126 (sobre *Perché la Chiesa*, pp. 242-249) y lo desarrolla en el capítulo 9 de las Tischreden. El Bautismo es «un nuevo ser», un nuevo yo, un nuevo protagonista de la historia: el no bautizado es ontológicamente diverso del bautizado, como un animal es diverso del hombre. La Iglesia es el «gran sacramento», y el sacramento es un gesto de la Iglesia, no una receta privada. Por eso el Bautismo cambia el yo y con él cambia cada vínculo: el bautizado se identifica con Cristo («todos os habéis identificado con Cristo», Gl 3,26-28).
 
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen define el bautismo por su efecto antes que por su rito: «Baptism is the sacrament that incorporates us into the Mystical Body of Christ, the Church, and is called the door of the Church» [YLIWL, cap. 26]. La comparación con la patria sirve para explicar que nadie se hace miembro por decisión adulta, igual que nadie elige nacer: «we are born out of the womb of the Church».
+
+La objeción ordinaria —qué puede hacer un poco de agua— la responde con una analogía industrial: el agua sola no mueve nada, pero unida a la inteligencia de un ingeniero mueve un tren por todo el país; y «When water is united with the spirit of God, it is capable of making us something that we are not, partakers of His divine nature». El hombre es «capable of God», como la semilla está hecha para la planta o el huevo para el ave; pero la capacidad no se desarrolla sola: «A capacity can be developed only by some agency outside of it and adapted to it». De ahí la conclusión: «We have to be quickened from without. We cannot give physical birth to ourselves, and we cannot give divine birth to ourselves».
+
+El capítulo ordena los efectos: remite el pecado original y, en el adulto, los pecados personales; infunde las virtudes teologales y las cardinales; y cambia de linaje, porque «There are two humanities»: la de Adam y la de Cristo. Por eso bautizar no es inscribir en una secta: se bautiza en el Cuerpo de Cristo, que es uno, y por eso no se rebautiza a quien ya fue bautizado con la intención de hacer lo que hace la Iglesia.
+
+Distingue también el bautismo de deseo y el de sangre, y cuenta el caso de una mujer que se preparaba para recibirlo y murió la misma noche: tenía el deseo, no el rito. Sobre los niños que mueren sin bautismo niega que se condenen y afirma que alcanzan la felicidad natural, en el estado que la tradición llama limbo. Cierra con la imagen de la fe como telescopio: «Faith is to reason much like a telescope is to the eye», y con el deseo de conservar limpia la vestidura blanca, pues, como decía Dante, el purgatorio es el lugar donde se lavan las vestiduras bautismales.
+
 ## Distinciones importantes
 
 - **Bautismo de agua vs. bautismo de deseo vs. bautismo de sangre**
@@ -317,6 +327,7 @@ Giussani dedica a este tema la Tischrede 126 (sobre *Perché la Chiesa*, pp. 242
 
 ## Referencias
 
+- YLIWL, *Your Life Is Worth Living* (Sheen), cap. 26 — «Baptism»
 - TPCr, Tercera Parte, Libro II, Cap. I
 - PS §13
 - Juan 3,5

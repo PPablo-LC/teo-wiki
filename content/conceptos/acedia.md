@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Acedia
 tags: ["ascética"]
 
-timestamp: 2026-10-19
+timestamp: 2026-12-13
 description: "Pereza espiritual o tristeza que lleva al abandono de los deberes espirituales. Es uno de los [[pecados_capitales]] y se opone a la alegría que brota del servicio a Dios."
 ---
 # Acedia
 
 > Área: Ascética
-> Última actualización: 2026-10-19
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -59,6 +59,14 @@ El Libro X (*Del vicio demoníaco de la pereza*) es la monografía de Casiano so
 
 En su capítulo sobre el valor pedagógico de la alegría, Tóth presenta la tristeza como «un gran mal» del que la Iglesia no cesa de pedir liberación: «Líbranos de la tristeza presente y haznos gozar de la alegría eterna». Recoge el juicio unánime de la tradición: San Francisco de Asís llama a la tristeza «mal babilónico»; Santa Catalina de Sena descubre en ella «una influencia diabólica»; Santa Teresa «escribe que nada teme tanto como ver a una hermana triste» [JvC-Rel, archivo 19]. En clave pedagógica, la tristeza es madre de nuevos males: «el que está triste fácilmente cae en la pereza y deja de hacer el bien»; «no es la alegría, sino la falta de alegría, la madre del libertinaje» [archivo 19]. Su remedio es la vida espiritual alegre: la conciencia en paz, la confesión bien hecha («no hay nada como una buena confesión para estar alegre») y la comunión frecuente, fuentes de esa alegría interior que hace suave la carga y ligera la lucha (véase [[alegría_cristiana]]) [archivo 19].
 
+### Según Fulton Sheen (WALK y YLIWL)
+
+Sheen no trata la acedia con el vocabulario clásico del tedio, sino con la figura de la deriva, que es su forma contemporánea. Toma de Toynbee la expresión «Sense of Drift» y la define como descuido del crecimiento espiritual: el que deriva no peca de golpe, simplemente deja de remar, y por eso la deriva va siempre de lo alto a lo bajo, de la fe a la razón y de la razón a los sentidos [WALK, 04_drift.md]. La causa principal es la ausencia de meta: «The uncommitted mind is the drifting mind».
+
+Su retrato del que se ha instalado en lo bajo es el de la casa de tres pisos: en la bodega viven los que se contentan con los sentidos; en el primer piso, los que se contentan con la razón, la ciencia y el arte; todos ellos se niegan a subir, no porque nieguen que arriba haya más, sino porque no quieren el esfuerzo de la escalera [YLIWL, 31_cap_24.md].
+
+La salida no está en la voluntad propia. Nada que deriva se endereza a sí mismo —«Nothing that drifts can reverse itself except by a force outside itself»—: hace falta una fuerza de fuera, y esa fuerza es la gracia. El ejemplo del veneno lo ilustra: quien lo lleva en el cuerpo puede tener el antídoto junto a la cama y perecer por no tomarlo, y así el que desoye los avisos pequeños pierde las fuerzas cuando llega el momento de reaccionar [WALK, 04_drift.md].
+
 ## Distinciones importantes
 
 Se distingue de la simple pereza física en que su objeto son las cosas espirituales. La acedia puede ser tentación permitida por Dios para purificar el alma, pero consentida deliberadamente se convierte en pecado. Tóth añade la nota pedagógica: la tristeza habitual del educador o del joven anula el fruto apostólico; la acedia se combate con alegría sobrenatural, no con mero entusiasmo superficial.
@@ -72,6 +80,9 @@ Se vincula con la [[pereza]], la [[tibieza]], el [[desaliento]] y la [[tristeza]
 [[pereza]], [[pecados_capitales]], [[desaliento]], [[tibieza]], [[combate_de_la_oración]], [[alegría_cristiana]]
 
 ## Referencias
+
+- WALK, *Walk with God* (Sheen), `04_drift.md` — «Drift»; `07_gradual_decline.md` — «Gradual Decline»
+- YLIWL, *Your Life Is Worth Living* (Sheen), `31_cap_24.md` — la casa de tres pisos
 
 - [CEC §2733]
 - TPCr, Parte I, Pecados capitales

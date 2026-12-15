@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Verdad
 tags: ["filosofía", "doctrina_social", "moral"]
 
-timestamp: 2026-11-04
+timestamp: 2026-12-15
 description: "La verdad es uno de los valores fundamentales de la vida social, inherente a la dignidad de la persona humana; exigencia última del corazón y adecuación del entendimiento según Giussani."
 ---
 
 # Verdad
 
 > Área: Filosofía / Doctrina Social / Moral
-> Última actualización: 2026-11-04
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -192,6 +192,24 @@ Su diagnóstico cultural es que la paz de religión de la modernidad consistió 
 
 De ahí la práctica: decir la verdad aunque duela, como los apóstoles, Padre Pro, Jägerstätter, Bonhoeffer, Dorothy Day y Lutero King; como Havel y sus compañeros, que en una sociedad de mentiras «despejaron un espacio para la verdad», y como Juan Pablo II en Varsovia en 1979, cuya visita hizo prever a Brzezinski el fin del comunismo polaco. Con dos reglas: la de John Shea —criticar a alguien en la medida en que estés dispuesto a ayudarle con el problema que planteas— y la de Mt 18, aplicación del principio de subsidiariedad, con su aparente rechazo final que no es definitivo, pues con los gentiles y publicanos comía Jesús. Agustín tenía sobre la mesa un letrero: «quien aquí hable mal de su hermano, no es bienvenido a esta mesa».
 
+### Según *Way to Inner Peace* (WIW)
+
+El capítulo 3 (`04_knowledge_but_no_truth.md`) distingue conocer muchas cosas de conocer la verdad: «Knowing many things is different from knowing truth, just as a crazy quilt is different from a blueprint», y formula la relación con una analogía clásica: «What the soul is to the body, that truth is to knowledge». Su diagnóstico es que hay mucho estudio y poca verdad: «Everyone boasts that he loves to knock at the door of truth, but the sad fact is that if the door opened, many would die of the shock», porque la verdad impone responsabilidades. Sin verdad, añade Sheen, el hombre pierde el mapa: aun cuando no obre bien, «he has a map: he knows where he ought to go»; en cambio, «By denying truth the world gives up the search for it».
+
+De ahí que la educación reducida a acumular datos olvide la relación entre verdad y carácter: creer sinceramente que la botella contiene whisky no impide que sea veneno. Lo decisivo es lo que el hombre cree sobre sí mismo: «it makes all the difference in the world whether he believes that a man is a creature of God or a beast», pues «The soul is dyed with the color of its beliefs». La pregunta educativa no es solo qué puedo hacer, sino «What am I?» y «What is my purpose?»; su fruto es doble: valor para ser uno mismo y humildad para reconocerse criatura.
+
+El capítulo 4 (`04_knowledge_but_no_truth.md`) muestra la condición moral del conocimiento. Las teorías de moda —la sociología de Comte, la evolución de Darwin, la relatividad— se aplican fuera de su campo hasta decir que «there is no such thing as Truth or Goodness», y Sheen responde que es absurdo trasladar el método de una rama del saber a todas las demás. «The denial of Truth is just as fatal to the mind as the denial of light is to vision»; y para encontrarla hace falta humildad, porque «Humility is not a want of moral force; rather humility is a recognition of the truth about ourselves». La crítica del prójimo, en cambio, suele ser huida del propio examen: «Every man is stronger for knowing the worst he can about himself and then acting on that knowledge». Frente a la tiranía de la mediocridad —«Fifty million adulterers cannot be wrong»—, hace falta atreverse a llevar la contraria a la mayoría y reconocer las dos dimensiones que el nivel de masa aplana: la altura de la santidad y la profundidad del mal en el corazón.
+
+El capítulo 25 (`18_patience.md`) completa la tesis: juzgamos según lo que somos, porque «whatever is received is received according to the manner of the one receiving it». La verdad no es solo objetiva sino subjetiva: «Truth is not just something to be believed in, but to be acted out», y quien vive en la verdad recibe horizontes nuevos. La incredulidad, concluye Sheen, muchas veces no es una posición intelectual sino moral: el que obra mal huye de la luz.
+
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+El cap. 36 añade a la distinción conocimiento/verdad de WIW la distinción entre verdad especulativa y práctica. La primera «does not in any way involve a change in our conduct» y se acepta con facilidad; la segunda —pureza, justicia, prudencia, caridad— «often demand a revolution in our behavior», y por eso «men are more willing to accept objections against a principle of morality than against a theory of science». La dificultad tiene nombre evangélico: «You will not come to me because your lives are evil». La verdad, además, libera precisamente porque somete: «The Truth will make you free», y «The only ones who are really free from the bondage and the burden of self are those who hold to a truth». La imagen del río lo resume: «A river must be happier than a swamp because it has banks and boundaries; a swamp is a valley of liberty that lost its shores and became “liberal.”» Y la verdad práctica se descubre pagando: hay que «sifted from error with great patience», «burned with sacrifice to erase the dross and washed in the streams of honesty».
+
+El cap. 41 traslada la misma tesis a la razón. El error moderno no es razonar mal sino confundir el juicio con el deseo: «It used to be that men made a distinction between their judgments and their wishes». los nuevos escépticos «have denied that reason has any validity of its own» y reducen su función a «provide “reasons” for thinking that the wishes should be satisfied»: «reason thus becomes for the sex-group of psychoanalysts always a rationalization for wishes, or a justification for our libido». Frente a esto, «A person who rightly uses his reason, does so in order to take an impartial stock of the evidence, and insofar as it is possible, keeps his wishes, and, above all, his unconscious mind out of the whole business». La esposa que reprocha la ceniza en la alfombra «reasons»; el marido que dice que la ceniza la beneficia «rationalizes». Y la teoría se autodestruye: «Such theorists must first use reason to destroy reason».
+
+(WIW-U, caps. 36 y 41)
+
 ## Relaciones doctrinales
 
 Se relaciona con [[libertad_humana]], [[justicia]], [[caridad]], [[conciencia_moral]], [[ley_natural]], [[libertad]], [[entendimiento]] y la exigencia de verdad como estructura de la vida humana en SR.
@@ -213,3 +231,4 @@ Se relaciona con [[libertad_humana]], [[justicia]], [[caridad]], [[conciencia_mo
 - [EjEsp2026, cap. 5: «El esplendor de la Verdad»]
 - [EAC-16, 15_feature_rowland.md, 01_from_the_desk.md]
 - EPL, *The Epiphany of Love* (Livio Melina, Eerdmans, 2010), índice en `raw/Bases_doctrinales-raw/The_Epiphany_of_Love/índice.md`.
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), caps. 36 y 41.

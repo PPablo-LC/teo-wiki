@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: "Conocimiento"
 description: "Acto por el que la inteligencia se une a lo real; en la teología católica no es dominio técnico sino asimilación: el conocido vive en el conocedor y orienta la libertad."
 tags: [filosofía, antropología_teológica, epistemología, fe_y_razón]
-timestamp: 2026-09-19
+timestamp: 2026-12-15
 ---
 
 # Conocimiento
 
 > Área: Antropología teológica / Epistemología
-> Última actualización: 2026-09-19
+> Última actualización: 2026-12-15
 
 El **conocimiento** es el acto por el que la inteligencia se une a lo real
 haciéndolo presente en sí. En la antropología tomista es el grado más alto
@@ -53,6 +53,12 @@ dominar sino dejarse transformar por lo conocido.
 - **La abstracción como apertura.** Abstraer es separar la esencia del individuo y advertir que ese individuo limitado no agota la ilimitación de la esencia: «Pedro no agota la esencia humana, hay lugar también para Pablo». De ahí que el concepto sea abstracto, espiritual y universal, y esencialmente superior a la imagen sensible (cap. III; glosario, «Abstracción»).
 - **El cerebro no es el órgano de la inteligencia.** La inteligencia depende de la sensibilidad con dependencia extrínseca, pero el acto de conceptualizar no depende intrínsecamente de la materia; por el principio de causalidad, lo material no puede causar lo espiritual. La fórmula que lo resume: «el hombre no piensa con el cerebro, sino con la inteligencia» (cap. III; glosario, «Inteligencia. Cerebro»).
 - **Conciencia vivida y conciencia refleja.** La primera es saber concomitante al acto y es común con el animal; la segunda es propia del hombre, que no sólo piensa sino que sabe que piensa y puede decir «yo pienso» (cap. III; glosario, «Conciencia»).
+
+### Según *Way to Inner Peace* (WIW)
+
+Los capítulos 3-4 (`04_knowledge_but_no_truth.md`) distinguen el conocer muchas cosas del conocer la verdad. «Knowing many things is different from knowing truth, just as a crazy quilt is different from a blueprint», y la verdad es al conocimiento lo que el alma al cuerpo: «What the soul is to the body, that truth is to knowledge; what the architect and his plan are to a building, that truth is to an education» (WIW, cap. 3).
+
+Esa verdad exige una disposición moral. Sheen sostiene que «Humility is not a want of moral force; rather humility is a recognition of the truth about ourselves», y que la crítica del prójimo nace de no mirar el propio interior: «The basis of all criticism of neighbor, the source of false judgments, slander, jealousies and pulling down the reputation of others is our refusal to look into our own soul» (WIW, cap. 4). La humildad es, así, camino hacia la verdad y hacia la paz: abre al hombre a una doble dimensión que la mediocridad aplana, la santidad de lo alto y el mal presente en el corazón (WIW, cap. 4; cf. [[humildad]] y [[verdad]]).
 
 ## Distinciones importantes
 

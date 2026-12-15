@@ -2,14 +2,14 @@
 type: Concepto Teológico
 title: Trabajo
 tags: ["moral", "doctrina_social"]
-timestamp: 2026-09-13
+timestamp: 2026-12-15
 description: "El trabajo es la actividad del hombre que transforma la creación, cooperando con la obra creadora de Dios."
 ---
 
 # Trabajo
 
 > Área: Moral / Doctrina Social
-> Última actualización: 2026-09-13
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -112,6 +112,14 @@ Los **remedios** son dos, y su distinción es la clave del capítulo. El económ
 
 El secreto 5 sostiene que la identidad no se deriva de la ocupación: «en el trabajo —me guste o no— soy reemplazable; en casa, como esposo y padre, soy irreemplazable» (cap. 5). El trabajo es siervo de la familia y no al revés; su fin es alimentarla temporal y espiritualmente (Jn 6,27), y «el trabajo es la recaudación de fondos de nuestro ministerio: la familia» (cap. 5). Denuncia la distracción laboral —el «Anillo Único» de Tolkien que ata desde el teléfono— y el respeto humano que busca ser notado en vez de ser conocido por Dios. Su modelo es José, *tekton*, que con el salario reunía el alimento y con el alimento reunía a la familia en torno a la mesa (cap. 5).
 
+### Según *Way to Inner Peace* (WIW)
+
+Sheen distingue el trabajo hecho para Dios del trabajo hecho para sí por la **intención** que lo anima: «The difference between those who labor for themselves and those who labor for God is the difference between a hired servant in the house and a son or a daughter who works out of love for his or her parents» (WIW, cap. 33). El hijo no calcula el mínimo exigible; «All standards of duty and “enoughness” and legalism are destroyed and transcended by love», y el amor llega a transformar la tarea hasta hacerle perder su peso de carga: «A love transforms work to such an extent that it almost ceases to be work where there is love» (WIW, cap. 33).
+
+De ahí tres consecuencias. La primera es la **gratuidad**: quien trabaja para Dios no se complace en lo hecho como si fuera obra propia, porque «everything that is done belongs to God», ni espera un premio extraordinario, sino el servicio del Amado (WIW, cap. 33). La segunda es la **paciencia**: no hay lugar para lamentarse del propio lote «as if he were undergoing a species of martyrdom»; la queja vuelve la tarea más pesada y al trabajador menos capaz (WIW, cap. 33). La tercera es la **calidad de la intención**: «Honesty of intention, purity and sincerity of motives, the cheerfulness with which we address ourselves to our work counts more before God than the amount of work that we do» (WIW, cap. 33).
+
+El cierre es la imagen de Brasidas: su madre le recuerda que no debe lamentar la pequeñez de Esparta, sino adornarla. «We are all workers of this world and regardless of the lot in which we are cast, the duty is ever the same—to adorn it» (WIW, cap. 33). El trabajo no se mide por la grandeza del escenario, sino por el amor con que se habita el propio.
+
 ## Distinciones importantes
 
 - Trabajo creador (Gén 2,15) vs. trabajo fatigoso (Gén 3,17-19)
@@ -140,3 +148,4 @@ Se relaciona con la [[creación]], el [[descanso_sabático]], la [[justicia_soci
 
 - VocTeoBib, artículo «Trabajo», Xavier León-Dufour (ed.)
 - Gén 2,15; 3,17-19; Prov 6,6-11; 2 Tes 3,10; Col 3,23
+- WIW, *Way to Inner Peace* (Fulton J. Sheen, 1954): `24_for_those_who_work_for_god.md` («For Those Who Work for God», cap. 33).

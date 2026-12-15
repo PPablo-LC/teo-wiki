@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Cielo
 tags: ["escatología_—_dogmática"]
 
-timestamp: 2026-08-23
+timestamp: 2026-12-13
 description: "Estado de felicidad eterna y perfecta de quienes, habiendo muerto en gracia de Dios y estando completamente purificados, gozan de la visión beatífica de Dios."
 ---
 # Cielo
 
 > Área: Escatología — Dogmática
-> Última actualización: 2026-08-23
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -53,6 +53,14 @@ El Issue 11 («The Four Last Things») aporta cuatro perspectivas complementaria
 - **El cielo comienza ahora** (Fr. Eric Hollas OSB): la escala de Jacob hace porosas las fronteras cielo-tierra; san Benito diseñó una cultura donde el monje encuentra a Dios a cada paso: «la experiencia del cielo puede y debe comenzar ahora»; «mantener la muerte diariamente ante los ojos» no invita a la depresión sino a vivir con intensidad.
 
 
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen titula el capítulo «Heaven is Not so Far Away» y empieza por el tiempo, porque la paradoja del cielo es esa: «Heaven is outside of time, but we have to use time to get there» [YLIWL, cap. 46]. Su argumento es de experiencia: los momentos más felices son los que no se miden, y por eso dan una idea de la eternidad. Mozart decía que veía toda la música de golpe, y Lacordaire, preguntado si había terminado sus sermones, respondió que sí, que solo le faltaba escribirlos. La consecuencia es exacta: «The less conscious you are of the passing of time, the more you enjoy yourself».
+
+De ahí deduce que el cielo no es un lugar lejano al que se llega después: «Heaven is not way out there. Heaven is in here». La consecuencia es severa: «He who does not have heaven in his heart now will never go to heaven, and he who has hell in his heart when he dies will go to hell». No es que la eternidad se decida en un instante, sino que se decide en las costumbres: un buen pianista puede fallar una nota y sigue siendo buen pianista; el que no sabe tocar acierta una y no por eso sabe. La comparación que prefiere es biológica: «Heaven is related to a good life like an acorn is related to an oak».
+
+El fundamento bíblico es la noche de la Última Cena: Cristo, con la muerte delante, piensa en los suyos y les habla de la casa del Padre. El cielo es además social —país, ciudad, reino, paraíso, casa— y exige el cuerpo, porque «Our bodies have done a great deal for the salvation of our souls». La definición que da es trinitaria: «Heaven is perfect life, perfect truth, and perfect love», y el deseo se formula sin miedo: «I'm not afraid of going to hell; I'm only afraid of losing divine love, which is Christ».
+
 ## Distinciones importantes
 
 - **Cielo vs. infierno**: el cielo es estado de felicidad eterna; el infierno, de condenación eterna
@@ -70,6 +78,7 @@ El cielo se relaciona con la [[visión_beatífica]], la [[gloria]], la [[bienave
 
 ## Referencias
 
+- YLIWL, *Your Life Is Worth Living* (Sheen), cap. 46 — «Heaven is Not so Far Away»
 - [CEC §1023-1028, §1720-1726, §2548-2557]
 - [TPCr, Parte I, Cap. 1; Parte II, Cap. 2]
 - [Santo Tomás, I, q.12; Supl., q.69-99]

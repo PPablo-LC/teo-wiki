@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Ira
 tags: ["moral", "ascética"]
 
-timestamp: 2026-10-19
+timestamp: 2026-12-13
 description: "La ira es una pasión del apetito irascible que inclina a rechazar con violencia el mal que se presenta como difícil o doloroso."
 ---
 # Ira
 
 > Área: Moral / Ascética
-> Última actualización: 2026-10-19
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -88,6 +88,14 @@ Añade un dato de experiencia: el **Estilo Bajo Presión** —la adrenalina, el 
 
 La diferencia es de lenguaje y de fin: CC habla de emociones que se gestionan para conversar mejor, sin nombrar el pecado, la [[mansedumbre]] ni la [[paciencia]] como virtudes que hay que pedir. Su análisis del mecanismo es aprovechable; su terapia, incompleta.
 
+### Según *Walk with God* (WALK)
+
+Sheen ataca la excusa contemporánea: «Letting off steam is very often a modern way of justifying anger», en una época que no admite ningún freno [WALK, 40_letting_off_steam.md]. Reconoce un lado justo, el que condena con prudencia el mal, como Cristo al expulsar a los vendedores del templo; pero su caso de estudio es el hermano mayor que no quiso entrar en el banquete. Con él muestra un hecho que la ascética suele pasar por alto: «Ill temper is sometimes found in an otherwise high moral character», y esa mezcla hace que parezca inocuo, porque «we excuse the partial failure of our character on the grounds of its general success».
+
+La causa que señala es el egoísmo, aunque el iracundo no lo crea y lo excuse en su carácter o en no soportar la injusticia. El egoísta quiere algo y no lo obtiene, o se cree tratado sin el honor que merece; de ahí la sentencia: «A man of bad temper always cares more for himself than he does for other people». La expresión antigua lo decía con más exactitud que la moderna —«losing one's temper»—, porque algo se pierde. Y el daño es doble: la ira «clouds the intellect and incapacitates the mind for sound judgment», y a la vez desordena la caridad y la convivencia. El ejemplo del perdón que desarma la ira es el obispo Myriel con Jean Valjean.
+
+En los capítulos sobre la violencia amplía el diagnóstico. La primera causa de la violencia es el odio a la virtud nacido de la mala conciencia: quien hace el mal no descansa hasta arrastrar a los demás a su nivel; por eso el mundo no tolera ni al muy malo ni al muy bueno, y por eso Cristo fue crucificado entre dos ladrones [WALK, 29_causes_of_violence.md]. La segunda es la necesidad de castigo: la conciencia no solo dice qué está mal, sino que se merece una pena, y cuando la reparación no se hace en uno mismo se proyecta en otros, como muestra el gusto por la violencia en la pantalla. La salida que propone no es moralista sino teologal, con el carcelero de Filipos que pasa de azotar a lavar las heridas: «Pity comes from faith; hatred and bloodshed from the want of it», y «Violence is due to want of faith, but there is no evidence that faith cannot cure» [WALK, 30_turning_violence_into_mercy.md].
+
 ## Distinciones importantes
 
 - Ira pasional: movimiento natural del apetito irascible (no pecaminoso en sí)
@@ -114,3 +122,4 @@ Se relaciona con las [[pasiones]], la [[mansedumbre]] (virtud opuesta), la [[pac
 - SmTh IIIª q.15 a.9
 - [SJC, podcast «San José de Cupertino», Augustine Institute, 2026]
 - [IC, Libro VIII — Del vicio de la ira]
+- WALK, *Walk with God* (Sheen), caps. 24, 25 y 34 — «Causes of Violence», «Turning Violence into Mercy», «Letting Off Steam»

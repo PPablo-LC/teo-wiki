@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Desprendimiento
 tags: ["ascética"]
 
-timestamp: "2026-11-01"
+timestamp: 2026-12-15
 description: "El desprendimiento es la virtud por la cual el alma se despega real y afectivamente de todas las cosas creadas para poder unirse libremente a Dios."
 ---
 # Desprendimiento
 
 > Área: Ascética
-> Última actualización: 2026-11-01
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -52,6 +52,12 @@ El desprendimiento es, en el Kempis, la condición del vuelo del alma: «¿Qué 
 El fundamento del desprendimiento es la desproporción entre el deseo humano y todo lo creado: «No puedes saciarte con ningún bien temporal, porque no eres creada para gozar de lo caduco. Aunque tuvieras todos los bienes creados, no podrías ser dichosa y bienaventurada; mas en Dios, que creó todas las cosas, consiste toda tu bienaventuranza» (III, 16). Y su ley de crecimiento es inversamente proporcional: «Tanto más se acerca el hombre a Dios cuanto más se desvía de todo gusto terreno. Y tanto más alto sube a Dios cuanto más bajo desciende en sí» (III, 42). El criterio de verificación es la compatibilidad de afectos: «no podrás ocuparte en mí y juntamente deleitarte en lo transitorio» (III, 53).
 
 Kempis añade una precisión importante contra el desprendimiento puramente exterior: lo que hay que desarraigar no son solo «las rentas y las riquezas, sino también la ambición de la honra y deseo de vanas alabanzas», y «no cualquier cosa alcanzada o multiplicada exteriormente aprovecha, sino más bien la despreciada y desarraigada del corazón» (III, 27). Su formulación más radical es la del *Libro Primero*, donde el desprendimiento del mundo —el *contemptus mundi* que dio a la obra su segundo nombre— se identifica con la sabiduría: «Suma sabiduría es, por el desprecio del mundo, ir a los reinos celestiales» (I, 1).
+
+### Según *Way to Inner Peace* (WIW)
+
+Sheen describe el desprendimiento como libertad interior frente a las cosas. El capítulo 14 (`10_our_moods.md`) advierte que «Having anything at all creates problems; the more keys a man carries on his key-ring, the more numerous his problems», y añade que no tener lo que creemos necesitar también puede causar frustración. El desprendido, en cambio, es libre: «the man who wants nothing is free; whatever happens to him is acceptable, and whatever is withheld from him is surrendered without a pang» (WIW, cap. 14).
+
+Esa libertad no es indiferencia a los bienes, sino ordenación del corazón: «Our relations with external things are all in terms of having or of not having; the inner life of the spirit centers, in contrast, on being, on what one is» (WIW, cap. 14). El desprendimiento es caminar hacia el ser y rechazar que lo exterior gobierne el alma; por eso Sheen insiste en «begin to place more importance on what he is than on what he has or what he feels».
 
 ## Distinciones importantes
 

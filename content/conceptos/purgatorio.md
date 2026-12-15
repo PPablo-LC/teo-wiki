@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Purgatorio
 tags: ["escatología"]
 
-timestamp: 2026-08-23
+timestamp: 2026-12-13
 description: "Estado de purificación final de los elegidos que mueren en la gracia y amistad de Dios, pero imperfectamente purificados, para alcanzar la santidad necesaria para entrar en la gloria del cielo."
 ---
 # Purgatorio
 
 > Área: Escatología
-> Última actualización: 2026-08-23
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -68,6 +68,16 @@ Ratzinger ofrece en el archivo 13 (*Mi alegría es estar en tu presencia*) la im
 
 Esta imagen — que desarrolla la audiencia de Benedicto XVI citada en EAC-11 («no es un fuego exterior sino interior») — integra el purgatorio en la cristología: el fuego purificador es el encuentro transformante con Cristo, «que es la verdad y el amor personificados». Compatible con la enseñanza de Florencia y Trento: es un estado («condición de existencia», Juan Pablo II), no necesariamente un lugar ni un tiempo.
 
+### Según *Your Life Is Worth Living* (YLIWL)
+
+Sheen entra en el purgatorio por un caso real: un moribundo reconciliado que se declara en paz y, a la vez, dispuesto al castigo que sabe que merece. Esa distinción es la clave del capítulo: «It is one thing to be forgiven, it is quite another thing to expiate for that sin» [YLIWL, 54_cap_45.md]. El buen ladrón confiesa que sufre lo que sus obras merecen después de oír la promesa del paraíso, y las dos cosas no se contradicen.
+
+Su definición es positiva, no meramente penal: «Purgatory is a means of reaching excellence by achieving a perfection that otherwise would never be known». La compara con el diamante en bruto que hay que tallar y pulir, y con el cuarto oscuro del revelado, donde el ácido saca el color escondido. Las imágenes bíblicas que aduce son la oración por los difuntos de 2 Mac 12,45, la cárcel por deudas de Mt 18 y las obras probadas por el fuego de 1 Cor 3.
+
+El fundamento es la pureza de Dios, que exige que nada manchado entre en la Jerusalén celestial (Ap 21,27). De ahí la fórmula que repite como estribillo: «Purgatory is the place where the love of God tempers the justice of God and where the love of man tempers the injustice of man». Suprimir el purgatorio haría impensable el perdón de última hora: «Take away purgatory and God could not pardon easily», porque «Regardless of how trivial the fault, God does not pardon without tears, and there are no tears in heaven».
+
+Sobre el sufrimiento precisa dos cosas: las almas ya no pueden merecer —son «like automobiles that have run out of gasoline»— y el fuego quema la escoria, de modo que, alcanzada la plenitud del amor, no queda dolor. Cita el *Dream of Gerontius* de Newman, donde las dos penas, el ansia de ver a Dios y la vergüenza de verlo, son el purgatorio más agudo. Y la aplicación pastoral: los sufragios permiten a los vivos convertir palabras no dichas y flores no ofrecidas en oración y limosna, porque «Love is stronger than death».
+
 ## Distinciones importantes
 
 - No es un "segundo juicio" ni un estado intermedio sin esperanza
@@ -80,6 +90,8 @@ Esta imagen — que desarrolla la audiencia de Benedicto XVI citada en EAC-11 (�
 [[escatología]], [[juicio_particular]], [[infierno]], [[cielo]], [[indulgencias]], [[comunión_de_los_santos]], [[jorge_loring]], [[san_nicolás_de_tolentino]], [[ánimas_del_purgatorio]]
 
 ## Referencias
+
+- YLIWL, *Your Life Is Worth Living* (Sheen), cap. 45 — «Purgatory»
 
 - CEC §1030-1032
 - Concilio de Florencia

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Tentación
 tags: ["ascética_y_moral"]
 
-timestamp: 2026-10-27
+timestamp: 2026-12-13
 description: "La tentación es toda incitación al mal, ya proceda del demonio, del mundo o de la propia concupiscencia."
 ---
 # Tentación
 
 > Área: Ascética y Moral
-> Última actualización: 2026-10-27
+> Última actualización: 2026-12-13
 
 ## Definición
 
@@ -122,6 +122,14 @@ Su visión del tentador es netamente metafísica: «The essence of God is existe
 - Segunda: «faith in God must never contradict reason»; el único signo será «the sign of someone rising up from below»; «I never worked any miracles to save Myself!».
 - Tercera: adorar es servir, de modo que «He could have the earth, provided He promised not to change it»; «All I now want of this earth is a place large enough to erect a Cross».
 
+### Según *Walk with God* (WALK)
+
+Sheen empieza por separar los dos términos, porque de su confusión nace una culpa estéril: «Temptation is merely a solicitation, an invitation, a suggestion to do wrong. Sin is the voluntary doing of that wrong thing» [WALK, 24_why_am_i_tempted.md]. La petición del padrenuestro, «Lead us not into temptation», no pide ausencia de pruebas sino no ser probados más allá de las fuerzas; y cuando la Escritura dice que Dios tentó a Abraham, significa que probó su fe «as a goldsmith tries gold in the fire».
+
+Da tres principios. El primero es la complexión del hombre, cuerpo y alma: el auriga de Platón con dos caballos que tiran en distinto sentido, y el verso de Ovidio que lo dice mejor, «I see and approve the better things of life, but the worse things in life I follow». El segundo es que nadie está exento: la tentación no se explica por la biografía —ni el abuelo, ni el afecto de los padres, ni la vivienda— y cambia con la edad según la división de Confucio: la lujuria en la juventud, el orgullo y el poder en la madurez, la avaricia en la vejez. El tercero es que el conflicto no está solo en el individuo sino en la naturaleza humana, ni intrínsecamente corrompida ni intrínsecamente divina, sino herida. La imagen es el reloj de muelle roto: «He needs to be fixed on the inside, but repairs must be supplied from without»; quien lo repara es Cristo, que «came not to teach but to heal the breach caused by false freedom».
+
+Su aportación más propia es la inversión del término. En el fondo del alma hay inspiraciones «too noble to be of our making», y los teólogos antiguos las llamaban gracias actuales; Sheen prefiere llamarlas tentaciones a la bondad [WALK, 33_temptations_to_goodness.md]. La consecuencia es un juicio nuevo sobre el subconsciente: «every soul has more temptations to be good than it does to be evil», y es un error pensar la profundidad del hombre como un pozo de corrupción. El salmo que empieza «Out of the depths have I cried to You, O Lord» expresa las dos desesperaciones: la infernal, la que se apoya solo en sí misma, y la creativa, la que grita a Dios.
+
 ## Distinciones importantes
 
 Dios no tienta al mal (St 1,13); permite la tentación para mayor bien del alma. La tentación diabólica suele ser repentina, violenta y tenaz. La resistencia indirecta (distraer la mente) es especialmente recomendada en tentaciones contra la fe o la castidad.
@@ -149,3 +157,4 @@ Dios no tienta al mal (St 1,13); permite la tentación para mayor bien del alma.
 - AED, 08 (§155) — Tischrede 59: *Perché mi è data questa umanità* — la tentación como insinuación del equívoco.
 - AED, 17 (§149-151) — Tischrede 45: *L'affermazione amorosa* — la tentación como hostilidad al ser que parece positiva.
 - AED, 20 (§45, 111-113) — Tischrede 184: *Situazione temporalesca* — la tentación que tiende a durar; cuándo se vence.
+- WALK, *Walk with God* (Sheen), caps. 19, 20 y 28 — «Why Am I Tempted?», «Habit, Not Instinct», «Temptations to Goodness»

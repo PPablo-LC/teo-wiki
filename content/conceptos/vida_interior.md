@@ -2,12 +2,12 @@
 type: Concepto Teológico
 title: Vida interior
 description: "La vida del alma en su relación con Dios, caracterizada por la oración, el recogimiento, la mortificación y la practica de las virtudes."
-timestamp: 2026-11-25
+timestamp: 2026-12-15
 ---
 # Vida interior
 
 > Área: Ascética y Mística
-> Última actualización: 2026-11-25
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -55,6 +55,12 @@ Su diagnóstico de la dispersión moderna es preciso: la rapidez de las comunica
 En clave de sanación interior, la oración ocupa el lugar del remedio: «Prayer overcomes sadness by putting us in relation with the Eternal»; antes creíamos no ser amados por nadie, ahora sabemos que somos amados por Dios [FTH, 09_8_sadness.md]. Y el criterio de realidad que propone es exactamente el de la vida interior frente a la exterioridad: «What is really important is what happens within us, not outside us» [FTH, 04_3_silence.md].
 
 Como medio concreto, la fuente documenta la práctica que Sheen mantuvo más de sesenta años: la **Hora Santa** diaria, «the hour that makes my day», a la que atribuyó su capacidad de llegar a la gente y en la que incluía la Misa de la mañana (FTH, 17_16_the_will_the_secret_of_sanctity.md; 01_introduction.md). Su fórmula resume la primacía de lo interior en la santificación: «It is well to be a self-made man, but it is better to be a God-made man».
+
+### Según *Way to Inner Peace* (WIW)
+
+El capítulo 14 (`10_our_moods.md`) presenta la vida interior como posesión de sí frente a la dispersión en lo exterior. «The more we look for happiness in the outer world, the more we endanger our inner peace»; Sheen afirma que «Only the man who is self-possessed is serene, for he alone has set up conditions for peace which are under his own control». La diferencia decisiva es entre tener y ser: «Our relations with external things are all in terms of having or of not having; the inner life of the spirit centers, in contrast, on being, on what one is» (WIW, cap. 14).
+
+Sheen propone como remedio «place a ring of silence between himself and the outer world» y «begin to place more importance on what he is than on what he has or what he feels». Esa paz no se fabrica con técnica: exige hacer de Dios el centro de la vida, porque «Clinical health and moral health are usually identical» y «A violation of the moral law always disturbs mind and body, but submission to God's will inevitably brings a greater health to the body and a deep peace to the soul». La promesa que cierra el capítulo es la de Cristo: «Peace is my bequest to you, and the peace I give you is mine to give; I do not give peace as the world gives it. Do not let your heart be distressed» (WIW, cap. 14).
 
 ## Distinciones importantes
 

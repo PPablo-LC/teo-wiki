@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Deseo
 tags: ["teología_bíblica", "moral", "ascética"]
 
-timestamp: 2026-11-25
+timestamp: 2026-12-15
 description: "El deseo es la dimensión fundamental de la indigencia humana que, lejos de ser negada por la Escritura, es asumida y purificada."
 ---
 # Deseo
 
 > Área: Teología Bíblica / Moral / Ascética
-> Última actualización: 2026-11-25
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -83,6 +83,14 @@ De ahí su distinción entre la conducta observable y el **deseo básico**: hay 
 El capítulo 1 radicaliza la tesis: el deseo humano es **desproporcionado a todo bien finito**, porque el alma es espiritual y tiene algo de infinito. Por eso el hombre no quiere «life, not for two more years, but always», ni conocer solo las verdades de la economía, ni amar sin fin; y esa desproporción, que explica el desencanto, revela también el destino: se desea Vida, Verdad y Amor porque se está hecho para ellos [FTH, 02_1_finding_perfect_happiness.md]. El deseo bien leído es, pues, una prueba de la existencia de Dios por la vía del fin.
 
 Finalmente, el control del deseo es la condición del [[contentamiento]]: la publicidad convierte lujos en necesidades y crea deseos imposibles de saciar; el Oriente intuyó que la paz interior depende de la limitación de los deseos; pero el contentamiento cristiano no es indiferencia ni fatalismo, sino sumisión **después** de orar y actuar [FTH, 08_7_desire.md].
+
+### Según *Way to Inner Peace* (WIW)
+
+El capítulo 5 (`05_desire.md`) añade un matiz ascético: el deseo es la materia prima de la vida moral, pues «Desire is like raw material out of which we fashion either our virtues or vices». Por eso Sheen propone una pregunta que pocos se hacen: «Very few people ever withdraw enough from the world to ask themselves what is their basic desire». El hijo mayor de la parábola y los publicanos del Evangelio muestran que el deseo básico no siempre coincide con la conducta visible (Mt 21,31).
+
+El contentamiento no suprime la prueba: «does not mean immunity from trial», pues puede conocer suspiros y lágrimas, aunque «its feelings are never allowed to run into fretfulness». La imagen de las cuerdas del violín que se quejarían al ser tensadas muestra que la tensión es condición de la melodía: «The violin strings, if they were conscious, would complain when the musician tightened them». La diferencia está en el modo de someterse: «There is a world of difference between submitting to the Divine Will from sullenness and submitting to it knowing that God is Supreme Wisdom».
+
+La suficiencia no viene de nosotros: «our sufficiency is not from ourselves but from God»; por eso Sócrates pudo decir que «He is nearest to God who needs the fewest things». Lejos de abolir el esfuerzo, el contentamiento lo ordena: «We do everything we can, as if all depended on us; but we trust in God as if everything depended on Him». Y Sheen cierra con un diagnóstico que da que pensar: el descontento abunda más entre los privilegiados que entre los pobres.
 
 ## Distinciones importantes
 

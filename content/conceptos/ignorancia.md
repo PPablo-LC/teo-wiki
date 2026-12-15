@@ -56,6 +56,12 @@ Cristo no tuvo ignorancia alguna porque poseyó la plenitud de [[ciencia_de_cris
 
 La ignorancia se refiere al conocimiento erróneo de las circunstancias de la acción o de su moralidad; se estudiará al tratar la conciencia moral, en el capítulo X. Se distingue de la inadvertencia, que es la ausencia de conocimiento: mientras la inadvertencia procede de un obstáculo que anula el conocimiento, la ignorancia es un conocimiento erróneo de las circunstancias de la acción o de su moralidad (Ele_Xto_Stos, Cap. VI, §6b).
 
+### Según *You* (YOU)
+
+Sheen invierte el elogio moderno de la experiencia para reivindicar una ignorancia concreta: la **ignorancia del mal**, no la de la verdad. Su punto de partida son dos palabras bíblicas: el «they know not what they do» de Cristo en la cruz (Lc 23,34) y el «I know not man» de María en la Anunciación (Lc 1,34). A los verdugos se les puede perdonar porque ignoraban su crimen; si lo hubieran sabido plenamente, no habría salvación. La ignorancia de María no es carencia sino consecuencia de un voto: no admitió componenda alguna con su consagración, y esa renuncia se volvió bendición (YOU, cap. 12).
+
+De ahí su respuesta al tópico de que hay que probarlo todo para conocer la vida: «You do not know life; you have never lived». Quien conoce el mal por experiencia no es más sabio, sino más trágico; el médico no entiende la salud por estar postrado, ni se aprende limpieza viviendo en las cloacas. La fuerza de la tentación se conoce venciéndola, y por eso Cristo, que la venció, la entiende mejor que nadie. Su propuesta práctica es una «universidad para desaprender», con dos cursos: la confesión, que borra lo sabido y devuelve al hombre como salido de las manos de Dios, y la hora diaria de oración, porque «God writes better on a blank page than on one covered with your scribblings» (YOU, cap. 12).
+
 ## Distinciones importantes
 
 - **Ignorancia vencible** (puede superarse con diligencia ordinaria) ≠ **ignorancia invencible** (no puede superarse).

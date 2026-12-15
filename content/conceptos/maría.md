@@ -106,6 +106,12 @@ Levering presenta así una mariología no devocionalista sino eclesial y arquite
 
 María aparece en el libro como la **Mujer recibida**, camino de humildad y de fecundidad espiritual. El autor sostiene que Dios Padre confió su don más precioso a una mujer antes que el Hijo y que Juan al pie de la cruz, y que José, icono del Padre, lo imitó confiando su misión a María: «para ser gran padre hay que recibir a la Madre» (cap. 2). En el capítulo 1 la presenta como **Arca nueva**: contenía el maná verdadero, el cumplimiento de la Ley y el sacerdocio perfecto, y la nube de la gloria la cubrió como cubrió el arca (Ex 40,34). De ahí la lectura del temor de José: no la creyó adúltera, sino que se sintió indigno ante el misterio.
 
+### Según *You* (YOU)
+
+Sheen lee la tercera palabra desde el nombre: Cristo no la llama «Mother» sino «Woman». Si hubiera dicho «Mother», habría sido solo su Madre; con ese título la constituye Madre de todos los redimidos. Y no llama a Juan por su nombre, para que represente a toda la humanidad: no dice «Behold another son», sino «Behold your son». En Belén dio a luz al Rey; en el Calvario engendraba el Reino (YOU, cap. 14).
+
+Su argumento mariano tiene una forma característica: todo lo que sabemos de María es llevar a Cristo a los hombres —en la Encarnación, en la Visitación, en Caná, en la cruz—, y si Cristo quiso ser formado físicamente en ella nueve meses y espiritualmente por ella treinta años, es a ella a quien hay que ir para aprender a tener a Cristo formado en nosotros: «Only she who raised Christ can raise a Christian». De ahí el valor que atribuye al rosario, que define como el medio de entregarnos en las manos del Hijo, con tres promesas para quien lo rece cada día (YOU, cap. 14).
+
 ## Distinciones importantes
 
 - **Culto de hiperdulía ≠ culto de latría**: solo Dios recibe culto de latría; a María se le tributa el culto más alto de veneración que corresponde a una criatura.

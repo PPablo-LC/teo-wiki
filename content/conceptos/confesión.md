@@ -106,6 +106,12 @@ La condición de posibilidad es el examen de conciencia. Barron recomienda el ex
 
 Su ejemplo literario es el epílogo «Fire Watch» de *The Sign of Jonas*, de Thomas Merton, que Maritain consideró el texto espiritual más poderoso del siglo XX. La ronda nocturna por el monasterio —linterna y zapatillas— es una metáfora dantesca del examen interior: el sótano con suelo de tierra y cables desnudos, el horno donde se quemaron papeles, el Santo Rostro que aparece en el lugar más infernal, el noviciado, la biblioteca con su «infierno» de libros prohibidos, el dormitorio —ámbito del inconsciente— y la torre, escalera vieja y peligrosa que abre al misterio. La conclusión de Merton, que Barron hace suya: la ronda es «un examen de conciencia en el que tu tarea de vigía aparece de pronto en su verdadera luz: un pretexto ideado por Dios para aislarte y escudriñar tu alma con lámparas y preguntas en el corazón de las tinieblas».
 
+### Según *You* (YOU)
+
+Sheen presenta la confesión como el primer curso de una «universidad para desaprender» el mal, y la compara con la creación: al crear, Dios hizo algo de la nada; al perdonar, puso algo en la nada, que son los pecados. De ahí la fórmula que resume su valor: es «an act as great as creation» (YOU, cap. 12).
+
+El fruto que destaca no es jurídico sino sapiencial: quien sale del confesionario no recibe un título, pero «you will feel like a lamb, for Christ will be your Shepherd». La absolución devuelve al hombre como salido de las manos de Dios, sin la falsa sabiduría acumulada, para que pueda llenar su vida con la sabiduría del amor. En el mismo capítulo contrapone este «desaprender» a la pretensión moderna de conocer el mal por experiencia: solo quien se libra de él entiende su horror, porque «you never know the horror of sin until you get out of sin» (YOU, cap. 12).
+
 ## Distinciones importantes
 
 - **Confesión de los pecados ≠ confesión de fe:** la primera acusa las propias faltas ante el sacerdote y pertenece a la virtud de la [[penitencia]]; la segunda profesa las verdades reveladas y pertenece a la [[fe]] (véase [[confesión_de_fe]]).

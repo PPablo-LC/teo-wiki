@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Incredulidad
 tags: ["dogmática", "moral"]
 
-timestamp: 2026-06-08
+timestamp: 2026-12-15
 description: "La incredulidad o infidelidad es el pecado opuesto a la [[virtud_de_la_fe]], que consiste en la resistencia o desprecio voluntario de la verdad revelada por Dios."
 ---
 # Incredulidad
 
 > Área: Dogmática / Moral
-> Última actualización: 2026-06-08
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -53,6 +53,14 @@ En el diálogo con Nicodemo, Jesús dice: «El que no cree, ya está juzgado, po
 El padre del epiléptico clama: «¡Creo! Ayuda a mi incredulidad» (Mc 9,24), mostrando cómo la fe y la incredulidad pueden coexistir en el alma que lucha por creer (CrSJP 33 §4).
 
 
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+El cap. 59 añade a la taxonomía escolástica un diagnóstico cultural: la incredulidad no suprime la fe, la desplaza. «An age without faith is an age of superstition», porque «Religious belief is so essential to the heart of man that once it is cast aside, some false form is called in to fill the void». Si la casa no está habitada por la bondad, «seven devils worse than the first come in to dwell there». El misterio no desaparece: se sustituye «the mystery of *what* happens after death» por «the mystery of *how* someone was murdered». «But mystery there must be». Incluso Marx, que «denied Spirit or Mind», «sneaked it back by making history a mind which invariably produces class conflicts». La esencia de la superstición política es «the identification of the political and the sacred».
+
+El capítulo insiste en dos costos observables. Primero, la servidumbre: la incredulidad no libera de la autoridad, la entrega a la anónima autoridad de «they» —«“They” are wearing green, and the like. Who are “they”?»—, mientras que «The man of faith at least knows the One Whose guidance he accepts». Segundo, la sugestionabilidad: Sheen cita los casos de misioneros en China que resistieron el lavado de cerebro y, en contraste, a dos mujeres chinas liberadas de una prisión comunista que «asked the Communists to return them to prison because they wanted to be dominated». «Superstition manifests itself not only in credulity, but also in servility». Quien rechaza la fe creyéndose inmune a la credulidad acepta igualmente autoridad, pero «it is the vague, vaporous, anonymous authority of “they”».
+
+(WIW-U, cap. 59)
+
 ## Distinciones importantes
 
 - **Incredulidad negativa vs. positiva**: la primera es mera ausencia de fe (no es pecado si es invencible); la segunda es resistencia voluntaria (pecado grave)
@@ -71,3 +79,4 @@ Se opone directamente a la [[virtud_de_la_fe]] y a la [[fe]]. Es la raíz de la 
 
 - SmTh, II-II, q.10
 - CEC §2089
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 59.

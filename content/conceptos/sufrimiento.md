@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Sufrimiento
 tags: ["dogmática", "moral"]
 
-timestamp: 2026-11-21
+timestamp: 2026-12-15
 description: "El sufrimiento es la experiencia del mal en cuerpo y espíritu; en la cruz se revela valor redentor, testimoniado en el deporte como gracia a través del dolor."
 ---
 # Sufrimiento
 
 > Área: Dogmática / Moral
-> Última actualización: 2026-11-21
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -119,6 +119,18 @@ Su aportación más original es el desplazamiento del misterio: «What is myster
 
 El libro no idealiza el dolor: lo atraviesa. El autor narra la discapacidad cerebral de su hija, el despido y el cáncer, y formula la tentación común —«¿Dios está contra nosotros?»— para responder que en toda prueba se libra la batalla por confiar en que Dios es Padre (caps. 1 y 4). Su corrección teológica más importante está en el capítulo 4: «Dios Padre no mató a su Hijo. Lo matamos nosotros»; el Hijo se ofreció libremente, y Dios sana la herida haciéndose el más herido. La escena culminante es Anna Marie, consolada tras una burla, mirando el crucifijo: «creo que ya entiendo… me toca sufrir con Jesús… y eso me hace feliz» (cap. 7).
 
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+La edición de Garden City vuelve sobre el sufrimiento en el cap. 14 y desplaza el acento desde la cantidad de dolor a la calidad de la respuesta. La frase inicial fija el registro: «God breathes on man in his joys; He whispers in his conscience; He speaks in his troubles, and He shouts in his pains». El dolor no se reduce a castigo: «Suffering is too great a mystery for reason to fully comprehend its meaning; its understanding demands a loftiness of soul and surrender of spirit which few are prepared to make».
+
+Sheen distingue dos clases de dolor: «the pure and the impure». «The impure pains are those which come from without through no fault of our own, such as plagues, disease, accidents, etc.», mientras que «Pure pain is that which comes from ourselves, such as physical pains resulting from an abuse of the laws of health: excesses in drinking, or worries, fear anxieties caused by violation of the moral law». De aquí deriva su corrección pastoral más fuerte: «It must never be thought that, because one suffers, therefore one is guilty or is being punished». Aun admitiendo que «In a general way, the disorders and evils of the world do follow from man planting a rebel’s flag against the Creator», precisa que «it can never be said in any individual case the suffering was due to personal guilt. The Christ Who died on the Cross did nothing wrong. The innocent can suffer as well as the guilty».
+
+El capítulo repasa tres respuestas insuficientes. El estoicismo «grit one’s teeth and bear it, in order to prove apathy and indifference to the ills of the world»; el budismo «see all suffering as the result of desire» y busca disolverlo en el Nirvana; el Job bíblico, en cambio, reconoce un misterio que la razón no resuelve: ante las preguntas de Job, Dios pregunta a su vez «Where wast thou when I laid the foundations of the earth?», y la conclusión de Job es «I will trust Him, though He slay me». La respuesta cristiana es distinta: «evil is due basically to sin. Hence the way to conquer suffering is to conquer sin». El Hijo se identifica con el hombre y «took on also his guilt as a father takes on the debts of a wayward son»; como hombre puede sufrir en nombre del hombre, y como Dios «His sufferings would have infinite value, and blot out all the debts against man». «The Resurrection was the final manifestation that love of God is stronger than the power of sin», de modo que «If pain and suffering were insoluble, the Heavenly Father would never have fitted it into the pattern of His Divine Son».
+
+La conclusión es ascética y no estoica: «perfection is attained through work, sacrifice and self denial», a veces impuestos por otros, y entonces hay que llevar la cruz «in love of Him Who died for us». La madre que da medicina amarga al hijo, la vigilia junto al enfermo y la fórmula de Dante «In Thy Will, O Lord, is our peace» muestran que la aceptación no es indiferencia. El lema que Sheen atribuye a Franz Werfel resume el paso de la venganza a la expiación: «Not revenge, but expiation; not punishment, but penance». Sobre el amor que disminuye el dolor, véase la sección LIWL, que recoge la misma intuición con otras palabras.
+
+(WIW-U, cap. 14)
+
 ## Distinciones importantes
 
 - Sufrimiento como castigo vs. sufrimiento como prueba
@@ -150,3 +162,4 @@ Se relaciona con [[cruz]], [[pasión_de_cristo]], [[redención]], [[dolor]], [[p
 - Job; Is 53; Mc 8,34; Rom 5,3-5; Col 1,24; 2 Cor 12,9-10; Ap 21,4
 - [EAC-20, 12_science.md (Gehrig/Lewis), 07_film.md (Becklo)]
 - LGR21, *Lenten Gospel Reflections 2021*, Viernes Santo y estaciones II, III, VI y XI (`wiki/Resúmenes/Lenten Gospel Reflections/`)
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 14 («Mystery of Suffering»).

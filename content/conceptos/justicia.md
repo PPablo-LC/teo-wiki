@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Justicia
 tags: ["moral", "dogmática"]
 
-timestamp: 2026-09-15
+timestamp: 2026-12-15
 description: "La justicia es la segunda de las virtudes cardinales, virtud infusa que reside en la voluntad, por la que se da a cada uno lo suyo; exigencia que remite más allá de la historia según Giussani."
 ---
 # Justicia
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-09-15
+> Última actualización: 2026-12-15
 
 ## Definición
 
@@ -112,6 +112,14 @@ La consumación «It is finished» (Jn 19,30) es también palabra de justicia: e
 
 Anderson recorre DCE 26-29 y muestra que justicia y caridad son «esenciales e inseparables»: la justicia es «la voluntad firme de dar a Dios lo que se le debe y al prójimo lo que se le debe», y la misericordia completa su sentido «impidiéndole encerrarse en el círculo de la venganza» (*Libertatis conscientia* 57; cap. 25). La encíclica rechaza las dos reducciones —la neoescolástica que ama a Dios «en» el prójimo y la que hace del amor al prójimo un escalón hacia Dios (Rahner, «cristianos anónimos»)— y distingue un primado fenomenológico del prójimo de un primado dinámico de Dios (cap. 22). Belardinelli añade que ni la sociedad más justa elimina la necesidad del servicio de amor: «quien pretende eliminar el amor se prepara a eliminar al hombre como tal» (DCE 28b; cap. 23). Gattamorta precisa el límite: la sociedad más justa «debe ser obra de la política, no de la Iglesia» (DCE 28a; cap. 24).
 
+### Según *Way to Inner Peace* (edición unificada) (WIW-U)
+
+El cap. 11 traslada la justicia conmutativa a la vida económica cotidiana. Su tesis es que «Restitution is a duty which a civilization which stresses profits and money can readily forget»: cuando el capitalista paga menos al obrero, cuando se deteriora la leche destinada a hospitales o cuando el reparador multiplica gastos innecesarios, «there is no distribution of that equilibrium and balance of justice which makes the world livable». El equilibrio no se restaura con disposiciones interiores: «Remorse is not enough; shame is not enough» ni sirve como bálsamo la explicación psicoanalítica del complejo de Edipo o del temor a la abuela; «there must be a restoring of the property that was stolen».
+
+Sheen define la restitución como «the restoring of a person to that condition from which, contrary to right and duty, we have removed him», y la apoya en el derecho natural y positivo: «The law of nature and the law of the land affirm that every man ought to possess in undisturbed use those goods to which he has a right». El paso del tiempo no altera ese derecho ni vuelve lícito lo que fue ilícito. El capítulo cierra con una sentencia que resume su talante: «Honesty is not a policy; it is a duty!».
+
+(WIW-U, cap. 11)
+
 ## Relaciones doctrinales
 
 Ver artículo principal: [[virtud_de_la_justicia]]
@@ -142,3 +150,4 @@ Ver artículo principal: [[virtud_de_la_justicia]]
 - AED, 22, 131-147 — Tischrede 102: *L'adorazione possibile* — la justicia como fe en una Presencia.
 - AED, 22, 143 — Tischrede 102: *L'adorazione possibile* — el signo de Dios es lo muy débil.
 - CJC (Fulton J. Sheen, *The Cries of Jesus from the Cross. A Fulton Sheen Anthology*, comp. Al Smith), cap. 47
+- WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 11 («Restoring Stolen Goods»).
