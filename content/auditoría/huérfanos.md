@@ -8528,3 +8528,9 @@ Procesada la fuente `raw/Bases_doctrinales-raw/Explícame la bioética -- Ramón
 - **Espiritualidad LC:** [[carisma_del_regnum_christi]], [[director_territorial]] (en `wiki/Espiritualidad_LC-wiki/`).
 - Verificado con `verificar-citas.py`: 0 «sin respaldo» en los 30. `verificar-enlaces.py --nuevos`: **nuevos 0**. Detector: **3376 huérfanos** (base 3635; cerrados 259; nuevos 0).
 - Commits: `8d382830`, `07489330`, `b48fb778`, `f1e36c84`, `8482ace3` y `a504c08e`. Despliegue autorizado por el usuario tras alcanzar los 30 artículos.
+
+## Lote 18 de huérfanos maduros (2026-12-19, dos sub-lotes de 5)
+
+- **Sub-lote 1 (commit `1e61c55e`):** [[inquietud]], [[transformacion]], [[narrativa]], [[shekina]], [[amor_paterno]].
+- **Sub-lote 2:** [[integridad_moral]], [[contagio_moral]], [[generosidad]], [[formacion_religiosa]], [[mala_compania]].
+- Citas: 0 «sin respaldo»; `verificar-enlaces.py --nuevos`: nuevos 0. Detector: **3368 huérfanos** (base 3635; cerrados 269).
