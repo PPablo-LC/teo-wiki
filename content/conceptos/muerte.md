@@ -93,6 +93,7 @@ Se relaciona con [[pecado_original]], [[redención]], [[resurrección]], [[juici
 ## Analizado en contexto cultural
 
 - [[morir-con-cero]] — convergencia en la conciencia de la finitud como motor de una vida plena; tensión por la ausencia de trascendencia (muerte como fin absoluto, no como paso a la vida eterna)
+- [[muere_con_cero]] — convergencia en tomar en serio la irreversibilidad y la salud como límite práctico; tensión por reducir la muerte a pérdida de experiencias/memorias y al «arrepentimiento» vital, sin Pascua de Cristo, juicio ni resurrección.
 - [[corazon_de_amicis]] — convergencia en la serenidad ante la muerte (la maestra que muere entre sus niños, la madre de Garrón, el chiquitín), en la esperanza del reencuentro y en el respeto ritual al luto; tensión por un más allá vago y sentimental —alma como «ángel», inmortalidad consoladora— sin juicio, resurrección de los cuerpos ni referencia a Cristo resucitado.
 
 ## Ver también

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Misión
 tags: ["eclesiología", "evangelización"]
 
-timestamp: 2026-10-02
+timestamp: 2026-12-17
 description: "La misión es el envío de la [[iglesia]] al mundo para anunciar el Evangelio de [[jesucristo]] a todos los pueblos, prolongando la misión del Hijo y del [[espíritu_santo]] hasta el fin de los tiempos."
 ---
 # Misión
 
 > Área: Eclesiología / Evangelización
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -96,6 +96,12 @@ UPC entiende la misión como la dilatación inevitable de una compañía en la q
 **La compañía destinada a la fecundidad.** Quien cree en Jesús es tomado por la fuerza del misterio de Cristo y llevado dentro de su personalidad, de modo que la compañía se vuelve un solo cuerpo; y ese cuerpo «si dilata, è destinato a dilatarsi, a essere fecondo», destinado a entrar en todo el mundo (cap. 19). El ejemplo histórico es el del liceo Berchet: «eravamo fatti per prendere il mondo», y dos años después los primeros que salían del liceo pidieron ir a misión, en el único caso de realidad misionera pensada y sostenida económicamente por muchachos (cap. 19).
 
 **Pueblo y pertenencia.** A medida que se dilata, la compañía se manifiesta como [[pueblo]]: un pueblo distinto, que percibe, concibe, juzga, quiere y decide de otro modo, con una pertenencia totalizante y católica que genera una cultura nueva y una moralidad nueva (cap. 19). Pero la modalidad concreta de esa fecundidad no es un proyecto genérico: es el [[carisma]], la «fattispecie» con que el Espíritu ha hecho encontrar y amar a Cristo; seguir la compañía «en cuanto camino a la verdad» es la forma concreta de imitar a Cristo y, por tanto, de ser misionero (cap. 18).
+
+### Según *Venite ad me* (VAM)
+
+La fuerza más auténtica de la misión evangelizadora es la atracción: «La Iglesia no hace proselitismo» (VAM, 30). León XIV pide una misión cristocéntrica y kerigmática, que nace del encuentro con Cristo, se difunde por atracción más que por conquista y aúna anuncio explícito, testimonio, compromiso y diálogo, sin ceder al proselitismo ni a una lógica de mera conservación o expansión institucional (VAM, 72).
+
+La misión continúa en la historia a través de la Iglesia, sujeto principal de la transmisión de la fe (VAM, 29). El compromiso ecuménico es una dimensión intrínseca de la misión evangelizadora (VAM, 122).
 
 ## Distinciones importantes
 

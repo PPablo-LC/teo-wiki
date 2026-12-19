@@ -3,13 +3,13 @@ type: Persona
 title: San Pedro
 tags: ["eclesiología", "historia"]
 
-timestamp: 2026-06-02
+timestamp: 2026-12-17
 description: "San Pedro (Simón bar Jonás) fue el primero de los [[apóstoles]], constituido por Cristo como fundamento visible de su Iglesia y primer [[romano_pontífice]] (Papa)."
 ---
 # San Pedro
 
 > Área: Eclesiología / Historia
-> Última actualización: 2026-06-02
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -44,6 +44,13 @@ La diferencia con Judas es el eje de su conclusión: ambos pecaron gravemente y 
 - **Pedro y la espada** (cap. 42): el celo sin obediencia hiere a Malco; Cristo cura la oreja y enseña que el Reino no se defiende con acero.
 - **Pedro dormido** (cap. 41): elegido entre los tres testigos de la agonía, no puede sostener la vigilia; la carne es flaca aunque el espíritu esté pronto.
 - **Pedro y el «Yo soy»** (cap. 42): el que niega tres veces es el mismo que vio caer por tierra a la cohorte cuando el Señor pronunció su Nombre.
+
+### Según *This Is Rome* (TIR)
+
+- **El *Domine, quo vadis*:** al estallar la persecución de Nerón, Pedro huyó de Roma por la Vía Appia y vio a Cristo que volvía con la cruz; al preguntarle «Whither goest Thou, Lord?», Cristo respondió: «I go to Rome... to be crucified again.» Pedro dijo: «Lord, I return to be crucified with Thee» (Introducción).
+- **La crucifixión invertida y la tumba:** Pedro murió crucificado con la cabeza abajo, «for where else but in the earth should the foundation rock of the Church be laid?». Fue sepultado en el cementerio de la Vía Cornelia; su tumba se venera desde tiempo de Nerón bajo el altar mayor de San Pedro, donde las excavaciones iniciadas en 1940 con Pío XII sacaron a la luz la necrópolis vaticana y el «trofeo» del Apóstol (Introducción; cap. I; cap. III, «The Seven Churches»).
+- **Las promesas del primado:** en Cesarea de Filipo le fueron dadas las llaves («I will build My Church») y en Tiberias el encargo de apacentar corderos y ovejas (Introducción).
+- **La piedad de los peregrinos:** la estatua de bronce del Apóstol en la nave de la basílica —atribuida por tradición a tiempos de León I (hacia 440)— tiene el pie derecho gastado por el beso de los peregrinos; las cruces doradas de los zapatos papales recuerdan que la reverencia se dirige al Hijo de Dios (cap. IV, «St. Peter's Toe»).
 
 ## Relaciones doctrinales
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Paz
 tags: ["moral"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-17
 description: "Fruto del Espíritu Santo que consiste en la tranquilidad del orden (tranquillitas ordinis): orden del hombre con Dios, consigo mismo y con el prójimo."
 ---
 # Paz
 
 > Área: Moral
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -123,6 +123,12 @@ WIW (cap. 18) presenta la paz como **efecto del orden moral**, no como equilibri
 Sheen aplica esta ley a la vida social. Cuando los pueblos se interesan por la familia, las virtudes y la salvación, actúan como contrapeso del poder político; cuando la política lo absorbe todo, se pierde el estabilizador social y aparecen la discordia y la guerra (WIW, cap. 18). La paz duradera no viene de fuera, sino del hombre renovado y de su retorno a Dios (WIW, cap. 18).
 
 No se trata de un optimismo histórico. Sheen cita las estadísticas de Sorokin para mostrar que la civilización moderna no se ha vuelto más pacífica, y concluye que los falsos profetas del progreso indefinido se equivocaron (WIW, cap. 18). La paz es posible, pero como fruto de la gracia y de la libertad, no como resultado automático de la técnica o de la política.
+
+### Según *Simple Truths* (STLT)
+
+Sheen rechaza la paz como mera tranquilidad: «Peace is impossible without justice. To ask for peace without justice is to identify peace with tranquillity or absence of conflict.» Recoge la definición de Agustín: «tranquillity with justice» (Parte IV). La paz tampoco se produce automáticamente: el nacimiento de Cristo en Belén es el preludio de su nacimiento en el corazón, y «Peace belongs only to those who will to have it.» (Parte IV).
+
+A la acción horizontal de la fuerza opone Sheen la acción vertical de la oración: el hombre entra en contacto con Dios para que su influencia alcance a otro, como una lupa concentra los rayos del sol (Parte IV).
 
 ## Distinciones importantes
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Liturgia
 tags: ["dogmática", "sacramental"]
 
-timestamp: 2026-11-30
+timestamp: 2026-12-17
 description: "La liturgia es la obra de la Santísima Trinidad en favor de la Iglesia: el Padre es reconocido y adorado como la fuente de todas las bendiciones."
 ---
 # Liturgia
 
 > Área: Dogmática / Sacramental
-> Última actualización: 2026-11-30
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -133,6 +133,14 @@ Barron denuncia como «catolicismo beige» la pérdida de riqueza litúrgica y d
 - **«En cada cosa y sobre toda cosa».** La oración litúrgica «amandoti in ogni cosa e sopra ogni cosa» enseña a amar las singularidades dentro del horizonte total (cap. 5).
 - **El trabajo es su eco.** El trabajo es el eco de la liturgia y la expansión del misterio de la salvación en cada momento y actividad (cap. 8).
 - **La liturgia muestra el nexo entre presente y futuro.** En la Ascensión la palabra que más se refiere al nexo entre el presente y el futuro es la oferta: el futuro de Cristo da densidad al presente (cap. 14).
+
+### Según *Venite ad me* (VAM)
+
+La liturgia es el lugar privilegiado en el que se celebra y comunica sacramentalmente el misterio del amor salvífico de Dios en Cristo (VAM, 90). Es necesario superar una visión reduccionista que la considere un mero marco ritual: la liturgia es ante todo experiencia de fe, participación en gestos, palabras, silencios y símbolos. «la Iglesia evangeliza y se evangeliza a sí misma con la belleza de la liturgia» (*Evangelii gaudium* 24; VAM, 90).
+
+En la acción litúrgica, y en particular en la Eucaristía, se entra en el misterio pascual; la fe se transmite de manera performativa, no solo se habla de Dios sino que se entra en relación con Él. Celebrar significa recibir una fe creída, vivida y rezada por otros antes que nosotros (VAM, 90). La liturgia tiene dimensión comunitaria y está vinculada a la inculturación (VAM, 91). Según el adagio *lex orandi, lex credendi*, la celebración no puede reducirse a una ejecución formal (VAM, 92).
+
+Existe también una sensibilidad litúrgica propia de la piedad popular, como muestra el relato de Guardini en Monreale (VAM, 93). En cada diócesis se prestará atención a las diversas sensibilidades litúrgicas, al patrimonio litúrgico —también musical— y al acompañamiento de las etapas de la vida (VAM, 94).
 
 ## Distinciones importantes
 

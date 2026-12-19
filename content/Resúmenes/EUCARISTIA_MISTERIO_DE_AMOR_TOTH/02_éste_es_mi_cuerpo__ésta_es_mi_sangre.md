@@ -20,7 +20,7 @@ tags: ["resumen", "eucaristia misterio de amor toth"]
 - [[última_cena]] — institución del Sacramento
 - [[didache]] — testimonio del siglo I
 - [[tertuliano]] · [[cipriano de cartago]] · [[cirilo_de_jerusalén]] — testimonios patrísticos
-- [[ley del amor]] — estar juntos, ser uno, vivir el uno por el otro
+- [[ley_nueva|ley del amor]] — estar juntos, ser uno, vivir el uno por el otro
 - [[adoración_eucarística]] — consecuente a la fe en la presencia real
 
 ## Contenido

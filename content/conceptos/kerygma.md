@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Kerygma
 tags: ["dogmática", "evangelización"]
 
-timestamp: 2026-09-05
+timestamp: 2026-12-17
 description: "Anuncio central y proclamación solemne del acontecimiento de la salvación: muerte, resurrección y venida gloriosa de Jesucristo."
 ---
 # Kerygma
 
 > Área: Dogmática / Evangelización
-> Última actualización: 2026-09-05
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -48,6 +48,12 @@ Andrew Allen recuerda que el anuncio del **kerygma** —el primer anuncio de Jes
 David Rinaldi, desde las periferias misioneras, sostiene que el kerygma se proclama de modo privilegiado con el testimonio: «la fe se contagia más que se enseña», porque el primer anuncio es más que doctrina — es el encuentro con una Persona viva que se comunica en la Iglesia y por la evangelización [EAC-18, 22_peripheries.md].
 
 De ahí que el fascículo presente el kerygma como mensaje de alegría dirigido a los alejados y a los tibios, anunciado con confianza y humildad, confiando su eficacia a la [[gracia_divina]] [EAC-18, 16, 22].
+
+### Según *Venite ad me* (VAM)
+
+El documento del Dicasterio para la Doctrina de la Fe sitúa el *kerygma* en el centro de la transmisión de la fe en el cambio de época (VAM, 66, 72). El *kerygma* es el anuncio fundamental de la fe que exige una respuesta que involucra toda la existencia, no solo el nivel intelectual, y que es acontecimiento de salvación (VAM, 73). La verdad evangélica es una persona, Cristo; el acto de fe incluye la entrega total (*fides qua*) y las cosas creídas (*fides quae*) (VAM, 74).
+
+El anuncio debe provocar una experiencia de fe mediante un triple itinerario: anuncio central de la presencia y el amor de Cristo Resucitado; experiencia interior de su presencia y su amor; inicio de un camino de conocimiento y amor a Cristo (VAM, 76). Debe ser un anuncio «performativo», que inflame los corazones como en Emaús (cf. Lc 24,32) (VAM, 77). La catequesis está llamada a ser, en primer lugar, anuncio de la fe (VAM, 78), y toda formación cristiana es profundización del *kerygma* (VAM, 83). El *kerygma* es el hilo de oro de la jerarquía de las verdades del *depositum fidei* (VAM, 138).
 
 ## Distinciones importantes
 

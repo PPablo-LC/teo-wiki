@@ -2,14 +2,14 @@
 type: Concepto Teológico
 title: "Ofertorio"
 description: "Parte de la Misa en la que se presentan a Dios el pan y el vino y el fiel se ofrece a sí mismo con Cristo en el sacrificio."
-timestamp: 2026-11-23
+timestamp: 2026-12-18
 tags: ["liturgia", "misa", "eucaristía", "sacrificio", "espiritualidad"]
 ---
 
 # Ofertorio
 
 > Área: Liturgia / Eucaristía
-> Última actualización: 2026-11-23
+> Última actualización: 2026-12-18
 
 ## Definición
 
@@ -34,6 +34,10 @@ Sheen titula el capítulo segundo «El Ofertorio» y lo abre con la promesa al l
 El Señor une al ladrón a su Hostia «on the paten of the cross»: «the host of the repentant thief, a brand plucked from the burning… the wheat ground in the mill of the crucifixion and made bread for the Eucharist». Lo que el Cristo histórico no pudo sufrir en su naturaleza lo sufre el Cristo místico en la nuestra: «the physical, historical Christ suffered all He could in His own human nature, but the Mystical Christ, which is Christ and us, has not suffered to our fullness» (Col 1,24). La imagen es una gran cruz con la gran Hostia y, alrededor, las pequeñas cruces de los fieles.
 
 La colecta actual —los dones que traemos— es el equivalente del pan y el vino primitivos. «In giving that which gives us life we are symbolically giving ourselves»; por eso «we are not passive spectators… but we are co-offering our Mass with Christ», y el mandato se cumple al pie de la letra: «Take up your cross daily and follow Me» (Lc 9,23). El ladrón no pidió bajar de la cruz; «hubiera sido pequeña hostia hasta el final de la Misa» (CAM, cap. 2).
+
+### Según *This Is the Mass* (MASS)
+
+Daniel-Rops describe el Ofertorio como el primer acto sacramental de la Misa: «The congregation indicated unmistakably their share in the act of offering by going themselves, in procession, to present their gifts» (MASS, cap. XI). Los fieles traían pan y vino —y otros bienes para los pobres—, signos de su propia vida ofrecida con Cristo. El Ofertorio no es todavía la consagración, pero la anticipa: «The Offertory anticipates, as it were, the Consecration» (MASS, cap. XII). El agua añadida al vino significa la unión de la humanidad y la divinidad en Cristo y la unidad de Cristo con su Iglesia.
 
 ## Distinciones importantes
 

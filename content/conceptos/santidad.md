@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Santidad
 tags: ["dogmática", "ascética"]
 
-timestamp: 2026-11-02
+timestamp: 2026-12-17
 description: "La santidad es la perfección de la caridad, participada por la gracia; el deporte se revela como itinerario de santidad a través de las tres vías y el testimonio de atletas santos."
 ---
 # Santidad
 
 > Área: Dogmática / Ascética
-> Última actualización: 2026-11-02
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -159,6 +159,18 @@ Di Pietro recoge la galería de santos con que la encíclica ilustra la caridad 
 - **Santidad y vocación laical.** La santidad «no es del clero»: es un concepto que pertenece al hombre; subrayar desproporcionadamente la santidad del clero es clericalismo (caps. 16, 18).
 
 Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/22_capitulo_18_la_santidad_la_cosa_mas_simple.md`.
+
+### Según *Simple Truths* (STLT)
+
+La santidad tiene una nota visible: la alegría. «In the history of the world there never has been a sad saint, because sanctity and sadness are opposites.» (Parte I). Sheen describe al santo como quien gasta la misma energía en desarrollar justicia, caridad, gozo y paz que el empresario en hacer dinero (Parte I). La cumbre de la vida espiritual, la hermosura inconsciente, pertenece también a esta figura: «The supreme height of spiritual loveliness is to be lovely and not know it.» (Parte III).
+
+El camino empieza en lo pequeño: el heroísmo en lo mínimo es la prenda del heroísmo en lo máximo (Parte I). León Bloy lo resumió con una frase que Sheen cita: «One step beyond mediocrity, and we are saints.» (Parte I).
+
+### Según *Venite ad me* (VAM)
+
+«la santidad es el rostro más bello de la Iglesia» (*Gaudete et exsultate* 9; VAM, 95), y nada hace a la Iglesia más creíble que la santidad de sus miembros. La santidad es la vocación ordinaria de todo cristiano: consagrados, casados, trabajadores, padres, abuelos, autoridades, cada uno en sus ocupaciones diarias (*Gaudete et exsultate* 14; VAM, 95).
+
+El documento recuerda a laicos evangelizadores que han alcanzado la santidad —san Carlos Acutis, Mama Antula, san Sebastián, san Pablo Chông Hasang y san Pedro to Rot— y a los contemplativos que alimentan el fuego de la fe con la oración y la intercesión (VAM, 143).
 
 ## Distinciones importantes
 

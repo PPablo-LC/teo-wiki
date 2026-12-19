@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Familia
 tags: ["doctrina_social"]
 
-timestamp: 2026-11-22
+timestamp: 2026-12-17
 description: "La familia es la primera sociedad natural, fundada sobre el matrimonio entre un hombre y una mujer, comunidad de vida y amor conyugal, célula primera y vital de la sociedad."
 ---
 # Familia
 
 > Área: Doctrina Social
-> Última actualización: 2026-11-22
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -226,6 +226,14 @@ ha nacido un niño, se nos ha dado un hijo» (Is 9).
 ### Según *Show Us the Father* (SUF)
 
 La familia es, en este libro, «micro iglesia» y «icono de la Trinidad»: «la familia humana es una versión creada de la Trinidad, y está ordenada por Dios para lanzar a la humanidad a la realidad increada de Dios» (cap. 6). La comunión familiar recuerda perpetuamente el amor eterno de las tres Personas y es el vínculo que une a los hijos con su patria. De ahí la tesis estratégica: «si el mundo ha de convertirse, la Iglesia debe renovarse; si la Iglesia […] la familia; y si la familia, el padre» (cap. 1). El lugar donde esa comunión se vuelve visible es la mesa: la cena familiar es símbolo del altar y la reunión de la familia, símbolo de la Iglesia (cap. 5).
+
+### Según *Venite ad me* (VAM)
+
+La familia es el primer y más esencial lugar de transmisión de la fe (VAM, 31). En el Nuevo Testamento, Pablo recuerda a Timoteo la fe que arraigó primero en su abuela Loide y en su madre Eunice (2 Tim 1,5). León XIV subraya que en la familia la fe se transmite junto con la vida, de generación en generación, como el pan de la mesa y los afectos del corazón (VAM, 31).
+
+Con el bautismo de los niños, comunidad y familia se unen en la responsabilidad de introducir a los pequeños en el encuentro con el Señor (VAM, 32). *Lumen fidei* 43 destaca la sinergia entre Iglesia y familia: a los padres corresponde engendrar a los hijos y llevarlos a Dios para que sean regenerados por el bautismo (VAM, 33). Francisco habla de transmitir la fe «en dialecto», en el dialecto de la familia; León XIV añade que los primeros catequistas son los padres (VAM, 36).
+
+Sin embargo, la transmisión familiar se ha interrumpido en muchas partes del mundo y ya no se produce de manera automática (VAM, 38). La crisis de la transmisión generacional afecta a Europa, América del Norte, América Latina, Asia y África (VAM, 47-52). La evangelización de los adultos es hoy una exigencia especial (VAM, 42, 101).
 
 ## Relaciones doctrinales
 

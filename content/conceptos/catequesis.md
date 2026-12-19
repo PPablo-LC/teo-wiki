@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Catequesis
 tags: ["dogmática", "pedagogía_de_la_fe"]
 
-timestamp: 2026-05-22
+timestamp: 2026-12-17
 description: "La catequesis es una educación en la fe de los niños, jóvenes y adultos, que comprende especialmente una enseñanza de la doctrina cristiana, dada de modo orgánico y sistemático."
 ---
 # Catequesis
 
 > Área: Dogmática / Pedagogía de la fe
-> Última actualización: 2026-05-22
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -66,6 +66,12 @@ Es necesario reconocer y alentar la valiosa misión de los catequistas: «Su fe 
 ### Según Mons. Tihámer Tóth (JvC-Rel)
 
 Tóth distingue entre una enseñanza religiosa meramente teórica —que fracasa— y una que forme el carácter y la vida interior. La religión como asignatura tiene fisonomía propia: requiere obsequio racional de la [[fe]], participación del corazón y calidad educativa. Los métodos activos (dramatización bíblica, aplicaciones prácticas) son esenciales. La **catequesis** debe ser mistagógica e iniciática, conduciendo al encuentro personal con [[jesucristo]]. El catequista debe ser testigo vivo de lo que enseña [JvC-Rel, Archivos 13, 14, 15, 32]. La enseñanza ha de incluir además la dimensión social: «cada uno de mis actos tiene responsabilidad social», y —como pide Aparecida— una catequesis social apoyada en el Compendio de la doctrina social de la Iglesia, pues «la vida cristiana no se expresa solamente en las virtudes personales, sino también en las virtudes sociales y políticas» [Archivos 15, 32].
+
+### Según *Venite ad me* (VAM)
+
+En el cambio de época, el vínculo entre *kerygma* y catequesis es muy estrecho: la catequesis «no siempre se puede distinguir del primer anuncio» y «está llamada a ser, en primer lugar, un anuncio de la fe» (*Directorio para la catequesis* 57; VAM, 78). Muchos niños y adolescentes llegan a la catequesis sin haber recibido un primer anuncio explícito del Evangelio; por eso se necesita una profunda renovación kerigmática de la catequesis (VAM, 78).
+
+El documento constata que un elevado número de niños y adolescentes se aleja de la Iglesia y de los sacramentos inmediatamente después de completar la iniciación cristiana, lo que muestra la dificultad de motivar un encuentro personal sólido y duradero con Cristo (VAM, 79). La catequesis debe ser ante todo profundización del *kerygma* y no una mera transmisión de contenidos (VAM, 83-85).
 
 ## Analizado para
 

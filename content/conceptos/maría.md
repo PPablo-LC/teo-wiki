@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: "María"
 description: "La Santísima Virgen María, Madre de Dios y de la Iglesia, figura central de la mariología católica: su misterio, sus dogmas y su papel en la economía de la salvación."
 tags: ["mariología", "maría"]
-timestamp: 2026-11-30
+timestamp: 2026-12-17
 ---
 
 # María
 
 > Área: Mariología
-> Última actualización: 2026-11-30
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -111,6 +111,16 @@ María aparece en el libro como la **Mujer recibida**, camino de humildad y de f
 Sheen lee la tercera palabra desde el nombre: Cristo no la llama «Mother» sino «Woman». Si hubiera dicho «Mother», habría sido solo su Madre; con ese título la constituye Madre de todos los redimidos. Y no llama a Juan por su nombre, para que represente a toda la humanidad: no dice «Behold another son», sino «Behold your son». En Belén dio a luz al Rey; en el Calvario engendraba el Reino (YOU, cap. 14).
 
 Su argumento mariano tiene una forma característica: todo lo que sabemos de María es llevar a Cristo a los hombres —en la Encarnación, en la Visitación, en Caná, en la cruz—, y si Cristo quiso ser formado físicamente en ella nueve meses y espiritualmente por ella treinta años, es a ella a quien hay que ir para aprender a tener a Cristo formado en nosotros: «Only she who raised Christ can raise a Christian». De ahí el valor que atribuye al rosario, que define como el medio de entregarnos en las manos del Hijo, con tres promesas para quien lo rece cada día (YOU, cap. 14).
+
+### Según *The Wisdom of Fulton Sheen* (WISDOM)
+
+La compilación reúne varias imágenes marianas. La Inmaculada Concepción se compara a la esclusa de un canal que levanta a la humanidad del nivel de los hijos de Adán al de los hijos de Dios (WISDOM, 7 de noviembre). El *Fiat* de María manifiesta que la criatura fue hecha para amar, como el «no» de Eva manifestó que fue hecha por amor y es libre (WISDOM, 30 de noviembre). El Señor nació no solo de su carne, sino también de su consentimiento (WISDOM, 29 de diciembre); María es descrita como el signo de igualdad entre el ideal y la historia (WISDOM, 25 de septiembre), y el pesebre como un sagrario donde ella es la sacristana que mantiene encendida la lámpara de la fe (WISDOM, 31 de diciembre).
+
+### Según *Venite ad me* (VAM)
+
+María, presente entre los pueblos a través de las formas de su fe y devoción, lleva siempre consigo la luz y el amor del Señor (VAM, 144). Desde el principio llevó a Jesús a Isabel (cf. Lc 1,39-45) y meditó y guardó en su corazón todo lo que Cristo hizo y dijo (cf. Lc 2,19.51). Ante su rostro, el pueblo fiel reconoce «en esa imagen maternal todos los misterios del Evangelio» (*Evangelii gaudium* 285; VAM, 144).
+
+A María, Maestra de la transmisión de la fe, se le pide que interceda por el renovado compromiso de llevar la luz de Cristo a las nuevas generaciones (VAM, 144).
 
 ## Distinciones importantes
 

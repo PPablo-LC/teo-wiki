@@ -14,7 +14,7 @@ tags: ["resumen", "penitencia", "contrición", "confesión", "conversión"]
 
 - [[penitencia]] · [[contrición]] — dolor, confesión, satisfacción
 - [[confesión]] · psicoanálisis — conciencia frente a estado mental
-- [[judas]] · [[pedro]] — remordimiento contra arrepentimiento
+- [[judas_iscariote|judas]] · [[pedro]] — remordimiento contra arrepentimiento
 - dolor imperfecto · dolor perfecto — temor y amor
 - [[propósito_de_enmienda]] · ocasiones de pecado — enmienda real
 

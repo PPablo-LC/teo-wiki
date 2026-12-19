@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Ley nueva
+aliases: ["ley del amor"]
 tags: ["dogmática", "moral"]
 
 timestamp: 2026-05-22

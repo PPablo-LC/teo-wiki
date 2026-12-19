@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Trinidad
 tags: ["dogmática"]
 
-timestamp: 2026-10-30
+timestamp: 2026-12-17
 description: "Misterio central de la fe cristiana: un solo Dios en tres Personas distintas —Padre, Hijo y Espíritu Santo—, consubstanciales e indivisibles."
 ---
 # Trinidad
 
 > Área: Dogmática
-> Última actualización: 2026-10-30
+> Última actualización: 2026-12-17
 
 ## Definición
 Misterio central de la fe cristiana: un solo Dios en tres Personas distintas —Padre, Hijo y Espíritu Santo—, consubstanciales e indivisibles. Es el misterio de Dios en sí mismo, fuente de todos los otros misterios de la fe.
@@ -114,6 +114,12 @@ La guía presenta la Trinidad como culminación del conocimiento de Dios: tras e
 ### Según *The Way of Love* (TWL)
 
 Noriega comenta la sentencia agustiniana que da título a su apartado —«si vides caritatem, Trinitatem vides»—: «lo que vemos cuando amamos no es sólo una imagen, sino la realidad misma de la caridad, dentro de la cual está encerrado el misterio divino» (cap. 21, con Granados y *De Trinitate*). En el amor humano vivido en su plenitud «se encuentra el amor divino, el Espíritu Santo», y por eso el amor puede ser camino de conocimiento de Dios. Pérez-Soba precisa el primado: el Amor trinitario «precede a todo amor humano, lo sostiene y abre un horizonte inesperado a toda forma de comunión humana»; es un primado estructural, no directamente discernido (cap. 22). Di Pietro recuerda, con santo Tomás (*De caritate* a. 1), que el Espíritu Santo, caridad increada, es quien mueve el alma en el acto de amor creado (cap. 26).
+
+### Según *Venite ad me* (VAM)
+
+Jesús revela el amor incondicional que habita en el corazón de Dios-Trinidad: Dios es Padre, Hijo y Espíritu Santo, y es amor para siempre y para todos (cf. 1 Jn 4,8; VAM, 10). El amor del Padre, del Hijo y del Espíritu Santo hacia la humanidad es un amor sin reservas, sin límites y sin medida (VAM, 20).
+
+El *kerygma* es trinitario: es el fuego del Espíritu que nos hace creer en Jesucristo, que con su muerte y resurrección nos revela y comunica la misericordia infinita del Padre (*Evangelii gaudium* 164; VAM, 75).
 
 ## Distinciones importantes
 - Trinidad económica (revelada en las misiones divinas) ≠ Trinidad inmanente (Dios en sí mismo)

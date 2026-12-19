@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Libertad
 tags: ["moral_fundamental", "antropología_teológica"]
 
-timestamp: 2026-11-26
+timestamp: 2026-12-17
 description: "Facultad de la voluntad por la cual el hombre puede determinar sus propios actos hacia su fin último sin coacción externa ni necesidad interna. Pinckaers distingue dos concepciones antitéticas: libertad de indiferencia y libertad de calidad; Giussani la presenta como capacidad del fin último."
 ---
 
 # Libertad
 
 > Área: Moral Fundamental / Antropología Teológica
-> Última actualización: 2026-11-26
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -289,6 +289,12 @@ La distinción que ordena toda la conferencia de Sheen es la de la libertad **de
 3. **Entregarla a Dios.** Es la libertad perfecta, la de Cristo en la cruz y la de María en Caná —«Do whatever He tells you» (Jn 2,5)—: desplazar el yo como centro. Sheen lo resume en una fórmula clásica: «To serve God is to reign».
 
 La consecuencia es que la libertad no se conserva por neutralidad: se entrega a algo. Somos, dice, como lapas que solo viven adheridas a una roca, y la única adhesión que no esclaviza es la del Amor perfecto (YOU, caps. 13 y 17).
+
+### Según *Simple Truths* (STLT)
+
+Sheen vincula libertad y verdad moral: «Freedom that ignores the transcendent difference between good and evil ends in the denial of freedom itself.» (Parte I; repetido en Parte IV). La libertad no es un número infinito de opciones: «freedom does not mean an infinite number of choices», y al final hay que responder «What then?» (Parte IV). Somos más «free-able» que libres: la libertad interior crece o decrece según vivimos (Parte IV), y está dentro de la ley de la naturaleza, no fuera de ella (Parte IV).
+
+Hay además una tarea: «There is never any self-expression without self-repression.» (Parte IV). Reprimir el pensamiento de robar expresa honestidad; reprimir un deseo desordenado expande la libertad interior.
 
 ## Relaciones doctrinales
 

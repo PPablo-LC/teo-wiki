@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Verdad
 tags: ["filosofía", "doctrina_social", "moral"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-17
 description: "La verdad es uno de los valores fundamentales de la vida social, inherente a la dignidad de la persona humana; exigencia última del corazón y adecuación del entendimiento según Giussani."
 ---
 
 # Verdad
 
 > Área: Filosofía / Doctrina Social / Moral
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -209,6 +209,12 @@ El cap. 36 añade a la distinción conocimiento/verdad de WIW la distinción ent
 El cap. 41 traslada la misma tesis a la razón. El error moderno no es razonar mal sino confundir el juicio con el deseo: «It used to be that men made a distinction between their judgments and their wishes». los nuevos escépticos «have denied that reason has any validity of its own» y reducen su función a «provide “reasons” for thinking that the wishes should be satisfied»: «reason thus becomes for the sex-group of psychoanalysts always a rationalization for wishes, or a justification for our libido». Frente a esto, «A person who rightly uses his reason, does so in order to take an impartial stock of the evidence, and insofar as it is possible, keeps his wishes, and, above all, his unconscious mind out of the whole business». La esposa que reprocha la ceniza en la alfombra «reasons»; el marido que dice que la ceniza la beneficia «rationalizes». Y la teoría se autodestruye: «Such theorists must first use reason to destroy reason».
 
 (WIW-U, caps. 36 y 41)
+
+### Según *Simple Truths* (STLT)
+
+La verdad no se alcanza sin obediencia: «People say that when they know, they will do; Christ says when we do, then we will know. The seeds of truth sprout in the soil of obedience.» (Parte IV). La condición moral del conocimiento se concreta en la humildad: «Pride is what we think ourselves to be; humility is the truth we know about ourselves, not in the eyes of our neighbor, but in the eyes of God.» (Parte IV). Por eso el juicio sobre los demás nos aleja del centro: «To judge others keeps us at the circumference of life—and away from the center.» (Parte IV), y la sabiduría es más que información y conocimiento: nace de «a virtuous life and the illumination of the spirit» (Parte IV).
+
+Sheen añade una comprobación cotidiana: «The one thing in the world that never changes is change.» Sin algo que no cambie, no sabríamos que cambiamos (Parte IV). Y cuando se intenta aclararlo todo, «we make everything confused»; admitir un misterio ilumina lo demás (Parte IV).
 
 ## Relaciones doctrinales
 

@@ -16,7 +16,7 @@ tags: ["resumen", "eucaristía", "comunión", "sacramento", "última_cena"]
 - [[multiplicación_de_los_panes]] · [[signo]] — el milagro como señal
 - [[discurso_de_cafarnaúm]] · [[pan_de_vida]] — Jn 6
 - [[última_cena]] · [[transustanciación]] — «This is My body»
-- [[judas]] · [[fe]] — la deserción y la confesión de Pedro
+- [[judas_iscariote|judas]] · [[fe]] — la deserción y la confesión de Pedro
 
 ## La ley de la comunión
 

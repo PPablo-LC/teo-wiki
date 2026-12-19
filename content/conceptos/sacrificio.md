@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Sacrificio
 tags: ["dogmática", "sacramental"]
 
-timestamp: 2026-10-02
+timestamp: 2026-12-18
 description: "El sacrificio es la ofrenda hecha a Dios en señal de adoración, gratitud, súplica y comunión."
 ---
 # Sacrificio
 
 > Área: Dogmática / Sacramental
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-18
 
 ## Definición
 
@@ -104,6 +104,10 @@ Un tercer matiz afecta a la relación entre sacrificio, razón y afecto: cuando 
 ### Según *Show Us the Father* (SUF)
 
 El secreto 6 define el sacrificio por su etimología —*sacer* y *facere*, «hacer sagrado»— y lo aplica al padre: «¿qué ofrece el padre? A sí mismo»: su ego, sus deseos desordenados y sus tentaciones de amor egoísta (cap. 6). Con los Magos, ofrece oro (el dinero ganado con su trabajo, gastado en la familia), incienso (la oración por la mujer y los hijos) y mirra (la muerte a la propia voluntad para liderar sirviendo). El sacrificio se vuelve real en lo pequeño: lavar los platos, cambiar un pañal cuando apetece ver el partido. Su fórmula, aprendida en la discapacidad de su hija: «no *tengo* que servir a Anna Marie; *puedo* servirla. Servirla es un don» (cap. 6).
+
+### Según *This Is the Mass* (MASS)
+
+Sheen define la Misa como «the application and the projection through space and time of the redemptive love of Christ on the Cross» (MASS, introducción). El sacrificio de la Cruz no es un recuerdo antiguo: «The sacrifice of the Cross, therefore, is not something that happened more than 1900 years ago, it is something that is still happening» (ibíd.). En la Misa el sacerdote y la víctima son el mismo Cristo; el rito es incruento, pero comunica los mismos méritos que se obtendrían asistiendo al Calvario (ibíd.). Daniel-Rops subraya que la Misa es el drama de la Pasión actualizado y la ofrenda de toda la Iglesia (MASS, prólogo).
 
 ## Relaciones doctrinales
 

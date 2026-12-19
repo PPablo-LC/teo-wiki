@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Matrimonio
 tags: ["sacramental"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-17
 description: "El matrimonio es el sacramento instituido por Nuestro Señor Jesucristo que santifica la unión legítima entre un varón y una mujer."
 ---
 # Matrimonio
 
 > Área: Sacramental
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -360,6 +360,12 @@ El cap. 47 describe la complementariedad conyugal como correlación de diferenci
 Sheen enumera también diferencias de temperamento —la conclusión inmediata e intuitiva de la mujer frente al análisis secuencial del varón; la distinta reacción ante las bagatelas y ante las grandes crisis; la menor satisfacción femenina ante la mediocridad— y las cierra con una síntesis teológica: «The functional differences correspond with certain psychic differences, which make one in relation to the others like the violin and the bow, producing the music of a home». La tipología es psicología de 1955 y debe leerse como descripción del autor, no como doctrina: su valor permanente está en la correlación —«Differences are not irreconcilable; rather they are complimentary qualities»— y en la imagen final de la fusión conyugal como prolongación doméstica de la Encarnación.
 
 (WIW-U, cap. 47)
+
+### Según *Venite ad me* (VAM)
+
+El sacramento del matrimonio puede convertirse en ocasión para redescubrir la fe. En los testimonios, un hombre de Estados Unidos se acerca a la Iglesia gracias a su novia católica que deseaba una boda católica (VAM, 130); un hombre de Japón entra en contacto con la Iglesia por su matrimonio con una esposa católica y se bautiza años después (VAM, 131); y los obispos de Angola transmiten la historia de un novio indiferente que, tras una experiencia incómoda, despertó a la fe y se casó por la Iglesia (VAM, 132).
+
+Las bodas son una de las ocasiones en que muchas personas se acercan a la Iglesia; el documento pide aprovecharlas para un anuncio del *kerygma* que conmueva el corazón (VAM, 100).
 
 ## Distinciones importantes
 

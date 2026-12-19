@@ -12,7 +12,7 @@ tags: ["resumen", "cristología", "amor_al_prójimo", "eucaristía", "esperanza"
 
 ## Conceptos básicos referenciados
 
-- [[samaritana]] · [[fe]] — de «judío» a «Salvador del mundo»
+- [[mujer_samaritana|samaritana]] · [[fe]] — de «judío» a «Salvador del mundo»
 - cristo desconocido · [[pobres]] — Mt 25,35-40
 - [[esperanza]] · [[providencia]] — Dostoyevski y Rusia
 - [[intimidad]] · [[eucaristía]] — palabra, visión, tacto

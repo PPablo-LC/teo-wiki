@@ -1,7 +1,7 @@
 ---
 type: Concepto Teológico
 title: Vocación
-aliases: ["vocaciones"]
+aliases: ["vocaciones", "llamada"]
 tags: ["dogmática", "moral", "ascética"]
 
 timestamp: 2026-11-02

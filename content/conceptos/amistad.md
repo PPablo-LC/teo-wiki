@@ -2,14 +2,14 @@
 type: Concepto Teológico
 title: "Amistad"
 tags: [moral, virtudes, espiritualidad]
-timestamp: 2026-11-15
+timestamp: 2026-12-17
 description: "Virtud que ordena la relación mutua entre personas fundada en el bien, elevada sobrenaturalmente por la caridad hasta la amistad con Dios y con el prójimo en Cristo."
 ---
 
 # Amistad
 
 > Área: Moral / Virtudes / Espiritualidad
-> Última actualización: 2026-11-15
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -57,6 +57,12 @@ Antoñana no trata la amistad como virtud en abstracto, sino como un vínculo qu
 **La amistad sin familiaridad.** El educador que se hace «amigablemente campechano» y juega con ellos «serás un buen amigo pero nunca un educador» (05:109); en cambio, el que guarda la distancia inicial que ECP pide para las primeras semanas (05:73-77; ver [[autoridad]]) será buscado cuando haga falta: «cuando el chico busque un confidente para sus crisis, echará de menos un alma honda, comprensiva sobre todo, pero que dé garantías de conservar a la sombra las confianzas que se le hagan» (05:111).
 
 **Lo que los chicos piden.** La encuesta que cierra el libro confirma el itinerario: de los diez a los veinte años el ideal pasa de «debe soportar a los alumnos» a «debe inspirar su confianza» y finalmente a «debe ser su amigo» (19:303-305). Las respuestas lo dicen con sus palabras: «un amigo a quien se mira lleno de confianza y a quien se comunica todo lo que de cualquier modo puede deprimir» (19:311), «nuestro camarada y amigo que nos aconseje en toda ocasión» (19:309). Pero ponen ellos mismos el límite: «Confianza y exceso de confianza son dos cosas muy distintas. Iremos al profesor solamente cuando tengamos cosas que decirle» (19:317).
+
+### Según *Venite ad me* (VAM)
+
+La amistad adquiere especial relevancia entre los ámbitos en los que se transmite la fe, como atestiguan los casos más recientes de conversión (VAM, 89). «La amistad es un regalo de la vida y un don de Dios» (*Christus vivit* 151; VAM, 89).
+
+La amistad es espacio privilegiado de testimonio personal, ayuda mutua y compartir alegrías y dificultades; junto con la familia, es escuela de humanidad (cf. *Gaudium et spes* 52; VAM, 89). La tradición de la Iglesia reconoce el valor educativo de las relaciones fraternas, como muestra Aelredo de Rievaulx (VAM, 89).
 
 ## Ver también
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Música sagrada
 tags: ["liturgia"]
 
-timestamp: 2026-05-26
+timestamp: 2026-12-17
 description: "La música sagrada es aquella creada para el culto divino, dotada de santidad y bondad de formas, que eleva el alma a Dios y dispone a los fieles para recibir la gracia sacramental."
 ---
 # Música sagrada
 
 > Área: Liturgia
-> Última actualización: 2026-05-26
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -28,6 +28,12 @@ El c. 934 §1 establece que los libros litúrgicos han de emplearse según los r
 
 SC 112 afirma que la música sagrada es «tanto más santa cuanto más estrechamente esté vinculada a la acción litúrgica». SC 113 prescribe conservar y fomentar el patrimonio musical. SC 114-121 regulan el uso del canto gregoriano, la polifonía, el órgano y otros instrumentos, y la participación del pueblo.
 
+
+### Según *Venite ad me* (VAM)
+
+La música es expresión privilegiada de la *via pulchritudinis* y lenguaje esencial para la transmisión de la fe: no es un mero adorno estético de las celebraciones, sino un instrumento misionero que actúa por atracción y hace perceptible la gloria del Resucitado donde las palabras tienen dificultades para llegar (VAM, 99). León XIV afirma que «la música es como un puente que nos lleva a Dios» (VAM, 99).
+
+El documento exhorta a los artistas y escritores creyentes a realizar un esfuerzo creativo especial para manifestar la belleza de la fe y de la experiencia espiritual cristiana (VAM, 99). En la liturgia, la variedad de estilos musicales forma parte del patrimonio que los pastores están llamados a valorar (VAM, 94).
 
 ## Distinciones importantes
 

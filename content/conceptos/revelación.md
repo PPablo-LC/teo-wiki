@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Revelación
 tags: ["dogmática", "teología_fundamental"]
 
-timestamp: 2026-09-12
+timestamp: 2026-12-17
 description: "La revelación es la comunicación que Dios hace de sí mismo y de su designio salvífico a los hombres; hipótesis razonable según Giussani, posible, conveniente y comprensible sin reducir el misterio."
 ---
 # Revelación
 
 > Área: Dogmática / Teología fundamental
-> Última actualización: 2026-09-12
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -78,6 +78,12 @@ Por último, «conocer» a Dios tiene en Tomás resonancia bíblica: no ideas cl
 ### Según *The Mystery of God* (TMO)
 
 La guía distingue la cognoscibilidad racional de Dios de la revelación plena en Cristo y en la Trinidad. La razón puede llegar a conocer que Dios existe y algunos de sus atributos, pero la vida íntima de Dios —un Dios en tres Personas— se conoce por revelación. En este sentido, la apologética racional prepara el terreno para la fe: abre el acceso al Dios de los filósofos y conduce al Dios que se revela como amor trinitario [TMO, 01, lín. 49-66; 05-06].
+
+### Según *Venite ad me* (VAM)
+
+La revelación divina no es una simple transmisión de verdades doctrinales ni una «instrucción» de Dios a la humanidad, sino un diálogo de alianza: Dios habla a los hombres como a amigos y los invita a la comunión consigo (*Dei Verbum* 2; VAM, 73). Por eso el *kerygma* exige una respuesta que no se limita al nivel intelectual, sino que involucra toda la existencia y es acontecimiento de salvación (VAM, 73).
+
+La verdad evangélica es salvífica y viva; es una persona, Cristo (cf. Jn 14,6) (VAM, 74). La revelación se transmite en la Iglesia, que perpetúa y transmite lo que es y cree (*Dei Verbum* 8; VAM, 29).
 
 ## Distinciones importantes
 

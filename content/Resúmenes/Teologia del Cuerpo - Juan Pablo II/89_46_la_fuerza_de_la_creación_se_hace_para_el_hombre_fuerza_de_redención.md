@@ -12,7 +12,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 
 ## Conceptos básicos referenciados
 
-- [[llamada]] — la palabra del Evangelio, además desde el interior
+- [[vocación|llamada]] — la palabra del Evangelio, además desde el interior
 - [[redención]] — el ethos de la redención del cuerpo
 - [[maestros_de_la_sospecha]] — Freud, Marx, Nietzsche (Ricoeur)
 - [[triple_concupiscencia]] — el juez y acusador del corazón humano

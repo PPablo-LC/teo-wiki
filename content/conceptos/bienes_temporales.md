@@ -55,6 +55,10 @@ Los bienes temporales se relacionan con el [[destino_universal_de_los_bienes]], 
 
 - [[auténtica_día_3_aporta_al_mundo_con_tus_talentos]]
 
+## Analizado en contexto cultural
+
+- [[muere_con_cero]] — convergencia en la crítica al atesoramiento inútil y en la llamada a usar los bienes para experiencias y vínculos oportunos; tensión por reducir el fin a “plenitud”/memorias sin el destino universal de los bienes, la justicia ante la necesidad grave ni la caridad como mandamiento.
+
 ## Ver también
 [[destino_universal_de_los_bienes]], [[propiedad_privada]], [[pobreza_evangélica]], [[justicia_social]], [[bien_común]], [[caridad]]
 

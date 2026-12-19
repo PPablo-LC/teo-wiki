@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Esperanza
 tags: ["moral", "dogmática"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-19
 description: "La esperanza es la virtud teologal que espera de Dios la vida eterna; la vida como promesa que remite al Misterio según Giussani."
 ---
 
 # Esperanza
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-19
 
 ## Definición
 
@@ -355,6 +355,28 @@ Sheen funda la esperanza en tres consideraciones. La primera es que todo lo que 
 La segunda es que Dios permite el mal por un bien mayor: «This is your hour» (Lc 22,53), pero Dios tiene su día. El mal es inseparable de la libertad, y suprimirlo costaría suprimir la libertad; además, el poder de hacer el mal es nuestro, pero sus efectos quedan fuera de nuestro control y en manos de Dios, como muestra José con sus hermanos (Gn 50,20). El mal permitido se juzga por sus efectos últimos y no por los inmediatos (YOU, cap. 9).
 
 La tercera es operativa y anticipa la doctrina del abandono: hay que cumplir la voluntad de Dios manifestada en los mandamientos, en la Iglesia y en los deberes del propio estado, y abandonar lo que está fuera de nuestro poder. No es fatalismo, porque dentro de ciertos límites la voluntad influye en los acontecimientos; pero cuando no se puede, la respuesta es la resignación activa: «An act of thanksgiving when things go against our will means more than a thousand acts of thanksgiving when things go according to our will». De ahí la fórmula final: «Pray not to change God's will; pray rather to change your own» (YOU, cap. 9).
+
+### Según *Simple Truths* (STLT)
+
+La esperanza tiene su medida en el cielo: «Our citizenship is in Heaven», de modo que el cristiano vive como peregrino entre las cosas pasajeras (Parte II). Su nota más propia es la confianza en la restauración: «The essence of the Gospel is the blessing of the second chance.», pues el perdón divino puede hacer inexistentes las faltas de la vida pasada (Parte II). Frente a la propia insuficiencia, Sheen insiste en que se nos juzgará por el don recibido y no por el que falta (Parte II), y en que el sentido de la Providencia sostiene al alma en las pruebas (Parte II).
+
+La esperanza cristiana no es optimismo: su fundamento es que «God loves you despite your unworthiness», de modo que su amor nos hace mejores (Parte II). En el horizonte final, «There is a homecoming for everyone, because there is a Father and there is a heaven.» (Parte II).
+
+### Según *Venite ad me* (VAM)
+
+Jesús reaviva en los últimos la esperanza de poder seguir esperando, la confianza de poder seguir confiando y la posibilidad de seguir teniendo posibilidades (VAM, 17). La certeza fundamental de los cristianos es la resurrección: Cristo está vivo y quiere que todo ser humano esté vivo (VAM, 22).
+
+En el cambio de época, el documento señala signos concretos de esperanza y vitalidad evangélica: una adhesión más consciente a la fe, conversiones y retornos, y una búsqueda de sentido que renace en medio de la asfixia de la inmanencia (VAM, 63-65). La conclusión con la imagen del cirio pascual es un símbolo de esperanza para el futuro (VAM, 140-142).
+
+### Según *La Sabiduría de Fulton Sheen* (SABID)
+
+La traducción española de WISDOM subraya la mirada esperanzada de Cristo: «Nuestro bendito Señor tenía esperanza en la humanidad.» Veía a través de la superficie al hombre verdadero y nunca identificaba a la persona con el pecado (SABID, 1 de abril). En el diagnóstico cultural, el mundo moderno aparece como «un estado de viudez espiritual» (SABID, 28 de diciembre).
+
+### Según *Dios en busca del hombre* (DBH)
+
+Fulton J. Sheen diagnostica una melancolía moderna fruto del egoísmo, pero afirma que «No hay casos sin esperanza» (DBH, cap. 7). El desesperado puede encontrar a Dios por la vía negativa: al descubrir el desorden de su alma y su necesidad de un salvador (cap. 7).
+
+La esperanza nace de la misericordia: «Ese hombre moderno ve que hay un abismo dentro de él, el abismo de la miseria; y ese abismo de miseria clama al abismo de la misericordia» (cap. 7). Cristo carga con la miseria humana y la vence (cap. 7).
 
 ## Distinciones importantes
 

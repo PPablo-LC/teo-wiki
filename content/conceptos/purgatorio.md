@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Purgatorio
 tags: ["escatología"]
 
-timestamp: 2026-12-13
+timestamp: 2026-12-18
 description: "Estado de purificación final de los elegidos que mueren en la gracia y amistad de Dios, pero imperfectamente purificados, para alcanzar la santidad necesaria para entrar en la gloria del cielo."
 ---
 # Purgatorio
 
 > Área: Escatología
-> Última actualización: 2026-12-13
+> Última actualización: 2026-12-18
 
 ## Definición
 
@@ -77,6 +77,10 @@ Su definición es positiva, no meramente penal: «Purgatory is a means of reachi
 El fundamento es la pureza de Dios, que exige que nada manchado entre en la Jerusalén celestial (Ap 21,27). De ahí la fórmula que repite como estribillo: «Purgatory is the place where the love of God tempers the justice of God and where the love of man tempers the injustice of man». Suprimir el purgatorio haría impensable el perdón de última hora: «Take away purgatory and God could not pardon easily», porque «Regardless of how trivial the fault, God does not pardon without tears, and there are no tears in heaven».
 
 Sobre el sufrimiento precisa dos cosas: las almas ya no pueden merecer —son «like automobiles that have run out of gasoline»— y el fuego quema la escoria, de modo que, alcanzada la plenitud del amor, no queda dolor. Cita el *Dream of Gerontius* de Newman, donde las dos penas, el ansia de ver a Dios y la vergüenza de verlo, son el purgatorio más agudo. Y la aplicación pastoral: los sufragios permiten a los vivos convertir palabras no dichas y flores no ofrecidas en oración y limosna, porque «Love is stronger than death».
+
+### Según *This Is the Mass* (MASS)
+
+Daniel-Rops sitúa el Memento de los difuntos en el Canon y recuerda que los difuntos esperan «the final revelation of refreshment, light, and peace» (MASS, cap. XXII). La mención de las almas del purgatorio lleva al fiel a pensar en sí mismo, pues «it is we who are the future tenants in that state of purgation» (ibíd.). Por eso el celebrante pasa pronto de los muertos a nosotros, pecadores, y pide misericordia para todos (ibíd.).
 
 ## Distinciones importantes
 

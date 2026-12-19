@@ -144,8 +144,9 @@ Como herramienta de **pre-evangelización**, puede ser útil para iniciar conver
 
 ## Ver también
 
-[[muerte]], [[tiempo]], [[riquezas]], [[providencia_divina]], [[virtud_de_la_prudencia]], [[liberalidad]], [[bienaventuranza]]
+[[muerte]], [[tiempo]], [[riquezas]], [[providencia_divina]], [[virtud_de_la_prudencia]], [[liberalidad]], [[bienaventuranza]], [[morir_con_cero_resumen_video]]
 
 ## Referencias
 
 - raw/Analisis_cultural-raw/morir-con-cero/
+- [[morir_con_cero_resumen_video]] (síntesis en video/transcripción)

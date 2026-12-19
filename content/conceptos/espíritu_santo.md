@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Espíritu Santo
 tags: ["dogmática"]
 
-timestamp: 2026-11-02
+timestamp: 2026-12-17
 description: "Tercera Persona de la Santísima Trinidad, Dios verdadero, consubstancial al Padre y al Hijo, que procede del Padre y del Hijo (Filioque)."
 ---
 
 # Espíritu Santo
 
 > Área: Dogmática
-> Última actualización: 2026-11-02
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -128,6 +128,12 @@ Su misión se despliega en tres acusaciones, como un proceso inverso al de Crist
 - **Espíritu y Encarnación**: el mismo que formó la humanidad del Verbo habita ahora en los bautizados; la promesa de Ez 36,26-27 se cumple en el corazón de carne.
 - **Espíritu y oración**: el Paráclito no sustituye la oración de Cristo, la continúa, y hace posible el «Abbá» de los hijos.
 - **Espíritu y martirio**: la fortaleza en las persecuciones es el testimonio del que habla en los que son llevados ante los tribunales.
+
+### Según *Venite ad me* (VAM)
+
+Gracias a la acción continua del Espíritu Santo, que actúa de maneras que solo Él conoce, la luz y el poder del amor de Dios están siempre a disposición de todos (VAM, 11). Sin la acción del Espíritu en lo más íntimo de los corazones es imposible transmitir la verdadera luz de Cristo (VAM, 23).
+
+La Iglesia celebra la promesa del Paráclito, que enseñará todo y recordará lo dicho por Jesús (cf. Jn 14,26; 15,26-27) (VAM, 23). El Espíritu Santo suscita carismas en el pueblo de Dios que deben valorarse en un auténtico espíritu de sinodalidad (VAM, 101, 105).
 
 ## Distincioni importanti
 

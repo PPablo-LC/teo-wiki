@@ -2,14 +2,14 @@
 type: Persona
 title: "León XIV"
 tags: ["personajes", "papas"]
-timestamp: 2026-11-28
+timestamp: 2026-12-17
 description: "Papa León XIV, sucesor de Francisco; en DdPF aparece como quien entregó a Víctor Manuel Fernández la caja con el diario personal de Bergoglio."
 ---
 
 # León XIV
 
 > Área: Personajes / Papas
-> Última actualización: 2026-11-28
+> Última actualización: 2026-12-17
 
 ## Contexto histórico
 
@@ -22,6 +22,12 @@ Su pontificado inicia tras la muerte de Francisco y se sitúa en continuidad con
 ### Según *El diario personal del papa Francisco* (DdPF)
 
 En *El diario personal del papa Francisco*, Víctor Manuel Fernández relata que, tras la muerte de Francisco, León XIV le entregó la caja que contenía los textos y libros traídos por Bergoglio desde Buenos Aires, incluido el diario personal. La entrega tuvo como finalidad custodiar esos materiales y darlos a conocer.
+
+### Según *Venite ad me* (VAM)
+
+*Venite ad me* recoge numerosas intervenciones de León XIV sobre la transmisión de la fe: el discurso a los obispos italianos (junio de 2025) y el discurso a la Sesión Plenaria del Dicasterio para la Evangelización (mayo de 2026), donde pide un impulso renovado en el anuncio y la transmisión de la fe y constata la interrupción de la transmisión generacional en algunas regiones (VAM, 4).
+
+El documento cita también *Magnifica humanitas* (2026) sobre el cambio de época, la inteligencia artificial, la desinformación y la doctrina social (VAM, 45, 59, 62, 109, 121), y otros discursos sobre la atracción de Cristo, la familia, la música y la escuela (VAM, 30, 31, 36, 99). León XIV aprobó el documento el 21 de agosto de 2026 (VAM, 144).
 
 ## Distinciones importantes
 

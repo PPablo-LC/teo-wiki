@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Fe
 tags: ["moral", "dogmática"]
 
-timestamp: 2026-11-25
+timestamp: 2026-12-17
 description: "La fe es la primera de las virtudes teologales, virtud infusa sobrenatural por la que creemos firmemente todas las verdades que Dios ha revelado; acto razonable de adhesión a una persona según Giussani."
 ---
 
 # Fe
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-11-25
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -245,6 +245,16 @@ Sheen no vuelve sobre la definición —ya expuesta en CJC— sino sobre los **f
 La fe perfecciona también la libertad: «…the truth shall make you free» (Jn 8,32). La parábola de la isla lo ilustra: los niños derribaron los muros que los protegían y quedaron en el centro sin atreverse a jugar, por miedo al mar. En tercer lugar, la fe funda la igualdad: todos los hombres llevan la imagen de Dios y fueron comprados con su sangre, y cuando esto se olvida se los valora por lo que hacen y no por lo que son. Sheen aplica el argumento al racismo de su tiempo: la superioridad de Occidente no es racial sino cristiana (YOU, cap. 8).
 
 El cuarto fruto es la paz: la fe no explica por qué ocurren las tragedias —si lo hiciera, no habría mérito—, pero da fuerza para soportarlas. Su fórmula resume el conjunto: «Anything in life can be borne if there is someone you love» (YOU, cap. 8).
+
+### Según *Simple Truths* (STLT)
+
+Sheen describe la fe por relación, no por seguridad propia: «Faith is related not to self-assurance, but to God; not to an event, but to truth.» Por eso hay a veces más fe cuando falta prosperidad, como en Job («I will trust Him though He slay me»), y la fe empieza con «a considerable doubt about one’s own goodness and power» (Parte I). La razón no queda fuera: crea los motivos para creer, y la fe es a la religión como el crédito al comercio, con una certeza moral y no matemática (Parte I). El conocimiento de la verdad crece en la obediencia: «If you do My will, you will have My Doctrine» (Parte I); y el eclipse de la fe no está en su fuente, sino en el objeto que se interpone entre Dios y el hombre (Parte I).
+
+### Según *Venite ad me* (VAM)
+
+La fe es encuentro con una Persona, Cristo, que da un nuevo horizonte y una orientación decisiva a la vida (VAM, 24). Es luz que ilumina todo el trayecto del camino y se transmite por contacto, de persona a persona, como una llama enciende otra llama (VAM, 25-27). La fe no se transmite en primer lugar como un conjunto de contenidos doctrinales, sino como una forma de vida eclesial (VAM, 29).
+
+El acto de fe incluye la entrega total a Cristo (*fides qua*) y las cosas creídas (*fides quae*) (VAM, 74). La fuerza de la transmisión es la atracción: «La Iglesia no hace proselitismo» (VAM, 30). La familia y la comunidad eclesial son los primeros contextos de transmisión (VAM, 31-40).
 
 ## Relaciones doctrinales
 

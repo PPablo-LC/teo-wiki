@@ -8498,3 +8498,33 @@ Procesada la fuente `raw/Bases_doctrinales-raw/Explícame la bioética -- Ramón
 | `proporcionalidad_de_los_cuidados` | ELB Parte 5, cap. 2 (17) |
 
 **Retargets hechos en esta pasada:** `[[efecto_doble]]` → [[doble_efecto]] (8 enlaces en los resúmenes) y `[[unión_alma-cuerpo]]` → [[unidad_alma_cuerpo]] (2). `verificar-enlaces.py --nuevos`: **nuevos 0, cerrados 214**; total 3.421.
+
+
+## Lote 14 del plan de los 100 huérfanos (2026-12-18)
+
+- **Commit `36687505`**: artículos nuevos [[capax_dei]] y [[castillo_interior]] (18 citas cada uno, 0 sin respaldo) y tres retargets con alias: `maledicencia`→[[detracción]], `herejía_origenista`→[[origenismo]] y `ley_del_amor`→[[ley_nueva]].
+- Detector: 3.422 → 3.417 huérfanos. `verificar-enlaces.py --nuevos`: 0. Contador: 30/100.
+
+## Lote 15 del plan de los 100 huérfanos (2026-12-18)
+
+- Artículos nuevos: [[semilla]] (15 citas, 0 sin respaldo) y [[rebelión]] (21 citas únicas, 20 literales y 1 referencia aceptada, 0 sin respaldo).
+- Retargets con alias en el canónico: `justificación_por_la_fe`→[[justificación|justificación por la fe]] (3 enlaces), `samaritana`→[[mujer_samaritana|samaritana]] (3 enlaces) y `judas`→[[judas_iscariote|judas]] (3 enlaces; los resúmenes de YLIWL habían reintroducido el enlace sin pipe después del lote 13).
+- Detector: **3412 huérfanos** (base 3635; cerrados 223; nuevos 0). `verificar-enlaces.py --nuevos`: **nuevos 0**. Índice regenerado, snapshot refrescado (7.241 líneas) y commit local. Sin despliegue.
+
+
+## Lote 16 del plan de los 100 huérfanos (2026-12-18)
+
+- Artículos nuevos: [[intimidad]] (7 citas, 0 sin respaldo), [[individualismo]] (13 citas, 0 sin respaldo), [[ortodoxia]] (6 citas, 0 sin respaldo) y [[perfeccionismo]] (10 citas, 0 sin respaldo). Los dos conceptos culturales llevan aviso de método y juicio doctrinal.
+- Retarget con alias en el canónico: `llamada`→[[vocación|llamada]] (3 enlaces en los resúmenes de Teología del Cuerpo).
+- Detector: **3408 huérfanos** (base 3635; cerrados 227; nuevos 0). `verificar-enlaces.py --nuevos`: **nuevos 0**. Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 17 del plan de huérfanos (2026-12-19, a petición del usuario: 30 artículos en seis sub-lotes de 5, con commit por sub-lote y despliegue al final)
+
+- **Personas:** [[dostoievski]], [[emmanuel_levinas]], [[antonio_orbe]], [[voltaire]], [[blanca_de_castilla]], [[baruc]].
+- **Conceptos morales:** [[ciencia_moral]], [[moral_fundamental]], [[responsabilidad_moral]], [[norma_personalista]], [[agradar_a_dios]].
+- **Conceptos teológicos:** [[temor_de_cristo]], [[dios_personal]], [[sentido_de_la_eternidad]], [[ideal_cristiano]], [[fe_y_moral]].
+- **Bíblicos y sacramentales:** [[falsos_profetas]], [[apocalipsis_12]], [[eficacia_de_los_sacramentos]], [[impedimentos_matrimoniales]], [[votos_perpetuos]], [[concupiscencia_de_los_ojos]], [[donacion]], [[humildad_intelectual]], [[crecimiento_espiritual]], [[revolucion_industrial]].
+- **Documentos:** [[ecclesiam_suam]], [[ex_corde_ecclesiae]] (en `wiki/documentos/`).
+- **Espiritualidad LC:** [[carisma_del_regnum_christi]], [[director_territorial]] (en `wiki/Espiritualidad_LC-wiki/`).
+- Verificado con `verificar-citas.py`: 0 «sin respaldo» en los 30. `verificar-enlaces.py --nuevos`: **nuevos 0**. Detector: **3376 huérfanos** (base 3635; cerrados 259; nuevos 0).
+- Commits: `8d382830`, `07489330`, `b48fb778`, `f1e36c84`, `8482ace3` y `a504c08e`. Despliegue autorizado por el usuario tras alcanzar los 30 artículos.

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Cordero de Dios
 tags: ["dogmática", "liturgia"]
 
-timestamp: 2026-06-02
+timestamp: 2026-12-18
 description: "Título mesiánico y sacrificial de Jesucristo que lo identifica con el Cordero pascual del Antiguo Testamento y con el Siervo sufriente de Isaías, cuya inmolación quita el pecado del mundo."
 ---
 # Cordero de Dios
 
 > Área: Dogmática / Liturgia
-> Última actualización: 2026-06-02
+> Última actualización: 2026-12-18
 
 ## Definición
 
@@ -52,6 +52,10 @@ Aporta además dos precisiones que no están en las demás fuentes: (1) el verbo
 - «The Lamb slain in sacrifice ever since the world was made» (Ap 13,8): «The Cross was not an afterthought».
 - El Cordero es «the only remover of human guilt»; no es Cristo quien profetiza aquí la Cruz, sino el Antiguo Testamento a través de Juan.
 - La sangre rociada del Antiguo Testamento y el grito «His blood be upon us and upon our children» (Mt 27,25) se leen como ironía providencial del mismo rociado que salva.
+
+### Según *This Is the Mass* (MASS)
+
+Daniel-Rops explica el *Agnus Dei* a partir de Isaías 53,7 y de las palabras del Bautista: «Look, this is the Lamb of God; look, this is he who takes away the sin of the world» (MASS, cap. XXVI). La invocación recuerda la sangre del cordero pascual que liberó a Israel de Egipto. Las dos primeras súplicas piden misericordia y la tercera pide paz: «grant us peace» (ibíd.). El rito prepara la comunión y exige el amor fraterno, expresado en el signo de la paz (ibíd.).
 
 ## Distinciones importantes
 

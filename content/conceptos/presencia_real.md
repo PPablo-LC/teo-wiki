@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Presencia Real
 tags: ["eucaristía"]
 
-timestamp: "2026-11-01"
+timestamp: 2026-12-18
 description: "Presencia verdadera, real y substancial de Jesucristo —Dios y hombre verdadero— en el sacramento de la Eucaristía, bajo las especies del pan y del vino consagrados."
 ---
 # Presencia Real
 
 > Área: Eucaristía
-> Última actualización: 2026-11-01
+> Última actualización: 2026-12-18
 
 ## Definición
 
@@ -152,6 +152,10 @@ Quien se sitúa en la tradición católica honra esas palabras sin explicarlas a
 **El sagrario como morada.** Una vez ante el sagrario, el sacerdote puede decir con Job: «te he oído con mis oídos, pero ahora mis ojos te ven» (Job 42,5). Se puede conocer toda la teología del Cordero de Dios y no recorrer la milla extra de ir a ver dónde vive; venir exige dejar la rectoría o la revista, ver exige estar en su Presencia. Sheen lo ilustra con el sacerdote que alojó pobremente a un huésped desconocido y lo vio canonizado —Don Bosco—: «si hubiera sabido que era un santo, le habría dado una habitación mejor» (cap. 12).
 
 **La reverencia debida.** El Antiguo Testamento contiene siete casos de juicio súbito relacionados con el tabernáculo o su culto: el fuego extraño de Nadab y Abihu (Lv 10,1-2), las plagas de los filisteos por retener el arca (1 Sam 5,11-12), la muerte de los de Betsemes por curiosear en ella (1 Sam 6,19) y la de Ozah por tocarla (2 Sam 6,7). Si Dios castigó así a quienes solo tenían la figura, «qué reverencia no debe despertar la Eucaristía misma» (Hb 10,31). Pero esa reverencia no ha de ser temor servil, sino temor santo engendrado por el amor a Aquel que habita entre nosotros (cap. 12).
+
+### Según *This Is the Mass* (MASS)
+
+Sheen subraya que en la consagración el pan y el vino se convierten «truly, really, substantially» en el Cuerpo y la Sangre de Cristo (MASS, cap. XIX). La presencia no depende de la fe del que mira: la elevación y la adoración de la comunidad reconocen al mismo Cristo que se ofrece. El *Mysterium fidei* dice que en este sacramento resplandece la esencia de la fe cristiana, y el sacerdote prolonga la presencia del único sacrificio de Calvario sin derramamiento de sangre (MASS, introducción y cap. XIX).
 
 ## Distinciones importantes
 

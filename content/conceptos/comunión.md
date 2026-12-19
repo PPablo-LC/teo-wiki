@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Comunión
 tags: ["sacramental", "eclesiología"]
 
-timestamp: 2026-12-14
+timestamp: 2026-12-18
 description: "La comunión designa tanto la recepción sacramental del Cuerpo y la Sangre de Cristo en la Eucaristía como la participación en la vida divina y la unidad de los fieles entre sí y con Dios."
 ---
 # Comunión
 
 > Área: Sacramental / Eclesiología
-> Última actualización: 2026-12-14
+> Última actualización: 2026-12-18
 
 ## Definición
 
@@ -93,6 +93,10 @@ La comunión, en el capítulo del sacrificio eucarístico, se expone como **trip
 **A los miembros del Cuerpo místico.** La comunión une con todos los miembros de la Iglesia: lo que el plasma sanguíneo hace con las células del cuerpo, lo hace el Señor con las personas de su Cuerpo místico [YLIWL, cap. 29]. El texto de 1 Cor 10,17 —«The one bread makes us one body. Though we be many in number, the same bread is shared by all»— le permite concluir: «The Eucharist makes the Church one». La aplicación concreta que propone es misionera: cada comunión debe hacer más consciente la ayuda a la Propagación de la Fe, para que el Cuerpo de Cristo crezca, y la comunión con los gozos y los dolores de la Iglesia entera; por eso llama al comulgatorio «the most democratic institution in the face of all history» [YLIWL, cap. 29].
 
 Cierra el capítulo con la presencia real y el sagrario: sin la lámpara roja del sagrario las iglesias serían «just be meeting houses or prayer halls», como si un ángel dijera «He is not here»; con ella, «the Eucharist is the window between heaven and earth» [YLIWL, cap. 29].
+
+### Según *This Is the Mass* (MASS)
+
+Sheen presenta la comunión como el fruto del sacrificio: «there is no such thing as Communion without a sacrifice» (MASS, introducción). En ella el cristiano recibe la vida divina y se deja incorporar a Cristo: «We give up time and we get eternity, we give up our sin and we receive grace» (ibíd.). Daniel-Rops describe la comunión como la culminación de la Misa y recuerda que el *Padre Nuestro* prepara a ella porque la Eucaristía es el sacramento de la unidad (MASS, caps. XXIV y XXVIII). El fiel puede prolongar la acción de gracias en la vida diaria (MASS, cap. XXIX).
 
 ## Distinciones importantes
 

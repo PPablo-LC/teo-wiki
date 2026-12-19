@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Detracción
+aliases: ["maledicencia"]
 tags: ["moral"]
 
 timestamp: 2026-06-09

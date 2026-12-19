@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Sinodalidad
 tags: ["eclesiología"]
 
-timestamp: 2026-05-26
+timestamp: 2026-12-17
 description: "Modo de ser y de actuar de la Iglesia como Pueblo de Dios que camina unido, escuchando al Espíritu Santo y discerniendo juntos la voluntad de Cristo para la misión."
 ---
 # Sinodalidad
 
 > Área: Eclesiología
-> Última actualización: 2026-05-26
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -36,6 +36,10 @@ En el encuentro con la Comunidad Diocesana (Bernabéu), aplicó la sinodalidad a
 ### Según León XIV (UFGF)
 
 La Carta Apostólica *Una fidelidad que genera futuro* dedica una sección a «Fidelidad y sinodalidad» (UFGF §20-22), retomando las tres coordenadas de la identidad presbiteral según *Presbyterorum ordinis*: relación con el obispo, fraternidad con los demás presbíteros y relación con los fieles laicos (UFGF §20). León XIV afirma que el impulso del proceso sinodal es «una fuerte invitación del Espíritu Santo a dar pasos decididos» hacia una mayor corresponsabilidad, y que el ministerio del presbítero debe superar el modelo de liderazgo exclusivo tendiendo hacia una «conducción cada vez más colegiada», en cooperación con todos los miembros del Pueblo de Dios (UFGF §22). El documento final de la XVI Asamblea sinodal es citado como referencia para la conversión de las relaciones y los procesos (UFGF §21). La formación inicial y permanente de los sacerdotes debe incluir la familiarización con el estilo sinodal [UFGF, 22.12.2025].
+
+### Según *Venite ad me* (VAM)
+
+La comunidad eclesial entra en el proceso de transmisión de la fe a través de la catequesis, los sacramentos, los espacios de participación activa en la vida comunitaria —como propone el camino sinodal—, el compromiso con los más desfavorecidos y el encuentro dominical (VAM, 39). En la pastoral de adultos, la Iglesia está llamada a ser cada vez más sinodal y misionera, valorando los carismas que el Espíritu Santo suscita en el pueblo de Dios (VAM, 101). El documento pide ampliar los espacios de presencia de las mujeres en la guía de los procesos eclesiales y remite las conclusiones del Dicasterio al Santo Padre a través de la Secretaría del Sínodo (VAM, 116).
 
 ## Distinciones importantes
 

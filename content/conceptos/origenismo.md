@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Origenismo
+aliases: ["herejía origenista"]
 tags: ["dogmática_—_herejías"]
 
 timestamp: 2026-06-25

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Confirmación
 tags: ["sacramental"]
 
-timestamp: 2026-12-13
+timestamp: 2026-12-17
 description: "La confirmación es el segundo sacramento de la vida cristiana, instituido por Nuestro Señor Jesucristo, que imprime el [[carácter_sacramental]]."
 ---
 # Confirmación
 
 > Área: Sacramental
-> Última actualización: 2026-12-13
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -145,6 +145,12 @@ Sheen llega a la confirmación por el problema de la fuerza del laico en el mund
 El sacramento se modela en la doble unción de Cristo: la Encarnación lo hizo víctima capaz de sufrir, y el Espíritu recibido en el Jordán lo ordenó para la predicación. «The Holy Spirit prepared Him for combat and for preaching the Kingdom of God»; el mismo Espíritu bajó sobre los apóstoles en Pentecostés. De ahí los efectos: «This sacrament may be received only once, because it leaves an indelible mark upon the soul, as do the sacraments of Baptism and Holy Orders».
 
 La lección de Eliseo y las vasijas vacías le sirve para explicar la medida del don: no hay límite en el amor ni en el poder de Dios, pero «the spirit we receive depends upon our emptiness». El sacramento se recibe vaciándose de sí, y así la bofetada ritual recuerda que hay que estar dispuesto a sufrirlo todo por Cristo. La conclusión es la dimensión social: «Confirmation is the great social sacrament. It binds us to the world, our neighbor, and humanity», hasta el punto de obligar a amar al que parece imposible de amar. Sheen lo ilustra con su propio fracaso ante un leproso, al que primero tendió el crucifijo sin tocar la mano, y cierra con el fuego, que tiene luz y calor: «I have come to cast fire upon the earth, and what will I but that it be enkindled».
+
+### Según *Venite ad me* (VAM)
+
+*Lumen fidei* 43 destaca la sinergia entre Iglesia y familia en la transmisión de la fe: a los padres corresponde engendrar a los hijos y llevarlos a Dios para que sean regenerados por el bautismo; la orientación recibida será corroborada en el sacramento de la confirmación con el sello del Espíritu Santo (VAM, 33).
+
+En los testimonios, algunos adultos se preparan para recibir el Bautismo y la Confirmación en la Vigilia Pascual (VAM, 130) o emprenden el camino hacia la confirmación (VAM, 136).
 
 ## Distinciones importantes
 

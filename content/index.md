@@ -3,7 +3,7 @@ tags:
   - meta
   - index
 title: Wiki Index
-updated: '2026-12-15'
+updated: '2026-12-19'
 note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts/regenerar-indice.py'
 ---
 
@@ -133,6 +133,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[agilidad]]
 - [[agnoetas]]
 - [[agnosticismo]]
+- [[agradar_a_dios]]
 - [[agua]]
 - [[agua_bendita]]
 - [[agua_viva]]
@@ -144,6 +145,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[alegría_cristiana]]
 - [[alegría_de_evangelizar]]
 - [[alegría_litúrgica]]
+- [[aleluya]]
 - [[alianza]]
 - [[alianza_davídica]]
 - [[alianza_e_infidelidad]]
@@ -192,6 +194,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[analogía]]
 - [[analogía_de_la_fe]]
 - [[analogía_del_ser]]
+- [[anámnesis]]
 - [[anarquía]]
 - [[ancianos]]
 - [[ángel_custodio]]
@@ -231,6 +234,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[apetito_sensitivo]]
 - [[aplicación_de_penas]]
 - [[apocalipsis]]
+- [[apocalipsis_12]]
 - [[apocatástasis]]
 - [[apócrifos]]
 - [[apolinarismo]]
@@ -403,6 +407,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[calumnia]]
 - [[calvario]]
 - [[calvinismo]]
+- [[cambio_de_época]]
 - [[camino]]
 - [[camino_de_emaús]]
 - [[caná]]
@@ -417,6 +422,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[cántico_evangélico]]
 - [[canto_gregoriano]]
 - [[capacidad_afectiva]]
+- [[capax_dei]]
 - [[capg]]
 - [[capilla]]
 - [[capital]]
@@ -457,7 +463,9 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[castidad_religiosa]]
 - [[castigo]]
 - [[castigos]]
+- [[castillo_interior]]
 - [[casuística]]
+- [[catacumbas]]
 - [[cátaros]]
 - [[catecismo]]
 - [[catecumenado]]
@@ -514,6 +522,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[ciencia_de_dios]]
 - [[ciencia_espiritual]]
 - [[ciencia_media]]
+- [[ciencia_moral]]
 - [[ciencia_y_fe]]
 - [[ciencias_humanas_en_teología_moral]]
 - [[cientificismo]]
@@ -665,6 +674,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[concubinato]]
 - [[concupiscencia]]
 - [[concupiscencia_de_la_carne]]
+- [[concupiscencia_de_los_ojos]]
 - [[concupiscible]]
 - [[condenación]]
 - [[condenación_eterna]]
@@ -808,6 +818,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[crecimiento]]
 - [[crecimiento_de_virtudes_infusas]]
 - [[crecimiento_en_la_santidad]]
+- [[crecimiento_espiritual]]
 - [[credibilidad]]
 - [[credo]]
 - [[credo_bautismal]]
@@ -969,6 +980,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[deporte]]
 - [[deposición]]
 - [[depósito_de_la_fe]]
+- [[depositum_fidei]]
 - [[derecho]]
 - [[derecho_a_la_educación]]
 - [[derecho_a_la_información]]
@@ -1099,6 +1111,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[dios_no_competitivo]]
 - [[dios_oculto]]
 - [[dios_padre]]
+- [[dios_personal]]
 - [[dirección_espiritual]]
 - [[directio_legis_ubi_deficit_propter_universale]]
 - [[director_general]]
@@ -1176,6 +1189,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[don_de_temor]]
 - [[don_de_temor_de_dios]]
 - [[don_del_espíritu_santo]]
+- [[donacion]]
 - [[donación_de_sí]]
 - [[donacion_mutua]]
 - [[donatismo]]
@@ -1231,6 +1245,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[educación_social]]
 - [[educador_cristiano]]
 - [[efectos_del_pecado_mortal]]
+- [[eficacia_de_los_sacramentos]]
 - [[egipto]]
 - [[ego]]
 - [[ego-drama]]
@@ -1470,6 +1485,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[falso_misticismo]]
 - [[falso_pastor]]
 - [[falso_testimonio]]
+- [[falsos_profetas]]
 - [[falta_de_fervor]]
 - [[fama]]
 - [[famiglie_per_l_accoglienza]]
@@ -1499,6 +1515,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[fe_viva]]
 - [[fe_y_belleza]]
 - [[fe_y_las_obras]]
+- [[fe_y_moral]]
 - [[fe_y_obras]]
 - [[fe_y_razón]]
 - [[fe_y_vida_eterna]]
@@ -1570,6 +1587,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[fórmula_bautismal]]
 - [[fornicación]]
 - [[fortaleza]]
+- [[fracción_del_pan]]
 - [[fraccion_del_pan]]
 - [[fragilidad_humana]]
 - [[fraternidad]]
@@ -1750,6 +1768,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[humildad_cristiana]]
 - [[humildad_de_cristo]]
 - [[humildad_de_maría]]
+- [[humildad_intelectual]]
 - [[humillación_de_cristo]]
 - [[humor]]
 - [[humor_negro]]
@@ -1762,6 +1781,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[iconografía_mariana]]
 - [[iconos]]
 - [[ideal]]
+- [[ideal_cristiano]]
 - [[ideas_divinas]]
 - [[identidad]]
 - [[identidad_católica]]
@@ -1817,6 +1837,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[impecabilidad]]
 - [[impecabilidad_de_cristo]]
 - [[impedimentos_dirimentes]]
+- [[impedimentos_matrimoniales]]
 - [[impenitencia]]
 - [[impenitencia_final]]
 - [[imperativo_categórico]]
@@ -1860,6 +1881,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[indisolubilidad]]
 - [[indisolubilidad_del_matrimonio]]
 - [[indisolubilidad_matrimonio]]
+- [[individualismo]]
 - [[índole_secular]]
 - [[indulgencias]]
 - [[inedia]]
@@ -1930,10 +1952,13 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[interpretación_de_la_escritura]]
 - [[interpretación_de_la_ley]]
 - [[intersubjetividad]]
+- [[intimidad]]
 - [[intincion]]
 - [[intrinsece_malum]]
 - [[introducción_a_la_teología_de_la_perfección]]
+- [[introito]]
 - [[intuición_ilativa]]
+- [[invasión_divina]]
 - [[investigación_previa_canónica]]
 - [[ipsum_esse]]
 - [[ira]]
@@ -2012,6 +2037,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[kerygma]]
 - [[koinonía]]
 - [[kundalini]]
+- [[kyrie]]
 - [[kyrios]]
 
 ### L
@@ -2380,6 +2406,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[moral_de_los_manuales]]
 - [[moral_económica]]
 - [[moral_escolástica]]
+- [[moral_fundamental]]
 - [[moral_laica]]
 - [[moral_patrística]]
 - [[moral_personal_vs._moral_política]]
@@ -2452,6 +2479,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[neófito]]
 - [[neotomismo]]
 - [[nestorianismo]]
+- [[neurosis_existencial]]
 - [[nihil_volitum_nisi_praecognitum]]
 - [[nihilismo]]
 - [[niño]]
@@ -2470,6 +2498,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[nominalismo]]
 - [[nones]]
 - [[norma_moral]]
+- [[norma_personalista]]
 - [[norma_suprema_de_la_vida_humana]]
 - [[normae_de_gravioribus_delictis]]
 - [[normas_legales_vs._normas_morales]]
@@ -2631,6 +2660,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[origenismo]]
 - [[ornamentos_litúrgicos]]
 - [[ornato]]
+- [[ortodoxia]]
 - [[ortodoxia_afirmativa]]
 
 ### P
@@ -2792,6 +2822,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[perfección_y_mística]]
 - [[perfeccionamiento_moral]]
 - [[perfecciones_divinas]]
+- [[perfeccionismo]]
 - [[perfectae_caritatis]]
 - [[perfectos]]
 - [[perfume_sobrenatural]]
@@ -3101,6 +3132,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[realidad_total]]
 - [[realismo]]
 - [[realismo_pedagógico]]
+- [[rebelión]]
 - [[recapitulación]]
 - [[recepción_de_hermanos]]
 - [[recibir_hermanos_nuevos]]
@@ -3194,6 +3226,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[respeto]]
 - [[respeto_humano]]
 - [[responsabilidad]]
+- [[responsabilidad_moral]]
 - [[respuesta_a_la_comunicación_divina]]
 - [[ressourcement]]
 - [[restauración]]
@@ -3224,6 +3257,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[reverencia]]
 - [[reversión]]
 - [[revolución_francesa]]
+- [[revolucion_industrial]]
 - [[revolución_sexual]]
 - [[rey]]
 - [[rico_epulón]]
@@ -3385,6 +3419,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[semana_santa]]
 - [[semana_social]]
 - [[sembrar]]
+- [[semilla]]
 - [[semina_verbi]]
 - [[seminario]]
 - [[semipelagianismo]]
@@ -3399,6 +3434,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[sentencia_canónica]]
 - [[sentido_de_dios]]
 - [[sentido_de_la_escritura]]
+- [[sentido_de_la_eternidad]]
 - [[sentido_de_la_fe]]
 - [[sentido_de_la_historia]]
 - [[sentido_de_la_vida]]
@@ -3560,6 +3596,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[tedio]]
 - [[temeridad]]
 - [[temor]]
+- [[temor_de_cristo]]
 - [[temor_de_dios]]
 - [[temor_filial]]
 - [[temperamento]]
@@ -3801,6 +3838,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[vía_crucis]]
 - [[vía_de_la_belleza]]
 - [[vía_iluminativa]]
+- [[via_pulchritudinis]]
 - [[vía_pulchritudinis]]
 - [[vía_purgativa]]
 - [[vía_unitiva]]
@@ -3946,6 +3984,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[voto_de_obediencia]]
 - [[voto_de_pobreza]]
 - [[votos]]
+- [[votos_perpetuos]]
 - [[votos_religiosos]]
 - [[votos_temporales]]
 - [[vulgata]]
@@ -4018,6 +4057,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[anselm_ramelow]]
 - [[antonin_scalia]]
 - [[antonio_maria_sicari]]
+- [[antonio_orbe]]
 - [[antonio_royo_marín]]
 - [[apolinar_de_laodicea]]
 - [[aristóteles]]
@@ -4033,6 +4073,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[bart_cummings]]
 - [[bart_ehrman]]
 - [[bartolomé_de_las_casas]]
+- [[baruc]]
 - [[bashar_matta_warda]]
 - [[beata_antonia_mesina]]
 - [[beata_chiara_luce_badano]]
@@ -4072,6 +4113,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[betsabé]]
 - [[billy_swan]]
 - [[blaise_pascal]]
+- [[blanca_de_castilla]]
 - [[bob_dylan]]
 - [[bob_schuchts]]
 - [[boecio]]
@@ -4148,6 +4190,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[dietrich_von_hildebrand]]
 - [[dióscoro]]
 - [[dorothy_day]]
+- [[dostoievski]]
 - [[duns_escoto]]
 - [[dwight_eisenhower]]
 
@@ -4165,6 +4208,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[elizabeth_anscombe]]
 - [[emanuel_mounier]]
 - [[emanuele_severino]]
+- [[emmanuel_levinas]]
 - [[enrique_viii]]
 - [[epicteto]]
 - [[eric_rohmer]]
@@ -4239,6 +4283,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[hauerwas]]
 - [[heinrich_schlier]]
 - [[helder_câmara]]
+- [[henri_daniel_rops]]
 - [[henri_de_lubac]]
 - [[henri_nouwen]]
 - [[henry_edward_manning]]
@@ -4714,6 +4759,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[vito_fornari]]
 - [[vittoria_colonna]]
 - [[vladimir_solovyov]]
+- [[voltaire]]
 
 ### W (Personas)
 
@@ -4726,6 +4772,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 
 ### Y (Personas)
 
+- [[yousuf_karsh]]
 - [[yves_congar]]
 
 ### Z (Personas)
@@ -4797,6 +4844,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[deus_caritas_est]]
 - [[dignitas_infinita]]
 - [[dilexit_nos]]
+- [[dios_en_busca_del_hombre]]
 - [[discurso_a_los_jóvenes_chilenos]]
 - [[discurso_al_clero_de_roma]]
 - [[discurso_protección_menores_2019]]
@@ -4807,6 +4855,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 ### E (Documentos)
 
 - [[ecclesia_in_america]]
+- [[ecclesiam_suam]]
 - [[ejercicios_espirituales_2026]]
 - [[el_diario_personal_del_papa_francisco]]
 - [[el_hombre_espiritu_encarnado]]
@@ -4844,6 +4893,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[evangelization_and_culture_issue_7_catholic_sensibility]]
 - [[evangelization_and_culture_issue_8_humor]]
 - [[evangelization_and_culture_issue_9_poetry]]
+- [[ex_corde_ecclesiae]]
 - [[explícame_la_bioetica]]
 
 ### F (Documentos)
@@ -4977,6 +5027,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[show_us_the_father]]
 - [[show_us_the_father_lawler]]
 - [[siete_lamparas]]
+- [[simple_truths]]
 - [[spiritus_paraclitus]]
 - [[st_thomas_aquinas_teacher_of_truth]]
 - [[sulle_tracce_di_cristo]]
@@ -4990,6 +5041,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[the_case_for_jesus]]
 - [[the_cries_of_jesus_from_the_cross]]
 - [[the_epiphany_of_love]]
+- [[the_mass_1958]]
 - [[the_mystery_of_god]]
 - [[the_pivotal_players]]
 - [[the_priest_is_not_his_own]]
@@ -4997,6 +5049,8 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[the_strangest_way]]
 - [[the_theology_of_robert_barron]]
 - [[the_way_of_love]]
+- [[the_wisdom_of_fulton_sheen]]
+- [[this_is_rome]]
 - [[thomas_aquinas_spiritual_master]]
 
 ### U (Documentos)
@@ -5010,6 +5064,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[v_concilio_de_letran]]
 - [[vademecum_cdf_2020]]
 - [[vademécum_del_ddf]]
+- [[venite_ad_me]]
 - [[veritatis_splendor]]
 - [[viaje_apostólico_españa_2026]]
 - [[vida_de_jesús]]
@@ -5068,6 +5123,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[capítulo_general_2020_legionarios_de_cristo]]
 - [[captación_de_líderes]]
 - [[carencias_institucionales]]
+- [[carisma_del_regnum_christi]]
 - [[carisma_legionario]]
 - [[casa_de_formación]]
 - [[celo_apostolico]]
@@ -5101,6 +5157,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 
 - [[denuncias_públicas]]
 - [[diálogos_restaurativos]]
+- [[director_territorial]]
 - [[discernimiento_comunitario]]
 - [[discernimiento_vocacional]]
 - [[disciplina_religiosa]]
@@ -5524,5 +5581,7 @@ note: 'Wiki index — regenerado automáticamente. Ejecutar con: python3 scripts
 - [[la_biblia_del_ateo_joan_konner]] — *La bíblia del ateo (Joan Konner)* (Joan Konner (compiladora))
 - [[los_dones_de_la_imperfeccion_brene_brown]] — *Los dones de la imperfección* (Brené Brown)
 - [[morir-con-cero]] — *Morir con cero* (Bill Perkins)
+- [[morir_con_cero_resumen_video]] — *Morir con cero (resumen en video)*
+- [[muere_con_cero]] — *Muere con Cero* (Bill Perkins)
 - [[pensando_en_sistemas]] — *Pensando en sistemas*
 - [[pinocho]] — *Las aventuras de Pinocho* (Carlo Collodi)

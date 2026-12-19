@@ -4,13 +4,13 @@ title: Homilía
 aliases: ["homilias", "homilías"]
 tags: ["liturgia", "pastoral"]
 
-timestamp: 2026-06-10
+timestamp: 2026-12-17
 description: "Forma de predicación que es parte de la misma liturgia, reservada al sacerdote o al diácono, en la que se exponen, partiendo del texto sagrado."
 ---
 # Homilía
 
 > Área: Liturgia / Pastoral
-> Última actualización: 2026-06-10
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -56,6 +56,12 @@ Se recomienda tener homilía no solo en la misa dominical y los días de precept
 ### Según la IGMR (2000)
 
 La homilía es parte integral de la acción litúrgica, no un añadido externo; no debe omitirse sin causa grave en las Misas de domingos y fiestas de precepto con asistencia del pueblo (§29). Está reservada al sacerdote o al diácono que preside la celebración; un laico no puede pronunciarla (§66). La homilía es obligatoria en domingos y fiestas de precepto, y es muy aconsejable también en las Misas de entre semana (§66).
+
+### Según *Venite ad me* (VAM)
+
+La homilía es una de las atenciones específicas para la transmisión de la fe. Francisco le dedica un amplio espacio en *Evangelii gaudium* 135-144 (VAM, 114). Una homilía bien preparada puede presentar los contenidos de la fe de forma narrativa, reinterpretar la Palabra de Dios a la luz de la vida concreta del pueblo y suscitar una experiencia viva de encuentro con Cristo (VAM, 114).
+
+Jesús aparece en los Evangelios como un gran narrador: recurre a imágenes, metáforas y parábolas, capaces de abrir la imaginación y de transformar a los oyentes. La tradición homilética de los Padres de la Iglesia, de Oriente y Occidente, puede contribuir a la formación de los pastores (VAM, 114).
 
 ## Relaciones doctrinales
 

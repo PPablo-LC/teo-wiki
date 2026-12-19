@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Caridad
 description: "La caridad es la más excelente de las virtudes teologales, virtud infusa sobrenatural por la que amamos a Dios sobre todas las cosas por Sí mismo."
 tags: ["moral", "dogmática"]
-timestamp: 2026-11-26
+timestamp: 2026-12-19
 ---
 
 # Caridad
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-11-26
+> Última actualización: 2026-12-19
 
 ## Definición
 
@@ -21,7 +21,7 @@ La caridad es la más excelente de las virtudes teologales, virtud infusa sobren
 
 La caridad es el criterio supremo y universal de toda la ética social [CompDS §204]. De todas las vías para afrontar las formas siempre nuevas de la cuestión social, la «más excelente» es la trazada por la caridad [CompDS §204]. Los valores de verdad, justicia y libertad nacen y se desarrollan de la fuente interior de la caridad [CompDS §205]. La caridad presupone y trasciende la justicia: la justicia «ha de complementarse con la caridad» [CompDS §206]. Ninguna legislación ni sistema de reglas logrará persuadir a vivir en la unidad y la paz; solo la caridad, como «forma virtutum», puede animar la actuación social para edificar la paz [CompDS §207]. La caridad se convierte en caridad social y política: nos hace amar el bien común y buscar efectivamente el bien de todas las personas en su dimensión social [CompDS §207-208].
 
-El Compendio desarrolla esa primacía al tratar la civilización del amor. El principio de solidaridad «está iluminado por el primado de la caridad “que es signo distintivo de los discípulos de Cristo”» (§580), y el comportamiento de la persona «es plenamente humano cuando nace del amor, manifiesta el amor y está ordenado al amor» (§580) — verdad que vale también en el ámbito social, donde el amor es «la única fuerza que puede conducir a la perfección personal y social y mover la historia hacia el bien» (§580).
+El Compendio desarrolla esa primacía al tratar la civilización del amor. El principio de solidaridad «está iluminado por el primado de la caridad “que es signo distintivo de los discípulos de Cristo”» (§580), y el comportamiento de la persona «es plenamente humano cuando nace del amor, manifiesta el amor y está ordenado al amor» (§580) — verdad que vale también en el ámbito social, donde el amor es «la única fuerza [...] que puede conducir a la perfección personal y social y mover la historia hacia el bien» (§580).
 
 Ese amor, que debe penetrar todas las relaciones sociales, recibe el nombre de «caridad social» y «caridad política» y «se debe extender a todo el género humano» (§581); se sitúa en las antípodas del egoísmo, «el enemigo más deletéreo de una sociedad ordenada» (§581). Por eso el Magisterio pide revalorizar el amor en la vida social —«a nivel político, económico, cultural—, haciéndolo la norma constante y suprema de la acción» (§582): si la justicia sirve de árbitro en la recíproca repartición de los bienes, «solamente el amor (también ese amor benigno que llamamos “misericordia”), es capaz de restituir el hombre a sí mismo» (§582). Sólo una humanidad en la que reine la «civilización del amor» podrá gozar de una paz auténtica y duradera (§582).
 
@@ -135,21 +135,21 @@ Ver artículo principal: [[virtud_de_la_caridad]]
 
 ### Según la Dives in Misericordia (DM)
 
-La caridad es el fundamento de toda la enseñanza de la encíclica. Dios «que es amor» (1 Jn 4,16) se revela como misericordia: «La misericordia en sí misma, en cuanto perfección de Dios infinito, es también infinita» [DM §13]. La caridad «es paciente, es benigna, no es interesada, no se irrita, no se alegra de la injusticia, se complace en la verdad, todo lo espera, todo lo tolera y no pasa jamás» (1 Cor 13,4-8) [DM §6].
+La caridad es el fundamento de toda la enseñanza de la encíclica. Dios «que es amor» (1 Jn 4,16) se revela como misericordia: «La misericordia en sí misma, en cuanto perfección de Dios infinito es también infinita» [DM §14]. La caridad, como escribe san Pablo citado por la encíclica, «es paciente, es benigna..., no es interesada, no se irrita..., no se alegra de la injusticia, se complace en la verdad..., todo lo espera, todo lo tolera» y «no pasa jamás» (1 Cor 13,4-8, en DM §6).
 
-La relación entre amor y justicia es clave: «el amor condiciona a la justicia y en definitiva la justicia es servidora de la caridad. La primacía y la superioridad del amor respecto a la justicia se manifiestan precisamente a través de la misericordia» [DM §4]. La caridad es «amor misericordioso», que por su esencia «es amor creador» [DM §14]. Es la única capaz de «restituir el hombre a sí mismo» [DM §14].
+La relación entre amor y justicia es clave: «El amor, por así decirlo, condiciona a la justicia y en definitiva la justicia es servidora de la caridad. La primacía y la superioridad del amor respecto a la justicia (lo cual es característico de toda la revelación) *se manifiestan* precisamente a través de la *misericordia*» [DM §4]. La caridad es «amor misericordioso», que por su esencia «es amor creador» [DM §7]. Es la única capaz de «restituir el hombre a sí mismo» [DM §14].
 
 ### Según Henri de Lubac (PoF)
 
-De Lubac afirma la realidad sustancial y divina de la caridad: «Debemos creer en la realidad sustancial y divina de la Caridad, como en la de la Verdad, la Justicia y la Sabiduría» [PoF, cap. 2]. «Dios es Caridad» (1 Jn 4,8), y la proposición puede invertirse: «Caridad es Dios» [PoF, cap. 2]. Quien permanece en la caridad permanece en Dios, y esa vida de caridad y unión con Dios no es otra que la vida eterna comenzada ya aquí abajo. La caridad es valor absoluto y eterno: «todo lo que tiene valor absoluto está inscrito por ese mismo hecho en lo absoluto» [PoF, cap. 2]. La caridad no es provisional; es *teleion*, no *echmerous* (cf. 1 Cor 13). La obediencia y la autoridad misma se fundan últimamente en la caridad: es su *raison d'être* y su pedagogía [PoF, cap. 2].
+De Lubac afirma la realidad sustancial y divina de la caridad: «We must believe in the substantial and divine reality of Charity, as in that of Truth, Justice and Wisdom, as Malebranche and the Platonists believe in the substantial reality of Ideas» [PoF, cap. 2]. «Dios es Caridad» (1 Jn 4,8), y la proposición puede invertirse: «Caridad es Dios» [PoF, cap. 2]. Quien permanece en la caridad permanece en Dios, y esa vida de caridad y unión con Dios no es otra que la vida eterna comenzada ya aquí abajo. La caridad es valor absoluto y eterno: «Everything that has an absolute value is inscribed by that very fact in the absolute» [PoF, cap. 2]. La caridad no es provisional; es *teleion*, no *echmerous* (cf. 1 Cor 13). La obediencia y la autoridad misma se fundan últimamente en la caridad: es su *raison d'être* y su pedagogía [PoF, cap. 2].
 
 ### Según Juan Pablo II (JPII-JovCh)
 
-«El amor vence siempre, el amor vence siempre, como Cristo ha vencido, el amor ha vencido, el amor vence siempre, aunque en ocasiones, ante sucesos y situaciones concretas, pueda parecernos impotente» [JPII-JovCh]. Juan Pablo II presenta el amor como fuerza salvadora que supera toda aparente impotencia, recordando que «Cristo parecía impotente en la cruz» [JPII-JovCh]. Este amor vence incluso el odio y la violencia, que deben ser reconocidos como «engañosos, falsos, incompatibles con su seguimiento» [JPII-JovCh].
+«El amor vence siempre, el amor vence siempre, como Cristo ha vencido, el amor ha vencido, el amor vence siempre, aunque en ocasiones, ante sucesos y situaciones concretas, pueda parecernos impotente» [JPII-JovCh]. Juan Pablo II presenta el amor como fuerza salvadora que supera toda aparente impotencia, recordando que «Cristo parecía impotente en la cruz» [JPII-JovCh]. Este amor vence incluso el odio y la violencia, que deben ser reconocidos como «engañosa, falsa, incompatible con su seguimiento» [JPII-JovCh].
 
 ### Según el Viaje Apostólico a España 2026 (L_XIV-ViajeEspaña-2026)
 
-León XIV dio un testimonio elocuente de la caridad cristiana en el centro CEDIA 24 Horas (Madrid), donde lavó los pies de los voluntarios y sirvió comida a los necesitados. Allí afirmó: «La caridad no admite demoras» [L_XIV-ViajeEspaña-2026, 02 — CEDIA 24 Horas]. «Cada vez que acogemos a un necesitado, es Cristo quien llama a nuestra puerta» [L_XIV-ViajeEspaña-2026, 02 — CEDIA 24 Horas]. En el encuentro con voluntarios en IFEMA distinguió la caridad cristiana de la mera filantropía: «La caridad cristiana no es filantropía o asistencialismo; nace del encuentro con Cristo» [L_XIV-ViajeEspaña-2026, 09 — Encuentro con Voluntarios]. En la prisión de Brians 1 subrayó su dimensión social: «La justicia sin misericordia es cruel; la misericordia sin justicia es falsa» [L_XIV-ViajeEspaña-2026, 10 — Visita a la prisión Brians 1]. En Barcelona presentó la caridad como «profecía de un mundo nuevo» [L_XIV-ViajeEspaña-2026, 13 — Encuentro con realidades caritativas en Barcelona]. La caridad fue presentada como inseparable de la justicia y de la verdad.
+León XIV dedicó su visita a España a múltiples obras de caridad. En el saludo a los operadores y asistidos del proyecto social CEDIA 24 Horas (Madrid), recordó que «la caridad no admite demoras» [L_XIV-ViajeEspaña-2026, 03 — CEDIA 24 Horas], y citó las palabras del Señor: «Cada vez que lo hicisteis con uno de estos, mis hermanos más pequeños, conmigo lo hicisteis» (Mt 25,40). En el encuentro con voluntarios en IFEMA presentó la gratuidad como estilo cristiano: «La gratuidad es una levadura que hace crecer la calidad humana, ética y espiritual de una sociedad» [L_XIV-ViajeEspaña-2026, 11 — Encuentro con Voluntarios]. En la prisión de Brians 1 recordó que «su amor misericordioso está siempre por encima de cuánto bien o mal hayamos hecho» [L_XIV-ViajeEspaña-2026, 14 — Visita al centro penitenciario Brians 1]. En la Misa de Gran Canaria precisó que «nuestra caridad no debe ser mero asistencialismo, sino integrar a las personas, para su plena realización [...] y su inserción digna y constructiva en la comunidad» [L_XIV-ViajeEspaña-2026, 20 — Misa en Gran Canaria]. Y en la vigilia de oración de Barcelona, en el contexto de la transmisión de la fe, subrayó que es dentro de esta sociedad donde tantos han descubierto «el valor de una vida más humana, más plena, abierta al encuentro con Dios y a la alegría de la fe» [L_XIV-ViajeEspaña-2026, 13 — Vigilia de oración en Barcelona]. La caridad apareció así inseparable de la justicia y de la verdad.
 
 ### Colaciones II — Juan Casiano (ColCas-II)
 
@@ -167,7 +167,7 @@ La Veritatis Splendor presenta la caridad como el núcleo de la vida moral crist
 
 Entre las virtudes teologales, debe subrayarse la función central de la caridad: expresa el valor moral de la persona y el grado de su unión con Cristo. Esta unión mediante el amor está por encima de todos los valores humanos y no se identifica ni siquiera con el conjunto armónico de ellos; a través de las virtudes teologales y los dones del Espíritu Santo, especialmente a través de la caridad, se alcanza la vida de unión con Dios, que representa el bien más grande de que es capaz el hombre en este mundo (Ele_Xto_Stos, Cap. II, §4b).
 
-La caridad es así forma de todas las otras virtudes, principio mediato de todas las obras justas y como su fruto. Por eso, dada la poliedricidad de la vida que ha de ser vivida en Cristo, el seguimiento de Jesús —aun unificando toda la vida cristiana— no es unidimensional ni puede reducirse a un único tipo de actividad humana: requiere la actuación de las diversas dimensiones humanas según un orden virtuoso que, en sus expresiones más concretas, depende también de las circunstancias y, sobre todo, de la vocación personal de cada uno. El valor profundo y definitivo del obrar humano se mide por su relación con la vocación personal a la unión con Cristo. Como explica santo Tomás, «cuando de dos cosas una es la razón de la otra, la ocupación del alma en una no impide ni disminuye la ocupación en la otra [...]; y como Dios es aprehendido por los santos como la razón de todo cuanto hacen o conocen, su ocupación en las cosas sensibles, o en contemplar o hacer otras cosas, en nada les impide la contemplación divina, ni viceversa». La unión con Cristo, aun siendo un bien trascendente y destinado a durar eternamente, se realiza o se frustra en la regulación moral de las diversas actividades humanas (Ele_Xto_Stos, Cap. II, §3e).
+La caridad es así forma de todas las otras virtudes, principio mediato de todas las obras justas y como su fruto. Por eso, dada la poliedricidad de la vida que ha de ser vivida en Cristo, el seguimiento de Jesús —aun unificando toda la vida cristiana— no es unidimensional ni puede reducirse a un único tipo de actividad humana: requiere la actuación de las diversas dimensiones humanas según un orden virtuoso que, en sus expresiones más concretas, depende también de las circunstancias y, sobre todo, de la vocación personal de cada uno. El valor profundo y definitivo del obrar humano se mide por su relación con la vocación personal a la unión con Cristo. Como explica santo Tomás, «cuando de dos cosas una es la razón de la otra, la ocupación del alma en una no impide ni disminuye la ocupación en la otra [...]. Y como Dios es aprehendido por los santos como la razón de todo cuanto hacen o conocen, su ocupación en las cosas sensibles, o en contemplar o hacer otras cosas, en nada les impide la contemplación divina, ni viceversa». La unión con Cristo, aun siendo un bien trascendente y destinado a durar eternamente, se realiza o se frustra en la regulación moral de las diversas actividades humanas (Ele_Xto_Stos, Cap. II, §3e).
 
 ### Según el Enchiridion Symbolorum (Denzinger)
 
@@ -181,17 +181,17 @@ Pío V condenó los errores de Bayo sobre la caridad (D‑1031–D‑1034, D‑1
 
 **Clemente XI** (1713, D‑1394–D‑1408) — Constitución *Unigenitus* contra Quesnel:
 
-**D‑1394–D‑1399**: «Sólo hay dos amores, de donde nacen todas nuestras voliciones y acciones: el amor de Dios que todo lo hace por Dios y al que Dios remunera, y el amor con que nos amamos a nosotros mismos y al mundo... No reinando ya el amor de Dios en el corazón de los pecadores, es necesario que reine en él la concupiscencia carnal... La concupiscencia o la caridad hacen bueno o malo el uso de los sentidos... ¿Qué otra cosa podemos ser sin la luz de la fe, sin Cristo y sin la caridad, sino tinieblas, sino aberración, sino pecado? Como no hay ningún pecado sin amor de nosotros mismos, así no hay obra buena sin amor de Dios.» Condenadas. La condena afirma que existen actos moralmente buenos fuera de la caridad (actos honestos de orden natural), y que el pecador no está necesariamente dominado por la concupiscencia en todos sus actos.
+**D‑1394–D‑1399**: «Sólo hay dos amores, de donde nacen todas nuestras voliciones y acciones: el amor de Dios que todo lo hace por Dios y al que Dios remunera, y el amor con que nos amamos a nosotros mismos y al mundo» (D‑1394). «No reinando ya el amor de Dios en el corazón de los pecadores, es necesario que reine en él la concupiscencia carnal» (D‑1395). «La concupiscencia o la caridad hacen bueno o malo el uso de los sentidos» (D‑1396). «¿Qué otra cosa podemos ser sin la luz de la fe, sin Cristo y sin la caridad, sino tinieblas, sino aberración, sino pecado?» (D‑1398). «Como no hay ningún pecado sin amor de nosotros mismos, así no hay obra buena sin amor de Dios» (D‑1399). Condenadas. La condena afirma que existen actos moralmente buenos fuera de la caridad (actos honestos de orden natural), y que el pecador no está necesariamente dominado por la concupiscencia en todos sus actos.
 
-**D‑1400–D‑1404**: «En vano gritamos a Dios: Padre mío, si no es el espíritu de caridad el que grita. La fe justifica cuando obra; pero ella misma no obra, sino por medio de la caridad... Todos los otros medios de salvación se contienen en la fe como en su germen y semilla; pero esta fe no está sin el amor y la confianza. Sola la caridad al modo cristiano hace cristianas las acciones por relación a Dios y a Jesucristo. Sola la caridad habla a Dios; sólo a la caridad oye Dios.» Condenadas. La condena afirma que la fe justifica incluso sin la caridad actualmente ejercida (aunque la caridad informe la fe como hábito), y que la oración del pecador puede ser oída por Dios.
+**D‑1400–D‑1404**: «En vano gritamos a Dios: Padre mío, si no es el espíritu de caridad el que grita» (D‑1400). «La fe justifica cuando obra; pero ella misma no obra, sino por medio de la caridad» (D‑1401). «Todos los otros medios de salvación se contienen en la fe como en su germen y semilla; pero esta fe no está sin el amor y la confianza» (D‑1402). «Sola la caridad al modo cristiano hace cristianas las acciones por relación a Dios y a Jesucristo» (D‑1403). «Sola la caridad habla a Dios; sólo a la caridad oye Dios» (D‑1404). Condenadas. La condena afirma que la fe justifica incluso sin la caridad actualmente ejercida (aunque la caridad informe la fe como hábito), y que la oración del pecador puede ser oída por Dios.
 
-**D‑1405–D‑1408**: «Dios no corona sino a la caridad; el que corre por otro impulso y por otro motivo, corre en vano. Dios no recompensa sino a la caridad; porque sola la caridad honra a Dios... Todo le falta al pecador, cuando le falta la esperanza; y no hay esperanza en Dios, donde no hay amor de Dios. No hay Dios ni religión, donde no hay caridad.» Condenadas. La condena afirma que Dios recompensa también las buenas obras hechas sin caridad perfecta pero en estado de gracia (o incluso en disposición de recibirla), y que la esperanza puede coexistir sin caridad actual.
+**D‑1405–D‑1408**: «Dios no corona sino a la caridad; el que corre por otro impulso y por otro motivo, corre en vano» (D‑1405). «Dios no recompensa sino a la caridad; porque sola la caridad honra a Dios» (D‑1406). «Todo le falta al pecador, cuando le falta la esperanza; y no hay esperanza en Dios, donde no hay amor de Dios» (D‑1407). «No hay Dios ni religión, donde no hay caridad» (D‑1408). Condenadas. La condena afirma que Dios recompensa también las buenas obras hechas sin caridad perfecta pero en estado de gracia (o incluso en disposición de recibirla), y que la esperanza puede coexistir sin caridad actual.
 
 **Alejandro VIII** (1690, D‑1297, D‑1303, D‑1305) — Decreto del Santo Oficio contra errores jansenistas:
 
 **D‑1297**: «Toda acción humana deliberada es amor de Dios o del mundo: Si de Dios, es caridad del Padre; si del mundo, es concupiscencia de la carne, es decir, mala.» Condenada. La condena afirma que existen acciones humanas deliberadas que no proceden ni de la caridad ni de la concupiscencia viciosa, sino de afectos moralmente buenos de orden natural.
 
-**D‑1303**: «Cualquiera que sirve a Dios, aun con miras a la eterna recompensa, cuantas veces obra —aunque sea con miras a la bienaventuranza— si carece de la caridad, no carece de vicio.» Condenada. La condena afirma que el deseo de la bienaventuranza eterna es un motivo bueno y sobrenatural, incluso en quien no tiene caridad perfecta.
+**D‑1303**: «Cualquiera que sirve a Dios, aun con miras a la eterna recompensa, cuantas veces obra - aunque sea con miras a la bienaventuranza - si carece de la caridad, no carece de vicio.» Condenada. La condena afirma que el deseo de la bienaventuranza eterna es un motivo bueno y sobrenatural, incluso en quien no tiene caridad perfecta.
 
 **D‑1305**: «La atrición que se concibe por miedo al infierno y a los castigos, sin el amor de benevolencia a Dios por sí mismo, no es movimiento bueno ni sobrenatural.» Condenada. (Véase [[atrición]].)
 
@@ -199,7 +199,7 @@ Pío V condenó los errores de Bayo sobre la caridad (D‑1031–D‑1034, D‑1
 
 **D‑1523**: La doctrina del Sínodo de Pistoya sobre el doble amor (concupiscencia dominante y amor dominante), en cuanto insinúa que en el hombre sin la gracia «de tal modo domina la concupiscencia que por influjo general de ésta todas sus acciones quedan en sí mismas inficionadas o corrompidas, o que todas las obras que se hacen antes de la justificación, de cualquier modo que se hagan, son pecados». Condenada como falsa, perniciosa e inductiva a error condenado por el Tridentino y en Bayo.
 
-**D‑1524**: En cuanto entre la concupiscencia dominante y la caridad dominante no se pone ningún afecto medio laudable (inserto por la naturaleza misma, como el amor de la bienaventuranza y la natural propensión al bien), «como si entre el amor divino que nos conduce al reino y el amor humano ilícito no se diera el amor humano lícito». Condenada como falsa y otras veces condenada.
+**D‑1524**: En cuanto entre la concupiscencia dominante y la caridad dominante no se pone ningún afecto medio laudable (inserto por la naturaleza misma, como el amor de la bienaventuranza y la natural propensión al bien), «como si entre el amor divino que nos conduce al reino y el amor humano ilícito, que es condenado, no se diera el amor humano lícito, que no se reprende». Condenada como falsa y otras veces condenada.
 
 ### Según Evangelization & Culture n.º 9 «Poetry» (EAC-9)
 
@@ -221,16 +221,16 @@ Robert Barron integra la caridad en la predicación: la fe obra por el amor (Ga 
 
 ### Giussani — Affezione e dimora (AED)
 
-Para Giussani, la caridad es la forma del obrar cristiano: «"hacer por Cristo" quiere decir que el amor a Cristo determina la forma de tu actuar, como el que trabaja con el patrón que lo mira»; «uno pertenece a Cristo en la acción que hace cuando la acción es petición de que Cristo se realice en ella» (AED, 13, 73-77). No es cuestión de persuasión sino de amor: «no es cuestión de estar persuadidos, es cuestión de amar, es decir, de aceptar, abrazar algo distinto de sí»; «la vida de un hombre es grande en la medida en que sirve a la obra de un Otro» (AED, 17, 213-223).
+Para Giussani, la caridad es la forma del obrar cristiano: «"fare per Cristo" vuol dire che l’amore per Cristo determina la forma del tuo agire, come uno che lavora con il padrone che lo guarda»; «Uno appartiene a Cristo nell’azione che fa quando l’azione è domanda che Cristo si attui in essa» (AED, 13, 73-81). No es cuestión de persuasión sino de amor: «non è questione di essere persuasi, è questione di amare, cioè di accettare, abbracciare altro da sé»; «la vita di un uomo è grande nella misura in cui serve all’opera di un Altro» (AED, 17, 211-223).
 
-La caridad ama «según la perspectiva última»: la compañía educa a conocer a Cristo y a mirar a cada persona en el destino que Dios le ha dado; el egoísmo, en cambio, es el camino de los Finzi-Contini, «todos "conectados" sobre sí mismos y para ellos el mundo no existía» (AED, 29, 111-119). Amar a la propia familia o al propio amigo desde esta perspectiva es la caridad que transforma el mundo (AED, 29, 111).
+La caridad ama «según la perspectiva última»: la compañía educa a conocer a Cristo y a mirar a cada persona en el destino que Dios le ha dado; el egoísmo, en cambio, es el camino de los Finzi-Contini, que estaban todos «"circuitati" su loro stessi e il mondo non esisteva per loro» (AED, 29, 111-119). Amar a la propia familia o al propio amigo desde esta perspectiva es la caridad que transforma el mundo (AED, 29, 111).
 
 ### Según Ritratti di santi (RdS)
 
 La colección muestra la caridad en tres formas estructurales que van del gesto a la institución:
 
 - **La tenerezza de Camillo** (cap. 4): su programa fundacional — servir a los enfermos «non per mercede, ma volontariamente e per amore d'iddio», con «quell'amorevolezza che sogliono fare le madri verso i propri figli infermi» — sustituye a los mercenarios de los hospitales del '600. Su certeza: «I poveri infermi sono pupilla et cuore di Dio et... quello che facevano allí detti poverelli era fatto allo stesso Dio». La caridad no distingue material y espiritual: «per Camillo qualunque cosa riguarda anche lontanamente i suoi poverelli è sacra». Y su fórmula existencial: vivire significava «morire a se stessi per vivere a Gesù Cristo crocifisso nei malati».
-- **La carità nella fede del Cottolengo** (cap. 9): tesis central: «Di una carità anónima o senza fede i Santi avrebbero riso» — no porque el no creyente no pueda ser generoso, sino porque la caridad verdadera «va incontro al Mistero bruciante che c'è nel cuore dell'uomo», afirmando al otro «in tutta la sua realtà, nella totalità dei suoi bisogni e del suo destino»; por eso construye «opere non effimere che segnano la storia, che fanno cultura, che impongono uno stile sociale, che cambiano l'uomo». «I poveri sono Gesù, non sono una sua immagine. Sono Gesù in persona». La fe se verifica haciendo: «chi vuol far crescere la sua fede... deve farla bruciare subito in gesti veri di carità».
+- **La carità nella fede del Cottolengo** (cap. 9): tesis central: «Di una carità anónima o senza fede i Santi avrebbero riso» — no porque el no creyente no pueda ser generoso, sino porque la caridad verdadera «va incontro al Mistero bruciante che c'è nel cuore dell'uomo», afirmando al otro «in tutta la sua realtà, nella totalità dei suoi bisogni e del suo destino»; por eso construye «opere non effimere che segnano la storia, che fanno cultura, che impongono uno stile sociale, che cambiano l'uomo». «I poveri sono Gesù, non sono una sua immagine. Sono Gesù in persona». La fe se verifica haciendo: «chi vuol far crescere e maturare la sua fede [...] deve farla bruciare subito in gesti veri di carità, di condivisione».
 - **La caridad educativa de don Bosco** (cap. 7): «C'è chi è chiamato a battersi contro le cause dell'ingiustizia e chi è chiamato a battersi subito contro i suoi effetti» — «Noi andiamo diritti ai poveri», porque «i poveri non possono attendere le grandi analisi e i grandi progetti». Y la *amorevolezza*: «Che i giovani non solo siano amati, ma che essi stessi sappiano di essere amati».
 - **La caridad hacia los «poveri più vergognosi» de Moro** (cap. 13): el Lord Canciller recorre la noche los barrios bajos y alquila una casa (*Casa della Provvidenza*) para «vecchi e bambini infermi»: caridad discreta hacia quienes no piden.
 
@@ -250,17 +250,17 @@ Melina (Conclusión, Introducción) presenta la caridad como la expresión de la
 
 La caridad en San Francisco es amor concreto, universal y que incluye al enemigo:
 
-**Amor al enemigo:** «El Señor dice en el Evangelio: "Ama a tus enemigos." Verdaderamente ama a su enemigo aquel que no se entristece por el mal recibido a sí mismo, sino que se aflige por amor de Dios por el pecado que hay en el alma de su [hermano] y manifiesta su amor con sus obras» (Adm. 9).
+**Amor al enemigo:** «The Lord says in the Gospel, "Love your enemies," etc. He truly loves his enemy who does not grieve because of the wrong done to himself, but who is afflicted for love of God because of the sin on his [...] soul and who shows his love by his works» (Adm. 9).
 
-**Doble mandamiento:** En la Carta a todos los fieles, San Francisco resume: «Ama a Dios con todo tu corazón, con toda tu alma y... a tu prójimo como a ti mismo» (CFi. 25). La caridad incluye confesar pecados, recibir la Eucaristía, hacer penitencia y amar al prójimo.
+**Doble mandamiento:** En la Carta a todos los fieles, San Francisco resume: «Thou shalt love the Lord thy God with thy whole heart and with thy whole soul and … thy neighbor as thyself» (CFi. 25). La caridad incluye confesar pecados, recibir la Eucaristía, hacer penitencia y amar al prójimo.
 
-**Caridad y unidad de virtudes:** En la Salutación de las Virtudes, la caridad es una de las seis virtudes hermanas: «Santa caridad confunde todas las tentaciones diabólicas y carnales y todos los temores carnales» (SalV. 1-9). «Quien posee una sin ofender a las otras, posee todas; y quien ofende una, posee ninguna y ofende a todas» (SalV. 6).
+**Caridad y unidad de virtudes:** En la Salutación de las Virtudes, la caridad es una de las seis virtudes hermanas: «Holy charity confounds all diabolical and fleshly temptations and all fleshly fears» (SalV. 1-9). «He who possesses one and does not offend the others, possesses all; and he who offends one, possesses none and offends all» (SalV. 6).
 
-**Caridad y misericordia:** En la Carta a cierto ministro: «Que no haya hermano en el mundo que haya pecado, por grande que sea su pecado, que no obtenga tu misericordia si busca misericordia, y si no busca misericordia, pregúntale si desea misericordia. Y si después aparece ante tu rostro mil veces, ámame más que a mí, a fin de que puedas atraerlo al Señor, y a aquellos siempre ten misericordia» (CMin. 13).
+**Caridad y misericordia:** En la Carta a cierto ministro: «that there be no brother in the world who has sinned, how great soever his sin may be, who after he has seen thy face shall ever go away without thy mercy, if he seek mercy, and, if he seek not mercy, ask thou him if he desires mercy. And if he afterwards appears before thy face a thousand times, love him more than me, to the end that thou mayest draw him to the Lord, and on such ones always have mercy» (CMin. 13).
 
-**Caridad y virtudes que confunden vicios:** «Donde hay caridad y sabiduría no hay temor ni ignorancia. Donde hay paciencia y humildad no hay ira ni preocupación» (Adm. 27).
+**Caridad y virtudes que confunden vicios:** «Where there is charity and wisdom there is neither fear nor ignorance. Where there is patience and humility there is neither anger nor worry» (Adm. 27).
 
-**Caridad fraterna:** «Bendito es aquel hermano que amaría a su hermano tanto cuando está enfermo como cuando está bien, y que no diría nada sobre él a sus espaldas que no pudiera con caridad decir en su presencia» (Adm. 25).
+**Caridad fraterna:** «Blessed is that brother who would love his brother as much when he is ill and not able to assist him as he loves him when he is well and able to assist him» (Adm. 25).
 ### Según ¡El amor es más fuerte! (LC-2015)
 
 El P. Álvaro Corcuera presenta la caridad como **eje central de la espiritualidad legionaria**:
@@ -279,7 +279,7 @@ El P. Álvaro Corcuera presenta la caridad como **eje central de la espiritualid
 
 #### Constituciones — Legionarios de Cristo (1984, Art. 3)
 
-Las Constituciones de la Legión de Cristo sitúan la caridad como **«corazón de la vida legionaria»**: toda la vida del instituto, su apostolado, su gobierno y su formación, han de estar animados por la caridad. La caridad no es un añadido piadoso, sino el principio interno que da cohesión y autenticidad a todo el edificio espiritual y comunitario de la Legión.
+Las Constituciones de la Legión de Cristo sitúan la caridad como **corazón de la vida legionaria**: toda la vida del instituto, su apostolado, su gobierno y su formación, han de estar animados por la caridad. La caridad no es un añadido piadoso, sino el principio interno que da cohesión y autenticidad a todo el edificio espiritual y comunitario de la Legión.
 
 #### I Capítulo General — Legionarios de Cristo (1980, nn. 191-194)
 
@@ -295,36 +295,34 @@ Los Estatutos del Regnum Christi establecen como norma de trato fraterno la proh
 
 #### Sentencia tradicional
 
-El principio *caritas est dare vitam pro aliis* —«la caridad es dar la propia vida por los demás»— está presente en la espiritualidad legionaria como horizonte último: la caridad no es sentimiento abstracto, sino entrega concreta que culmina en la entrega total de la propia vida, como Cristo en la cruz.
+El principio *caritas est dare vitam pro aliis* —la caridad como dar la propia vida por los demás— está presente en la espiritualidad legionaria como horizonte último: la caridad no es sentimiento abstracto, sino entrega concreta que culmina en la entrega total de la propia vida, como Cristo en la cruz.
 
 ### Según La convenienza umana della fede (CUDF)
 
 Giussani da a la caridad el nombre de *caritas* y la convierte en el principio
-que estructura las *opere*: «La vida de la sociedad cambia, si es affrontada en
-sus necesidades, todas, según la dinámica de una presencia viviente, según
-estructuras nuevas animadas por la *caritas*» (03, 181).
+que estructura las *opere*: «La vita della società cambia, se affrontata nei suoi
+bisogni, tutti, secondo la dinamica di una presenza vivente, secondo strutture
+nuove animate dalla caritas» (03, 181).
 
-**La caridad como amor a Cristo.** «La *caritas* —ese valor sin el cual también
-darlo todo y dar el propio cuerpo a las llamas es nada— es el amor a Cristo, es
-el reconocimiento, gritado en el trabajo de cada día, en la fatiga y en el riesgo
-de cada día, de que todo le pertenece» (03, 181).
+**La caridad como amor a Cristo.** La *caritas* —«quel valore senza cui anche
+dare via tutti i soldi e dare il proprio corpo alle fiamme è niente»— «è l’amore a Cristo, è
+il riconoscimento, gridato nel lavoro di ogni giorno, nella fatica e nel rischio
+di ogni giorno, che tutto gli appartiene» (03, 181).
 
 **La caridad da nombre a la gran alternativa.** En la parábola rusa de la
-carriola, el tercer hombre responde «Construyo una Santa Iglesia»; Giussani
-identifica esa respuesta con «una sociedad affrontada según la *caritas*, la
-caridad, en la memoria de Cristo, porque la Iglesia es la humanidad —hecha de
-ladrillos, de carne, de sangre, de corazones y de espíritus— investida y vivida,
-abrazada, en la memoria y en el amor a Cristo» (03, 183).
+carriola, el tercer hombre responde «Costruisco una Santa Chiesa»; Giussani
+identifica esa respuesta con «una società affrontata secondo la caritas, la
+carità, nella memoria di Cristo, perché la Chiesa è l’umanità [...] investita e vissuta,
+abbracciata, nella memoria e nell’amore a Cristo» (03, 183).
 
 **La caridad y el riesgo.** Más allá del trabajo cotidiano, Giussani subraya el
-valor de «estructuras operativas inventadas, sostenidas en el tiempo libre, pero
-también no en el tiempo libre, arriesgadas como alternativa a un trabajo apacible,
-en el sentido de seguro» (03, 181); son ellas las que «constituyen una verdadera
-aportación de novedad en el tejido y en el rostro social» (03, 181).
+valor de «strutture operative inventate, sostenute nel tempo libero, ma anche non
+nel tempo libero, rischiate come alternativa a un lavoro pacifico, nel senso di sicuro»
+(03, 181); son ellas las que «costituiscono un vero apporto di novità nel tessuto e nel volto sociale» (03, 181).
 
 ### Attraverso la compagnia dei credenti (TACDC)
 
-Para Giussani la *caritas* es aquel amor «senza nessun tipo di calcolo, senza nessun tornaconto, puro; amore puro, gratuito», cuya característica más propia es la «abolizione dell'estraneità»: no solo el propio hijo o la propia madre, sino también «l'uomo che passa per la strada e viene da chissà dove». Ese amor puro es «il miracolo umanamente più affascinante e persuasivo del fatto cristiano», y la amistad que de él nace —«L'amicizia è un amore recíproco. Senza reciprocità non c'è amicizia»— es «l'espressione della natura di Dio». En los Ejercicios de 1994, la caridad aparece además como la vocación misma del cristiano: «la carità – questa imitazione suprema di Dio –, la gratuità, quindi, sia legge»; y como el lugar donde se experimenta ya el inicio del eterno, pues «l'esperienza dell'eterno… è quella della carità tra di noi, dell'amicizia tra di noi», una caridad concreta que quiere que «nessuno di noi abbia un bisogno che non trovi la compassione, cioè la carità, in tutti gli altri».
+Para Giussani la *caritas* es aquel amor «senza nessun tipo di calcolo, senza nessun tornaconto, puro; amore puro, gratuito», cuya característica más propia es la «abolizione dell'estraneità»: no solo el propio hijo o la propia madre, sino también «l'uomo che passa per la strada e viene da chissà dove». Ese amor puro es «il miracolo umanamente più affascinante e persuasivo del fatto cristiano», y la amistad que de él nace —«L'amicizia è un amore recíproco. Senza reciprocità non c'è amicizia»— es «l'espressione della natura di Dio». En los Ejercicios de 1994, la caridad aparece además como la vocación misma del cristiano: «la carità – questa imitazione suprema di Dio –, la gratuità, quindi, sia legge»; y como el lugar donde se experimenta ya el inicio del eterno, pues «l'esperienza dell'eterno… è quella della carità tra di noi, dell'amicizia tra di noi», una caridad concreta que quiere que «nessuno di noi abbia un bisogno che non si riverberi in tutti quanti i nostri gruppi, che non trovi la compassione, cioè la carità, il riverbero della carità di Dio, in tutti gli altri».
 
 ### Il miracolo dell'ospitalità (MDO)
 
@@ -338,19 +336,19 @@ hospitalidad:
 - **Su novedad es objeto de "la ragione della carità"** (Convegno 1985):
   el don del Espíritu puede obrar en cualquiera; el Señor «non è limitato
   da nulla» (03, 11).
-- **Es amor sin medida**: «non si deve misurare: non bisogna mai misurare,
-  la "misura" è la negazione della carità»; la caridad es *dare tutto*,
+- **Es amor sin medida**: «non ci si deve misurare: non bisogna mai misurare»;
+  la «misura» es la negación de la caridad; la caridad es *dare tutto*,
   «l'implicazione di tutta la vita» (06, 15-21).
 - **Es la "más difícil caridad"**: las familias que acogen lo atestiguan:
-  «la ospitalità è la più difficile carità, ti impegna totalmente» (04,
+  «l'ospitalità è la più difficile carità, ti impegna totalmente» (04,
   39-47); por eso se sostiene en compañía, no en moralismo:
-  «la generosidad de por sí se pierde… o se la lleva adelante por
+  «la generosità di per sé si perde [...] o lo si porta avanti per
   moralismo» (05, 13-19).
 - **Su método es la condescendencia y el amor al dolor**: los «factores
   metodológicos» de la caridad son ser libres, condescender y amar el
   dolor (03, 55-69).
-- **Su término es la persona**: «la acogida y la condivisione son la única
-  modalidad de una relación humanamente digna»; la caridad es pasión por la
+- **Su término es la persona**: «L'accoglienza e la condivisione sono l'unica
+  modalità di un rapporto umanamente degno»; la caridad es pasión por la
   persona como «rapporto con l'Infinito» (03, 43). Y su cima, «l'amore
   all'Essere» (*1 Co* 13), el amor de la [[compañía_de_las_obras]]
   (08, 91-93).
@@ -369,12 +367,12 @@ Elementos centrales en REG:
   promesa y de la espera; solo una vida entregada por amor responde a la
   [[exigencias_fundamentales|exigencia de felicidad]] del joven (01; 17).
 - **La caridad como criterio de la comunidad educativa**: la
-  [[compañía]] cristiana se construye sobre la gratuidad —«la caridad no
-  se mide»—, y educa precisamente por la calidad del vínculo que propone
+  [[compañía]] cristiana se construye sobre la gratuidad —la caridad no
+  se mide—, y educa precisamente por la calidad del vínculo que propone
   (16-18).
 - **La caridad y la renuncia**: el amor verdadero se verifica en el
-  sacrificio y en la entrega concreta, no en el sentimiento; la «via della
-  carità» es camino de madurez y de libertad (ver [[sacrificio]]).
+  sacrificio y en la entrega concreta, no en el sentimiento; la vía de la
+  caridad es camino de madurez y de libertad (ver [[sacrificio]]).
 - **La caridad como respuesta al «otro»**: el prójimo no es un caso de
   estudio sino una persona cuyo destino interpela; amar es reconocer a cada
   uno en su relación con Dios (01).
@@ -396,19 +394,18 @@ tesis que enlaza caridad y justicia: «Charity is the perfection of justice»,
 y la completa con la sentencia agustiniana «Love God and do whatever you
 please» (CJC, cap. 55). El amor es «a stranger on earth» porque «it was
 born of the infinite and can never be satisfied with anything less»:
-somos «reyes desterrados, pródigos de la casa del Padre», y por eso el Amor
+somos todos «kings in exile; prodigals from the Father’s house», y por eso el Amor
 debe volver al Amor.
 
 Su nota más original es la prueba del amor por la elección: «There is no
 other real way in which to prove we love a thing than by choosing it in
-preference to something else. Words and sighs of love may be… expressions of
-egoism or passion; but deeds are proofs of love». El modelo es el
+preference to something else. Words and sighs of love may be, and often are, expressions of
+egotism or passion; but deeds are proofs of love». El modelo es el
 mismo Cristo: en el monte de la Tentación rechaza los reinos y en el del
 Calvario rechaza bajar de la Cruz, porque «perfect love is the choice of
 Divine Love». De ahí la distinción entre ley y amor: «Laws are for
 the imperfect; love is for the perfect. Law is for those who want to know
-the minimum; love is for those who are interested in the maximum»; «no
-hay ley de que las madres amen a sus hijos… Where there is love, there is no
+the minimum; love is for those who are interested in the maximum»; «There is no law that those who love should give gifts to their beloved; there are no laws that mothers should love children. Where there is love, there is no
 law, because love has no limits». La medida es el derroche de
 Magdalena —que rompe el vaso— frente al cálculo de Judas, y la Cruz
 misma, cuyos brazos «outstretched even into infinity portrayed the universal
@@ -424,7 +421,7 @@ but see that when we have the sun, we need not the candle».
 
 ### Según *The Way of Love* (TWL)
 
-El comentario del Instituto Juan Pablo II dedica su segunda parte a precisar la caridad frente a sus sucedáneos. Reali sostiene que la caridad no suple un déficit de concreción del culto, sino que brota del «exceso» del don eucarístico: «fe, culto y *ethos* están entrelazados como una sola realidad que se configura en el encuentro con el ágape de Dios» (DCE 14; cap. 17). Pérez-Soba muestra la unidad de la virtud con dos objetos —Dios y el prójimo— amados «con el mismo amor, aunque de modo distinto» (STh II-II, 23, 5 y 25, 1), y su dinamismo: el amor al prójimo verifica la respuesta al amor divino (cap. 22). Belardinelli enumera los cuatro elementos de la caridad eclesial —respuesta a la necesidad concreta, competencia profesional, formación del corazón, independencia de ideologías y ausencia de proselitismo— y advierte que «no debe convertirse en otra forma de asistencia social» (DCE 31; cap. 23). Gattamorta y Anderson cierran el círculo: la caridad no se reduce al bien común ni a la justicia, pero los genera y los completa (caps. 24-25). Di Pietro describe su forma madura: un «corazón que ve» que reconoce su propia historia y al otro (DCE 31; cap. 26).
+El comentario del Instituto Juan Pablo II dedica su segunda parte a precisar la caridad frente a sus sucedáneos. Reali sostiene que la caridad no suple un déficit de concreción del culto, sino que brota del «exceso» del don eucarístico: «Faith, worship and ethos are interwoven as a single reality which takes shape in our encounter with God’s agape» (DCE 14; cap. 17). Pérez-Soba muestra la unidad de la virtud con dos objetos —Dios y el prójimo— amados con el mismo amor, aunque de modo distinto (STh II-II, 23, 5 y 25, 1), y su dinamismo: el amor al prójimo verifica la respuesta al amor divino (cap. 22). Belardinelli enumera los cuatro elementos de la caridad eclesial —respuesta a la necesidad concreta, competencia profesional, formación del corazón, independencia de ideologías y ausencia de proselitismo— y advierte que «it is very important that the Church’s charitable activity maintains all of its splendor and does not become just another form of social assistance» (DCE 31; cap. 23). Gattamorta y Anderson cierran el círculo: la caridad no se reduce al bien común ni a la justicia, pero los genera y los completa (caps. 24-25). Di Pietro describe su forma madura: un «corazón que ve» que reconoce su propia historia y al otro (DCE 31; cap. 26).
 
 ### Según *You* (YOU)
 
@@ -433,6 +430,18 @@ Sheen precisa la caridad por contraste con sus sucedáneos: no es amabilidad, fi
 La primera es que reside en la **voluntad**, no en las emociones: «Charity does not mean to like, but to love». No se puede evitar que repugne una comida o un temperamento, pero el amor, al estar en la voluntad, se manda; por eso se puede amar a quien no se soporta, recordando que uno mismo, que no merece ser amado, es amado por el Amor (Mt 5,46-48). La segunda es que es **hábito, no acto aislado**: «Charity is a habit, not an isolated act». El contraste entre el marido solícito con una desconocida y áspero con su mujer muestra la diferencia entre el acto y la virtud; un malvado puede hacer una obra buena, pero en él el mal es la regla y el bien la excepción.
 
 La tercera es la **universalidad**, que llega al enemigo. Sheen responde a la objeción mostrando cómo uno se ama a sí mismo: ama la persona que Dios hizo y rechaza la que él mismo estropeó. Así se ama al enemigo —la imagen bajo el desenfoque—, sin alegrarse del castigo ajeno («There but for the grace of God go I») y con un remedio práctico: hacerle un favor. «Where you do not find love, put it there» (YOU, cap. 10).
+
+### Según *Simple Truths* (STLT)
+
+Sheen distingue el don y el sacrificio: «A sacrifice is a gift plus the love and personality of the giver. A gift comes out of the pocketbook; a sacrifice out of the heart.» (Parte III). La caridad no es un arranque sentimental, sino virtud estable: «Charity is a habit, not a gush or sentiment; it is a virtue, not an ephemeral thing of moods and impulses; it is a quality of the soul, rather than an isolated good deed.» (Parte III). De ahí que «Any form of asceticism that disrupts charity is wrong» (Parte III), y que el amor consista no en poseer sino en entregarse: «Love is the desire to be had, to be owned, to be possessed.» (Parte III).
+
+El amor al prójimo concreto tiene un camino: «The way to self is from without; true identity seeks first oneness with those who need help.» (Parte III), y no se detiene en los agradables: «Anyone can love a rose; but it takes a great heart to love a leaf.» (Parte III). La medida última es el enemigo: «The real test of the Christian is not how much he loves his friends, but how much he loves his enemies.» (Parte III).
+
+### Según *Venite ad me* (VAM)
+
+El testimonio concreto del amor de Dios se da al hacerse cargo de manera preferencial de los pobres, desfavorecidos y excluidos (VAM, 97). «el cristiano no puede considerar a los pobres sólo como un problema social»; son una «cuestión familiar», «de los nuestros» (*Dilexi te* 104; VAM, 97).
+
+La cercanía se construye con hospitalidad, amabilidad, escucha, mansedumbre y ternura, y se vuelve testimonio sobre todo ante el sufrimiento físico o mental (VAM, 96). En Myanmar, la cercanía de la Iglesia a los más pobres, incluso en el silencio de la escucha y sin distinción de pertenencia religiosa, suscita el deseo de profundizar en los motivos de esa forma de afrontar el sufrimiento (VAM, 97).
 
 ## Analizado para
 
@@ -446,7 +455,7 @@ La tercera es la **universalidad**, que llega al enemigo. Sheen responde a la ob
 ### Según *Vivendo nella carne* (VNC)
 
 - **La caridad es el ansia de que Cristo sea reconocido.** «Lo struggimento perché Cristo non è riconosciuto dagli uomini»: la fórmula más amorosa —la que comprende la caridad— no es un sentimiento, sino un deseo de gloria para los otros (cap. 14).
-- **El trabajo se vuelve caridad.** «Il lavoro diventa carità: servire il cammino dell'uomo perché cammini in modo più facile e meno doloroso verso il suo destino» (cap. 8).
+- **El trabajo se vuelve caridad.** «il lavoro, diventa carità: servire il cammino dell’uomo perché cammini in modo più facile e meno doloroso verso il suo destino» (cap. 8).
 - **La caridad da densidad al presente.** La esperanza que da intensidad al presente se traduce en caridad cuando se vuelve servicio concreto al camino de los hombres (caps. 15, 17).
 
 ## Ver también

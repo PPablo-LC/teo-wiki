@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Piedad Popular
 tags: ["liturgia", "espiritualidad"]
 
-timestamp: 2026-05-26
+timestamp: 2026-12-17
 description: "Manifestaciones del culto cristiano que, sin ser parte de la liturgia oficial, brotan espontáneamente de la fe del pueblo y son aprobadas por la Iglesia."
 ---
 # Piedad Popular
 
 > Área: Liturgia / Espiritualidad
-> Última actualización: 2026-05-26
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -46,6 +46,12 @@ Las expresiones de esta piedad son numerosas: «las peregrinaciones a los santua
 Es urgente descubrir en las manifestaciones de la religiosidad popular «los verdaderos valores espirituales, para enriquecerlos con los elementos de la genuina doctrina católica, a fin de que esta religiosidad lleve a un compromiso sincero de conversión y a una experiencia concreta de caridad» [EA §16]. La piedad popular, bien orientada, contribuye «a acrecentar en los fieles la conciencia de pertenecer a la Iglesia, alimentando su fervor y ofreciendo así una respuesta válida a los actuales desafíos de la secularización» [EA §16].
 
 La piedad popular es «expresión de la inculturación de la fe católica» y puede ofrecer indicaciones válidas para una mayor inculturación del Evangelio, especialmente entre poblaciones indígenas y afroamericanas [EA §16].
+
+### Según *Venite ad me* (VAM)
+
+La piedad popular sigue siendo hoy un medio importante de transmisión de la fe; su plasticidad le permite renovarse y sobrevivir a los ataques de la cultura (VAM, 111). En ella se percibe cómo la fe recibida se encarnó en una cultura y se sigue transmitiendo (*Evangelii gaudium* 123; VAM, 112). Es un «lugar teológico» que hay que alentar y fortalecer, particularmente a la hora de pensar la nueva evangelización (VAM, 112).
+
+Las peregrinaciones de antigua y reciente creación y el deseo de pertenecer a una cofradía ejercen un poder de atracción entre las nuevas generaciones, como se observa en España (VAM, 113). La piedad popular manifiesta también una sensibilidad litúrgica propia, como muestra el relato de Guardini en Monreale (VAM, 93).
 
 ## Distinciones importantes
 

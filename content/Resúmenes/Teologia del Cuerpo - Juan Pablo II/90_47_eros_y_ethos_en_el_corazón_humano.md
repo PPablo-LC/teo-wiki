@@ -17,7 +17,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[eros_platónico]] — el significado filosófico de Platón («El Banquete»)
 - [[eros_común]] — el significado sexual («sexológico») de la lengua vulgar
 - [[eros_y_ethos]] — el encuentro en el corazón humano, no la divergencia
-- [[llamada]] — la llamada ética como categoría del ethos de la redención
+- [[vocación|llamada]] — la llamada ética como categoría del ethos de la redención
 - [[redención]] — el ethos de la redención y el encuentro en el ámbito erótico
 - [[prohibición]] — las normas mandamientos/prohibiciones y su significado protectivo
 - [[valor]] — los valores asegurados, accesibles y liberados

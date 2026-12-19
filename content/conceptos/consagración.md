@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Consagración
 tags: ["sacramental", "dogmática"]
 
-timestamp: 2026-11-23
+timestamp: 2026-12-18
 description: "La consagración es el acto por el cual una persona o cosa es separada del uso profano y destinada al culto divino, quedando relacionada con Dios de manera estable."
 ---
 # Consagración
 
 > Área: Sacramental / Dogmática
-> Última actualización: 2026-11-23
+> Última actualización: 2026-12-18
 
 ## Definición
 
@@ -48,6 +48,10 @@ Sheen lee la consagración eucarística a la luz de la cuarta Palabra, el grito 
 El momento es «nothing more solemn exists on the face of God’s earth», porque «the Mass is not a prayer, nor a hymn, nor something said—it is a Divine Act with which we come in contact at a given moment of time». Sheen propone la «transubstanciación» también como programa de vida: «Transubstantiate me so that like bread which is now Thy body, and wine which is now Thy blood, I too may be wholly Thine», de modo que el puesto, el trabajo y la familia sean las «especies» y el alma, la voluntad y el corazón la «substancia» transformada (CAM, cap. 4).
 
 > Nota de método: Sheen aplica aquí la expresión «noche del alma» al abandono de Cristo; no identificarla sin más con la «noche oscura» sanjuanista.
+
+### Según *This Is the Mass* (MASS)
+
+Daniel-Rops afirma que «the Consecration and the Supper are one» (MASS, cap. XIX): la consagración reproduce y prolonga el memorial de la Última Cena. El sacerdote no habla en su nombre, sino que usa las palabras y los gestos de Cristo, de modo que «the priest quite literally becomes Christ Himself» (ibíd.). La elevación de la hostia y del cáliz es un tributo de adoración a la presencia real; el *Mysterium fidei* y las palabras de la institución expresan la fe de la Iglesia en el sacramento (MASS, caps. XIX-XX).
 
 ## Distinciones importantes
 

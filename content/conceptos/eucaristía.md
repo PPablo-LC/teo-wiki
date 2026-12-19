@@ -4,13 +4,13 @@ title: Eucaristía
 aliases: ["sacramento_de_la_redención"]
 tags: ["sacramental"]
 
-timestamp: 2026-12-13
+timestamp: 2026-12-18
 description: "La eucaristía es el sacramento y sacrificio del Cuerpo y Sangre de Nuestro Señor Jesucristo, realmente, verdadera y sustancialmente presente bajo las especies de pan y vino."
 ---
 # Eucaristía
 
 > Área: Sacramental
-> Última actualización: 2026-12-13
+> Última actualización: 2026-12-18
 
 ## Definición
 
@@ -581,6 +581,16 @@ Su argumento sigue la ley biológica de la comunión, porque «life grows only b
 El capítulo 29 desarrolla el sacrificio en sus tres partes. En el ofertorio el fiel ofrece pan y vino —«Bread is the marrow of the earth; wine, its very blood»— y con ellos se ofrece a sí mismo, pues «Wheat and grapes have to suffer a great deal to become bread and wine». En la consagración, la doble fórmula y la separación de las especies significan la muerte del Calvario: «The whole substance of the bread becomes the whole substance of the body of Christ», y el sacerdote solo presta a Cristo «his voice and his hands». En la comunión se invierte lo ofrecido: «In Holy Communion, we surrender our humanity; we get back His divinity. We give up time; He gives us His eternity».
 
 Dos consecuencias eclesiales cierran la exposición. La comunión incorpora al Cuerpo místico, de modo que «The Eucharist makes the Church one», y la presencia real convierte el sagrario en el punto de unión de los dos mundos: «the Eucharist is the window between heaven and earth». Sin el lampadario rojo, las iglesias serían «just be meeting houses or prayer halls».
+
+### Según *Venite ad me* (VAM)
+
+La Eucaristía es el lugar privilegiado en el que se celebra y comunica sacramentalmente el misterio del amor salvífico de Dios en Cristo (VAM, 90). En la acción litúrgica, y en particular en la Eucaristía, se entra en el misterio pascual y la fe se transmite de manera performativa (VAM, 90). La celebración dominical se complementa con grupos de escucha y oración de la Palabra (VAM, 88).
+
+En los testimonios, la Eucaristía aparece como lugar de reencuentro con Cristo: un hombre de Chile vuelve a la fe a través de la Eucaristía (VAM, 128) y una mujer de Jamaica redescubre el poder de los sacramentos y de la Eucaristía (VAM, 135).
+
+### Según *This Is the Mass* (MASS)
+
+Sheen presenta la Eucaristía como el sacramento del sacrificio de Cristo y del banquete de los bautizados: «The Mass is the offering of the living Church and its faithful» (MASS, introducción). Las palabras de la consagración se pronuncian sobre el pan y el vino por separado, y el sacerdote habla en persona de Cristo: «the priest quite literally becomes Christ Himself» (MASS, cap. XIX). Comulgar es dejarse recibir por Cristo: «it is not so much we who receive Christ as Christ who receives us, incorporating us into Himself» (MASS, introducción). Daniel-Rops añade que el Credo une la Palabra proclamada con la Eucaristía y que el *Ite Missa est* envía al cristiano a prolongar la Misa en la vida (MASS, caps. X y XXIX).
 
 ## Distinciones importantes
 

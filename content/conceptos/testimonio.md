@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Testimonio
 tags: ["moral", "ascética"]
 
-timestamp: 2026-06-10
+timestamp: 2026-12-17
 description: "Acto por el cual una persona da a conocer la verdad de la fe cristiana mediante palabras y obras, pudiendo llegar hasta el sacrificio de la propia vida (martirio)."
 ---
 
 # Testimonio
 
 > Área: Moral / Ascética
-> Última actualización: 2026-06-10
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -64,6 +64,12 @@ Referencia: `wiki/Resúmenes/Sulle_tracce_di_Cristo_capitulos/08_samaria_betlem.
 ### Según *Una presenza che cambia* (UPC)
 
 Giussani relaciona el testimonio con el Bautismo: para los primeros cristianos el fundamento del testimonio era el Bautismo —el bautizado podía ser obispo o no, sacerdote o no—, porque era el gesto que cambiaba el ser. El testimonio aparece entonces como la manifestación pública de una identidad recibida en el Sacramento y vivida en la comunidad: lo que vive entre nosotros aparece al mundo y se llama testimonio.
+
+### Según *Venite ad me* (VAM)
+
+El testimonio de los creyentes se articula en tres dimensiones: santidad, cercanía y opción preferencial por los pobres (VAM, 95). «la santidad es el rostro más bello de la Iglesia» (*Gaudete et exsultate* 9; VAM, 95), y nada hace a la Iglesia más creíble que la santidad de sus miembros. La cercanía se construye con hospitalidad, amabilidad, escucha, mansedumbre y ternura; para los creyentes, nada de lo verdaderamente humano debe resultarles ajeno (VAM, 96).
+
+El testimonio concreto del amor de Dios se da al hacerse cargo de los pobres: «el cristiano no puede considerar a los pobres sólo como un problema social» (VAM, 97). El capítulo de testimonios muestra cómo la gracia actúa en la vida cotidiana: conversiones, retornos, perdón familiar, encuentros a través de la Eucaristía, la belleza o la caridad (VAM, 124-137).
 
 ## Distinciones importantes
 

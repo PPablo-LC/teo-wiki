@@ -3,13 +3,13 @@ type: Persona
 title: "San Juan XXIII"
 description: "Ángelo Giuseppe Roncalli (1881-1963), papa 1958-1963, convocatoria del Concilio Vaticano II, encíclicas Mater et Magistra y Pacem in Terris, canonizado en 2014."
 tags: [papado, historia_—_siglo_xx, concilio_vaticano_ii, santos, ecumenismo]
-timestamp: 2026-09-17
+timestamp: 2026-12-17
 ---
 
 # San Juan XXIII
 
 > Área: Historia de la Iglesia — Papado del siglo XX
-> Última actualización: 2026-09-17
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -46,6 +46,10 @@ Pedro se celebraba una misa por el Pontífice moribundo, que expiró
 «mientras el celebrante pronuncia las palabras conclusivas: *Ite Missa
 est*, como para confirmar que, como sacerdote de Dios, ha cumplido su
 largo ministerio».
+
+### Según *This Is Rome* (TIR)
+
+En la audiencia final del viaje de Jerry, Sheen describe a Juan XXIII con tres dimensiones: **profundidad** (arraigado en el pueblo, como el Hijo del Hombre), **anchura** (la Propagación de la Fe, los capellanes militares, Bulgaria, Turquía y Grecia, con la cruz de brazos abiertos) y **altura** (la piedad, de la que brotan las otras dos). Cita su dicho: «Always respect the dignity of those you are with, and above all, the freedom of every human being. God Himself does.» y el proverbio de su humildad ante Jerry: «My name is John and my father's name was John.» Morton destaca su «common touch» (el sacerdote pobre invitado a Navidad, los presos servidos por religiosas) y lo considera «probably the most human pontiff within living memory»; presenció la beatificación de la beata Margarita d'Youville y la caída de pétalos rojos en Pentecostés de 1959 (Introducción; cap. IV).
 
 ## Ver también
 

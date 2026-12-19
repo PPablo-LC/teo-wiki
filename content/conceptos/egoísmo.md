@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: "Egoísmo"
 description: "Amor desordenado a sí mismo que pone el propio interés por encima del bien de los demás y de la voluntad de Dios."
 tags: ["moral", "ascética"]
-timestamp: 2026-07-01
+timestamp: 2026-12-19
 ---
 
 # Egoísmo
 
 > Área: Moral / Ascética
-> Última actualización: 2026-09-15
+> Última actualización: 2026-12-19
 
 ## Definición
 
@@ -34,6 +34,12 @@ Hay egoísmo cuando un estudiante rico describe ante su compañero pobre las vac
 ### Pontificio Consejo para la Familia — Sexualidad humana: verdad y significado (SHVS)
 
 «La castidad es la energía espiritual que libera el amor del egoísmo y de la agresividad. En la misma medida en que en el hombre se debilita la castidad, su amor se hace progresivamente egoísta, es decir, deseo de placer y no ya don de sí» (SHVS 16). «La persona casta no está centrada en sí misma, ni en relaciones egoístas con las otras personas» (SHVS 17). El desorden sexual «debilita tanto el sentido del verdadero amor entre hombre y mujer —siempre abierto a la vida— como la misma familia», en una sociedad disgregada «por el choque violento entre los varios individualismos y egoísmos» (SHVS 105, 60).
+
+### Según *Dios en busca del hombre* (DBH)
+
+Para Fulton J. Sheen, el egoísmo es la afirmación de que el hombre es su propia medida de verdad y de bondad; de ahí nacen la melancolía, el odio a la bondad y la huida de Dios (DBH, cap. 7). La cura es la «auto-posesión» mediante la mortificación y la disciplina (cap. 8).
+
+Denuncia dos desequilibrios: el mundo occidental quiere un Cristo sin cruz y el comunista una cruz sin Cristo; solo la cruz con amor es sacrificio auténtico (cap. 8). «La cruz más grande del mundo es estar sin cruz y el amor hace la paz» (cap. 6).
 
 
 ## Relaciones doctrinales

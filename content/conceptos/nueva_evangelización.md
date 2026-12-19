@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Nueva evangelización
 tags: ["doctrina_social", "eclesiología"]
 
-timestamp: 2026-10-02
+timestamp: 2026-12-17
 description: "La nueva evangelización es el renovado impulso misionero de la Iglesia para anunciar el Evangelio en un mundo marcado por la secularización."
 ---
 # Nueva evangelización
 
 > Área: Doctrina Social / Eclesiología
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -96,6 +96,12 @@ alegría para nosotros, seguridad y alegría» (01, 347).
 ### Según Evangelization & Culture n.º 8 «Humor» (EAC-8)
 
 Joseph Gloor y Doug Cummins narran la construcción del nuevo estudio de Word on Fire (antiguo salón de fiestas de una Misión histórica, transformado en 30 días) como instrumento de la Nueva Evangelización: «alcanzar el estándar de la industria y elevarlo espiritual, intelectual y creativamente», con enfoque ad-extra hacia los no practicantes. Crítica del «Christianese»: el lenguaje artístico cristiano autorreferencial (voces suavizadas, agua/desierto como tópicos) debe superarse mirando más allá del propio carril. Los medios digitales como frontera misionera: «las redes sociales toman los atributos que les demos… alguien tiene que predicar el Evangelio ahí».
+
+### Según *Venite ad me* (VAM)
+
+*Venite ad me* retoma la invitación de Francisco a dar vida a «una nueva etapa evangelizadora» (VAM, 72). León XIV pide una misión cristocéntrica y kerigmática, que nace del encuentro con Cristo, se difunde por atracción más que por conquista y aúna anuncio explícito, testimonio, compromiso y diálogo, sin ceder al proselitismo ni a una lógica de mera conservación institucional (VAM, 72).
+
+En el cambio de época, la nueva evangelización debe partir del *kerygma*, suscitar una experiencia de fe y renovar el lenguaje y la formación cristiana (VAM, 66-86). El documento señala oportunidades concretas: una adhesión más consciente a la fe, conversiones y retornos, y una búsqueda de sentido que renace en medio de la inmanencia (VAM, 63-65). También denuncia el «Evangelio de la prosperidad» y las persecuciones por motivos de credo (VAM, 68-71).
 
 ## Relaciones doctrinales
 

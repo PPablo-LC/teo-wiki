@@ -56,6 +56,11 @@ Brett Salkeld y Bishop Robert Barron ofrecen una relectura de la transubstanciac
 
 Selman presenta la transubstanciación como cambio del **sujeto**, no de la forma: en el cambio natural la materia asume una nueva forma; en la Eucaristía permanecen las apariencias y se convierte la sustancia. El pan no tiene potencia pasiva para devenir cuerpo de Cristo: el cambio es obra del poder activo de Dios, sobrenatural, por su palabra creadora. Las apariencias subsisten sin sujeto (*accidens sine subiecto*) por el poder divino, «con la misma existencia que tenían en el pan»: por eso el lugar del Credo que Tomás asigna a la Eucaristía es el del poder todopoderoso de Dios; al no cambiar las apariencias, el sacramento conserva su valor de signo. Las palabras consecratorias son **factivas y significativas**: producen lo que significan, como la palabra creadora; su efecto es instantáneo («Esto es» — indicativo, no «deviene»). La Iglesia usaba «sustancia» antes de Aristóteles en teología (Gregorio VII contra Berengario, 1079: «pan y vino son sustancialmente convertidos»; IV Concilio de Laterán, 1215: primera «transubstantiatio»), y Trento desligó la doctrina de la filosofía aristotélica contrastando sustancia con «especies» (apariencias).
 
+### Según *This Is the Mass* (MASS)
+
+Sheen explica la transubstanciación con la terminología de la fe: «Transubstantiation means that when the words of Consecration are pronounced, the substance of the bread becomes the substance of the Body of Christ, and the substance of the wine becomes the substance of His Blood» (MASS, introducción). La consagración separada del pan y del vino significa la separación mística del Cuerpo y la Sangre, y el *Mysterium fidei* proclama que el pan y el vino se han convertido verdadera, real y sustancialmente en el Cuerpo y la Sangre de Cristo (MASS, cap. XIX). No hay un nuevo sacrificio, sino una nueva presencia del mismo ofrecimiento (MASS, introducción).
+
+
 ## Ver también
 
 [[eucaristía]], [[presencia_real]], [[consagración]], [[especies_sacramentales]]

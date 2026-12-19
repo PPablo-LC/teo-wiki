@@ -42,7 +42,7 @@ San Pablo afirma que el Evangelio es fuerza de Dios para salvación de todo el q
 
 ## Relaciones doctrinales
 
-El tema de los gentiles se comprende desde la [[elección]] de Israel, la [[alianza]] y la [[promesa]]. Se relaciona con la [[iglesia]] como [[pueblo_de_dios]], con la [[evangelización]] y con la [[universalidad_de_la_salvación]]. Ilumina la controversia de los primeros cristianos sobre la [[circuncisión]] y la [[justificación_por_la_fe]].
+El tema de los gentiles se comprende desde la [[elección]] de Israel, la [[alianza]] y la [[promesa]]. Se relaciona con la [[iglesia]] como [[pueblo_de_dios]], con la [[evangelización]] y con la [[universalidad_de_la_salvación]]. Ilumina la controversia de los primeros cristianos sobre la [[circuncisión]] y la [[justificación|justificación por la fe]].
 
 ## Ver también
 [[israel]], [[pueblo_de_dios]], [[iglesia]], [[evangelización]], [[universalidad_de_la_salvación]], [[salvación]]

@@ -2,7 +2,7 @@
 type: "Concepto Teológico"
 title: "Sucesión apostólica"
 description: "Principio teológico e histórico según el cual la autoridad de la Iglesia se transmite de los apóstoles a través de una cadena ininterrumpida de obispos, y sirve como criterio de autenticidad de los escritos cristianos primitivos."
-timestamp: 2026-08-09
+timestamp: 2026-12-17
 tags:
   - eclesiología
   - historia_de_la_iglesia
@@ -11,7 +11,7 @@ tags:
 ---
 
 > Área: Eclesiología / Historia de la Iglesia
-> Última actualización: 2026-08-09
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -49,6 +49,10 @@ La sucesión apostólica garantiza que la Iglesia conserve y transmita íntegro 
 ### Según el Pórtico de la Biblia (PdB)
 
 La infografía de las cartas pastorales del PdB destaca que en la primera carta a Timoteo y en la carta a Tito «se refleja el comienzo de la sucesión apostólica: Tito representa al Apóstol y a su vez debe elegir continuadores» en la guía de la comunidad. Las cartas pastorales muestran así cómo la autoridad de los Apóstoles se transmite a sus sucesores en la dirección de las comunidades cristianas. El PdB subraya además la centralidad de la Sagrada Escritura en esta transmisión, recogiendo 2Tm 3,15-16: «Desde niño conoces la Sagrada Escritura, que puede darte la sabiduría que conduce a la salvación por medio de la fe en Cristo Jesús. Toda la Escritura es inspirada por Dios y útil para enseñar, para argumentar, para corregir y para educar en la justicia».
+
+### Según *This Is Rome* (TIR)
+
+En la capilla de los Papas de la catacumba de San Calixto, Jerry sirvió una misa junto a los sepulcros de los papas de los primeros 150 años posteriores a San Pedro; Sheen presenta esa cadena no solo como sucesión de hechos históricos sino como «an unbroken succession of life, truth and love» (Introducción). En San Pedro, la entrada solemnemente del Papa aparece ante Morton como la cadena de los Papas que llega desde la Roma imperial hasta el Apóstol: «Ubi Petrus, ibi ecclesia» (Introducción; cap. IV, «The Pope in St. Peter's»).
 
 ## Distinciones importantes
 

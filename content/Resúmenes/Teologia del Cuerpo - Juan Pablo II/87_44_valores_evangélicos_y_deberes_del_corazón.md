@@ -18,7 +18,7 @@ tags: ["resumen", "teologia del cuerpo - juan pablo ii"]
 - [[interioridad]] — la dimensión del hombre interior
 - [[conciencia]] — la pregunta siempre planteada sobre el propio corazón
 - [[acusaición_al_corazón|acusación]] — ¿se acusa al corazón o se le llama al bien?
-- [[llamada]] — el carácter de llamada y apelación de las palabras
+- [[vocación|llamada]] — el carácter de llamada y apelación de las palabras
 -[[responsabilidad]] — los coautores de la moral real
 - [[historia_del_ethos]] — las oscilaciones entre pesimismo y permisivismo
 - [[severidad]] — la severidad matea de Mt 5, 29-30 interpretada

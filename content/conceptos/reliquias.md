@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Reliquias
 tags: ["culto"]
 
-timestamp: 2026-05-22
+timestamp: 2026-12-17
 description: "Las reliquias son los restos corporales de los santos (reliquias insignes: el cuerpo, la cabeza, el brazo) o los objetos que han estado en contacto con ellos (reliquias no insignes.)"
 ---
 # Reliquias
 
 > Área: Culto
-> Última actualización: 2026-05-22
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -40,6 +40,13 @@ Royo Marín menciona las reliquias entre los medios secundarios de santificació
 ### Según el Enchiridion Symbolorum (Denzinger)
 
 **Concilio de Trento** (Sesión XXV, D-985) enseñó que los sagrados cuerpos de los santos y mártires deben ser venerados por los fieles, pues fueron miembros vivos de Cristo y templos del Espíritu Santo, y por ellos Dios hace muchos beneficios a los hombres. Condena a quienes afirman que a las reliquias no se les debe veneración u honor.
+
+### Según *This Is Rome* (TIR)
+
+- **Horror a violar las sepulturas:** la Iglesia heredó del mundo romano el horror a la *violatio sepulcri*; las cartas de San Gregorio Magno advierten a los orientales que le pedían reliquias de que no era práctica de la Sede Apostólica enviar huesos de los mártires, por la maldad y el peligro físico de «disturbing God's elect» (cap. I, «The Via Appia»; cap. III, «The Seven Churches»).
+- **Objetos de contacto:** los primeros peregrinos dejaban caer paños por las *cataractae* de las tumbas apostólicas y se llevaban *brandea* y ampollas de aceite de las catacumbas —setenta ampollas enviadas a la reina Teodolina se conservan en Monza— (cap. III).
+- **Del contacto a los huesos:** tras las invasiones, Bonifacio IV llevó en 609 veintiocho carretadas de huesos al Panteón, convertido en Santa María ad Martyres; el peregrino empezó a llevar huesos y tejidos, y comenzó el tráfico medieval de reliquias. Morton precisa: «In the earlier times the value of a relic was the devotion it inspired in its possessor, not in the relic itself as a possible source of supernatural energy» (cap. III).
+- **La búsqueda de los Apóstoles:** la carta de Gregorio Magno a Constancia refiere el intento de robo de los cuerpos de Pedro y Pablo por fieles de Oriente y su abandono en la Vía Appia (cap. III, «Ad Catacumbas»). En la ceremonia de beatificación de 1959 se veneraron las reliquias de la beata Margarita d'Youville (cap. IV).
 
 ## Distinciones importantes
 

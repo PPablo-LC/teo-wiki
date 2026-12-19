@@ -2,7 +2,7 @@
 type: "Concepto Teológico"
 title: "Tolerancia"
 description: "Virtud de soportar el mal por un bien, principio jurídico de no coacción religiosa e ideología que privatiza la verdad: tres sentidos que no deben confundirse."
-timestamp: "2026-11-07"
+timestamp: "2026-12-17"
 tags:
   - moral
   - doctrina_social
@@ -14,7 +14,7 @@ aliases: ["tolerancia_religiosa", "toleración"]
 # Tolerancia
 
 > **Área:** Moral / Doctrina social / Libertad religiosa
-> **Última actualización:** 2026-11-07
+> **Última actualización:** 2026-12-17
 
 > **Aviso de método.** «Tolerancia» no es un término revelado: designa a la vez una virtud clásica (soportar un mal por un bien), un arreglo jurídico moderno (no coacción en materia religiosa) y una ideología cultural (la verdad como asunto privado). Este artículo distingue esos tres niveles —lo que el término describe, lo que la cultura deduce de él y el juicio católico— para no atribuir a la doctrina lo que solo sostiene una filosofía política, ni refutar la palabra sin haber expuesto antes lo que afirma.
 
@@ -79,6 +79,10 @@ El manual de teología moral desarrolla la tolerancia política del mal con las 
 ### Según la *Historia de la Iglesia* — P. Antonio Rivero L.C. (HI)
 
 El capítulo 37 ofrece el dato histórico sin simplificar: la Ilustración presentó a la Iglesia como «intolerante e intransigente» y hizo de esa acusación un programa («¡Aplastemos a la intolerante!»), mientras la masonería difundía la tolerancia como bandera; pero el mismo capítulo reconoce que la ilustración católica alemana promovió «una mayor tolerancia y una aproximación a los protestantes». La lección historiográfica es que el término no identifica por sí solo a un bando: hubo intolerancia cristiana de hecho —que la fuente no oculta— y hubo tolerancia invocada como arma.
+
+### Según *The Wisdom of Fulton Sheen* (WISDOM)
+
+La compilación de Sheen aporta la distinción clásica entre el respeto a la persona y la firmeza ante el error: «Tolerance applies only to persons» y «intolerance to the error» (WISDOM, 18 de agosto); por eso la tolerancia que renuncia a distinguir verdad y error no es amplitud de miras, sino indiferencia que acaba en hostilidad a lo recto (WISDOM, 16 de enero; 15 de agosto). Frente al relativismo práctico, Sheen recuerda que «Moral principles do not depend on a majority vote.» (WISDOM, 21 de agosto) y que el amor cristiano no se queda en tolerar: «Never once did Our Lord say» que se tolere a los enemigos, sino que se los ame (WISDOM, 9 de septiembre).
 
 ## Juicio antropológico y moral
 

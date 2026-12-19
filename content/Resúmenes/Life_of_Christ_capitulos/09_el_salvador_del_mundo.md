@@ -12,7 +12,7 @@ tags: ["resumen", "samaritana", "gracia", "conversión", "pecado", "adoración",
 
 ## Conceptos básicos referenciados
 
-- [[samaritana]] — la mujer que recorre los títulos de Cristo hasta el de Salvador
+- [[mujer_samaritana|samaritana]] — la mujer que recorre los títulos de Cristo hasta el de Salvador
 - [[gracia]] — el agua viva que salta hasta la vida eterna
 - [[conversión]] — la conciencia del pecado como puerta de la fe
 - [[adoración]] — en espíritu y en verdad

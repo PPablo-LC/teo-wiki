@@ -15,7 +15,7 @@ tags: ["resumen", "juicio_temerario", "misericordia", "fulton_sheen"]
 - [[juicio_temerario]] — el juicio sin pruebas
 - [[misericordia]] — «Judge not, and you shall not be judged»
 - [[conciencia]] — el juez que se retrata a sí mismo
-- [[lengua]] · [[maledicencia]] — la crítica como autobiografía
+- [[lengua]] · [[detracción|maledicencia]] — la crítica como autobiografía
 - [[perdón]] — los que han recibido misericordia son más misericordiosos
 
 ## Contenido

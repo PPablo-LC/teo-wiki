@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Misa
 tags: ["sacramental", "liturgia"]
 
-timestamp: 2026-12-13
+timestamp: 2026-12-18
 description: "El sacrificio eucarístico, también llamado Santo Sacrificio de la Misa, en el que se hace presente el único sacrificio de Cristo en la cruz bajo las especies eucarísticas."
 ---
 # Misa
 
 > Área: Sacramental / Liturgia
-> Última actualización: 2026-12-13
+> Última actualización: 2026-12-18
 
 ## Definición
 
@@ -128,6 +128,14 @@ Sheen expone la Misa desde la distinción entre sacramento y sacrificio, y la ex
 Su argumento central es que Cristo no dejó su memoria al azar: «He is not going to leave the memory of His death to the chance recollection of men, because He knows men have short memories». Por eso, la víspera de morir, «He institutes not a Memorial Day, but a memorial act», con las palabras que la Iglesia repite: «What I have just done do you in your turn in commemoration of Me». La analogía del teatro lo aclara: si un dramaturgo escribiera la obra de la redención, no querría que se representara en una sola sala y un solo día; así Cristo organizó compañías que la repiten por el mundo, y «so our blessed Lord organized road companies».
 
 De ahí la definición que da: «The Mass then is not a souvenir. The Mass is a vision; it is an action in time and in eternity». No es un recuerdo sino la aplicación del mismo sacrificio: «In the Mass the Mystical Body of Christ offers through Him, and with Him, the sacrifice of Calvary». Las dos diferencias con el Calvario son el modo incruento y la compañía: en la cruz estaba solo; en la Misa estamos con Él, de modo que «If we at the Mass close our eyes and concentrate on that mystery, we would equivalently be with Mary, Magdalene, and John at the foot of the Cross». Y el sacerdote desaparece como protagonista: «we lend our Lord our tongue, we give Him the use of our hands, but the sacrifice is His».
+
+### Según *This Is Rome* (TIR)
+
+En la capilla de los Papas de la catacumba de San Calixto, Jerry sirvió la misa de Sheen y allí, bajo tierra, «we telescoped the Last Supper and the Mass»: la celebración eucarística unía la Última Cena con los papas de los primeros siglos y con la Jerusalén de Pentecostés (Introducción). En la primera fase de la peregrinación romana «Lamps were kept burning before the tombs of the saints and Mass was said on the tombs or nearby» (cap. III, «The Seven Churches»), costumbre que perdura en los altares erigidos sobre las tumbas de los mártires y en la basílica vaticana, construida sobre el sepulcro de Pedro (caps. II-III).
+
+### Según *This Is the Mass* (MASS)
+
+Daniel-Rops explica la Misa romana como un drama en cinco actos y Sheen formula su tesis central: «The Mass is not a new sacrifice but another enactment of the one supreme sacrifice of Calvary» (MASS, introducción). La consagración reproduce la Última Cena y hace presente el único sacrificio de Cristo, sacerdote y víctima; la Misa es incruenta y el sacerdote actúa en persona de Cristo. La Comunión es parte integral del sacrificio: «there is no such thing as Communion without a sacrifice» (MASS, introducción). El prólogo de Daniel-Rops insiste en que la Misa es oración de toda la Iglesia y que une el amor a Dios con el amor al prójimo (MASS, prólogo).
 
 ## Distinciones importantes
 

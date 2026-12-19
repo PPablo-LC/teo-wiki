@@ -2,14 +2,14 @@
 type: Concepto Teológico
 title: Laicado
 tags: ["eclesiología", "teología_del_laicado"]
-timestamp: 2026-11-02
+timestamp: 2026-12-17
 description: "El laicado designa al conjunto de los fieles cristianos que, incorporados a Cristo por el bautismo, integrados al Pueblo de Dios y hechos partícipes a su modo de la función sacerdotal, profética y real; su misión en el mundo es forma de coraje cotidiano."
 ---
 
 # Laicado
 
 > Área: Eclesiología / Teología del laicado
-> Última actualización: 2026-11-02
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -37,6 +37,12 @@ En el *Spotlight* sobre el Congreso Eucarístico Nacional 2024 (09_spotlight_bar
 ### Según *Priests—What Lies Ahead?* (PWL)
 
 Chaput reivindica la corresponsabilidad de todos los fieles por el bautismo: el clericalismo no es solo un vicio de los sacerdotes, pues muchos laicos lo fomentan al hacerlos responsables de todo. Los laicos son corresponsables de la predicación, de la fe, de los divorciados, viudos, ancianos y pobres; la vocación laical no es secundaria. Pell advierte que los «nuevos modelos de ministerio compartido» pueden clericalizar a los laicos y secularizar al sacerdote si se fundan en un modelo liberal igualitario en vez de en una colegialidad genuina. El sacerdote no puede hacerlo todo: necesita laicos activos y voluntarios, y sin comunidad acabaría administrando sacramentos a una Iglesia moribunda.
+
+### Según *Venite ad me* (VAM)
+
+La santidad es «el rostro más bello de la Iglesia» y la vocación ordinaria de todo cristiano, también de los laicos en sus ocupaciones diarias: consagrados, casados, trabajadores, padres, abuelos, autoridades (VAM, 95). El capítulo de testimonios recoge laicos que han alcanzado la santidad o que dan testimonio de la fe en la vida cotidiana (VAM, 124-137).
+
+El documento recuerda a laicos evangelizadores como san Carlos Acutis, santa María Antonia de Paz y Figueroa (Mama Antula), san Sebastián, san Pablo Chông Hasang y san Pedro to Rot, y pide promover momentos de oración e intercesión que apoyen la transmisión de la luz de la fe (VAM, 143).
 
 ## Distinciones importantes
 

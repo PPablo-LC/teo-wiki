@@ -90,6 +90,10 @@ La soledad moderna de WALK ya está recogida en este artículo a través de FTH:
 
 El desenlace revela la raíz. El ermitaño, que sabe con san Agustín que hemos sido hechos para Dios y que el corazón está inquieto hasta descansar en Él, acaba «loving God in perfect peace»; el *beatnik*, que busca amor y encuentra goce, pasa de pareja en pareja «adding zero to zero» y termina «hating self in an agony of unanswered questions». La diferencia está en la dirección del amor, que Sheen formula así: «Love concentrates on the object, sex concentrates on the subject». La conclusión sirve para el tema de la soledad y para la vida en el mundo: «it is the world that has to be saved — not by flight from its paganism nor its affluence, but by supra-worldliness in the world».
 
+### Según *La Sabiduría de Fulton Sheen* (SABID)
+
+La traducción española de WISDOM ofrece la formulación castellana de la soledad fecunda: «La soledad puede ser muy gratificante y estar llena de bendiciones porque en el silencio del ser interior se encuentra a Dios» (SABID, 9 de abril).
+
 ## Distinciones importantes
 
 - Soledad eremítica (búsqueda de Dios) vs. soledad de abandono (sufrimiento)

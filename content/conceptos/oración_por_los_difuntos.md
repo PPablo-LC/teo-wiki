@@ -3,12 +3,12 @@ type: Concepto Teológico
 title: Oración por los difuntos
 description: "Práctica de la Iglesia que, fundada en la Escritura y en la comunión de los santos, encomienda a Dios a los difuntos, sobre todo a los que se purifican en el Purgatorio."
 tags: ["escatología", "liturgia", "oración"]
-timestamp: 2026-12-05
+timestamp: 2026-12-18
 ---
 # Oración por los difuntos
 
 > Área: Escatología / Liturgia
-> Última actualización: 2026-12-05
+> Última actualización: 2026-12-18
 
 ## Definición
 
@@ -41,6 +41,10 @@ La cuestión 71 del Suplemento trata ex professo los sufragios por los difuntos.
 ### Según Royo Marín (TPCr)
 
 Royo Marín enseña que la santa misa aprovecha también a las almas del Purgatorio, pues en ella se remite parte al menos de la pena temporal que había que pagar por los pecados en este mundo o en el otro; el grado y la medida de esta remisión dependen de las disposiciones (TPCr, Tercera Parte, Libro II, Cap. I). La aplicación de los sufragios a las almas del Purgatorio es una práctica fundada en la Tradición y aprobada por la Iglesia, y su eficacia depende de la disposición de quien los ofrece y de la aceptación divina.
+
+### Según *This Is the Mass* (MASS)
+
+Daniel-Rops recuerda que «Prayer for the dead is of great antiquity» (MASS, cap. XXII): la conocía la sinagoga y, según san Juan Crisóstomo, pasó de los Apóstoles a la Iglesia. El Memento de los difuntos se sitúa en el Canon, cerca de la consagración, porque se debe rezar por los que tienen mayor necesidad cuando la oración es más eficaz (ibíd.). La oración del fiel pide por los que ama, por los olvidados y por todos los difuntos que esperan purificación.
 
 ## Distinciones importantes
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Conciencia
 tags: ["moral"]
 
-timestamp: 2026-10-02
+timestamp: 2026-12-19
 description: "La conciencia es el juicio de la razón práctica por el que la persona humana reconoce la cualidad moral de un acto concreto."
 ---
 # Conciencia
 
 > Área: Moral
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-19
 
 ## Definición
 
@@ -88,6 +88,18 @@ Desarrolla la **ley inscrita**: hay en el pecho de todo hombre «a silent court 
 Ese es el punto que retoma en el capítulo del destino humano: la psicología que universaliza el método patológico acaba diciendo que el hombre no puede ser culpable porque no es responsable (39_man_the_captain_of_his_destiny). Sheen no impugna la psiquiatría ni el psicoanálisis —los tiene por válidos y a veces necesarios—, sino su conversión en filosofía para hombres normales (39). Su diagnóstico: al negar la culpa, el hombre la **proyecta** fuera —culpando a otro— o debajo —en el sótano de la mente—; si muchos lo hacen, se forma la «Great Shadow», y cuando la sombra crece se pide un jefe para la sombra: así nacen los Estados esclavos (39). Cita a Jung: «A psychoneurosis must be understood as a suffering of a human being who had not discovered what life means» (39), y concluye que lo primario no son los impulsos inconscientes sino los pensamientos, elecciones y decisiones: «man is what he makes himself» (39).
 
 (LIWL, 11_conscience 39_man_the_captain_of_his_destiny)
+
+### Según *The Wisdom of Fulton Sheen* (WISDOM)
+
+Sheen insiste en que la conciencia no basta sin una norma recibida: «We are all born with the power of speech, but we need grammar. Conscience, too, needs Revelation.» (WISDOM, 22 de agosto). Por eso la conciencia necesita formación y no es un criterio último autónomo. La compilación subraya además su efecto sobre la mirada: una conciencia feliz da un buen mirar a la vida y una infeliz vuelve infeliz por dentro y molesta por fuera (WISDOM, 12 de junio); cuando la conciencia molesta, se intenta compensar corrigiendo a otros (WISDOM, 13 de junio).
+
+La culpa no se supera negándola: el que se cree bueno por sus méritos o malo por herencia no llega a Dios (WISDOM, 20-21 de diciembre), y la negación de la culpa personal multiplica la crítica y la proyección sobre otros (WISDOM, 16 de septiembre).
+
+### Según *Dios en busca del hombre* (DBH)
+
+Sheen presenta la conciencia como ley, testigo y juez: una voz que dice «harás esto y no harás aquello», que recuerda lo hecho y lo juzga con alegría o tristeza de padre (DBH, cap. 11). La ley no viene de la sociedad ni del propio yo, porque «a veces la conciencia me alaba, cuando la sociedad me condena; y a veces la conciencia me condena, cuando la sociedad me alaba»; detrás de ella hay una Persona (cap. 11).
+
+La ilustra con Macbeth y Lady Macbeth: el escepticismo y la incredulidad nacen muchas veces de una rebelión contra la conciencia, y la culpa siempre sale a la luz (cap. 11). En el cuadro de Holman Hunt, Cristo llama a una puerta sin pestillo exterior, porque «nos llama a través de una puerta que solo se abre desde adentro» (cap. 11).
 
 ## Relaciones doctrinales
 

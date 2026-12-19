@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Inculturación
 tags: ["eclesiología", "misiología"]
 
-timestamp: 2026-06-10
+timestamp: 2026-12-17
 description: "La inculturación es el proceso por el cual el Evangelio se encarna en una cultura determinada y las culturas son llamadas a transformarse según el Evangelio."
 ---
 
 # Inculturación
 
 > Área: Eclesiología / Misiología
-> Última actualización: 2026-06-10
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -53,6 +53,12 @@ La inculturación litúrgica debe tomar su debido tiempo, de modo que las formas
 ### Según León XIV (L_XIV-ClerRom)
 
 En su respuesta a la pregunta sobre la «progresiva marginación de lo religioso» en la cultura posmoderna, León XIV aborda la inculturación desde una perspectiva concreta y pastoral. El desafío es «cómo podemos hacer incisivos en esta cultura posmoderna sin volver a esquemas del pasado que resultarían un poco anacrónicos». El Papa responde que la primera condición para la inculturación es el conocimiento profundo de la comunidad a la que se sirve: «si quieres amar a alguien, primero tienes que conocerlo. Si quiere amar y servir a una comunidad, es muy importante conocerla». Advierte contra la tentación de trasplantar soluciones de un contexto a otro sin mediación: «si me cambian de una parroquia a otra, pensar: "Esto funcionó allí, sigamos haciendo lo mismo"». La inculturación requiere, además, una vida de oración auténtica que permita al sacerdote ofrecer «su fe, su experiencia de haber conocido y amado a Jesucristo y su Evangelio» desde dentro de la cultura concreta [L_XIV-ClerRom, 19.02.2026].
+
+### Según *Venite ad me* (VAM)
+
+La transmisión de la fe es inseparable de su inculturación. Juan Pablo II, en *Slavorum apostoli* 21, la define como «la encarnación del evangelio en las culturas autóctonas» y, a la vez, la introducción de estas en la vida de la Iglesia (VAM, 104). *Redemptoris missio* 52 la describe como un camino lento que acompaña toda la vida misionera; *Evangelii gaudium* 122 añade que, cuando el Evangelio se ha inculturado en un pueblo, su transmisión cultural transmite también la fe de maneras siempre nuevas (VAM, 104).
+
+No se evangeliza un «lugar», sino siempre a personas, que no deben aislarse de su contexto (VAM, 105). La presencia de subculturas —jóvenes de periferias urbanas, migrantes, trabajadores temporeros, habitantes de pueblos pequeños— exige un esfuerzo especial de inculturación (VAM, 106). Una fe que no se convierte en cultura es una fe que no se ha acogido plenamente (VAM, 102).
 
 ## Distinciones importantes
 

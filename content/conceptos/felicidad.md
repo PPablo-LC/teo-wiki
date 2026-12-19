@@ -6,11 +6,11 @@ tags:
   - teología_moral
   - antropología_cristiana
   - escatología
-timestamp: 2026-11-25
+timestamp: 2026-12-19
 ---
 
 > Área: Teología moral / Antropología cristiana / Escatología
-> Última actualización: 2026-11-25
+> Última actualización: 2026-12-19
 
 # Felicidad
 
@@ -87,6 +87,12 @@ Dos consecuencias pastorales. La primera, que reconocer el fin propio **alivia l
 La imagen con que cierra el capítulo 1 —el corazón humano al que parece faltarle una pieza del costado, que Dios se habría guardado en el cielo— explica por qué ningún amor terreno sacia: no se puede amar nada «with your whole heart because you have not a whole heart with which to love»; para ser realmente pacífico hay que volver a Dios «to recover the piece He has been keeping for your from all eternity». Finalmente, la felicidad tiene una medida de entrega: «if you give Him only half your heart, He can make you only 50% happy» [FTH, 17_16_the_will_the_secret_of_sanctity.md].
 
 En la introducción, Beattie añade la paradoja que Sheen toma de san Juan Neumann: la felicidad se encuentra dejando de buscarla, porque «you gain control by submission» [FTH, 01_introduction.md].
+
+### Según *Dios en busca del hombre* (DBH)
+
+Fulton J. Sheen sostiene que «El propósito normal último del hombre es ser feliz» (DBH, cap. 6), y que la felicidad verdadera busca la verdad completa y un amor duradero; por eso el hombre normal, al buscar la felicidad, busca a Dios (cap. 6).
+
+La felicidad no es placer inmediato ni posesión: «Todo amor en esta tierra es solo una chispa que surge de la gran llama de amor que es Dios» (cap. 3). El hombre es feliz cuando ama y sirve, porque la vida sin propósito se vuelve absurda (caps. 3 y 10).
 
 ## Distinciones importantes
 

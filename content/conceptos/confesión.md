@@ -2,13 +2,13 @@
 type: Concepto Teológico
 title: "Confesión"
 tags: ["sacramental", "penitencia"]
-timestamp: 2026-11-02
+timestamp: 2026-12-17
 description: "Acusación de los propios pecados al confesor como parte esencial del sacramento de la penitencia, por la que el fiel obtiene la absolución."
 ---
 # Confesión
 
 > Área: Sacramental / Penitencia
-> Última actualización: 2026-11-02
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -111,6 +111,10 @@ Su ejemplo literario es el epílogo «Fire Watch» de *The Sign of Jonas*, de Th
 Sheen presenta la confesión como el primer curso de una «universidad para desaprender» el mal, y la compara con la creación: al crear, Dios hizo algo de la nada; al perdonar, puso algo en la nada, que son los pecados. De ahí la fórmula que resume su valor: es «an act as great as creation» (YOU, cap. 12).
 
 El fruto que destaca no es jurídico sino sapiencial: quien sale del confesionario no recibe un título, pero «you will feel like a lamb, for Christ will be your Shepherd». La absolución devuelve al hombre como salido de las manos de Dios, sin la falsa sabiduría acumulada, para que pueda llenar su vida con la sabiduría del amor. En el mismo capítulo contrapone este «desaprender» a la pretensión moderna de conocer el mal por experiencia: solo quien se libra de él entiende su horror, porque «you never know the horror of sin until you get out of sin» (YOU, cap. 12).
+
+### Según *Simple Truths* (STLT)
+
+Sheen responde a la objeción de por qué hace falta un confesor entre Dios y el alma: «Why should a confessor stand between my God and me? For the same reason that the human nature of Christ stands between His divinity and me.» (Parte I). La mediación sacramental se apoya, así, en la mediación de la humanidad de Cristo.
 
 ## Distinciones importantes
 

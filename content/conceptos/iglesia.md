@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Iglesia
 tags: ["eclesiología"]
 
-timestamp: 2026-11-04
+timestamp: 2026-12-17
 description: "La Iglesia es el Pueblo de Dios, el Cuerpo Místico de Cristo y el Templo del Espíritu Santo, instituida por Jesucristo como sacramento universal de salvación."
 ---
 
 # Iglesia
 
 > Área: Eclesiología
-> Última actualización: 2026-11-04
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -175,6 +175,12 @@ Sheen defiende la naturaleza **social** de la religión contra la objeción indi
 Su aportación más característica es la **genealogía bíblica del cuerpo eclesial**. Dios trató siempre con corporaciones presididas por una cabeza designada por Él —Noé, Abraham, Isaac, Jacob, Moisés—, y cambió el nombre de la cabeza cuando quiso dar un privilegio nuevo. La palabra clave del Antiguo Testamento era *kahal*, traducida al griego como *ecclesia*, «that which is called out», porque sus miembros fueron llamados fuera de las naciones. Al venir Cristo, cambia el nombre de Simón: en su lengua «Pedro» y «Roca» son la misma palabra, y sobre esa confesión de Cesarea de Filipo edifica su *ecclesia* (Mt 16,18), a la que promete enseñanza sin error, gobierno y perdón de los pecados (YOU, cap. 6).
 
 De ahí la **prioridad de la Iglesia sobre el individuo y sobre el libro**: nadie espera a los veintiún años para decidir ser americano, porque se nace en la sociedad política; así se nace en la sociedad de Cristo. Y el dato histórico que Sheen subraya: la Iglesia se había extendido por todo el Imperio romano antes de que se escribiera un solo libro del Nuevo Testamento, de modo que fue el libro el que salió de la *ecclesia* y no al revés (YOU, cap. 6). La sucesión petrina se lee en clave concreta: Pedro vive «in 252 distinct personages», y el nombre de la Roca en 1945 es Pío XII.
+
+### Según *Venite ad me* (VAM)
+
+La Iglesia es el sujeto histórico y vivo en el que el Evangelio se escucha, se custodia, se celebra y se actualiza bajo la acción del Espíritu Santo (VAM, 29). La fe no se transmite en primer lugar como un conjunto de contenidos doctrinales, sino como una forma de vida eclesial; el sujeto principal de la transmisión es la Iglesia en su totalidad, que comunica y da testimonio mediante la predicación, la liturgia, la caridad y la comunión (VAM, 29). La Iglesia es una Madre que enseña a hablar el lenguaje de la fe (VAM, 29).
+
+La comunión eclesial es el lugar privilegiado en el que Cristo sigue dejándose encontrar a través de hombres y mujeres transformados por su vida (VAM, 22). La Iglesia está llamada a ser cada vez más sinodal y misionera (VAM, 101).
 
 ## Relaciones doctrinales
 

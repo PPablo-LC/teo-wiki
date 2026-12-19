@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Evangelización
 tags: ["doctrina_social", "eclesiología"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-17
 description: "La evangelización es la misión de la Iglesia de anunciar el Evangelio en todas las dimensiones de la vida, incluido el deporte como vía de belleza y testimonio."
 ---
 
 # Evangelización
 
 > Área: Doctrina Social / Eclesiología
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -196,6 +196,12 @@ El modelo es Pablo en el Areópago (Hch 17,23), que no empieza por la noticia si
 Barron nombra su estilo con la expresión del cardenal Dolan, **«ortodoxia afirmativa»**: subrayar lo que la Iglesia afirma más que lo que niega. No es irenismo —el libro critica sin ambigüedad el catolicismo reducido a justicia social, la espiritualidad sin Dios personal y el Jesús no amenazante de Sullivan—, sino una cuestión de orden de exposición: empezar por la belleza y la integridad del hecho cristiano, y no por el «no». El prólogo añade el fundamento patrístico: Justino y Clemente de Alejandría, para quien la fuerza de la verdad no se oculta, y *Lumen Gentium* 16, que llama a lo bueno y verdadero de las religiones «preparación para el Evangelio».
 
 Su aplicación a los medios es concreta: el «Areópago moderno» es YouTube —diez millones de visitas en 2014—, con un formato breve de ocho a diez minutos, sin renunciar al cuello clerical y sin aceptar que la seriedad intelectual exija ausentarse del foro público. Newman, Chesterton, Knox, Lewis y Sheen escribieron en la prensa generalista; el medio cambia, la exigencia no. Y la medida del éxito no es el aplauso: es que la gente vuelva a la Misa.
+
+### Según *Venite ad me* (VAM)
+
+En el cambio de época, la evangelización debe enfrentarse a condiciones y dinámicas cambiadas en la transmisión de la fe de generación en generación (VAM, 4). El documento propone recentrar la transmisión en el *kerygma*, suscitar una experiencia de fe y renovar el lenguaje y la formación cristiana (VAM, 66-86).
+
+La evangelización de la cultura y la inculturación de la fe son inseparables de la transmisión (VAM, 102-107). La fuerza más auténtica de la misión evangelizadora es la atracción, no el proselitismo (VAM, 30). El testimonio de los creyentes —santidad, cercanía y opción por los pobres— hace creíble el anuncio (VAM, 95-97).
 
 ## Relaciones doctrinales
 

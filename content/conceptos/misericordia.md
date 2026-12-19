@@ -277,6 +277,10 @@ Frente a la lectura afectiva del padre de Rembrandt en la sección SUFL, aquí s
 
 (WIW-U, cap. 10)
 
+### Según *La Sabiduría de Fulton Sheen* (SABID)
+
+La traducción española de WISDOM define al misericordioso como quien siente «la tristeza y la miseria de otro como si fuera la suya propia» (SABID, 6 de marzo), y despliega la misericordia divina en el «rosario del perdón divino»: «¡Oveja perdida, hijos pródigos, Magdalenas quebrantadas, Pedro penitente, ladrones perdonados!» (SABID, 19 de mayo).
+
 ## Distinciones importantes
 
 - **Misericordia** ≠ **justicia**: la misericordia no se opone a la justicia, sino que la perfecciona y la trasciende.

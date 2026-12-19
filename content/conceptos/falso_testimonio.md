@@ -18,7 +18,7 @@ El falso testimonio es la afirmación contraria a la verdad hecha públicamente,
 
 El octavo mandamiento —«No darás testimonio falso contra tu prójimo» (Ex 20,16; Dt 5,20)— prohíbe falsear la verdad en las relaciones con el prójimo. Este precepto deriva de la vocación del pueblo santo a ser testigo de su Dios, «que es y que quiere la verdad»; las ofensas a la verdad son infidelidades básicas frente a Dios y socavan las bases de la Alianza (CEC §2464). El falso testimonio es una de las ofensas a la verdad más graves, porque se comete públicamente y pervierte el juicio mediante el cual la comunidad debe hacer justicia.
 
-El Catecismo sitúa el falso testimonio junto al perjurio y a las demás ofensas contra la verdad: el [[juicio_temerario]], la [[maledicencia]] y la [[calumnia]] (CEC §2477). La [[mentira]], aunque es una ofensa directa contra la verdad, se distingue del falso testimonio por su carácter público y judicial (CEC §2482-2483). El falso testimonio lesiona la justicia y la caridad, y obliga a reparar el daño causado en la medida de lo posible (CEC §2487).
+El Catecismo sitúa el falso testimonio junto al perjurio y a las demás ofensas contra la verdad: el [[juicio_temerario]], la [[detracción|maledicencia]] y la [[calumnia]] (CEC §2477). La [[mentira]], aunque es una ofensa directa contra la verdad, se distingue del falso testimonio por su carácter público y judicial (CEC §2482-2483). El falso testimonio lesiona la justicia y la caridad, y obliga a reparar el daño causado en la medida de lo posible (CEC §2487).
 
 ## Perspectivas por fuente
 
@@ -52,7 +52,7 @@ El Catecismo sitúa el falso testimonio junto al perjurio y a las demás ofensas
 
 ## Relaciones doctrinales
 
-El falso testimonio se opone a la [[veracidad]] y a la [[justicia]]; pertenece al [[octavo_mandamiento]] y se relaciona con la [[mentira]], la [[calumnia]], la [[detracción]], el [[juicio_temerario]], la [[maledicencia]], el [[juramento]] y el [[perjurio]]. Obliga a la reparación del daño causado.
+El falso testimonio se opone a la [[veracidad]] y a la [[justicia]]; pertenece al [[octavo_mandamiento]] y se relaciona con la [[mentira]], la [[calumnia]], la [[detracción]], el [[juicio_temerario]], la [[detracción|maledicencia]], el [[juramento]] y el [[perjurio]]. Obliga a la reparación del daño causado.
 
 ## Ver también
 

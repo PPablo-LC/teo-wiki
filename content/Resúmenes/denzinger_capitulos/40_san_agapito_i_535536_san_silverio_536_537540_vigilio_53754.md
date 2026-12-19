@@ -17,7 +17,7 @@ tags: ["resumen", "denzinger capitulos"]
 - [[resurrección]] — los cuerpos resucitarán rectos, no en forma esférica
 - [[apocatástasis]] — condena de la reintegración universal de demonios e impíos
 - [[poder_de_dios]] — el poder de Dios es ilimitado
-- [[herejía_origenista]] — condena de los errores de Orígenes
+- [[origenismo|herejía origenista]] — condena de los errores de Orígenes
 
 
 ## Contenido

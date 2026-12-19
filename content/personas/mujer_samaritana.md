@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: "La mujer samaritana"
+aliases: ["samaritana"]
 description: "Figura del evangelio de Juan (Jn 4), prototipo del encuentro con Cristo: su sed insatisfecha y el «Dammi quest'acqua» ilustran la fe como respuesta a las exigencias profundas del corazón."
 tags:
   - figuras_bíblicas

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Bautismo
 tags: ["sacramental"]
 
-timestamp: 2026-12-13
+timestamp: 2026-12-17
 description: "El bautismo es el primer sacramento de la Nueva Ley, instituido por Nuestro Señor Jesucristo, que purifica al hombre del pecado original y de todos los pecados actuales."
 ---
 # Bautismo
 
 > Área: Sacramental
-> Última actualización: 2026-12-13
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -295,6 +295,12 @@ La objeción ordinaria —qué puede hacer un poco de agua— la responde con un
 El capítulo ordena los efectos: remite el pecado original y, en el adulto, los pecados personales; infunde las virtudes teologales y las cardinales; y cambia de linaje, porque «There are two humanities»: la de Adam y la de Cristo. Por eso bautizar no es inscribir en una secta: se bautiza en el Cuerpo de Cristo, que es uno, y por eso no se rebautiza a quien ya fue bautizado con la intención de hacer lo que hace la Iglesia.
 
 Distingue también el bautismo de deseo y el de sangre, y cuenta el caso de una mujer que se preparaba para recibirlo y murió la misma noche: tenía el deseo, no el rito. Sobre los niños que mueren sin bautismo niega que se condenen y afirma que alcanzan la felicidad natural, en el estado que la tradición llama limbo. Cierra con la imagen de la fe como telescopio: «Faith is to reason much like a telescope is to the eye», y con el deseo de conservar limpia la vestidura blanca, pues, como decía Dante, el purgatorio es el lugar donde se lavan las vestiduras bautismales.
+
+### Según *Venite ad me* (VAM)
+
+Con la difusión del bautismo de los niños, comunidad y familia se sienten unidas en la responsabilidad de introducir a los pequeños en el encuentro con el Señor (VAM, 32). *Lumen fidei* 43 destaca la sinergia entre Iglesia y familia: a los padres corresponde llevar a los hijos a Dios para que sean regenerados como hijos de Dios por el bautismo (VAM, 33).
+
+La liturgia del encendido del cirio pascual se vincula con la celebración del Bautismo, puerta de la fe, en referencia a Cristo Luz (VAM, 33). En los testimonios, varios adultos piden el bautismo tras un proceso de conversión o redescubrimiento de la fe (VAM, 126-137).
 
 ## Distinciones importantes
 

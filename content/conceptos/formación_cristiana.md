@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Formación cristiana
 tags: ["moral_(educación)"]
 
-timestamp: 2026-06-20
+timestamp: 2026-12-17
 description: "Proceso integral de educación en la fe que abarca la enseñanza doctrinal, la formación moral, la iniciación en la vida espiritual y la capacitación para el testimonio cristiano."
 ---
 # Formación cristiana
 
 > Área: Moral (Educación)
-> Última actualización: 2026-06-20
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -46,6 +46,12 @@ La Veritatis Splendor (§64) enseña que la formación de la conciencia es una t
 ### Según Mons. Tihámer Tóth (JvC-Rel)
 
 Tóth distingue tres errores en la **formación cristiana**: intelectualismo (solo razón), voluntarismo (solo voluntad) y sentimentalismo (solo sentimientos). La formación integral requiere atender mente, voluntad y sentimientos. El educador debe entusiasmarse con su tarea, como [[san_juan_crisóstomo]]: «Moldear las almas es más excelente que dibujar figuras». La autoeducación es el camino para esculpir en el alma la imagen que Dios concibió [JvC-Rel, Archivos 02, 07].
+
+### Según *Venite ad me* (VAM)
+
+Toda formación cristiana es ante todo profundización del *kerygma*, que nunca deja de iluminar la tarea catequística y permite comprender el sentido de cualquier tema que se desarrolle (*Evangelii gaudium* 165; VAM, 83). La centralidad del *kerygma* exige un anuncio que exprese el amor salvífico de Dios previo a la obligación moral, no imponga la verdad, apele a la libertad y tenga notas de alegría, estímulo y vitalidad (VAM, 83).
+
+La jerarquía de las verdades (*Unitatis redintegratio* 11) ayuda a no dispersarse en tantos ámbitos de la doctrina y a centrarse en el amor de Dios, llama capaz de devolver vida, alegría, esperanza y confianza (VAM, 84). El anuncio debe adoptar un estilo, lenguaje y tono capaces de llegar a las personas donde se encuentran, como las parábolas de Jesús (VAM, 86).
 
 ## Distinciones importantes
 

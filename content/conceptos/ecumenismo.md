@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Ecumenismo
 tags: ["eclesiología"]
 
-timestamp: 2026-08-30
+timestamp: 2026-12-17
 description: "El ecumenismo es el movimiento impulsado por el Espíritu Santo que busca la restauración de la unidad visible entre todos los cristianos, según la voluntad de Cristo."
 ---
 # Ecumenismo
 
 > Área: Eclesiología
-> Última actualización: 2026-08-30
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -84,6 +84,12 @@ Juan Pablo II expresa el esfuerzo por la reunificación según la oración de Cr
 **Transubstanciación como «marcador de identidad» y promesa ecuménica.** En quinientos años la transubstanciación se convirtió en insignia tribal que los católicos afirman y los protestantes niegan «sin poder explicarla»; por eso los diálogos oficiales la eluden, aunque aceptan que la Iglesia siempre sostuvo la presencia real. Salkeld propone que, entendida en su contexto tomista originario —presencia sacramental «más real que lo meramente físico»—, la transubstanciación describe exactamente la división actual y podría ser una promesa ecuménica más que un lastre: «es ampliamente aceptado que la transubstanciación rechazada en la época de la Reforma no era la transubstanciación de Santo Tomás». Una visión meramente simbólica de la Eucaristía es, en palabras de George Hunsinger (protestante), «pelagianismo litúrgico».
 
 **Ecumenismo de la adoración y de la belleza.** Fr. Josh Johnson narra el ecumenismo contemplativo de las Misioneras de la Caridad: voluntarios no católicos (un seminarista luterano) adoran ante el Santísimo y son transformados — el seminarista acaba confesando la fe católica en la presencia real. Zimmerer, por su parte, vincula el conocimiento de los hermanos separados con la comunión eclesial y la comunicación del amor cristiano sin ocultar las diferencias doctrinales.
+
+### Según *Venite ad me* (VAM)
+
+El compromiso ecuménico es una dimensión intrínseca de la misión evangelizadora y, por tanto, de la transmisión de la fe. *Unitatis redintegratio* 1 afirma que la división entre los cristianos contradice la voluntad de Cristo, es escándalo para el mundo y perjudica la predicación del Evangelio (VAM, 122). El diálogo ecuménico no es alternativa al anuncio, sino una modalidad propia: la búsqueda común de la verdad, la escucha recíproca y el testimonio de la caridad hacen más creíble la proclamación del *kerygma* (VAM, 122).
+
+Juan Pablo II, en *Redemptoris missio* 50, ve en los esfuerzos por la unidad un signo de la obra de reconciliación de Dios. Francisco invita a aprender unos de otros lo que el Espíritu ha sembrado (*Evangelii gaudium* 246) y a caminar hacia expresiones comunes de anuncio, servicio y testimonio (VAM, 122). También de otras Iglesias cristianas y comunidades eclesiales es posible aprender para la transmisión de la fe (VAM, 123).
 
 ## Distinciones importantes
 

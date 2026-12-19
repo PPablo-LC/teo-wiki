@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Sufrimiento
 tags: ["dogmática", "moral"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-17
 description: "El sufrimiento es la experiencia del mal en cuerpo y espíritu; en la cruz se revela valor redentor, testimoniado en el deporte como gracia a través del dolor."
 ---
 # Sufrimiento
 
 > Área: Dogmática / Moral
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -130,6 +130,12 @@ El capítulo repasa tres respuestas insuficientes. El estoicismo «grit one’s 
 La conclusión es ascética y no estoica: «perfection is attained through work, sacrifice and self denial», a veces impuestos por otros, y entonces hay que llevar la cruz «in love of Him Who died for us». La madre que da medicina amarga al hijo, la vigilia junto al enfermo y la fórmula de Dante «In Thy Will, O Lord, is our peace» muestran que la aceptación no es indiferencia. El lema que Sheen atribuye a Franz Werfel resume el paso de la venganza a la expiación: «Not revenge, but expiation; not punishment, but penance». Sobre el amor que disminuye el dolor, véase la sección LIWL, que recoge la misma intuición con otras palabras.
 
 (WIW-U, cap. 14)
+
+### Según *Simple Truths* (STLT)
+
+Sheen no promete la ausencia de dolor, sino su sentido: «Pain in itself is not unbearable; it is the failure to understand its meaning that is unbearable.» (Parte II). Las lágrimas tienen valor si se ve un propósito en ellas, y a menudo se ve a Dios a través de las lágrimas (Parte II). La aflicción puede ser ocasión de generosidad y de fuerzas nuevas, como la planta a la que se cubre con una maceta para que gane fuerza (Parte I).
+
+En la vida espiritual, la sequedad no siempre es señal de esterilidad: «Dryness in the spiritual life and in marriage are actually graces.» (Parte IV). Hay una sequedad que pudre, la del amor sin Dios, y otra que madura a través del fuego del sacrificio (Parte IV). Y Dios puede sacar bien del mal porque los efectos de nuestros actos quedan fuera de nuestro control, en sus manos (Parte II).
 
 ## Distinciones importantes
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Silencio
 tags: ["ascética", "moral", "mística"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-17
 description: "El silencio, en la vida espiritual, es la abstención voluntaria de hablar o la suspensión del ruido exterior e interior para disponer el alma a la escucha de Dios y el cultivo de la presencia divina."
 ---
 # Silencio
 
 > Área: Ascética / Moral / Mística
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -160,6 +160,16 @@ El ejemplo es Carlos de Foucauld, soldado disipado llevado al umbral de la santi
 El capítulo 27 de WIW es la pieza que FTH reproduce; su material propio es político y social. Sheen advierte que el mundo corre el riesgo de ser «a turnstile that is in everybody’s way but stops nobody»: se mira todo y no se ve nada. Con Frankfurter describe el efecto de la locuacidad en el gobierno: «everything is done under blare and noise, the deliberative process is impaired and government becomes too susceptible to quick thinking». Y saca la consecuencia institucional: «the Constitution of the United States was written behind closed doors» (WIW, cap. 27).
 
 La segunda aportación es el **reparto de tareas entre Oriente y Occidente**: «Action is the great need of the Eastern World; silence the need of the Western». El silencio no se opone a la acción, la prepara: «He who holds his tongue for a day will speak much more wisely tomorrow». También la amistad se rige por esa ley: «Friends are made by words; love is preserved in silence. The best friends are those who know how to keep the same silences», y con Maeterlinck concluye: «Speech is of time; Silence of Eternity» (WIW, cap. 27).
+
+### Según *Simple Truths* (STLT)
+
+«Silence is a home-coming and a return to center.» (Parte IV). No es solo ausencia de palabras; permite descubrir el sentido sagrado tras los acontecimientos y examinar las propias metas (Parte IV). Sheen recomienda «Silence for at least a quarter of an hour a day» para que el alma aprenda a ser pensativa y no solo a «pensar» (Parte IV).
+
+En la vida de oración, el silencio es escucha: «God walks into your soul with silent step. God comes to you more than you go to Him.» (Parte I). Y en la vida pública, la voz de Dios se oye en la quietud: «Be still and know that I am God.» (Parte II). Contemplación y apostolado se unen en la fórmula de Tomás de Aquino que Sheen cita: «Contemplata aliis tradere—We deliver to others those things upon which we have meditated.» (Parte III).
+
+### Según *La Sabiduría de Fulton Sheen* (SABID)
+
+La traducción española de WISDOM recoge el silencio como meta de la oración: «La oración comienza hablando con Dios, pero termina escuchándolo. Ante la Verdad Absoluta, el silencio es el lenguaje del alma» (SABID, 2 de mayo).
 
 ## Relaciones doctrinales
 

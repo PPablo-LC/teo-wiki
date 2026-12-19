@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Orgullo
 tags: ["moral", "ascética"]
 
-timestamp: 2026-12-14
+timestamp: 2026-12-17
 description: "El orgullo es el apetito desordenado de la propia excelencia, por el cual el hombre se atribuye a sí mismo lo que es de Dios, o se considera superior a lo que realmente es."
 ---
 # Orgullo
 
 > Área: Moral / Ascética
-> Última actualización: 2026-12-14
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -50,6 +50,10 @@ Su aportación más polémica es de orden psicológico-pastoral: nada ha contrib
 WIW (cap. 19) añade al retrato de FTH una distinción histórica: el orgullo intelectual cambia de forma según la época. En tiempos que premiaban el saber, el orgulloso fingía una ciencia que no tenía; hoy, cuando el saber no da fama, «the commoner form of intellectual pride is negative» (WIW, cap. 19). El cínico no se exalta: rebaja al otros, y así logra lo mismo. «The proud man does not exalt himself; he tears the others down and thus accomplishes the same goal in the end—that of finding himself raised high above his fellows», y el ignorante que se jacta de su ignorancia «tries to establish himself as the superior of all those who know more than he» (WIW, cap. 19).
 
 Las dos imágenes finales del capítulo describen el daño: el orgullo es «a watchdog of the mind, which keeps out wisdom and the joy of life», y puede reducir «the whole vast universe to the compass of a single ego, self-contained, unwilling to expand» (WIW, cap. 19). No es solo un vicio moral: es una pérdida de mundo.
+
+### Según *The Wisdom of Fulton Sheen* (WISDOM)
+
+La compilación añade dos formulaciones breves sobre el orgullo. De un lado, su raíz intelectual: «Pride is the child of ignorance, humility the offspring of knowledge.» (WISDOM, 5 de junio); el soberbio se juzga por comparación con otros, mientras el humilde se mide con un estándar exterior, Dios y su ley moral (WISDOM, 6 de junio). De otro, su secreta debilidad: «Pride is an admission of weakness; it secretly fears all competition and dreads all rivals.» (WISDOM, 4 de noviembre). Y frente a la apariencia de suficiencia, la compilación recuerda que el que se hace dios necesita esconderse (WISDOM, 29 de septiembre).
 
 ## Distinciones importantes
 

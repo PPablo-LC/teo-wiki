@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Diálogo interreligioso
 tags: ["eclesiología"]
 
-timestamp: 2026-05-26
+timestamp: 2026-12-17
 description: "Conjunto de relaciones y actividades positivas de la Iglesia Católica con los adeptos de otras religiones, caracterizadas por el diálogo, la colaboración."
 ---
 # Diálogo interreligioso
 
 > Área: Eclesiología
-> Última actualización: 2026-05-26
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -30,6 +30,12 @@ El Concilio afirma que «no podemos invocar a Dios, Padre de todos, si nos negam
 ### Según UDE (1994)
 
 Juan Pablo II recuerda *Nostra Aetate* como fundamento conciliar del diálogo interreligioso. Afirma el respeto por lo que hay de verdadero y santo en las otras religiones. Desarrolla la doctrina de las *semina Verbi* presentes en todas las religiones. Señala el obstáculo del contra-testimonio de las sociedades occidentales «cristianas» (pone el ejemplo de Gandhi). Plantea la posibilidad de la fe implícita en Cristo como vía salvífica. Menciona los encuentros de Asís (UDE, Cap. XIII).
+
+### Según *Venite ad me* (VAM)
+
+El documento reconoce que algunos miembros de otras religiones y movimientos religiosos se esfuerzan por dar testimonio de la fe en Dios en un contexto cultural que tiende a encerrarse en la inmanencia; también de sus experiencias positivas y esfuerzos creativos es posible aprender algo para la transmisión de la fe (VAM, 123).
+
+En Myanmar, país de mayoría budista, la cercanía de la Iglesia a los más pobres, incluso en el silencio de la escucha y sin distinción de pertenencia religiosa, suscita en quienes no comparten la fe cristiana el deseo de profundizar en los motivos de esa forma de afrontar el sufrimiento (VAM, 97).
 
 ## Relaciones doctrinales
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Prójimo
 tags: ["bíblica", "moral"]
 
-timestamp: 2026-06-02
+timestamp: 2026-12-19
 description: "Término que designa al otro con quien se establece un vínculo. El hebreo *rea'* expresa la idea de asociarse; no es el hermano natural sino «otro que yo» que puede llegar a ser un hermano."
 ---
 # Prójimo
 
 > Área: Bíblica, Moral
-> Última actualización: 2026-06-02
+> Última actualización: 2026-12-19
 
 ## Definición
 
@@ -32,6 +32,12 @@ En el NT, Jesús transforma definitivamente la noción. Consagra el mandamiento 
 Benedicto XVI aborda la noción de «prójimo» en el contexto de la parábola del buen samaritano (JdN_I, Cap. 2). La discusión exegética del doctor de la Ley revela que, en la interpretación rabínica, «prójimo» significaba primordialmente «connacional»; además, se excluían herejes, delatores, apóstatas y samaritanos (Jeremías, pp. 170s). La Escritura, no obstante, exhortaba a amar también al extranjero, recordando que Israel había vivido en Egipto como forastero.
 
 Jesús da la vuelta a la cuestión: no se trata de delimitar quién sea «prójimo» entre los demás, sino de convertirse uno mismo en prójimo. «Yo tengo que convertirme en prójimo, de forma que el otro cuente para mí tanto como "yo mismo"» (JdN_I). El samaritano, el forastero que no estaba obligado a ver en la víctima a su prójimo, es quien se conmueve y actúa. «El amor político del amigo se basa en la igualdad de las partes. La parábola del samaritano destaca la desigualdad radical: el *agapē* traspasa todo tipo de orden político» (Helmut Kuhn, cit. en JdN_I).
+
+### Según *Dios en busca del hombre* (DBH)
+
+Para Fulton J. Sheen, «La definición de un vecino es alguien que está en necesidad o, de lo contrario, tu enemigo» (DBH, cap. 3). Amar al prójimo no exige sentirlo simpático: el querer es instintivo, mientras el amor está en la voluntad y puede ser mandado. «Solo se nos dice que amemos al prójimo, no que nos caiga bien», y se le hace el bien aun cuando no se le quiera (cap. 3).
+
+Amar al prójimo como a sí mismo es amar lo bueno y odiar el pecado: la Iglesia acoge al pecador pero no el error (cap. 3). La salida del egoísmo y de la neurosis existencial es salir al encuentro del que necesita; así se descubre que «nuestro prójimo no es el infierno, como dice Sartre. Nuestro prójimo es parte de nosotros mismos y es una criatura de Dios, como lo somos nosotros» (cap. 10).
 
 ## Distinciones importantes
 

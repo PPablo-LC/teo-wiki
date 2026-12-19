@@ -3,13 +3,13 @@ type: Persona
 title: San Pablo
 tags: ["hagiografía"]
 
-timestamp: 2026-09-08
+timestamp: 2026-12-17
 description: "Apóstol de los gentiles; su metáfora de la carrera (2 Tim 4,7) inspira la espiritualidad del deporte y la perseverancia cristiana."
 ---
 # San Pablo
 
 > Área: Hagiografía
-> Última actualización: 2026-09-08
+> Última actualización: 2026-12-17
 
 ## Biografía
 
@@ -46,6 +46,10 @@ Iverson sostiene que la doctrina de la Resurrección constituye una convicción 
 ### Según Evangelization & Culture n.º 20 «Sport» (EAC-20)
 
 **La carrera como metáfora de la vida (23_soul.md):** En su carta a los Timios, San Pablo despliega la metáfora atlética de la carrera: «No he venido solamente a luchar contra las bestias… pero luchamos con espíritu y con corazón» (1 Tim 6,12) y la célebre conclusión de la lucha: «He luchado bien, he acabado la carrera, he guardado la fe» (2 Tim 4,7). Fr. Stephen Gadberry subraya que Pablo no usó una metáfora cualquiera: el atleta que corre una carrera —con reglas, competencia, entrenamiento disciplinado— es el arquetipo del cristiano que avanza hacia la meta celestial. La «carrera» implica (1) un **camino** (no un destino instantáneo), (2) **reglas** (la fe ordena la pasión), (3) **entrenamiento** (la disciplina espiritual), y (4) **un fin** (la vida eterna). El Papa Juan Pablo II profundizó esta metáfora en su homilía del Jubileo de los Deportistas (29-X-2000), afirmando que el deporte «puede enseñar mucho sobre la fe y la vida», y citando 2 Tim 4,7 como el himno de cierre del atleta espiritual.
+
+### Según *This Is Rome* (TIR)
+
+Pablo quiso ver Roma: «I must see Rome» (Introducción); llegó por la Vía Appia, a donde vinieron a su encuentro los hermanos (Hch 28,14-16), y en Roma, aun prisionero, escribió que sus cadenas habían servido para extender el Evangelio («I hasten to assure you that my circumstances have had only the effect of spreading the Gospel further»). Morton subraya que Pablo llegó como prisionero encadenado a un soldado, después de haber estado en la prisión Mamertina (Introducción; cap. I, «The Via Appia»). Murió decapitado por la espada de Nerón y fue sepultado en un viñedo de la vía Ostiense; su tumba queda bajo el altar mayor de San Pablo Extramuros (Introducción; cap. I). La tradición de Ad Catacumbas sitúa en la Vía Appia el lugar donde se ocultaron los cuerpos de Pedro y Pablo y donde los peregrinos dejaron escrito «Peter and Paul remember us» (cap. III, «Ad Catacumbas»).
 
 ## Ver también
 

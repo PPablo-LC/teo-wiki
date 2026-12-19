@@ -2,14 +2,14 @@
 type: Concepto Teológico
 title: Lectio Divina
 tags: ["espiritualidad", "teología_bíblica"]
-timestamp: 2026-06-30
+timestamp: 2026-12-17
 description: "Lectura orante de la Sagrada Escritura en cuatro momentos (lectio, meditatio, oratio, contemplatio) que conduce al encuentro personal con Dios a través de su Palabra, con raíces en la tradición monástica."
 ---
 
 # Lectio Divina
 
 > Área: Espiritualidad — Oración
-> Última actualización: 2026-06-30
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -40,6 +40,12 @@ La lectio en la RSB es anterior al término técnico *lectio divina*, pero const
 **El lector semanal (cap. 38):** El domingo entra el lector de toda la semana, que pide oración ante el oficio para librarse del espíritu de vanidad. No leen ni cantan por orden todos los hermanos, sino los que edifiquen a los oyentes. Quien pregunta sobre la lectura quebranta el silencio y sufre grave castigo. Después de Completas, ninguno tiene permiso para hablar nada a nadie (cap. 42).
 
 **En Cuaresma (cap. 48):** La lectura se intensifica: cada monje recibe un libro de la biblioteca para leerlo por orden e íntegro. Uno o dos ancianos recorren el monasterio durante las horas de lectura para velar que nadie se entrega al ocio o a la charlatanería.
+
+### Según *Venite ad me* (VAM)
+
+En los grupos de escucha, meditación, compartir y oración de la Palabra se pueden adoptar la antigua práctica de la *lectio divina* y las modernas metodologías narrativas (VAM, 88). Estos grupos, con momentos fijos, complementan la celebración de la Eucaristía dominical (VAM, 88).
+
+El documento insiste en la familiaridad con la Sagrada Escritura y con el Resucitado, citando *Aperuit illis* 8: sin ese trato constante el corazón queda frío y los ojos permanecen cerrados (VAM, 88).
 
 ## Relaciones doctrinales
 

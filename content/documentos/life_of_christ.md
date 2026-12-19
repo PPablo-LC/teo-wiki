@@ -137,7 +137,7 @@ Encarnación y unión hipostática (dos naturalezas en una Persona, «the taking
 - [[tentación]]
 - [[bautismo]]
 - [[nicodemo]]
-- [[samaritana]]
+- [[mujer_samaritana|samaritana]]
 
 ## Referencias
 

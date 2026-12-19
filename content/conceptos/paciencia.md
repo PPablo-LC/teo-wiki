@@ -105,6 +105,7 @@ El capítulo 24 de WIW es la pieza que FTH antologa; queda en ella un aspecto qu
 
 De ahí su función práctica: «Patience is the great remedy against becoming panicky», porque «the patient soul can use judgment and counsel when all others are agitated and disturbed». La paciencia no es pasividad, sino gobierno de sí que mantiene libre la razón en medio del desorden. Cierra con un proverbio oriental que resume su rendimiento lento: «With time and patience the mulberry leaf becomes satin» (WIW, cap. 24).
 
+
 ## Distinciones importantes
 
 - **Paciencia vs. longanimidad**: la longanimidad es esperar con ánimo firme un bien que tarda; la paciencia es soportar el mal presente

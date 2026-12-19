@@ -19,7 +19,7 @@ tags: ["resumen", "historia de la iglesia - p. antonio rivero l.c "]
 - [[compañía_de_jesús]] — orden fundada por san Ignacio, baluarte de la reforma católica
 - [[san_ignacio_de_loyola]] — fundador de la Compañía de Jesús
 - [[indulgencias]] — motivo de la chispa que provocó la protesta de Lutero
-- [[justificación_por_la_fe]] — doctrina protestante frente a la doctrina católica
+- [[justificación|justificación por la fe]] — doctrina protestante frente a la doctrina católica
 - [[virgen_de_guadalupe]] — apariciones a Juan Diego en el Tepeyac (1531)
 - [[juan_diego]] — primer santo indígena de América, canonizado en 2002
 - [[erasmo_de_rotterdam]] — príncipe de los humanistas

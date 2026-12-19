@@ -3,12 +3,12 @@ type: Concepto Teológico
 title: Psicología
 description: "Disciplina moderna que estudia los procesos psíquicos; su competencia es real pero limitada: no sustituye el discernimiento espiritual ni la conversión."
 tags: ["psicología", "antropología_teológica", "ascética"]
-timestamp: 2026-12-05
+timestamp: 2026-12-19
 ---
 # Psicología
 
 > Área: Antropología teológica / Ascética
-> Última actualización: 2026-12-05
+> Última actualización: 2026-12-19
 
 > **Aviso de método:** «psicología» no es un término de la Revelación, sino el nombre de una disciplina científica moderna. El artículo expone primero lo que la disciplina describe, después las conclusiones antropológicas y normativas que la cultura extrae de ella y, por último, el juicio antropológico y moral católico. La descripción de los procesos psíquicos no es doctrina de la Iglesia y de ella no se siguen por sí mismas conclusiones morales.
 
@@ -45,6 +45,12 @@ La consecuencia de absolutizar cada una de esas explicaciones es doble: ansiedad
 ### Según *Formación religiosa de jóvenes* (Toth)
 
 Tóth usa «psicología» en el sentido amplio del conocimiento del alma. El director espiritual, escribe, «podrá encaminar hacia Dios» sólo «si el director conoce bien el alma del joven»; de lo contrario, entre maestro y discípulo se levanta un muro infranqueable, hecho de «su distinta psicología y forma de sentir y pensar» (cap. 7, «La dirección espiritual»). Y añade: «No se puede conducir el joven hacia Dios si no se conoce su alma» (cap. 7). No se trata aquí de la ciencia psicológica, sino de la prudencia pastoral que estudia al individuo concreto; el texto muestra el uso legítimo de un conocimiento natural al servicio de la dirección, sin confundirlo con la gracia ni con la terapia.
+
+### Según *Dios en busca del hombre* (DBH)
+
+Fulton J. Sheen distingue en psiquiatría entre método y teoría: el psicoanálisis como método de acceso al inconsciente es válido, pero las teorías de Adler (poder), Freud (sexo) y Jung (seguridad) toman cada una solo un tercio del hombre (DBH, caps. 5-6). «el hombre es una unidad psicosomática»: cuerpo y mente se influyen mutuamente y algunos trastornos tienen base fisiológica (cap. 5).
+
+La nueva psiquiatría que describe Sheen recupera la conciencia, la libertad y los valores, «recuperando la verdadera naturaleza espiritual del hombre» (cap. 5). La psicología normal se define por tener un propósito último; la anormal vive en el subconsciente y las emociones (cap. 6).
 
 ## Distinciones importantes
 

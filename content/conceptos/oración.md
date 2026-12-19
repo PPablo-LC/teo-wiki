@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Oración
 tags: ["ascética", "mística"]
 
-timestamp: 2026-12-13
+timestamp: 2026-12-17
 description: "La oración es la elevación de la mente a Dios para alabarle y pedirle cosas convenientes a la eterna salvación (Santo Tomás, recogiendo las definiciones de San Juan Damasceno); conciencia de sí hasta el fondo que se topa con un Otro según Giussani."
 ---
 # Oración
 
 > Área: Ascética / Mística
-> Última actualización: 2026-12-13
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -296,6 +296,18 @@ Insiste en que la oración no es cuestión de sensaciones: «Prayer does not hav
 Distingue tres formas con una imagen de viaje: «In vocal prayer we go to God on foot; in meditation we go to God on horseback, and in contemplation we go to God in a jet». Y da las razones de la petición: somos orquestas que necesitan afinarse y baterías que se descargan, y la fuerza viene de fuera, como la luz no está en el ojo sino en el sol. «We pray because we are orchestras and always need to tune up», y «There are millions of favors hanging from heaven on silken cords, and prayer is the sword that cuts them».
 
 La parte práctica es un método. No hablar solo —«In prayer we must speak and listen», con la súplica de Samuel, «Speak Lord, thy servant heareth»—; no reducir la oración a pedir, porque «Petition is an essential part of prayer, but it is not the perfect prayer»; no usar fórmulas ajenas, pues la oración sale de las propias preocupaciones y el modelo es el ladrón al que Cristo llama por su nombre. El motivo último es el amor, con la sentencia de Agustín: «Give me a man who has loved and I will tell him what God is». Cierra con dos formas que recomienda: el rosario, que no es monótono porque el amor se repite en un momento nuevo, y media hora diaria de silencio.
+
+### Según *Simple Truths* (STLT)
+
+En la oración, primero se escucha: «In the prayer of communion, the ear is more important than the tongue.» (Parte I). El modelo es la respuesta de Samuel: «Speak, Lord, for Thy servant heareth», no «Listen, Lord, for thy servant speaketh» (Parte I). De ahí la propuesta concreta: «Try meditation for at least fifteen minutes a day», que hace descubrir lo que uno es y en lo que se está convirtiendo (Parte I).
+
+Sheen corrige la comprensión utilitaria de la petición: la oración eficaz supone un deseo honesto de ser cambiado, sin condiciones (Parte I); y «We do not pray in order that we may change God's will; rather, we pray to change our own.» (Parte IV). La oración es también acción «vertical»: el hombre contacta a Dios para que su influencia alcance a otro, como una lupa concentra los rayos del sol (Parte IV).
+
+### Según *Venite ad me* (VAM)
+
+La oración de la Palabra ocupa un lugar central en la transmisión de la fe: se recomiendan grupos de escucha, meditación, compartir y oración de la Palabra, con momentos fijos que complementen la Eucaristía dominical (VAM, 88). En ellos se pueden adoptar la *lectio divina* y metodologías narrativas (VAM, 88).
+
+La oración en familia es un gesto cotidiano de transmisión: oración personal y en pareja, lectura del Evangelio, acción de gracias antes de las comidas y bendición de los cumpleaños (VAM, 37). El testimonio de Aimé Duval muestra cómo la oración sencilla de los padres enseña a hablar con Dios (VAM, 35). Los contemplativos alimentan el fuego de la fe con la oración y la intercesión (VAM, 143).
 
 ## Distinciones importantes
 

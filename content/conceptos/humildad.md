@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Humildad
 tags: ["moral", "ascética"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-17
 description: "La humildad es la virtud fundamental que cohibe el apetito desordenado de excelencia; hacerse como niños ante la realidad y ante el Misterio según Giussani."
 ---
 # Humildad
 
 > Área: Moral / Ascética
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -269,6 +269,12 @@ El cap. 55 define la humildad por negaciones antes de definirla por afirmación.
 Sheen distingue además dos lados: el positivo, «living up to one’s capacities and abilities», y el negativo, que impide pasarse de la propia medida —«morticians will not be comedians at funerals, theologians will not be scientists, and scientists will not be theologians». La humildad «moderates our appetite for perfection, but it does not destroy it». Y cierra con el criterio teologal: «No man is humble who does not believe in God», porque el hombre humilde «accepts praise to return it to God», en las palabras de María: *Fecit mihi magna, qui potens est, et sanctum nomen ejus*.
 
 (WIW-U, cap. 55)
+
+### Según *Simple Truths* (STLT)
+
+Sheen formula la humildad como verdad vivida ante Dios: «Pride is what we think ourselves to be; humility is the truth we know about ourselves, not in the eyes of our neighbor, but in the eyes of God.» (Parte IV). No se muestra: «Humility is like underwear: We have to have it, but we should never show it.» (Parte IV). Tampoco se cultiva como adorno: la humildad natural es bella; «when cultivated like rouge on a cheek, it becomes distasteful» (Parte IV).
+
+La excelencia más alta es inconsciente: «The supreme height of spiritual loveliness is to be lovely and not know it.» (Parte III). El humilde sabe que lo que se dice de él es o demasiado bueno o demasiado malo para ser verdad (Parte IV), y que «The higher the building, the deeper the foundation; the greater the aspiration, the more rarefied the humility.» (Parte IV).
 
 ## Distinciones importantes
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Justificación
+aliases: ["justificación por la fe"]
 tags: ["dogmática"]
 
 timestamp: 2026-09-15

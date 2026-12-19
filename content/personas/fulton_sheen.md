@@ -2,13 +2,13 @@
 type: Persona
 title: Fulton J. Sheen
 tags: ["santos", "obispos", "comunicadores", "patronos"]
-timestamp: 2026-11-26
+timestamp: 2026-12-19
 description: "Fulton J. Sheen (1895-1979), arzobispo católico estadounidense, pionero de la evangelización a través de la radio y la televisión."
 ---
 # Fulton J. Sheen
 
 > Área: Santos / Comunicadores
-> Última actualización: 2026-11-26
+> Última actualización: 2026-12-19
 
 ## Biografía
 
@@ -94,6 +94,20 @@ el estado de la causa: abierta en 2002, declarado «Venerable» por Benedicto
 XVI en 2012. Es la fuente que mejor documenta su producción
 literaria —«more than ninety books»— y el puesto de *Peace of Soul* en la
 lista del *New York Times*.
+
+### Según *This Is Rome* (TIR)
+
+La semblanza de 1958 confirma los datos de su formación y ministerio: nacido el 8 de mayo de 1895 en El Paso (Illinois), ordenado sacerdote el 20 de septiembre de 1919, doctor en Filosofía por Lovaina (1923) y en Sagrada Teología por Roma (1924), profesor en la Universidad Católica de América desde 1926, Camarero Papal en 1934, Prelado Doméstico en 1935, director nacional de la Society for the Propagation of the Faith en 1950 y consagrado obispo el 11 de junio de 1951 (cap. «About This Book and the Men Who Made It»). Su consagración se celebró en la iglesia de SS. Juan y Pablo del Aventino, una de las iglesias titulares romanas (cap. II). En la introducción de *This Is Rome* Sheen describe el viaje con su sobrino-nieto Jerry Cunningham y la visita a Juan XXIII, y resume su espiritualidad episcopal en la frase del Papa sobre la dignidad y la libertad (Introducción).
+
+### Según *This Is the Mass* (MASS)
+
+En *This Is the Mass* (1958), Sheen escribe la introducción «The Sacrifice of the Mass» y celebra la Misa que Yousuf Karsh fotografió en su capilla privada. La portada explica que «has posed for the photographs illustrating the celebration of the Mass and has prepared an introduction» (MASS, portada). Su introducción presenta la Misa como actualización del Calvario y como memorial instituido por Cristo en la Última Cena, y subraya la Comunión como parte inseparable del sacrificio (MASS, introducción). La semblanza de 1958 recuerda sus libros hasta *This Is the Mass* y su ministerio como obispo auxiliar de Nueva York (MASS, «About This Book»).
+
+### Según *Dios en busca del hombre* (DBH)
+
+*Dios en busca del hombre* (ROCAlogos, 2024; trad. de Parvus G. Harena) reúne doce conferencias de Sheen: nueve de *Life Is Worth Living* y tres de la serie *Catecismo* de 1965 (DBH, prefacio). La tesis central es que «no es el hombre quien busca a Dios, sino Dios quien busca al hombre» (prefacio; cap. 12).
+
+Desarrolla su antropología (el hombre como imagen de Dios, el amor en la voluntad, la conciencia), su crítica a las psicologías reduccionistas, la melancolía moderna, la cura del egoísmo y la «invasión divina» de la gracia. Cierra con el poema *El Cazador del cielo* de Francis Thompson y una semblanza del autor. Detalle en [[dios_en_busca_del_hombre]].
 
 ## Citas célebres
 

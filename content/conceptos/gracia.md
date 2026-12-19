@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Gracia
 tags: ["dogmática"]
 
-timestamp: 2026-12-13
+timestamp: 2026-12-19
 description: "Don gratuito que Dios nos da para responder a su llamada: llegar a ser hijos de Dios, partícipes de la naturaleza divina y de la vida eterna; el creer mismo es ya obra de la gracia."
 ---
 
 # Gracia
 
 > Área: Dogmática
-> Última actualización: 2026-12-13
+> Última actualización: 2026-12-19
 
 ## Definición
 
@@ -238,6 +238,18 @@ Define lo sobrenatural con dos ficciones: unas flores que caminan y un perro que
 Sus efectos se reparten entre el entendimiento y la voluntad. En el entendimiento la gracia es luz: la fe respecto de la razón es como el telescopio respecto del ojo, y «It does not destroy the eye, it perfects it»; da una certeza que ningún argumento destruye. En la voluntad da fuerza contra la esclavitud del vicio, con una ley ascética precisa —«we can never drive out a vice; we can only crowd it out»— y la imagen militar «Grace has its D-day». La medida de la santidad queda así formulada: «a saint is one who is as available to God as a pencil is to my hand». El resumen del capítulo es el resumen de todo el tratado: «It changes you from a creature into a child of God, and most of all it enables you to call God, Father».
 
 El capítulo 25 distingue gracia actual y habitual con dos historias, la del inglés de París que rechaza la gracia tras pasar la noche en Montmartre —«I would, thou wouldst not»— y la de la actriz de Soho que entra en el confesionario y acaba monja. «Grace divides the world into two kinds of humanity: the once born, and the twice born»; las gracias actuales no son privilegio cristiano, pues «We receive millions of these graces called actual graces» y las recibe también el que no cree. La gracia habitual, en cambio, crea una semejanza permanente, y se comunica por los sacramentos.
+
+### Según *Simple Truths* (STLT)
+
+La gracia no sustituye la libertad: «Grace will move you only when you want it to move you, and only when you let it move you.» (Parte I). Sheen lo compara con el coche lleno de gasolina, que no se conduce solo (Parte I).
+
+Como regeneración, la gracia hace nueva la naturaleza: la vida del cuerpo es el alma y la del alma es Cristo; quien hace suya la vida de Dios vive de un Espíritu nuevo (Parte II). Por eso no importa el fondo ni los pecados pasados: nunca hay que creer a quien dice «Once a thief, always a thief», pues el cristiano afirma que el hombre puede ser otra cosa (Parte II). Sheen usa la imagen del abrigo viejo: al cambiarlo por uno nuevo importa poco por qué se dejó el viejo (Parte II).
+
+### Según *Dios en busca del hombre* (DBH)
+
+Sheen distingue una gracia que se siente como presencia y otra como ausencia: hay una «gracia blanca» que nos hace agradables a Dios y una «gracia negra» en la que sentimos la ausencia de Dios (DBH, cap. 12).
+
+La gracia eleva al hombre por encima de la naturaleza: «si el hombre, que por naturaleza es solo una criatura, se convierte en hijo de Dios y comienza a compartir la naturaleza divina», eso no pertenece a su naturaleza, sino que es don gratuito de Dios (cap. 9).
 
 ## Distinciones importantes
 

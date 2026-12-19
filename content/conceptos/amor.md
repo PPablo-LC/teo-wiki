@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Amor
 tags: ["moral", "dogmática"]
 
-timestamp: 2026-11-02
+timestamp: 2026-12-19
 description: "El amor es la inclinación de la voluntad hacia el bien; exigencia última del corazón que remite al Tú absoluto según Giussani."
 ---
 # Amor
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-11-02
+> Última actualización: 2026-12-19
 
 ## Definición
 
@@ -78,6 +78,12 @@ El comentario del Instituto Juan Pablo II lee la encíclica como una rehabilitac
 - **Elegir el objeto del amor.** «Non siamo esortati a non amare, ma a scegliere l'oggetto del nostro amore» (Agustín): el problema no es amar más o menos, sino qué se ama (cap. 9).
 - **El amor es forma del vínculo.** El vínculo con Cristo ocurre dentro del tiempo y del espacio y coincide con el vínculo con el otro: no hay amor a Dios sin amor concreto (caps. 6-7).
 - **Amar en cada cosa y sobre toda cosa.** La oración litúrgica «amandoti in ogni cosa e sopra ogni cosa» expresa el amor como apertura a la totalidad que permite amar cada singularidad (cap. 5).
+
+### Según *Dios en busca del hombre* (DBH)
+
+Fulton J. Sheen distingue el conocimiento, que atrae el objeto a la mente, del amor, que sale al encuentro del amado: «El amor no está en las emociones. El amor no está en los sentimientos. El amor está en la voluntad, y porque está en la voluntad, el amor está sujeto a un mandato» (cap. 3). Por eso amar al prójimo es posible incluso cuando no se le quiere.
+
+El amor aislado del sexo es un círculo cerrado; el amor verdadero es una cruz que se extiende en todas direcciones (cap. 3). La ley del amor es el sacrificio: «El amor no significa tener, poseer y ser dueño; significa ser tenido, ser poseído y ser mandado» (cap. 3). Todo amor terreno es una chispa de la gran llama que es Dios (cap. 3).
 
 ## Relaciones doctrinales
 

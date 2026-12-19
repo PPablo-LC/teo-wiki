@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Jesucristo
 tags: ["dogmática", "cristología"]
 
-timestamp: 2026-06-21
+timestamp: 2026-12-17
 description: "Jesucristo es el Hijo eterno de Dios hecho hombre: verdadero Dios y verdadero hombre, una sola Persona divina en dos naturalezas (divina y humana), no confundidas ni separadas."
 ---
 # Jesucristo
 
 > Área: Dogmática / Cristología
-> Última actualización: 2026-06-21
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -68,6 +68,12 @@ En TACDC, Giussani presenta a Jesucristo como el **avvenimento** (acontecimiento
 - **Jesús como "mandato del Padre"** — «Cristo ha risposto: "Io sono il mandato del Padre"»; «L'autonomía dell'uomo di fronte al mistero di Dio equivarrebbe alla nullificazione dell'uomo, al ritorno al nulla» (03_si_può_vivere_così.md, l. 187).
 
 - **Misericordia revelada en Jesús** — «*quell'uomo*, nato da una donna… *Gesù*... La misericordia è il Mistero da cui tutto proviene, da cui tutto è sostenuto, a cui tutto va a finire» (04_alla_ricerca.md, l. 141). La misericordia no es perdón calculado sino «amore gratis: *caritas*, senza motivo» (ibid., l. 137).
+
+### Según *Venite ad me* (VAM)
+
+Jesús es la luz verdadera del mundo y revela el amor incondicional que habita en el corazón de Dios-Trinidad: «Dios es amor para siempre y para todos» (cf. 1 Jn 4,8; VAM, 10). Su existencia está marcada por el deseo de iluminar a cada ser humano; va al encuentro de los demás, se deja encontrar y su palabra nunca es abstracta (VAM, 12).
+
+Jesús muestra una predilección especial por los últimos, que se convierten en primeros en su corazón (cf. Mt 20,16; VAM, 17). La condena a muerte no apaga su luz: el patíbulo se convierte en trono y el amor del Padre nunca se transforma en «no» (VAM, 20-21). La certeza fundamental de los cristianos es la resurrección (cf. 1 Cor 15,14; VAM, 22).
 
 ## Analizado para
 

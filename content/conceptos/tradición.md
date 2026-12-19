@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Tradición
 tags: ["dogmática", "teología_fundamental"]
 
-timestamp: 2026-11-30
+timestamp: 2026-12-17
 description: "La Tradición (con mayúscula) es la transmisión viva del Evangelio realizada por la Iglesia bajo la asistencia del [[espíritu_santo]]; hipótesis razonable a verificar según Giussani."
 ---
 
 # Tradición
 
 > Área: Dogmática / Teología Fundamental
-> Última actualización: 2026-11-30
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -74,6 +74,12 @@ Para Barron, la tradición no es un depósito de fórmulas sino una **cultura**:
 La tradición se sostiene en las dos narraciones de Israel y de Jesucristo, y se transmite en la liturgia, el Credo, los santos y el arte. Barron insiste en que no puede sustituirse por un fundamento experiencial o antropológico universal que luego sirva para reinterpretar las afirmaciones cristianas: es Cristo quien establece una tradición, continuada en la Iglesia, donde el cristianismo se aprende y cobra sentido (cap. 4).
 
 Esa recuperación no es nostalgia. Barron sabe que la cultura católica ha albergado elementos humanos caídos —piensa, por ejemplo, en el antijudaísmo grabado en las catedrales medievales— y que su recuperación incluye penitencia y purificación, no glorificación acrítica (cap. 4). La tradición viva es la que transmite el Evangelio y configura la recepción existencial de la doctrina.
+
+### Según *Venite ad me* (VAM)
+
+La transmisión de la fe pasa por las coordenadas temporales, de generación en generación, y la comunidad de los discípulos ha sentido siempre el deber de crear ocasiones para que la fe se transmita (*Lumen fidei* 38; VAM, 28). La Iglesia perpetúa y transmite lo que es y cree (*Dei Verbum* 8; VAM, 29).
+
+La cultura digital remodela categorías fundamentales como el espacio, el tiempo y la autoridad, esenciales para el concepto de tradición; al cambiar la forma de concebirla, la transmisión de la fe se ve transformada desde sus cimientos (VAM, 61). La liturgia es memoria y tradición viva que genera y moldea cristianos capaces de dar testimonio (VAM, 90).
 
 ## Distinciones importantes
 

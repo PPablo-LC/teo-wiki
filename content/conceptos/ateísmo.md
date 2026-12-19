@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Ateísmo
 tags: ["dogmática", "moral"]
 
-timestamp: 2026-10-02
+timestamp: 2026-12-17
 description: "Fenómeno que designa realidades muy diversas; negación o vaciamiento irracional de la pregunta última según Giussani."
 ---
 # Ateísmo
 
 > Área: Dogmática / Moral
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -83,6 +83,10 @@ Su objeción más seria al secularismo es que cierra la mente: quien reduce lo r
 ### Según *The Mystery of God* (TMO)
 
 Barron y Trent Horn definen el ateísmo en el contexto post-11-S y de los «nuevos ateos», distinguiendo entre ateo fuerte («Dios no existe»), ateo débil (ausencia de creencia por falta de razones suficientes) y agnosticismo. Responden al eslogan «todos somos ateos respecto a la mayoría de los dioses» precisando que el Dios cristiano no es un ser finito dentro del universo, sino «aquello mayor que lo cual nada puede ser pensado» (Anselmo) e *[[ipsum_esse]]*. Critican el «Dios demasiado pequeño» y el deísmo moralista terapéutico, y responden a Feuerbach, Marx y Sartre mostrando que el deseo de Dios, la moral objetiva y la libertad humana no se explican adecuadamente desde el ateísmo [TMO, 01, lín. 3-134].
+
+### Según *The Wisdom of Fulton Sheen* (WISDOM)
+
+Para Sheen, el ateísmo moderno no nace sobre todo de un problema intelectual, sino de una decisión de la voluntad: «The new atheism is not of the intellect, but of the will» (WISDOM, 7 de agosto); el ateo moderno no descreería por su inteligencia, sino porque desea que no haya Ley ni Juez (WISDOM, 16 de diciembre), de modo que la incredulidad se vuelve una pose que justifica la conducta (WISDOM, 28 de octubre). La compilación añade el argumento por contraste: «It is not easy to explain why God permits evil; but it is impossible for an atheist to explain the existence of goodness.» (WISDOM, 11 de septiembre). Y señala que el mal solo se reconoce como desorden frente a un orden y un bien que no se explican sin Dios (WISDOM, 23 de septiembre).
 
 ## Distinciones importantes
 

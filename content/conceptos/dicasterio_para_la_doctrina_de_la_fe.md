@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Dicasterio para la Doctrina de la Fe
 tags: ["eclesiología", "derecho_canónico"]
 
-timestamp: 2026-05-29
+timestamp: 2026-12-17
 description: "El Dicasterio para la Doctrina de la Fe (DDF) es el más antiguo de los dicasterios de la [[curia_romana]]."
 ---
 # Dicasterio para la Doctrina de la Fe
 
 > Área: Eclesiología / Derecho Canónico
-> Última actualización: 2026-05-29
+> Última actualización: 2026-12-17
 
 ## Definición
 
@@ -48,6 +48,12 @@ VELM (2023) establece que el DDF es competente para los delitos reservados en el
 ### Según Praedicate Evangelium (PE)
 
 PE (2022) reestructuró la CDF como Dicasterio para la Doctrina de la Fe, conservando sus tres secciones. El prefecto es asistido por un secretario para la sección doctrinal y otro para la sección disciplinaria. La Constitución mantiene la competencia judicial del DDF sobre los *delicta graviora* y refuerza su dimensión promocional de la doctrina.
+
+### Según *Venite ad me* (VAM)
+
+El Dicasterio para la Doctrina de la Fe publica *Venite ad me* como fruto del encargo recibido de Francisco y renovado por León XIV (VAM, 3, 138). El documento es del género *Consideraciones*, no *Nota doctrinal*, y su finalidad es estimular la reflexión eclesial y el compromiso pastoral (VAM, 8).
+
+El servicio del Dicasterio no se limita a la custodia de un depósito de doctrinas que hay que creer (*credere Deum*), sino que abarca la promoción de la implicación personal y activa en la acogida de la luz de la fe (*credere Deo* y *credere in Deum*); la Sección Doctrinal está llamada a fomentar los estudios destinados a hacer crecer la inteligencia y la transmisión de la fe (*Fidem servare* 2; VAM, 138). El Dicasterio reconoce que el ámbito es competencia del Dicasterio para la Evangelización (VAM, 139).
 
 ## Distinciones importantes
 

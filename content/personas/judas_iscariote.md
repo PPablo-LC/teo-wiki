@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: "Judas Iscariote"
+aliases: ["judas"]
 description: "El apóstol que entregó a Cristo: tesorero del colegio apostólico, ladrón y traidor desde dentro; su caída se lee en clave eucarística y su remordimiento sin arrepentimiento lo distingue de Pedro."
 timestamp: 2026-11-29
 tags: ["personajes_bíblicos", "pasión_de_cristo", "eucaristía", "avaricia", "traición"]

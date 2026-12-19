@@ -82,6 +82,7 @@ Se relaciona con [[eternidad]], [[kairós]], [[historia_de_la_salvación]], [[es
 ## Analizado en contexto cultural
 
 - [[morir-con-cero]] — convergencia en la valoración del tiempo como recurso irrepetible y las estaciones de la vida; tensión por la reducción del tiempo a chronos cuantitativo, sin apertura al kairós
+- [[muere_con_cero]] — convergencia en la urgencia práctica de no posponer la vida y en planificar por “cubos” de edad/salud; tensión por ausencia de kairós salvífico y de tiempo como ámbito de gracia y de meritorio.
 
 ## Referencias
 
