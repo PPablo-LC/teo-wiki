@@ -43,6 +43,10 @@ Sin embargo, con Jesús se cumple el Éxodo definitivo:
 
 La perspectiva benedictina transforma la huida a Egipto de un simple episodio de protección en un acontecimiento escatológico: Cristo, el verdadero Hijo, «ha ido él mismo al "exilio" en un sentido muy profundo para traernos a todos desde la alienación hasta casa».
 
+### Según *This Is the Holy Land* (TIHL)
+
+*This Is the Holy Land* dedica el capítulo «The Flight into Egypt» a la huida de la Sagrada Familia; recuerda que Heliópolis era la ciudad del templo de Ra y que en Matariya se muestra el llamado árbol de la Virgen (cap. II). En El Cairo, la cripta de la iglesia copta de San Sergio (Abu Sarga) recuerda la morada de la Sagrada Familia (cap. II).
+
 ## Distinciones importantes
 
 - Egipto como «refugio providencial» ≠ Egipto como «tentación de esclavitud»: la misma tierra puede ser bendición o maldición según la disposición del corazón.
@@ -60,3 +64,4 @@ Egipto se relaciona con el [[éxodo]] como liberación fundante, con la [[pascua
 
 - [VocTeoBib, «Egipto»]
 - Benedicto XVI, *Jesús de Nazaret* III, Cap. IV: «Los Magos de Oriente»
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

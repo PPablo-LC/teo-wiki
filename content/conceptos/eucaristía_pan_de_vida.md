@@ -35,6 +35,10 @@ Benedicto XVI comenta el discurso eucarístico de Cafarnaúm (Jn 6) como la clav
 
 **La fe como condición.** Jesús no fuerza a nadie a aceptar el pan de vida: «¿También vosotros queréis marcharos?» (Jn 6,67). La fe es la puerta de la Eucaristía: solo el que cree puede recibir el pan de vida. Pedro confiesa: «Señor, ¿a quién iremos? Tú tienes palabras de vida eterna» (Jn 6,68).
 
+### Según *This Is the Holy Land* (TIHL)
+
+En Cafarnaúm, *This Is the Holy Land* cita el discurso del pan de vida (Jn 6): «It is I who am the bread of life; he who comes to me will never be hungry, he who has faith in me will never know thirst» (cap. III). El libro relaciona ese discurso con la sinagoga de Cafarnaúm y con la confesión de Pedro: «Thou art the Christ, the Son of God» (cap. III).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[eucaristía]], [[pan_de_vida]], [[cristo_vida]], [[divinidad_de_cristo]], [[sagrada_comunión]], [[presencia_real]].
@@ -46,3 +50,4 @@ Se relaciona con [[eucaristía]], [[pan_de_vida]], [[cristo_vida]], [[divinidad_
 ## Referencias
 
 - [CrSJP, Catequesis 29]
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

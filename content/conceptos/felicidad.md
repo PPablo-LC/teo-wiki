@@ -6,11 +6,11 @@ tags:
   - teología_moral
   - antropología_cristiana
   - escatología
-timestamp: 2026-12-19
+timestamp: 2026-12-21
 ---
 
 > Área: Teología moral / Antropología cristiana / Escatología
-> Última actualización: 2026-12-19
+> Última actualización: 2026-12-21
 
 # Felicidad
 
@@ -93,6 +93,18 @@ En la introducción, Beattie añade la paradoja que Sheen toma de san Juan Neuma
 Fulton J. Sheen sostiene que «El propósito normal último del hombre es ser feliz» (DBH, cap. 6), y que la felicidad verdadera busca la verdad completa y un amor duradero; por eso el hombre normal, al buscar la felicidad, busca a Dios (cap. 6).
 
 La felicidad no es placer inmediato ni posesión: «Todo amor en esta tierra es solo una chispa que surge de la gran llama de amor que es Dios» (cap. 3). El hombre es feliz cuando ama y sirve, porque la vida sin propósito se vuelve absurda (caps. 3 y 10).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En el capítulo 5, Sheen distingue placer y felicidad: «The purpose of life is not pleasure.» «Pleasure is not the purpose of anything; pleasure is a by-product resulting from doing something that is good.» (cap. 5). La felicidad se obtiene buscando a Dios y el bien, no el placer por sí mismo.
+
+En el capítulo 1 añade que el amor humano promete una dicha infinita que solo Dios puede dar: «Human love seems in its beginning to promise infinite felicity; but only Perfect Love can do this.» (cap. 1). El alma busca una plenitud que la tierra no puede ofrecer (cap. 1).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 12, Sheen distingue el placer pasajero de la alegría permanente: «No pleasure ever revives in a permanent form until one has passed through a moment of pain.» La felicidad nace de pasar por la crisis y madurar en el amor (cap. 12).
+
+En el capítulo 16 explica que la felicidad sigue al amor: «Man's loves determine his happiness; as joy is found in what he loves, there is no joy in the opposite to that which is loved.» (cap. 16). La plenitud se alcanza cuando el amor se ordena a Dios (cap. 7).
 
 ## Distinciones importantes
 

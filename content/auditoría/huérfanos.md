@@ -8534,3 +8534,57 @@ Procesada la fuente `raw/Bases_doctrinales-raw/Explícame la bioética -- Ramón
 - **Sub-lote 1 (commit `1e61c55e`):** [[inquietud]], [[transformacion]], [[narrativa]], [[shekina]], [[amor_paterno]].
 - **Sub-lote 2:** [[integridad_moral]], [[contagio_moral]], [[generosidad]], [[formacion_religiosa]], [[mala_compania]].
 - Citas: 0 «sin respaldo»; `verificar-enlaces.py --nuevos`: nuevos 0. Detector: **3368 huérfanos** (base 3635; cerrados 269).
+
+## Lote 19 de huérfanos maduros (2026-12-20, a petición del usuario: lotes de 5 con commit por lote)
+
+- **Artículos nuevos (4):** [[j_budziszewski]] (persona; LTL 08/23 y EAC-20; 13 citas, 0 sin respaldo), [[san_raimundo_de_peñafort]] (persona; TPCr nn. 853 y 859, HI cap. 26, PS; 5 citas, 0 sin respaldo), [[san_luis_de_francia]] (persona; HI cap. 26, TPCr, STLT, Tóth; 12 citas, 0 sin respaldo) y [[ecclesia_de_eucharistia]] (documento; TOTH, EAC-11, TWL; 13 citas, 0 sin respaldo).
+- **Retargets (2 destinos):** `escritura_sagrada` → [[sagrada_escritura|escritura sagrada]] en `baruc.md` y `narrativa.md` (3 enlaces); `san_luis` → [[san_luis_de_francia|San Luis]] en `blanca_de_castilla.md` (2) y en los tres resúmenes de *Pureza y hermosura* de Tóth.
+- Verificado con `verificar-citas.py`: **0 «sin respaldo»** en los 4 artículos. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3361 huérfanos** (base 3635; cerrados 274; 5 menos que los 3366 previos). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 20 de huérfanos maduros (2026-12-20, segundo lote de 5)
+
+- **Artículos nuevos (5):** [[gerardo_groote]] (persona; introducción a *La imitación de Cristo*; 12 citas, 0 sin respaldo), [[jaime_i_de_aragón]] (persona; HI cap. 26; 5 citas, 0 sin respaldo), [[rené_girard]] (persona; TPC, ANS, SW, LFL, LGR24, TBRB; 14 citas, 0 sin respaldo), [[confesiones_de_san_agustín]] (documento; EAC-18, EAC-23 y Formación religiosa de Tóth; 12 citas, 0 sin respaldo) y [[asentimiento_definitivo]] (concepto; Respuesta del 28-10-1995 y comentario a *Ordinatio sacerdotalis*; 9 citas, 0 sin respaldo).
+- Nota de grafía: los enlaces usaban las formas con tilde (`jaime_i_de_aragón`, `rené_girard`, `confesiones_de_san_agustín`), por eso los archivos se crean con tilde; el detector las muestra normalizadas sin tilde.
+- Verificado con `verificar-citas.py`: **0 «sin respaldo»**. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3356 huérfanos** (base 3635; cerrados 279). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 21 de huérfanos maduros (2026-12-20, tercer lote de 5)
+
+- **Artículos nuevos (3):** [[joseph_prever]] (persona; LTL 10 y 23; 10 citas, 0 sin respaldo), [[jonatán]] (persona; 2Sb caps. 1 y 9; 8 citas, 0 sin respaldo) y [[mujer_educadora_de_paz]] (concepto; JPII-M archivos 03, 04, 05 y 06; 11 citas, 0 sin respaldo).
+- **Retargets (2 destinos):** `sentido_de_eternidad` → [[sentido_de_la_eternidad|sentido de eternidad]] (3 enlaces en los resúmenes de *El amor es más fuerte* de Álvaro Corcuera) y `herejía_eutiquiana` → [[monofisismo|herejía eutiquiana]] (3 enlaces en el resumen de Denzinger 39: uno simple y dos con pipe «Eutiques»).
+- Verificado con `verificar-citas.py`: **0 «sin respaldo»**. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3351 huérfanos** (base 3635; cerrados 284; 5 menos que los 3356 previos). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 22 de huérfanos maduros (2026-12-20, cuarto lote de 5)
+
+- **Artículos nuevos (4):** [[doctrina_sagrada]] (concepto; Summa Theologiae I, q. 1; 8 citas, 0 sin respaldo), [[creador]] (concepto; Summa I, q. 46; Compendio DSI; Catequesis sobre el matrimonio; Teología del Cuerpo; Vocabulario bíblico; 0 sin respaldo), [[don_sincero_de_sí]] (concepto; Compendio DSI 218; Teología del Cuerpo 15 y 17; Tihamer Tóth 22 y 27; 0 sin respaldo) y [[hombre_histórico]] (concepto; Catequesis sobre el matrimonio 3; Teología del Cuerpo 25 y 49; 0 sin respaldo).
+- **Retarget (1 destino):** `iglesia_en_estado_de_misión` → [[iglesia_misionera|en estado de misión]] (3 enlaces en `evangelii_nuntiandi.md`: uno con pipe y dos simples).
+- `verificar-citas.py`: **0 «sin respaldo»**. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3346 huérfanos** (base 3635; cerrados 289; 5 menos que los 3351 previos). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 23 de huérfanos maduros (partes 1-5, 2026-12-21; quinta parte incompleta hasta hoy)
+
+- **Partes 1-4 (commits `227a271a`, `bf069dfe`, `26353c86`, `be1c3211`):** asesinato, amor a sí mismo, Dios de vivos, Evangelio de Marcos, tentaciones de Jesús; María Auxiliadora, realeza de María, Salve Regina, Ángelus, Shemá; consuelo, desasimiento, oración afectiva, aridez espiritual, muerte mística; preparación a la Comunión, santidad de María, Reina de la paz, María en el Calvario, familia de Dios.
+- **Parte 5 (commit de cierre):** artículos nuevos [[autoridad_del_magisterio]] (CEC §88-90, §95, §100; 3 citas, 0 sin respaldo), [[casa_de_dios]] (CEC §553, §756, §1181, §1186, §2691; 4 citas, 0 sin respaldo), [[iglesia_triunfante]] (CEC §954-959; 3 citas, 0 sin respaldo), [[postrimerias]] (CEC y Tihamer Tóth cap. VI; 5 citas, 0 sin respaldo) y [[subsistencia_del_alma]] (CEC §1116; 4 citas, 0 sin respaldo).
+- `verificar-citas.py`: **0 «sin respaldo»** en los cinco. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3321 huérfanos** (base 3635; cerrados 314). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 23 de huérfanos maduros — parte 6 (2026-12-22)
+
+- **Artículos nuevos (3):** [[vía_mística]] (CEC §2712-2719, TPCr Tercera Parte Libro II cap. III nn. 492-514, MI cap. 6; 10 citas, 0 sin respaldo), [[hábito_religioso]] (CIC c. 669, PC 17, SmTh II-II q.185 a.8, Constituciones LC 2020 n. 44, Tóth *Eucaristía* cap. 15; 8 citas, 0 sin respaldo) y [[revelación_del_cuerpo]] (TdC 68 y 69; 11 citas, 0 sin respaldo).
+- **Retargets con alias en el canónico (2 destinos):** `pobreza_voluntaria` → [[pobreza_evangélica|pobreza voluntaria]] (4 enlaces: dorothy_day, desasimiento ×2 y resumen de EAC-2; alias añadido a [[pobreza_evangélica]]) y `ayuno_cuaresmal` → [[ayuno|ayuno cuaresmal]] (2 enlaces en medida_de_comida y medida_de_bebida; alias añadido a [[ayuno]]).
+- `verificar-citas.py`: **0 «sin respaldo»** en los tres artículos. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3316 huérfanos** (base 3635; cerrados 319; 5 menos que los 3321 previos). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 23 de huérfanos maduros — parte 7 (2026-12-22)
+
+- **Artículos nuevos (3):** [[federico_ii]] (persona; HI cap. 26: sexta cruzada, constitución de 1220, Concilio de Lyon de 1245, enfrentamiento pontificado-imperio; 8 citas, 0 sin respaldo), [[evangelios_sinópticos]] (concepto; CEC §1338 y §2053, VocTeoBib y CrSJP; 10 citas, 0 sin respaldo) y [[conocimiento_bíblico]] (concepto; VocTeoBib «Conocer» y TdC 20-21; 16 citas, 0 sin respaldo).
+- **Retargets con alias en el canónico (2 destinos):** `santa_teresa_de_ávila` → [[santa_teresa_de_jesús|Santa Teresa de Ávila]] (2 enlaces en resúmenes de TPC; alias añadidos a la ficha existente) y `san_josé_cottolengo` → [[san_giuseppe_benedetto_cottolengo|San José Cottolengo]] (2 enlaces en san_luis_orione; alias añadidos a la ficha existente).
+- `verificar-citas.py`: **0 «sin respaldo»** en los tres artículos. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3311 huérfanos** (base 3635; cerrados 324; 5 menos que los 3316 previos). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 23 de huérfanos maduros — parte 8 (2026-12-22)
+
+- **Artículos nuevos (5):** [[sentido_ilativo]] (concepto; TPC cap. 1 y cap. 10: Newman, inferencia informal, asentimiento y crítica a Locke; 8 citas, 0 sin respaldo), [[experiencialismo_expresivo]] (concepto; TPC Introducción y cap. 1: Schleiermacher, Tillich y Rahner frente a la prioridad de Cristo; 11 citas, 0 sin respaldo), [[concordato_de_1801]] (concepto; HI cap. 37 y cap. 39: cláusulas, Artículos Orgánicos, Pío VII y Napoleón; 11 citas, 0 sin respaldo), [[huida_a_egipto]] (concepto; TIHL cap. II: Mateo, apócrifos, Heliópolis, Matariya y Abu Sarga; 6 citas, 0 sin respaldo) y [[nuevos_movimientos_eclesiales]] (concepto; DA 6.4.4: don del Espíritu, dimensión carismática e integración diocesana; 8 citas, 0 sin respaldo).
+- `verificar-citas.py`: **0 «sin respaldo»** en los cinco artículos. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3305 huérfanos** (base 3635; cerrados 330; 5 menos que los 3310 previos). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 24 de huérfanos maduros (partes 1-3, 2026-12-22)
+
+- **Parte 1 (`4f5887f5`):** [[frutos_de_la_misa]], [[inteligencia_ventosa]], [[luis_de_molina]] (persona), [[serpiente]] y [[jerico]] (archivo sin tilde; `title: "Jericó"`).
+- **Parte 2 (`72a1ff48`):** [[zarza_ardiente]], [[monoteismo]], [[fideismo]], [[aburrimiento]] y [[oveja_perdida]].
+- **Parte 3 (`f9468785`):** [[grano_de_trigo]], [[fatalismo]], [[orden_social]], [[conformismo]] y [[barrabas]] (persona).
+- `verificar-citas.py` sobre los 15 artículos: **236 citas, 0 «sin respaldo»**. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3290 huérfanos** (base 3635; cerrados 345; 15 menos que los 3305 previos). Tracking de prompts completado en la revisión de calidad del 22-dic; índice regenerado, snapshot refrescado y commit local. Sin despliegue.

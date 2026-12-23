@@ -2,14 +2,14 @@
 type: Concepto Teológico
 title: Trabajo
 tags: ["moral", "doctrina_social"]
-timestamp: 2026-12-15
+timestamp: 2026-12-21
 description: "El trabajo es la actividad del hombre que transforma la creación, cooperando con la obra creadora de Dios."
 ---
 
 # Trabajo
 
 > Área: Moral / Doctrina Social
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -119,6 +119,18 @@ Sheen distingue el trabajo hecho para Dios del trabajo hecho para sí por la **i
 De ahí tres consecuencias. La primera es la **gratuidad**: quien trabaja para Dios no se complace en lo hecho como si fuera obra propia, porque «everything that is done belongs to God», ni espera un premio extraordinario, sino el servicio del Amado (WIW, cap. 33). La segunda es la **paciencia**: no hay lugar para lamentarse del propio lote «as if he were undergoing a species of martyrdom»; la queja vuelve la tarea más pesada y al trabajador menos capaz (WIW, cap. 33). La tercera es la **calidad de la intención**: «Honesty of intention, purity and sincerity of motives, the cheerfulness with which we address ourselves to our work counts more before God than the amount of work that we do» (WIW, cap. 33).
 
 El cierre es la imagen de Brasidas: su madre le recuerda que no debe lamentar la pequeñez de Esparta, sino adornarla. «We are all workers of this world and regardless of the lot in which we are cast, the duty is ever the same—to adorn it» (WIW, cap. 33). El trabajo no se mide por la grandeza del escenario, sino por el amor con que se habita el propio.
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En el capítulo 4, Sheen ensalza la dignidad oculta del trabajador, del humilde y del que vive entre tareas comunes: «Your hands may be dirty with work, but your hearts are clean» (cap. 4). El trabajo no impide la santidad; la fidelidad en lo ordinario es camino de unión con Dios.
+
+La verdadera dignidad del hombre no está en la labor que desempeña sino en la imagen de Dios que lleva (cap. 4). El cristianismo valora la vida escondida y el servicio humilde (cap. 4).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 5, Sheen afirma que el trabajador no aporta solo su jornada, sino su vida: «The worker does not give any cash, but he gives something more; he gives his life.» Por eso el trabajo tiene una dignidad que supera el simple salario (cap. 5).
+
+En la empresa, la copropiedad y la participación en beneficios permiten que el trabajador colabore como copropietario: «working not for someone, but with someone.» (cap. 5). El trabajo no es mercancía, sino contribución personal al bien común (cap. 5).
 
 ## Distinciones importantes
 

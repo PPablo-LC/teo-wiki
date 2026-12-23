@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Obediencia
 tags: ["moral", "ascética"]
 
-timestamp: 2026-10-02
+timestamp: 2026-12-21
 description: "La obediencia es la virtud moral que inclina la voluntad a cumplir los mandatos de la autoridad legítima por consideración a Dios."
 ---
 
 # Obediencia
 
 > Área: Moral / Ascética
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -155,6 +155,12 @@ La Hna. Mary Madeline Todd OP («Freedom in Obedience») plantea la pregunta cen
 - **Obedecer es el gesto de la sabiduría.** «Il gesto semplice dell'adesione a tale forma... il gesto di tale obbedienza – rappresenta la saggezza con cui la forza creativa della potenza di Dio si articola, penetra, investe la nostra libertà» (cap. 5).
 - **No es automática.** «Per comportarti con le cose come Cristo vuole, devi obbedire a Cristo. E questo non è automatico!»: exige el sacrificio de la propia pretensión (cap. 5).
 - **«Vogare» es romper los límites.** «Vogare vuol dire rompere, accettare di rompere i limiti in cui tu vedresti le cose»; la obediencia abre la cosa al destino que la excede (cap. 5).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 23, Sheen defiende la obediencia como forma de amor y no de miedo: el hijo obedece a los padres porque los ama y no quiere herirlos (cap. 23). Critica la disciplina impuesta sin amor, que es propia del comunismo (cap. 23).
+
+En el capítulo 3, la obediencia del soldado a sus órdenes es elogiada como virtud cívica y cristiana (cap. 3). La verdadera obediencia no anula la libertad, sino que la ordena al bien común (cap. 23).
 
 ## Distinciones importantes
 

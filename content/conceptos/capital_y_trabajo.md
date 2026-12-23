@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Capital y trabajo
 tags: ["doctrina_social"]
 
-timestamp: 2026-06-17
+timestamp: 2026-12-21
 description: "Relación entre los dos factores fundamentales de la producción, en la cual el trabajo tiene una prioridad intrínseca sobre el capital."
 ---
 # Capital y trabajo
 
 > Área: Doctrina Social
-> Última actualización: 2026-06-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -34,6 +34,12 @@ La encíclica denuncia el **economismo** como el error de considerar el trabajo 
 LE analiza la **antinomia entre trabajo y capital** como un fenómeno histórico no inherente al proceso productivo mismo, sino resultado de un error práctico que ha perjudicado al hombre del trabajo. La solución no está ni en el capitalismo rígido ni en el colectivismo, sino en estructurar el sistema según la prioridad sustancial del trabajo (LE §14). Propone la copropiedad de los medios de trabajo, la participación de los trabajadores en la gestión y beneficios de la empresa, y formas de socialización que aseguren la subjetividad del trabajador (LE §14).
 
 El **argumento personalista** (LE §15) sostiene que el hombre que trabaja desea no solo una justa remuneración, sino también la conciencia de trabajar «en algo propio», siendo corresponsable y coartífice en el puesto de trabajo. La propiedad privada de los medios de producción está al servicio del trabajo y no al revés.
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 5, Sheen afirma que el trabajador no aporta solo su jornada, sino su vida: «The worker does not give any cash, but he gives something more; he gives his life.» Por eso, junto al derecho del accionista a su renta, el trabajador tiene derecho a una parte del fruto de su trabajo.
+
+Propone una forma de **copropiedad** en la gran empresa: participación en beneficios, en la gestión y en la propiedad, con el fin de unir trabajo y propiedad, difundir la propiedad privada y dar estabilidad (cap. 5). No es una concesión al socialismo, sino una aplicación del doble principio de propiedad personal y uso social.
 
 ## Relaciones doctrinales
 

@@ -2,13 +2,13 @@
 type: Concepto Teológico
 title: Adolescencia
 tags: ["pastoral", "antropología", "pedagogía"]
-timestamp: 2026-08-24
+timestamp: 2026-12-21
 description: "Etapa del desarrollo humano que comienza con la pubertad, marcada por la transformación corporal y psíquica, el despertar del mundo interior, la crisis de fe y de autoridad, y decisiva para la dirección de toda la vida."
 ---
 # Adolescencia
 
 > Área: Pastoral / Antropología
-> Última actualización: 2026-08-24
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -44,6 +44,12 @@ La adolescencia es «el período de la proyección de sí, y por tanto, del desc
 **Inseguridad, timidez y crítica.** El adolescente carece de seguridad en sí mismo y «teme equivocarse si va contra corriente» (16:39); es tímido casi siempre, y su inseguridad le lleva a evitar aparecer peligrosamente delante de otros (18:91-93). Siente además «como un imperativo de conducta una conciencia moral que pide libertad»: «exige independencia y todo acto que la coarte es considerado como una intromisión injusta en su mundo» (11:51). De ahí la necesidad de razonar las órdenes (11:53) y de no humillarle ni ironizar (11:65).
 
 **Lo que los chicos piden.** La encuesta recogida por ECP (19:13-45) muestra que quieren un maestro ni demasiado joven ni «osificado», amigo pero a la vez severo, con dominio de sí y sentido de la justicia; y que hacia los quince años la noción de justicia pasa de la igualdad rígida al *suum cuique* (19:163-165).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Sheen describe la adolescencia como etapa de separación de los sexos y de formación psíquica y física: los muchachos desarrollan agresividad y caballerosidad; las muchachas, sensibilidad, refinamiento y reserva. La mezcla prematura y el dating temprano se desaconsejan (cap. 3).
+
+En The Wit of Bishop Sheen añade: «Teen-agers believe that they are falling in love with a person, but actually they are falling in love with the experience of love.» (cap. 6). La poesía de esa edad dará paso a la prosa; el «puppy love» no debe confundirse con el amor maduro.
 
 ## Distinciones importantes
 

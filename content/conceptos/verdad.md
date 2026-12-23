@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Verdad
 tags: ["filosofía", "doctrina_social", "moral"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "La verdad es uno de los valores fundamentales de la vida social, inherente a la dignidad de la persona humana; exigencia última del corazón y adecuación del entendimiento según Giussani."
 ---
 
 # Verdad
 
 > Área: Filosofía / Doctrina Social / Moral
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -215,6 +215,18 @@ El cap. 41 traslada la misma tesis a la razón. El error moderno no es razonar m
 La verdad no se alcanza sin obediencia: «People say that when they know, they will do; Christ says when we do, then we will know. The seeds of truth sprout in the soil of obedience.» (Parte IV). La condición moral del conocimiento se concreta en la humildad: «Pride is what we think ourselves to be; humility is the truth we know about ourselves, not in the eyes of our neighbor, but in the eyes of God.» (Parte IV). Por eso el juicio sobre los demás nos aleja del centro: «To judge others keeps us at the circumference of life—and away from the center.» (Parte IV), y la sabiduría es más que información y conocimiento: nace de «a virtuous life and the illumination of the spirit» (Parte IV).
 
 Sheen añade una comprobación cotidiana: «The one thing in the world that never changes is change.» Sin algo que no cambie, no sabríamos que cambiamos (Parte IV). Y cuando se intenta aclararlo todo, «we make everything confused»; admitir un misterio ilumina lo demás (Parte IV).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En el capítulo 5, Sheen diagnostica la pérdida de pasión por la verdad: «Our indifference to truth has resulted in our loss of the passion for truth.» La falsa amplitud de miras nace de la falta de fe y de certezas, y apaga el celo por la justicia y el bien (cap. 5). «Many men love truth less than others hate it.» (cap. 5).
+
+En el capítulo 4 añade que Cristo no se rebaja a ser un maestro más: «Our Lord did not alter a part of man, but the whole man from top to bottom» (cap. 4). La verdad se conoce de verdad cuando se vive (cap. 5).
+
+### Según *Thinking Life Through* (TLT)
+
+En *Thinking Life Through* (1955), Sheen identifica la verdad con la luz que debe unirse al amor: el Occidente tiene luz sin calor y el comunismo calor sin luz (cap. 13). La verdad no es cuestión de votos ni de opiniones: «The truth will make you free.» (cap. 15).
+
+En el capítulo 21, Pilato pregunta «What is Truth?» y da la espalda a la Verdad encarnada. La verdad exige responsabilidad y conversión; no basta conocerla, hay que vivirla (cap. 21). La libertad se realiza en la verdad y la verdad culmina en Cristo (cap. 15).
 
 ## Relaciones doctrinales
 

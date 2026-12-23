@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Participación activa
 tags: ["liturgia"]
 
-timestamp: 2026-05-26
+timestamp: 2026-12-21
 description: "La participación activa (participatio actuosa) es la participación plena, consciente y activa de todos los fieles en las celebraciones litúrgicas."
 ---
 # Participación activa
 
 > Área: Liturgia
-> Última actualización: 2026-05-26
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -46,6 +46,12 @@ En *The Rites and Wrongs of Liturgy* (2017), Thomas O'Loughlin dedica el capítu
 ### Según la IGMR (2000)
 
 La participación plena, consciente y activa de los fieles en las celebraciones litúrgicas es un derecho y una obligación que dimana del sacramento del [[bautismo]] (§386). Los gestos y posturas del cuerpo (ponerse de pie, arrodillarse, sentarse) son signo de la unidad de la asamblea y de la participación interior de cada fiel; por ello, todos deben realizarlos al mismo tiempo y de la misma manera (§42).
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+Sheen presenta los cambios de 1964-1965 como orientados a «an increased participation on the part of the laity». El comulgatorio había llegado a parecer un «footlight» entre el sacerdote y el pueblo, pero la liturgia nunca compartió ese divorcio porque la Misa es el sacrificio del Cuerpo Místico, el «People of God»; por eso el monaguillo representa a la congregación (MASS65, prólogo de Sheen).
+
+En los añadidos a la introducción afirma que el Concilio Vaticano II derribó el «wall of division» y convirtió a los fieles en «living actors in the drama of Calvary». Daniel-Rops añade que el fin de la reforma es hacer más urgente la participación personal en la Misa y que la comunión pascual más frecuente responde a ese mismo propósito (MASS65, introducción; prólogo del autor).
 
 ## Relaciones doctrinales
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Ángeles
 tags: ["dogmática"]
 
-timestamp: 2026-07-03
+timestamp: 2026-12-21
 description: "Los ángeles son criaturas puramente espirituales, dotadas de inteligencia y voluntad, creadas por Dios para ser servidores y mensajeros suyos."
 ---
 # Ángeles
 
 > Área: Dogmática
-> Última actualización: 2026-07-01
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -115,6 +115,12 @@ Newman, ahora Doctor de la Iglesia, invita a redescubrir al maestro como un «il
 
 Loring explica que «además de este mundo visible, hay también un mundo invisible»: los espíritus puros llamados ángeles [PS §06,2]. Son «criaturas puramente espirituales, tienen inteligencia y voluntad: son criaturas personales». Su existencia es dogma de fe, definido por el Concilio IV de Letrán [PS §06,2]. La Escritura testimonia su existencia en innumerables pasajes; conocemos los nombres de Miguel, Rafael y Gabriel. Se distribuyen en jerarquías: Querubines y Serafines en el AT, Ángeles y Arcángeles en el Evangelio, Tronos, Dominaciones y Potestades en San Pablo [PS §06,2]. Dios da a cada hombre un Ángel de la Guarda para su defensa y protección, según la interpretación unánime de los Santos Padres [PS §06,2]. Algunos ángeles sucumbieron por rebelión contra Dios y se convirtieron en demonios [PS §06,2].
 
+
+### Según *Thinking Life Through* (TLT)
+
+Sheen defiende la existencia de los ángeles frente al materialismo moderno, que vive en un universo cerrado al espíritu (cap. 4). El ángel es espíritu puro con inteligencia y voluntad, creado por Dios, muy por debajo de Él y por encima del hombre.
+
+Su inteligencia conoce «from the top down»: recibe las ideas de Dios y no parte de los sentidos, aunque no conoce las contingencias futuras ni los secretos del corazón (cap. 4). Cada persona tiene un ángel custodio, porque todo hombre vale más que el universo entero (cap. 4); cita a Epicteto: «God assigns to every man a guardian angel.» La protección de los niños y la confianza en la aviación completan el capítulo.
 
 ## Ver también
 

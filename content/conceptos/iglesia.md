@@ -182,6 +182,12 @@ La Iglesia es el sujeto histórico y vivo en el que el Evangelio se escucha, se 
 
 La comunión eclesial es el lugar privilegiado en el que Cristo sigue dejándose encontrar a través de hombres y mujeres transformados por su vida (VAM, 22). La Iglesia está llamada a ser cada vez más sinodal y misionera (VAM, 101).
 
+### Según *War and Guilt* (WAG)
+
+La Iglesia combina lo inmutable (la roca) y lo mutable (las llaves) sobre Pedro (Mt 16,18-19), y frente a liberalismos y reaccionarismos representa el justo medio católico (WAG, cap. 15, «Liberal and Reactionary»). Es la intérprete de la Escritura en la doctrina sobre la guerra y el pacifismo (WAG, cap. 5, «Militarism and Pacifism»).
+
+En la Pascua, Sheen ve la fuerza espiritual que vence a la materia: la Iglesia «has survived a hundred crucifixions and a hundred deaths» (WAG, cap. 19, «Easter»). Recuerda también los pontificados de Benedicto XV, Pío XI y Pío XII («Easter», «Papacy and International Order»).
+
 ## Relaciones doctrinales
 
 El misterio de la Iglesia se articula en torno a tres nombres que el Catecismo presenta como inseparables —[[pueblo_de_dios]], [[cuerpo_místico|iglesia_cuerpo_místico]] y templo del Espíritu Santo— (§781-798). Su sacramentalidad la constituye en signo e instrumento de la salvación del género humano (§774-776); de ella derivan las [[notas_de_la_iglesia]] —una, santa, católica y apostólica—, el [[magisterio_de_la_iglesia]] como servicio a la verdad revelada y la [[eucaristía]] como fuente y culmen de su unidad. Ver artículo principal: [[cuerpo_místico|iglesia_cuerpo_místico]].
@@ -203,3 +209,4 @@ El misterio de la Iglesia se articula en torno a tres nombres que el Catecismo p
 - [CIS, «La catedral interior del sacerdote», 2026]
 - PLDC, `00_preliminares.md`; `02_parte_prima_al_cuore_del_problema_chiesa.md`; `04_sezione_seconda_il_segno_efficace_del_divino_nella_storia.md`; `05_parte_terza_come_la_chiesa_ha_definito_se_stessa.md`; `06_parte_quarta_la_verifica_della_presenza_del_divino_nella_vit.md`; `01_prefazione_alla_nuova_edizione.md`
 - EPL, *The Epiphany of Love* (Livio Melina, Eerdmans, 2010), índice en `raw/Bases_doctrinales-raw/The_Epiphany_of_Love/índice.md`.
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Infierno
 tags: ["escatología"]
 
-timestamp: 2026-12-13
+timestamp: 2026-12-21
 description: "El infierno es el estado de autoexclusión definitiva de la comunión con Dios y con los bienaventurados, en el que se incurre por la muerte en pecado mortal sin arrepentimiento."
 ---
 # Infierno
 
 > Área: Escatología
-> Última actualización: 2026-12-13
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -104,6 +104,12 @@ El infierno empieza en esta vida, porque el alma en gracia lleva en sí la semil
 El castigo tiene la doble forma del pecado: la pérdida de Dios, que es la pena más terrible, y el tormento por las mismas criaturas idolatradas, pues el alcohol castiga al alcohólico. Sus tres descripciones son tres paradojas: el infierno como odio de lo que se ama, como mente furiosa consigo misma y como sumisión al amor bajo la justicia. De ahí «Hell is eternal suicide for hating love» y la precisión sobre el remordimiento: «It is not that God will not forgive them, but they will not forgive themselves».
 
 Cierra con la imagen del sol y la cera: «the sun which shines on wax softens it; the sun which shines on mud hardens it». Dios no cambia; cambia lo que recibe su luz, y el infierno no es un arrebato de ira divina sino el estado de un alma que ha rechazado definitivamente el amor.
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 15, Sheen presenta el infierno como garantía de la libertad humana: «Hell is the guarantee of human freedom, a place in which man with a clenched fist may thrust forever in the sight of God his Non Serviam.» Dios respeta la elección del hombre hasta el final (cap. 15).
+
+El infierno no contradice el amor de Dios, sino que muestra su respeto a la libertad (cap. 15). La respuesta a esta posibilidad es la aceptación del amor misericordioso y la conversión (cap. 15).
 
 ## Distinciones importantes
 

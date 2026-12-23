@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Religión
 tags: ["moral", "dogmática"]
 
-timestamp: 2026-11-25
+timestamp: 2026-12-21
 description: "La religión es la relación del hombre con Dios, fundada en el reconocimiento de la suprema excelencia divina y de la total dependencia de la criatura respecto al Creador."
 ---
 # Religión
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-11-25
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -48,6 +48,12 @@ La superstición se opone por exceso a la virtud de la religión; la irreligión
 Frente a la definición moderna de la religión como asunto privado, Sheen la define por su carácter relacional: «religion is not what a man does with his solitariness, but what he does with his relationships» (CJC, `24_a_word_to_the_selfish.md`). La Tercera Palabra sería la prueba: al llamar «Woman» a María y «Son» a Juan, Cristo los «de-classified» y funda una familia espiritual más amplia que la de la sangre, de la que derivan los deberes sociales. Por eso «Religion is not an individual affair! A man can no more have an individual religion than he can have an individual government or an individual astronomy or mathematics», y por eso la réplica a la religiosidad solitaria es exacta: «You can no more have your personal religion than you can have your personal sun».
 
 La fuente precisa el fundamento de esa sociabilidad: «Blood may be thicker than water, but Spirit is thicker than blood» (CJC, `25_the_fellowship_of_religion.md`). La religión cristiana no es una suma de individuos religiosos, sino un cuerpo: los hombres son uno en el Espíritu porque hacen la voluntad del Padre, y María aparece como su primer miembro activo cuando, apenas concebido el Verbo, «with haste» lleva a Cristo a la casa de Isabel. La Visitación es así el modelo de la religión en acto: el culto que se vuelve servicio y el servicio que lleva a Cristo.
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 22, Sheen examina la persecución soviética contra la religión y concluye que el ateísmo no ha vencido. Cita el dicho de Tertuliano: «The blood of martyrs is the seed of Christians.» La religión crece en Rusia pese a las medidas ateas, porque no depende del modo de producción sino del corazón humano.
+
+«Religion is on the increase, because its foundation is not an economic method of production, but the basic needs of the human heart and the soundest deliverances of human reason.» (cap. 22). El capítulo termina con el testimonio de Juliano el Apóstata y la frase «O Galilean, Thou hast conquered!» (cap. 22).
 
 ## Distinciones importantes
 

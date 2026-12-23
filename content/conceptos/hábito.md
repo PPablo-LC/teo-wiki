@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Hábito
 tags: ["moral"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-21
 description: "Disposición permanente y estable que perfecciona las facultades del alma (entendimiento y voluntad) para obrar con facilidad y prontitud."
 ---
 # Hábito
 
 > Área: Moral
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -67,6 +67,12 @@ Junto a los hábitos adquiridos, la antropología moral cristiana debe estudiar 
 El capítulo 35 (`25_cares.md`) describe cuatro pasos para vencer un mal hábito. El primero es la introspección: «Introspection is necessary in order that we shall isolate the habit and see it clearly as a sin». El segundo, evitar las ocasiones: «Avoiding the occasions of sin is the easiest way of avoiding sin itself». El tercero, el acto de la voluntad: «An act of the will is vital to any accomplishment» (WIW, cap. 35).
 
 El cuarto paso es una filosofía de vida recta, porque «evil habits cannot be overcome by the will alone: love is required as well», y «They are crowded out by our love of something else». Solo el amor de Dios es suficientemente grande para ocupar el lugar del vicio: «The new love that takes possession of us must be bigger than ourselves . . . for it is our selves which need amendment» (WIW, cap. 35). La conversión del hábito tiene, así, una raíz de amor y no solo de esfuerzo.
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En Man's Conflicts and Trials, Sheen explica que «Character is made by what is called the habitus», es decir, por actos repetidos ordenados a un fin; si el fin es bueno, el carácter es bueno, y si es malo, malo (cap. 5). Como se reconoce al pianista por su ejecución habitual y no por una nota suelta, así el carácter se juzga por el hábito (cap. 5).
+
+La virtud auténtica no es un acto aislado, sino la tensión estable entre virtudes opuestas: «Christian character is nothing more nor less than the reconciling of opposite virtues.» El equilibrio se conserva como el volante de un motor (cap. 5). Esta concepción arraiga en la educación y en la gracia, que perfecciona la naturaleza (introducción).
 
 ## Distinciones importantes
 

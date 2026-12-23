@@ -4,13 +4,13 @@ title: Misiones
 aliases: ["misión ad gentes"]
 tags: ["eclesiología", "misionología"]
 
-timestamp: 2026-05-25
+timestamp: 2026-12-21
 description: "Actividad propiamente misional de la Iglesia mediante la cual se implanta la Iglesia en pueblos o grupos en los que aún no está enraizada."
 ---
 # Misiones
 
 > Área: Eclesiología / Misionología
-> Última actualización: 2026-05-25
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -52,6 +52,12 @@ Sheen plantea el problema en términos de secuencia: Cristo vino a salvar a todo
 Los tres contactos con paganos —el centurión, la sirofenicia y el geraseno— son presentados como excepciones que no constituyen todavía un principio: «These sporadic contacts with pagans did not suffice to establish a principle of world-wide evangelization». Sheen rechaza expresamente la lectura de que los gentiles fueran un recurso sustitutivo por el rechazo de Israel: «it cannot be supposed that Our Blessed Lord turned to the Gentiles simply because His own people refused Him, as if the rest of humanity were only an afterthought in His life». Lo que muestra, en cambio, es una conexión interna entre los gentiles y la Pasión: en los tres momentos en que los paganos se acercan —los Magos junto al pesebre y la matanza de Herodes, los griegos que llegan por Felipe y Andrés, y la crucifixión bajo autoridad romana— hay siempre una referencia a su muerte y glorificación.
 
 La tesis central es que el mandato misionero nace del Calvario y no de la predicación: «It took Golgotha to universalize the mission of Christ. The foreign missions were the fruit of the Passion and the death of Our Blessed Lord». Por eso el envío universal se da sólo después de la Resurrección y la Ascensión: «You, therefore, must go out Making disciples of all nations» (Mt 28,19). La consecuencia práctica cierra el capítulo: «The closer missionaries live to their cross, the more quickly will they fulfill His mission to all nations». La misión no es una expansión geográfica de una doctrina, sino la aplicación del fruto de la Cruz.
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 25, Sheen muestra la obra misionera como respuesta de amor a los pobres de Oriente: dispensarios, orfanatos, hospitales, escuelas, leproserías y pozos en el Sahara (cap. 25). El 90 % de los atendidos no son cristianos.
+
+La misión no es propaganda ni ayuda interesada: «Love does not give to be given in return; love does not aid to be aided.» (cap. 25). El amor al prójimo nace de ver a Cristo en el pobre; la caridad es el signo de que la fe es viva (cap. 25).
 
 ## Distinciones importantes
 

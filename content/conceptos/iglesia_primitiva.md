@@ -23,6 +23,10 @@ Se denomina Iglesia primitiva al período de la historia de la Iglesia que abarc
 - **Organización (cap. II):** desde la paz de 312 cada titulus se confió a un *presbyter cardinalis*, de *cardo* (la bisagra); de ahí el colegio cardenalicio y el título de los cardenales.
 - **Persecución y memoria:** hasta Nerón no hubo secreto en torno a los tituli; después los fieles acudieron en secreto para no comprometer a sus dueños (cap. II). En la Roma imperial «Martyrs died rather than cast a pinch of incense on a pagan altar» (cap. I).
 
+### Según *This Is the Holy Land* (TIHL)
+
+El Cenáculo es, según la tradición, la casa de la primera comunidad: allí estuvo la sala alta donde se reunieron ciento veinte personas, se eligió a Matías y se reunió la primera comunidad (cap. IV). San Epifanio dice que era una iglesia cuando Adriano inspeccionó las ruinas en 135 (cap. IV).
+
 ## Ver también
 
 [[apóstoles]], [[padres_de_la_iglesia]], [[patrística]], [[persecución]], [[canon_bíblico]]
@@ -31,3 +35,4 @@ Se denomina Iglesia primitiva al período de la historia de la Iglesia que abarc
 
 - CEC §857-870
 - ConcVatII, *Lumen Gentium* 5-6
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

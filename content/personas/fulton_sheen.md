@@ -2,13 +2,13 @@
 type: Persona
 title: Fulton J. Sheen
 tags: ["santos", "obispos", "comunicadores", "patronos"]
-timestamp: 2026-12-19
+timestamp: 2026-12-21
 description: "Fulton J. Sheen (1895-1979), arzobispo católico estadounidense, pionero de la evangelización a través de la radio y la televisión."
 ---
 # Fulton J. Sheen
 
 > Área: Santos / Comunicadores
-> Última actualización: 2026-12-19
+> Última actualización: 2026-12-21
 
 ## Biografía
 
@@ -103,11 +103,37 @@ La semblanza de 1958 confirma los datos de su formación y ministerio: nacido el
 
 En *This Is the Mass* (1958), Sheen escribe la introducción «The Sacrifice of the Mass» y celebra la Misa que Yousuf Karsh fotografió en su capilla privada. La portada explica que «has posed for the photographs illustrating the celebration of the Mass and has prepared an introduction» (MASS, portada). Su introducción presenta la Misa como actualización del Calvario y como memorial instituido por Cristo en la Última Cena, y subraya la Comunión como parte inseparable del sacrificio (MASS, introducción). La semblanza de 1958 recuerda sus libros hasta *This Is the Mass* y su ministerio como obispo auxiliar de Nueva York (MASS, «About This Book»).
 
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+En la edición nueva y revisada de 1965, Sheen firma el prólogo a la nueva edición y añade al final de su introducción un párrafo sobre los cambios conciliares: el comulgatorio como «footlights», el «wall of division» derribado por el Vaticano II y los fieles como «living actors in the drama of Calvary» (MASS65, prólogo de Sheen; introducción). Describe su capilla privada, diseñada por Leslie Dorsey, y al monaguillo Francis Jerome Cunningham III, su sobrino-nieto; agradece la ayuda de Mons. Edward T. O'Meara y la coordinación de Alastair Guinan (MASS65, introducción). El perfil biográfico actualizado añade sus libros recientes, hasta *The Power of Love* (1964), y lo presenta como obispo auxiliar de Nueva York y director nacional de la Sociedad para la Propagación de la Fe (MASS65, «About This Book»).
+
 ### Según *Dios en busca del hombre* (DBH)
 
 *Dios en busca del hombre* (ROCAlogos, 2024; trad. de Parvus G. Harena) reúne doce conferencias de Sheen: nueve de *Life Is Worth Living* y tres de la serie *Catecismo* de 1965 (DBH, prefacio). La tesis central es que «no es el hombre quien busca a Dios, sino Dios quien busca al hombre» (prefacio; cap. 12).
 
 Desarrolla su antropología (el hombre como imagen de Dios, el amor en la voluntad, la conciencia), su crítica a las psicologías reduccionistas, la melancolía moderna, la cura del egoísmo y la «invasión divina» de la gracia. Cierra con el poema *El Cazador del cielo* de Francis Thompson y una semblanza del autor. Detalle en [[dios_en_busca_del_hombre]].
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En la introducción a esta antología (Image Books, 1969), Bill Adler sitúa el nombramiento de Sheen como obispo de Rochester (Nueva York) el 26 de octubre de 1966, a los setenta y un años, como culmen de casi cincuenta años de servicio a la Iglesia y a América (Introducción). Destaca su capacidad de hablar un lenguaje para todos, sin juicio ni crítica, y su labor en radio, televisión, prensa y libros (Introducción).
+
+La antología recoge textos de Sheen sobre matrimonio y familia, libertad y democracia, juventud y educación, amor de Dios, carácter y humor (caps. 1-6). Adler resume su talante con una frase de Sheen: «character is the balanced tension between opposite virtues» (catálogo Image Books). La selección muestra, junto a la doctrina, su humor, como cuando llama a sus guionistas «I also want to pay tribute to my four writers—Matthew, Mark, Luke, and John!» (cap. 6).
+
+### Según *Thinking Life Through* (TLT)
+
+*Thinking Life Through* (McGraw-Hill, 1955; copyright de Mission Foundation; ilustraciones de Dik Browne) es una colección de veinticinco conferencias y artículos de Sheen publicados en plena Guerra Fría. En la portada figura como obispo auxiliar de Nueva York y director nacional de la Sociedad para la Propagación de la Fe. El libro se dedica «in filial love» a la Madre de Jesús, patrona de quienes usan palabras por amor al Verbo.
+
+La obra recorre la bomba de hidrógeno, el amor y el matrimonio, el alcoholismo, *Macbeth*, los evangelistas, la libertad, la educación de los hijos, el comunismo y el juicio de Cristo ante Pilato (caps. 1-25). Sheen denuncia el divorcio entre Cristo y su Cruz —Occidente se queda con un Cristo sin Cruz y el comunismo con una cruz sin Cristo— y recuerda que el cristianismo no ha fallado: «Christianity has been found hard, but not tried.» (cap. 13). Su estilo mezcla doctrina clara, ejemplos familiares y humor; su tesis de fondo es que la paz es obra de la justicia y que el hombre no se salva sin Dios.
+
+### Según *This Is the Holy Land* (TIHL)
+
+*This Is the Holy Land* añade a su biografía el dato de su consagración episcopal en 1951 y la lista de obras hasta 1960, entre ellas *This Is Rome* (1960) y *Go to Heaven* (1960) (TIHL, «About This Book and the Men Who Made It»). Sheen firma el prólogo y el epílogo del libro, donde presenta la fe como «another pair of eyes» y concluye: «without a Good Friday one could never have an Easter Sunday; without the Cross, there could never have been the empty tomb» (TIHL, epílogo, «An Afterword»).
+
+### Según *War and Guilt* (WAG)
+
+*War and Guilt* reúne diecinueve alocuciones de Sheen en el *Catholic Hour* (15 de diciembre de 1940 a 13 de abril de 1941, más la alocución especial del Viernes Santo de 1941), publicadas por el National Council of Catholic Men e impresas por Our Sunday Visitor. En ellas Sheen aplica la doctrina moral y social a la Segunda Guerra Mundial: el espíritu que hace la guerra, la guerra justa, el juicio de Dios, el pecado, la penitencia, el remordimiento y la Pascua.
+
+Aquí deja algunas de sus formulaciones más conocidas: «Atheism is not a doctrine, it is a cry of wrath»; «I am neither a Reactionary nor a Liberal—I am a Catholic»; «Remorse is sin without repentance; repentance is remorse with love»; «Easter was not within three days of the Transfiguration, it was within three days of Good Friday».
 
 ## Citas célebres
 
@@ -132,3 +158,5 @@ Bishop Robert Barron considera a Sheen como su predecesor más directo en el uso
 - IFT, *In the Fullness of Time: Christ-Centered Wisdom for the Third Millennium*, ed. Patricia A. Kossmann (Liguori, 1999), 32 archivos (`wiki/Resúmenes/In_the_Fullness_of_Time/`)
 - CAM, *Calvary and the Mass. A Missal Companion* (10 archivos; `wiki/Resúmenes/Calvary_and_the_Mass_capitulos/`)
 - CJC, *The Cries of Jesus from the Cross. A Fulton Sheen Anthology*, comp. Al Smith (Sophia, 2018), cap. 59 (60 archivos; `wiki/Resúmenes/The_Cries_of_Jesus_From_the_Cross_capitulos/`)
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

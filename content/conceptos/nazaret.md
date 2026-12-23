@@ -42,6 +42,10 @@ En Nazaret, María vivió la esperanza durante los treinta años de silencio: «
 
 Juan Pablo II destaca la dignidad del trabajo doméstico: «Los muchos años que vivió María en la casa de Nazaret revelan sus enormes potencialidades de amor auténtico y, por consiguiente, de salvación. La sencillez de la vida de tantas amas de casa, que consideran como misión de servicio y de amor, encierra un valor extraordinario a los ojos del Señor» [MJV, catequesis 10].
 
+### Según *This Is the Holy Land* (TIHL)
+
+El capítulo de la Anunciación describe Nazaret y la gruta sobre la que se construyó la cuarta Basílica de la Anunciación, que reemplaza a la franciscana de 1730; bajo el altar se lee «Verbum Caro Hic Factum Est» (cap. II). El libro recuerda que en Nazaret se conserva el manantial de María, donde «one can be confident that the Blessed Virgin stood with her infant Son», y que san Francisco visitó Nazaret en 1219 (cap. II).
+
 ## Distinciones importantes
 
 - **Vida oculta vs. vida pública**: Nazaret representa los años de preparación silenciosa; la vida pública es el ministerio activo de Jesús
@@ -61,3 +65,4 @@ Juan Pablo II destaca la dignidad del trabajo doméstico: «Los muchos años que
 - [CEC §531-534, §564, §1655]
 - [ConcVatII, Lumen Gentium §40-42]
 - [TPCr, Tercera Parte (la vida oculta como modelo de perfección)]
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

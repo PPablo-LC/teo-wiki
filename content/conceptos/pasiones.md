@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Pasiones
 tags: ["moral"]
 
-timestamp: 2026-10-19
+timestamp: 2026-12-21
 description: "Las pasiones son movimientos del apetito sensitivo que siguen a la aprehensión de los sentidos y que inclinan al hombre hacia el bien sensible o le apartan del mal sensible."
 ---
 # Pasiones
 
 > Área: Moral
-> Última actualización: 2026-10-19
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -80,6 +80,12 @@ Las pasiones se distinguen según tres criterios: 1) su diversidad genérica se 
 La presencia de las pasiones es absolutamente normal y pertenece a la condición psicológica humana. Tampoco es exacto que las pasiones sean en sí mismas un obstáculo a la voluntariedad: las de intensidad normal son una de las motivaciones más frecuentes de las acciones voluntarias. No deben considerarse un enemigo que hay que combatir, sino parte del propio ser que se debe integrar y regular según el bien de la persona (Ele_Xto_Stos, Cap. V, §4).
 
 La presencia de las pasiones es absolutamente normal y pertenece a la condición psicológica humana: estuvieron presentes en la vida de los santos y en la de Cristo. Anormal sería su ausencia, característica de las personalidades psicopáticas. Los sentimientos y las pasiones estuvieron presentes en la vida de Cristo y de los santos, como parte normal de la condición psicológica humana (Ele_Xto_Stos, Cap. V, §4).
+
+### Según *Thinking Life Through* (TLT)
+
+El capítulo 20 presenta las **once pasiones** según Tomás de Aquino (amor y odio, gozo y tristeza, miedo y audacia, esperanza y desesperación, deseo y aversión, ira) y rechaza tanto el desprecio estoico como la exaltación epicúrea.
+
+«Every human emotion or passion is preceded by some knowledge, some desire, or some object.» La emoción humana no es automática: está llamada a la razón y a la conciencia. «The emotions without right reason become like rivers without embankments.» (cap. 20). La salida es la subordinación del cuerpo al alma, de los sentidos a la razón y de la razón a la fe (cap. 20).
 
 ## Distinciones importantes
 

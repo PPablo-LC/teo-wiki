@@ -29,6 +29,10 @@ El milagro, señala JPII, es realizado con una finalidad de fe, pero tiene lugar
 
 El primer milagro de Jesús puede leerse como una «señal» del Reino, sobre todo porque, no habiendo llegado aún «la hora de Jesús» (Jn 2,4; cf. Jn 7,30; 8,20; 12,23.27; 13,1; 17,1), el milagro, obtenido por la intercesión de María, puede considerarse como un anuncio simbólico de lo que está para suceder en la pasión y glorificación (CrSJP, cateq. 2-XII-1987, n. 2).
 
+### Según *This Is the Holy Land* (TIHL)
+
+En el capítulo de la Transfiguración, Morton pasa por Caná, donde se venera uno de los cántaros del milagro (cap. III). En el prólogo, Sheen recuerda que en Caná el mayordomo no sabe de dónde viene el vino porque los criados lo suben del piso inferior (TIHL, prólogo, «A Foreword»).
+
 ## Distinciones importantes
 
 - **Signo vs. milagro**: Juan llama «signos» a los milagros porque remiten a una realidad más profunda
@@ -47,3 +51,4 @@ Se relaciona con [[milagros_signos_de_salvación]], [[reino_de_dios]], [[matrimo
 
 - [CrSJP, catequesis del 8-XI-1987, n. 4]
 - [CrSJP, catequesis del 2-XII-1987, n. 2]
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

@@ -41,6 +41,12 @@ GS 79: Los actos que se oponen deliberadamente a los principios del derecho natu
 
 León XIV aborda críticamente la teoría de la guerra justa en el §192 de *Magnífica Humanitas*, en continuidad con Francisco en *Fratelli tutti* 258. Afirma que «hoy más que nunca es importante reiterar la superación de la teoría de la "guerra justa", invocada con demasiada frecuencia para justificar cualquier guerra, sin perjuicio del derecho a la legítima defensa, entendida en el sentido más estricto». Señala que las «condiciones rigurosas de legitimidad moral» del Catecismo (§2309) son frecuentemente interpretadas de forma demasiado amplia, y que se «quieren justificar indebidamente aun ataques "preventivos" o acciones bélicas que difícilmente no entrañen "males y desórdenes más graves que el mal que se pretende eliminar"». Concluye que «la humanidad cuenta con instrumentos mucho más eficaces y capaces de promover la vida humana para afrontar los conflictos, como el diálogo, la diplomacia y el perdón».
 
+### Según *War and Guilt* (WAG)
+
+Sheen expone la guerra justa como acto moral analizado por objeto, intención y circunstancias (`bonum ex integra causa, malum ex quocumque defectu`), con la regla de que «The end never justifies the means» (WAG, cap. 4, «Conditions of a Just War»). Cita la carta de Pío XI a los obispos mexicanos (1937) y la condena de los bombardeos de civiles del *Osservatore Romano* (1938). La causa justa no autoriza el odio: «Blessed are they who hunger and thirst after justice».
+
+Rechaza a la vez el militarismo extremo y el pacifismo extremo, y distingue los deberes personales de los del Estado (WAG, cap. 5, «Militarism and Pacifism»). La guerra puede ser justa sin ser santa: «a war can be just without being holy» (WAG, cap. 6, «What Are We Fighting For?»).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[paz]], [[guerra]], [[desarme]], [[derecho_internacional]], [[objeción_de_conciencia]], [[prevención_de_conflictos]]
@@ -57,3 +63,4 @@ Se relaciona con [[paz]], [[guerra]], [[desarme]], [[derecho_internacional]], [[
 
 - [CompDS §500-501]
 - [CEC §2309]
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

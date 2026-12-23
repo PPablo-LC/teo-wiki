@@ -25,6 +25,10 @@ El Monte de los Olivos tiene un significado profético en el Antiguo Testamento:
 
 Benedicto XVI menciona el Monte de los Olivos como el lugar donde Jesús oró la noche antes de su pasión. El autor subraya que Jesús, como nuevo David, ora con los Salmos en el camino al Monte de los Olivos, cantando los himnos del Hallel (Sal 113-118, 136). La Pascua judía como contexto de la noche de Getsemaní.
 
+### Según *This Is the Holy Land* (TIHL)
+
+El libro presenta el Monte de los Olivos como el marco de Getsemaní, con el huerto al pie de la ladera (fotografía «Mount of Olives with Gethsemane in foreground», cap. IV), y recorre la tradición de la entrada de Jesús en Jerusalén desde el monte (cap. IV). En su cima se encuentra el Dominus Flevit, obra de [[antonio_barluzzi]] (1955) (apéndice).
+
 ## Distinciones importantes
 
 - Monte de los Olivos como lugar de oración y entrega
@@ -46,3 +50,4 @@ Se relaciona con [[getsemaní]], [[entrada_en_jerusalén]], [[ascensión_de_cris
 - Ez 11,23; 43,1-2
 - Zac 14,4
 - JdN_II, cap. 6: «Getsemaní»
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

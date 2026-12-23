@@ -20,7 +20,7 @@ tags: ["resumen", "espiritualidad", "santos", "prudencia", "teresa_de_lisieux", 
 - [[pequeño_camino]] — (*huérfano sembrado*) entrega de niño en los brazos del Padre
 - [[eucaristía]] — primera comunión como «beso de amor» y fusión
 - [[hans_urs_von_balthasar]] — la prueba de fe como participación mística del incrédulo
-- [[santa_teresa_de_ávila]] — (*huérfano sembrado*) la «gran Teresa»
+- [[santa_teresa_de_jesús|Santa Teresa de Ávila]] — (*huérfano sembrado*) la «gran Teresa»
 
 ## Prudencia natural y prudencia infundida
 

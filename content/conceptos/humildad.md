@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Humildad
 tags: ["moral", "ascética"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "La humildad es la virtud fundamental que cohibe el apetito desordenado de excelencia; hacerse como niños ante la realidad y ante el Misterio según Giussani."
 ---
 # Humildad
 
 > Área: Moral / Ascética
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -275,6 +275,12 @@ Sheen distingue además dos lados: el positivo, «living up to one’s capacitie
 Sheen formula la humildad como verdad vivida ante Dios: «Pride is what we think ourselves to be; humility is the truth we know about ourselves, not in the eyes of our neighbor, but in the eyes of God.» (Parte IV). No se muestra: «Humility is like underwear: We have to have it, but we should never show it.» (Parte IV). Tampoco se cultiva como adorno: la humildad natural es bella; «when cultivated like rouge on a cheek, it becomes distasteful» (Parte IV).
 
 La excelencia más alta es inconsciente: «The supreme height of spiritual loveliness is to be lovely and not know it.» (Parte III). El humilde sabe que lo que se dice de él es o demasiado bueno o demasiado malo para ser verdad (Parte IV), y que «The higher the building, the deeper the foundation; the greater the aspiration, the more rarefied the humility.» (Parte IV).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 2, la impopularidad nace del egoísmo y se vence con la humildad: considerar a los demás superiores a uno mismo. Solo conocemos lo peor de nosotros mismos; de los demás solo podemos sospechar lo peor, por lo que hay que tratarlos con bondad (cap. 2).
+
+La leyenda de Abraham muestra que Dios nos tolera: «I put up with that man for fifty years.» (cap. 2). En el capítulo 3, la humildad del centurión de Cafarnaún y de Eisenhower sirve de ejemplo; en el capítulo 9, la humildad es la condición de la curación del alcohólico (cap. 9).
 
 ## Distinciones importantes
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Ascética
 tags: ["ascética"]
 
-timestamp: 2026-05-22
+timestamp: 2026-12-21
 description: "Parte de la teología espiritual que trata del esfuerzo humano, bajo la acción de la gracia, para adquirir las virtudes."
 ---
 # Ascética
 
 > Área: Ascética
-> Última actualización: 2026-05-22
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -28,6 +28,12 @@ El progreso espiritual implica la ascesis y la mortificación que conducen gradu
 
 La teología ascética y mística es la ciencia de la perfección cristiana. La ascética comprende el estudio de los medios para llegar a la perfección desde el punto de vista del esfuerzo humano ayudado por la gracia: la lucha contra el pecado, la purificación activa, la meditación, la práctica de las virtudes. La oración de simplicidad señala el tránsito de la ascética a la mística (TPCr, Introducción General). La ascética incluye la vía purgativa (purificación activa) y la vía iluminativa (práctica de las virtudes), mientras la mística corresponde a la vía unitiva. Autores como Santo Tomás de Aquino, San Juan de la Cruz, Santa Teresa de Jesús y el P. Garrigou-Lagrange han desarrollado esta ciencia.
 
+
+### Según *Thinking Life Through* (TLT)
+
+Para Sheen, la autoexpresión no es siempre buena: en lo complejo, expresar una tendencia implica reprimir otra. El criterio es el fin de la persona: «Self-expression is right when it is directed to the highest purpose of a being; it is wrong when it perverts that purpose or destroys the due order of things.» (cap. 16).
+
+La ascesis cristiana no es dolor por el dolor ni enemiga del placer: «In Christianity, mortification is a means to an end, and the end is charity.» (cap. 16). El amor manda sobre el sacrificio; cuando el amor cambia, los sacrificios se vuelven espontáneos. Sheen advierte: «The Western world believes in love without sacrifice; Communism believes in sacrifice without love.» (cap. 16).
 
 ## Distinciones importantes
 

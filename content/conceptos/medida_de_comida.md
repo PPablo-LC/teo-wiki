@@ -51,7 +51,7 @@ Se relaciona con la [[templanza]], el [[ayuno]], la [[vida_religiosa]], el [[com
 
 ## Ver también
 
-[[comedor_comunitario]], [[medida_de_bebida]], [[ayuno]], [[templanza]], [[gula|glotonería]], [[ayuno_cuaresmal]], [[mayordomo]]
+[[comedor_comunitario]], [[medida_de_bebida]], [[ayuno]], [[templanza]], [[gula|glotonería]], [[ayuno|ayuno cuaresmal]], [[mayordomo]]
 
 ## Referencias
 

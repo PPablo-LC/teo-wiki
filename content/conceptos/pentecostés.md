@@ -64,6 +64,10 @@ Giussani vincula Pentecostés con la Ascensión y con la victoria de Cristo sobr
 
 PLDC precisa la relación entre Pentecostés y la comunidad: el don del Espíritu «non è nel senso che ora per la prima volta viene in esistenza la comunità di Gesù Cristo — la comunità di Cristo già c'era —, ma perché l'essenza di questa comunità viene chiarita nella sua origine in quanto investita da una 'Forza dall'alto'» (Parte II, cap. 2, §2). Guardini: la Pentecostés es «l'ora natalizia della fede cristiana come un essere in Cristo». Giussani nota el juego semántico de *altus*: no significa solo «alto» sino también «profondo» — una fuerza que está en la raíz del ser. El don del Espíritu genera una personalidad nueva (las imágenes de unción, sigillo y caparra de 2 Cor 1,21-22) y la capacidad profética de pronunciarse ante el mundo; es para todos los bautizados, no solo para personalidades eminentes (At 2,38-39).
 
+### Según *This Is the Holy Land* (TIHL)
+
+El libro identifica el Cenáculo con la sala alta de Pentecostés: san Cirilo de Jerusalén habla de la «upper church of the Apostles where the Holy Ghost descended upon them» (cap. IV). Según la tradición, allí se reunieron los ciento veinte y se eligió a Matías (cap. IV).
+
 ## Distinciones importantes
 
 - Pentecostés culmina el tiempo pascual (50 días después de Pascua)
@@ -90,3 +94,4 @@ PLDC precisa la relación entre Pentecostés y la comunidad: el don del Espírit
 - [VJ, Cap. VIII]
 - AED — Giussani, *Affezione e dimora* (*Afección y morada*), BUR Rizzoli, 2007.
 - AED, 32, 53-61 — Tischrede 23: *La lotta di Tersite* — Pentecostés como comienzo de la manifestación de la Iglesia.
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

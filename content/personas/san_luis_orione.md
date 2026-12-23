@@ -51,11 +51,11 @@ A su muerte, la obra contaba ya con 820 religiosos, centenares de hermanas
 y un centenar de fundaciones. Orione encarna la caridad paternal del
 siglo XX: obras inmensas sostenidas por la adoración eucarística y la
 preferencia por los últimos hasta la muerte (cf. [[caridad]],
-[[eucaristía]], [[san_josé_cottolengo]], [[obras_de_misericordia]]).
+[[eucaristía]], [[san_giuseppe_benedetto_cottolengo|San José Cottolengo]], [[obras_de_misericordia]]).
 
 ## Ver también
 
-[[caridad]], [[san_josé_cottolengo]], [[eucaristía]],
+[[caridad]], [[san_giuseppe_benedetto_cottolengo|San José Cottolengo]], [[eucaristía]],
 [[obras_de_misericordia]]
 
 ## Referencias

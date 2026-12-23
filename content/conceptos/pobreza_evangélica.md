@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Pobreza evangélica
+aliases: ["pobreza voluntaria"]
 tags: ["ascética"]
 
 timestamp: 2026-10-19

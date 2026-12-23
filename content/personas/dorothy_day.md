@@ -46,7 +46,7 @@ En la entrevista *Spotlight* del número dedicado a la conversión (18_spotlight
 
 ## Ver también
 
-[[distributismo]], [[pobreza_voluntaria]], [[desprendimiento]], [[subsidiariedad]], [[trabajo_digno]], [[opción_preferencial_por_los_pobres]], [[pier_giorgio_frassati]], [[movimiento_obrero_católico]], [[peter_maurin]]
+[[distributismo]], [[pobreza_evangélica|pobreza voluntaria]], [[desprendimiento]], [[subsidiariedad]], [[trabajo_digno]], [[opción_preferencial_por_los_pobres]], [[pier_giorgio_frassati]], [[movimiento_obrero_católico]], [[peter_maurin]]
 
 ## Referencias
 

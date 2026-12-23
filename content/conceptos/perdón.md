@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Perdón
 tags: ["dogmática", "moral"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-21
 description: "Remisión de los pecados otorgada por Dios al pecador arrepentido, por los méritos de Jesucristo."
 ---
 
 # Perdón
 
 > Área: Dogmática / Moral
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -199,6 +199,12 @@ El perdón se aprende en la mirada del Señor. La meditación propone contemplar
 La meditación 5 (`05_show_us_the_father.md`) muestra el fundamento en el padre del cuadro, cuya mirada perdona sin llevar cuenta: sus ojos legañosos «symbolise the love that turns a blind eye to our failings». La meditación 4 añade que la amargura del hijo mayor necesita también «the healing touch of the father».
 
 **Cautela.** Perdonar no borra el mal ni excusa sin verdad: la obra propone el perdón como camino de curación, no como negación de la responsabilidad.
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 9, Sheen comenta la parábola del hijo pródigo: «When the sinner starts walking toward God, God runs toward him.» El perdón de Dios precede al arrepentimiento del hombre y lo acoge (cap. 9).
+
+Los signos del perdón son el beso, el anillo, la túnica y el banquete: «The kiss is the sign of forgiveness and of peace» (cap. 9). La misericordia no humilla al pecador: lo restaura como hijo (cap. 9).
 
 ## Distinciones importantes
 

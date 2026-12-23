@@ -2,14 +2,14 @@
 type: Concepto Teológico
 title: Miedo
 tags: ["moral", "ascética"]
-timestamp: 2026-10-02
+timestamp: 2026-12-21
 description: "Pasión del apetito irascible que huye de un mal futuro percibido como difícil de evitar. En sí mismo indiferente, el miedo se vuelve virtuoso o vicioso según su objeto, intensidad y modo; la confianza en Dios lo vence sin suprimirlo."
 ---
 
 # Miedo
 
 > Área: Moral / Ascética
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -82,6 +82,12 @@ Robert Barron hace del miedo la raíz del pecado, hasta el punto de llamarlo «p
 De ahí su oposición entre la *pusilla anima* y la *magna anima*. El alma pequeña vive en las *angustiae*, el espacio estrecho entre un temor y otro, entre un apego y otro; el alma grande se apoya en el poder que sostiene el cosmos y puede vivir en confianza radical. La tempestad calmada (Mc 4,35-41) es el icono de esta dinámica: los discípulos, en la barca, representan al alma temerosa convencida de que no hay nada bajo ella; Jesús, que duerme sobre el cabezal, representa la potencia divina serena en el fondo de nosotros mismos. Su reproche —«¿por qué tenéis tanto miedo? ¿Cómo es que no tenéis fe?»— es la invitación a dejar la mente de miedo.
 
 El miedo tiene dos hijos, que Barron identifica con las dos estrategias del Edén: **asir** y **esconderse**. El que teme acumula, se blinda y se oculta; los bienes, las instituciones y hasta los ejércitos son descendientes del taparrabos de Adán. La respuesta no es la impavidez, sino la confianza: el salmo 139 confiesa que no hay lugar donde huir de Dios, y el libro de Job muestra que la única respuesta posible ante el Misterio es la entrega. Barron recoge también la advertencia de que el miedo puede deformar la religión misma: el Dios temido como rival produce una piedad farisaica que pretende comprar su favor, como la del Simón del evangelio de Lucas.
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 24, Sheen distingue dos clases de miedo: «there are two kinds of fear: servile and filial.» El miedo servil es el del esclavo ante el tirano o el temor mutuo entre potencias; el miedo filial es el del hijo ante el padre bueno (cap. 24).
+
+El miedo servil lleva a la coexistencia armada y a la desconfianza (cap. 24). El miedo filial, en cambio, reverencia a Dios como garante de la ley moral y da seguridad: «if God is with us, who can prevail against us?» (cap. 24).
 
 ## Distinciones importantes
 

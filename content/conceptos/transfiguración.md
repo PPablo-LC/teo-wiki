@@ -88,6 +88,10 @@ Barron sigue la cuestión que Tomás de Aquino dedica a la Transfiguración en l
 
 La *claritas* del cuerpo glorioso —junto con la impasibilidad, la agilidad y la sutileza— explica por qué la santidad se asocia a la luz: los santos ofrecen una rejilla interpretativa de la experiencia, pero sobre todo la luz es bella y la santidad es bella sobre todo, de modo que Cristo se transfigura para «enamorarnos» con la perspectiva de nuestra propia transfiguración. Moisés —la Ley— y Elías —la profecía— se desvanecen ante quien es la Ley hecha carne y la Palabra divina en persona; Pedro, Juan y Santiago están allí no por ser los más listos, sino por haber amado más, por haber comprendido a Jesús en la línea que intuyó Balthasar: «captarlo» es cuestión de intensidad del afecto, no de claridad mental, y Santiago probará ese amor con el martirio.
 
+### Según *This Is the Holy Land* (TIHL)
+
+El capítulo IV describe la basílica de la Transfiguración en el Tabor, obra de [[antonio_barluzzi]] (1924), con capillas dedicadas a Moisés y Elías «to fulfill St. Peter's 'random' wish» (cap. III). En la cripta, un fraile levanta una trampilla y muestra la roca del monte: «The Mountain of the Transfiguration» (cap. III). El libro cierra el capítulo con las palabras de Jesús: «The Son of Man is soon to be betrayed into the hands of men» (cap. III).
+
 ## Distinciones importantes
 
 - Transfiguración como anticipación de la resurrección vs. resurrección misma
@@ -112,3 +116,4 @@ Se relaciona con [[gloria_de_dios]], [[resurrección_de_cristo]], [[teofanía]],
 - VocTeoBib, artículo «Transfiguración», Xavier León-Dufour (ed.)
 - SmTh IIIª q.45 a.1-4
 - Mc 9,2-10 par.; 2 Pe 1,16-18; Jn 1,14
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: "Cristianismo"
 description: "Religión fundada en Jesucristo, Hijo de Dios encarnado, muerto y resucitado; realidad histórica y trascendente que engloba fe, sacramento, vida y cultura."
 tags: [teología_fundamental, cristología, eclesiología]
-timestamp: 2026-10-02
+timestamp: 2026-12-21
 ---
 
 # Cristianismo
 
 > Área: Teología fundamental / Cristología / Eclesiología
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -55,6 +55,12 @@ ardor, el altruismo y la dedicación” […]» (00, 79).
 cuando me someto al nombre de este Cristo, aprobándolo así como el hombre modelo,
 como el parámetro normativo de todo obrar humano?» (J. Ratzinger, *Introduzione al
 cristianesimo*; 02, 11).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 13, Sheen responde a la pregunta «Has Christianity Failed?» distinguiendo tres cristiandades fallidas: la «Pink-pill Christianity», la «Ambulance Christianity» y la «Rumba Christianity». Cita a Chesterton: «Christianity has been found hard, but not tried.»
+
+El problema del mundo es la separación entre la verdad y el amor: «Our Western world has the light, but no heat; the Communists have the heat, but no light.» Si verdad y amor se unen, habrá paz (cap. 13). La esencia del cristianismo es el sacrificio y la Cruz (cap. 13); Occidente, con Cristo sin Cruz, se vuelve sentimental; el comunismo, con cruz sin Cristo, violencia (cap. 19).
 
 ## Distinciones importantes
 

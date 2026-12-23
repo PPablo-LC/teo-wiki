@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Reforma litúrgica
 tags: ["liturgia"]
 
-timestamp: 2026-05-29
+timestamp: 2026-12-21
 description: "La reforma litúrgica es el conjunto de principios y normas establecidos por el Concilio Vaticano II para renovar la sagrada liturgia."
 ---
 # Reforma litúrgica
 
 > Área: Liturgia
-> Última actualización: 2026-05-29
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -34,6 +34,12 @@ Las acciones litúrgicas no son acciones privadas, sino celebraciones de la Igle
 
 Para la Eucaristía en particular: revísese el ordinario de la Misa, simplificando los ritos, conservando la sustancia (SC 50). La homilía, parte de la misma liturgia, nunca debe omitirse en Misas dominicales sin causa grave (SC 52). Restablézcase la oración de los fieles (SC 53). La liturgia de la palabra y la eucarística constituyen un solo acto de culto (SC 56). Se amplía la facultad de concelebración (SC 57).
 
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+La edición de 1965 es un testimonio de la primera recepción de la reforma conciliar. Guinan explica que la revisión se hizo conforme al nuevo *Ordo Missae* de 1965 y a los decretos de la Congregación de Ritos y de la Comisión postconciliar, y que se añadió un capítulo sobre la homilía y nuevas fotografías para ilustrar los cambios ceremoniales (MASS65, prólogo del traductor).
+
+Daniel-Rops enumera los cambios: simplificación de ritos, lengua vernácula según el juicio de la autoridad local, altar de cara al pueblo, distinción entre Liturgia de la Palabra y Liturgia de la Eucaristía, supresión del *Judica me* y del último Evangelio, restauración de la oración de los fieles y comunión pascual más frecuente. Su juicio es que se trata de cambios periféricos: «the changes affect its peripheral shell». Recuerda que la competencia para regular la liturgia es de la autoridad suprema de la Iglesia y no de la preferencia individual, y añade que, si el derecho de regularla es materia de dogma, el acierto de su ejercicio es materia histórica. La reforma, concluye Guinan, es «permissive rather than mandatory» y depende en la práctica de los obispos (MASS65, prólogo del autor; notas del traductor).
 
 ## Distinciones importantes
 

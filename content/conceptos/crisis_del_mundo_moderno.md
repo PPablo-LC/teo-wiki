@@ -8,11 +8,11 @@ tags:
   - teología_fundamental
   - crítica
   - verdad
-timestamp: 2026-10-02
+timestamp: 2026-12-21
 ---
 
 > Área: Secularización / Escatología
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-21
 
 # Crisis del mundo moderno
 
@@ -55,6 +55,12 @@ rodeados de este mundo, aquel mundo por el que Cristo no ora» (01, 41; Jn 17,9)
   lucha también interior (01, 39-41).
 - **Cuaderno 1987 (03)**: el clima histórico de 1987, con la corrupción política,
   los nuevos moralismos y el aviso sobre los medios de comunicación (03, 5-13).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 13, Sheen describe la crisis de Occidente como un vacío producido por el abandono de la verdadera religión. El hombre moderno se retira al yo: del universo tridimensional pasa a superego, id y ego; busca en el psicoanálisis lo que solo Dios puede dar (cap. 13).
+
+El comunismo llena el mismo vacío con la humanidad divinizada y promete librar al hombre de la conciencia (cap. 13). La causa profunda es la separación de verdad y amor: «Our Western world has the light, but no heat; the Communists have the heat, but no light.» El capítulo 1 añade la polarización moral en las crisis y el capítulo 20 la pérdida de la indignación moral (caps. 1 y 20).
 
 ## Distinciones importantes
 

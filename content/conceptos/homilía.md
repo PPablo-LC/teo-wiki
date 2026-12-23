@@ -4,13 +4,13 @@ title: Homilía
 aliases: ["homilias", "homilías"]
 tags: ["liturgia", "pastoral"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "Forma de predicación que es parte de la misma liturgia, reservada al sacerdote o al diácono, en la que se exponen, partiendo del texto sagrado."
 ---
 # Homilía
 
 > Área: Liturgia / Pastoral
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -62,6 +62,14 @@ La homilía es parte integral de la acción litúrgica, no un añadido externo; 
 La homilía es una de las atenciones específicas para la transmisión de la fe. Francisco le dedica un amplio espacio en *Evangelii gaudium* 135-144 (VAM, 114). Una homilía bien preparada puede presentar los contenidos de la fe de forma narrativa, reinterpretar la Palabra de Dios a la luz de la vida concreta del pueblo y suscitar una experiencia viva de encuentro con Cristo (VAM, 114).
 
 Jesús aparece en los Evangelios como un gran narrador: recurre a imágenes, metáforas y parábolas, capaces de abrir la imaginación y de transformar a los oyentes. La tradición homilética de los Padres de la Iglesia, de Oriente y Occidente, puede contribuir a la formación de los pastores (VAM, 114).
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+El capítulo X de la edición revisada de 1965 —añadido expresamente a la obra— presenta la homilía como parte del culto y de la alabanza. La predicación, dice, es tan antigua como la venida del Señor encarnado y anterior al sistema sacramental cristiano; Cristo la eligió para anunciar el Evangelio, y la explicación de las Escrituras ya era costumbre en la sinagoga (MASS65, cap. X).
+
+Cita *Fides est ex auditu* —«Faith comes by hearing»— y a san Pablo para mostrar que la fe depende del envío de predicadores. Recuerda que los Padres latinos y griegos fueron predicadores y que muchas lecturas del Breviario proceden de sus sermones; los obispos fueron al principio los únicos predicadores y después delegaron en otros; los diáconos estuvieron muy unidos a la predicación, que hoy es deber principal del sacerdocio. El Concilio de Trento ordenó explicar el Evangelio en domingos y fiestas; el CIC y los libros litúrgicos repiten la prescripción, y el Concilio Vaticano II recordó el lugar privilegiado de la homilía en las Misas de precepto con pueblo (MASS65, cap. X).
+
+La plegaria final pide por los oyentes y por los predicadores: «May the tongues of preachers not show forth only the words of human wisdom; may they proclaim the Truth uniquely revealed by You, my Master, the Way, the Truth, and the Life» (MASS65, cap. X).
 
 ## Relaciones doctrinales
 

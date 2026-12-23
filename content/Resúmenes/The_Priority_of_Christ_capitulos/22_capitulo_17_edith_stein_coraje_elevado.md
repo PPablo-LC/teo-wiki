@@ -19,7 +19,7 @@ tags: ["resumen", "espiritualidad", "santos", "fortaleza", "martirio", "edith_st
 - [[eucaristía]] — centro organizador de la vida de Stein
 - [[oración]] — adoración silenciosa y vida carmelitana
 - [[edmund_husserl]] — (*huérfano sembrado*) fenomenología y búsqueda de la verdad
-- [[santa_teresa_de_ávila]] — (*huérfano sembrado*) *Libro de la vida* y conversión
+- [[santa_teresa_de_jesús|Santa Teresa de Ávila]] — (*huérfano sembrado*) *Libro de la vida* y conversión
 - [[san_juan_de_la_cruz]] — (*huérfano sembrado*) *Ciencia de la cruz*
 - [[emmanuel_levinas]] — (*huérfano sembrado*) el rostro sufriente que exige respuesta
 

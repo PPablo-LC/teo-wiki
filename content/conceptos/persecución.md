@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Persecución
 tags: ["ascética", "escatología"]
 
-timestamp: 2026-05-22
+timestamp: 2026-12-21
 description: "Padecimiento por causa de la justicia y del nombre de Cristo, que la Iglesia y los fieles sufren como parte del seguimiento de Jesús."
 ---
 # Persecución
 
 > Área: Ascética / Escatología
-> Última actualización: 2026-05-22
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -28,6 +28,12 @@ Toda la vida de Cristo estuvo bajo el signo de la persecución (CEC §530). Como
 ### Según Royo Marín (TPCr)
 
 Es mejor la pobreza, la mansedumbre y el padecer persecución que las riquezas y el dominio (TPCr, Tercera Parte, Libro II, cap. II). En el sermón de la Montaña, la octava bienaventuranza (persecución por causa de la justicia) es la más perfecta de todas y contiene y abarca todas las demás (TPCr, Segunda Parte). Tolerar la persecución en silencio por amor de Dios es gran virtud; gozarse en ella es el colmo del heroísmo (TPCr, Tercera Parte, Libro II, cap. III). Los santos, en lugar de llamar desgracia a la persecución, llaman desgracia únicamente al pecado (TPCr, Tercera Parte, Libro II, cap. II).
+
+### Según *Thinking Life Through* (TLT)
+
+El capítulo 22 narra la persecución religiosa en la Unión Soviética: el decreto del 23 de enero de 1918, la sociedad militante del Dios ateo, la Constitución de 1936 (art. 124) y la campaña atea de 1954. Muestra cómo la prensa y las instituciones del Partido atacan la fe y se quejan del aumento de la piedad (cap. 22).
+
+Sheen observa que la religión no desaparece por decreto: «The blood of martyrs is the seed of Christians.» (cap. 22, citando a Tertuliano). El capítulo 19 describe el sacrificio de los que sufren por Cristo como una participación en la Cruz (cap. 19).
 
 ## Distinciones importantes
 

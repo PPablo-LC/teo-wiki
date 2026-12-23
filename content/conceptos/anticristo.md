@@ -31,6 +31,10 @@ La Iglesia enseña que la venida del anticristo precederá al juicio final (CEC 
 
 La distinción es precisa: Cristo es cabeza por influjo interior de la gracia y por gobierno; el diablo, solo por gobierno exterior (q.8 a.7); el Anticristo, por la plenitud de malicia que recibe del diablo. La cabeza verdadera comunica vida; las cabezas del mal solo arrastran a la separación de Dios.
 
+### Según *War and Guilt* (WAG)
+
+El espíritu del anticristo se disfraza y se manifiesta en una educación que niega el mal mientras la política condena a los dictadores: «Woe to you that call evil good, and good evil» (WAG, cap. 12, «Anti-Christ»). Es un ateísmo militante que no quita el pecado del corazón humano. «The Devil is triumphant when he induces his followers to say there is no Devil!».
+
 ## Relaciones
 
 Se relaciona con [[consumación_de_los_siglos]], [[signos_del_juicio]], [[bestia]], [[parusía]], [[escatología]], [[apocalipsis]], [[tribulación]], [[falso_profeta]], [[milenarismo]]
@@ -45,3 +49,4 @@ Se relaciona con [[consumación_de_los_siglos]], [[signos_del_juicio]], [[bestia
 - 2 Tes 2,3–10
 - Ap 13
 - CEC 675–677
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

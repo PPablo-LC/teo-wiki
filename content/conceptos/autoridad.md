@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Autoridad
 tags: ["doctrina_social", "moral"]
 
-timestamp: 2026-10-02
+timestamp: 2026-12-21
 description: "La autoridad política es el principio de coordinación y dirección de la sociedad hacia el bien común, necesario en toda sociedad humana porque Dios ha creado a los hombres sociales por naturaleza."
 ---
 # Autoridad
 
 > Área: Doctrina Social / Moral
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -148,6 +148,12 @@ CC aborda la autoridad por su función decisoria: quien manda es quien **decide 
 Su aportación más útil es el **cierre**: toda decisión se traduce en tareas con responsable, resultado, plazo y seguimiento; lo que no tiene dueño no se hace (cap. 9). Con ello da carnadura concreta a la autoridad como servicio ordenado al [[bien_común]] (CEC §1901-1904) y a la autoridad de los padres en la familia (CEC §2214), y coincide con la advertencia de que la autoridad sin rendición de cuentas se vuelve arbitraria.
 
 La tensión es de fundamento y de alcance: CC legitima la autoridad por su eficacia organizativa y no por su origen ni por su dimensión paterna; no trata la autoridad como servicio sacrificial ni la obediencia como virtud, sino como cumplimiento de lo acordado.
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 23, Sheen funda la autoridad de los padres en Dios: «parents have authority over their children, which authority they have received from God.» Y precisa su origen y fin: «The right to educate children belongs first to the parents; the state receives it from the parents.»
+
+La autoridad no existe para sí misma, sino para el bien del hijo: el padre y la madre ejercen la ley y la misericordia en el hogar (cap. 23). En el capítulo 3, la obediencia del buen soldado y la del ciudadano muestran que la autoridad legítima ordena la vida social (cap. 3).
 
 ## Relaciones doctrinales
 

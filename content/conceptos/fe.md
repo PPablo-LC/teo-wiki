@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Fe
 tags: ["moral", "dogmática"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-22
 description: "La fe es la primera de las virtudes teologales, virtud infusa sobrenatural por la que creemos firmemente todas las verdades que Dios ha revelado; acto razonable de adhesión a una persona según Giussani."
 ---
 
 # Fe
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-22
 
 ## Definición
 
@@ -64,15 +64,15 @@ Para Barron, la fe auténtica no es fideísta (aceptar verdades sin razón), sin
 
 ### Según la Dives in Misericordia (DM)
 
-La fe en la misericordia divina es central en la encíclica. «Creer en el Hijo crucificado significa "ver al Padre" (Jn 14,9), significa creer que el amor está presente en el mundo y que este amor es más fuerte que toda clase de mal, en que el hombre, la humanidad, el mundo están metidos. Creer en ese amor significa creer en la misericordia» [DM §7].
+La fe en la misericordia divina es central en la encíclica. Creer en el Hijo crucificado significa «ver al Padre» (Jn 14,9) y «creer que el amor está presente en el mundo y que este amor es más fuerte que toda clase de mal, en que el hombre, la humanidad, el mundo están metidos»; creer en ese amor significa «creer en la misericordia» [DM §7].
 
-La revelación y la fe «nos enseñan no tanto a meditar en abstracto el misterio de Dios, como "Padre de la misericordia", cuanto a recurrir a esta misma misericordia en el nombre de Cristo y en unión con Él» [DM §2]. La fe se expresa como confianza en el amor del Padre, que es más fuerte que el pecado. La Iglesia eleva sus súplicas «guiada por la fe, la esperanza, la caridad que Cristo ha injertado en nuestros corazones» [DM §15].
+La revelación y la fe «nos enseñan no tanto a meditar en abstracto el misterio de Dios, como "Padre de la misericordia", cuanto a recurrir a esta misma misericordia en el nombre de Cristo y en unión con Él» [DM §2]. La fe se expresa como confianza en el amor del Padre, que es más fuerte que el pecado. La Iglesia eleva sus súplicas «guiados por la fe, la esperanza, la caridad», que Cristo ha injertado en nuestros corazones [DM §15].
 
 ### Según Henri de Lubac (PoF)
 
-De Lubac presenta la fe como rendición del espíritu («surrender») que no abdica de la inteligencia sino que la fertiliza: «la sumisión total del espíritu a la Revelación es una sumisión fertilizante, porque es sumisión al Misterio» [PoF, cap. 15]. La fe no nos ofrece una teoría más bella que la de los filósofos: «nos eleva sobre las teorías», «nos establece en el Ser» [PoF, cap. 2]. La «fe pura» o «fe desnuda» no debe confundirse con la repetición literal desprovista de mente: la primera alcanza las profundidades secretas del alma; la segunda es puramente exterior [PoF, cap. 2].
+De Lubac presenta la fe como rendición del espíritu («surrender») que no abdica de la inteligencia sino que la fertiliza: «The total submission of the spirit to Revelation is a fertilizing submission, because it is submission to Mystery» [PoF, cap. 15]. La fe no nos ofrece una teoría más bella que la de los filósofos: «it raises us above theories», «It establishes us in Being» [PoF, cap. 2]. La «Pure faith» o «bare faith» no debe confundirse con la repetición literal desprovista de mente: la primera alcanza las profundidades secretas del alma; la segunda es puramente exterior [PoF, cap. 2].
 
-La ortodoxia es «lo más necesario y lo menos suficiente» [PoF, cap. 15]: es necesaria porque sin ella la fe se disuelve, pero insuficiente porque la realidad de Dios desborda siempre nuestras formulaciones. La crítica de la fe debe hacerse desde dentro de la fe y en nombre de la fe; «cualquier crítica que procediera de una pretendida sobrevolación entre la incredulidad y la fe» sería falsedad [PoF, cap. 15]. La fe auténtica rechaza la hipocresía y la imitación fraudulenta, y por sí misma se purifica y se levanta de nuevo [PoF, cap. 15].
+La ortodoxia es «the most necessary and the least adequate thing in the world» [PoF, cap. 15]: es necesaria porque sin ella la fe se disuelve, pero insuficiente porque la realidad de Dios desborda siempre nuestras formulaciones. La crítica de la fe debe hacerse desde dentro de la fe y en nombre de la fe; «Any criticism which proceeded from a so-called flight of reconnaissance over unbelief and Faith, from a desire of mediation between one and the other, that is to say in practice from concession to unbelief, would be falsehood» [PoF, cap. 15]. La fe auténtica rechaza la hipocresía y la imitación fraudulenta, y por sí misma se purifica y se levanta de nuevo [PoF, cap. 15].
 
 ### Según la Nota doctrinal «Cor ad cor loquitur» (NotaEmocionesFe)
 
@@ -84,15 +84,15 @@ La vivencia emocional de la fe se ha de asentar en la verdad objetiva del kerigm
 
 ### Según Juan Pablo II (JPII-JovCh)
 
-Juan Pablo II llama a los jóvenes a estar «animados por la fe en el Señor a dar razón de vuestra esperanza» (cf. 1 Pe 3,15) [JPII-JovCh]. La fe es presentada no como un conjunto de doctrinas abstractas sino como experiencia viva de Cristo: «experiencia de fe, experiencia de Cristo vivo» [JPII-JovCh]. El acto de fe consiste en mirar a Cristo, descubrir en Él el Rostro mismo de Dios, apostar siempre por la gracia y por la vida [JPII-JovCh].
+Juan Pablo II llama a los jóvenes a estar dispuestos a «dar razón de vuestra esperanza» (cf. 1 Pe 3,15), «animaros por la fe en el Señor» [JPII-JovCh]. La fe es presentada no como un conjunto de doctrinas abstractas sino como experiencia viva de Cristo: «experiencia de fe, experiencia de Cristo vivo» [JPII-JovCh]. El acto de fe consiste en mirar a Cristo, descubrir en Él el Rostro mismo de Dios, apostar siempre por la gracia y por la vida [JPII-JovCh].
 
 ### Según el Enchiridion Symbolorum (Denzinger) — Vaticano I, León X y Trento
 
-**Concilio Vaticano I** — Constitución *Dei Filius* (1870, D‑1782–D‑1796): Definió la fe como virtud sobrenatural por la que, inspirados y ayudados por la gracia de Dios, creemos que las cosas reveladas por Dios son verdaderas, no por su intrínseca verdad percibida por la luz natural de la razón, sino por la autoridad de Dios mismo que las revela (D‑1789). La fe es «argumento de las cosas que no se ven» (Heb 11,1). Afirmó que «nunca puede haber verdadero desacuerdo entre la fe y la razón, puesto que el mismo Dios que revela los misterios e infunde la fe es el mismo que dota al alma humana de la luz de la razón» (D‑1797). Los misterios de la fe, por su naturaleza sobrenatural, no pueden ser demostrados por la razón ni comprendidos plenamente, sino que han de ser creídos por la autoridad de Dios revelante (D‑1795–D‑1796).
+**Concilio Vaticano I** — Constitución *Dei Filius* (1870, D‑1782–D‑1796): Definió la fe como virtud sobrenatural por la que, inspirados y ayudados por la gracia de Dios, creemos que las cosas reveladas por Dios son verdaderas, no por su intrínseca verdad percibida por la luz natural de la razón, sino por la autoridad de Dios mismo que las revela (D‑1789). La fe es «sustancia de las cosas que se esperan, argumento de lo que no aparece» (Heb 11,1; D‑1789). Afirmó que «ninguna verdadera disensión puede jamás darse entre la fe y la razón, como quiera que el mismo Dios que revela los misterios e infunde la fe, puso dentro del alma humana la luz de la razón» (D‑1797). Los misterios de la fe, por su naturaleza sobrenatural, no pueden ser demostrados por la razón ni comprendidos plenamente, sino que han de ser creídos por la autoridad de Dios revelante (D‑1795–D‑1796).
 
 **León X** (1520), Condena de los errores de Lutero sobre la fe y la justificación (D-750-752): Lutero afirmó que a nadie le son perdonados los pecados si no cree que le son perdonados, y que el pecado permanecería si no lo creyera perdonado —no basta la remisión, es necesario creer que está perdonado— (D-750). Sostuvo que no se debe confiar en la absolución por la contrición, sino por la palabra de Cristo, y que si se cree estar absuelto, se está verdaderamente absuelto (D-751). Añadió que aun si el sacerdote no absolviera en serio sino por juego, si el que se confiesa cree que está absuelto, lo está con toda verdad (D-752). Estas proposiciones fueron condenadas por negar la necesidad de las disposiciones interiores del penitente y reducir la absolución a un mero acto de fe fiducial.
 
-El **Concilio de Trento** (Sesión VI) enseñó que la fe es «el principio de la humana salvación, el fundamento y raíz de toda justificación» (D-801). La fe sola no justifica sin la esperanza y la caridad - la fe sin las obras está muerta (D-800, D-819, Can. 9). Se condenó la «confianza vana» de los herejes que creen estar justificados por sola la certeza subjetiva de fe (D-802). Nadie puede saber con certeza de fe haber conseguido la gracia de Dios (D-802, D-823-D-824, Cánones 13-14). La fe que permanece sin caridad después del pecado mortal es verdadera fe aunque no viva (D-838, Can. 28).
+El **Concilio de Trento** (Sesión VI) enseñó que la fe es «el principio de la humana salvación», el fundamento y raíz de toda justificación (D-801). La fe sola no justifica sin la esperanza y la caridad - la fe sin las obras está muerta (D-800, D-819, Can. 9). Se condenó la «confianza vana» de los herejes que creen estar justificados por sola la certeza subjetiva de fe (D-802). Nadie puede saber con certeza de fe haber conseguido la gracia de Dios (D-802, D-823-D-824, Cánones 13-14). La fe que permanece sin caridad después del pecado mortal es verdadera fe aunque no viva (D-838, Can. 28).
 
 - [D-798]
 - [D-800-D-802]
@@ -109,34 +109,35 @@ El **Concilio de Trento** (Sesión VI) enseñó que la fe es «el principio de l
 ### Según La convenienza umana della fede (CUDF)
 
 Para Giussani la fe no es una serie de ideas correctas, sino el reconocimiento de
-una Presencia. «Reconocer a Cristo es el contenido de la fe. La fe es reconocer
-esta gran Presencia, que es la realidad de todo, el sentido de todo lo que
-hacemos» (03, 213).
+una Presencia. «Riconoscere Cristo è il contenuto della fede. La fede è riconoscere
+questa Presenza grande che è la realtà di tutto, il senso di tutto quello che
+facciamo» (03, 213).
 
-**La fe está dada para desbordar.** «La fe es dada a algunos para que refluya
-sobre los demás. Por esto la fe en nosotros debe convertirse en un movimiento
-dentro de la sociedad» (03, 213).
+**La fe está dada para desbordar.** «La fede è data ad alcuni perché rifluisca
+sugli altri. Per questo la fede in noi deve diventare un movimento dentro la
+società» (03, 213).
 
-**Dios deja de ser manipulable.** «El Dios de Cristo no es el Dios de los muertos,
-sino de los vivos; no es el Dios de las medidas de nuestro pensar, de nuestros
-goniómetros y de nuestros metros, no, es el Dios viviente, que ya no puede ser
-manipulado a nuestra conveniencia» (01, 137).
+**Dios deja de ser manipulable.** «Il Dio di Cristo non è il Dio dei morti, ma dei
+vivi; non è il Dio delle misure del nostro pensare, dei nostri goniometri e dei
+nostri metri, no, è il Dio vivente, che non può più essere manipolato a nostra
+discrezione» (01, 137).
 
-**“Yo soy el camino, la verdad y la vida”.** «Existe un solo caso en toda la
-historia, en toda la literatura universal, de un hombre que haya osado decir no:
-“yo os muestro el camino a la vida”, sino: “Yo soy el camino, la verdad y la vida”
-(Jn 14,6; 01, 141).
+**“Io sono la via, la verità e la vita”.** «Esiste un solo caso in tutta la
+storia, in tutta la letteratura universale, di un uomo che abbia osato dire non:
+“Io vi faccio vedere la strada alla vita”, ma: “Io sono la via, la verità e la
+vita”» (Jn 14,6; 01, 141).
 
-**El adjetivo del Padre es «misericordioso».** «El adjetivo propio del Padre, de
-este Último a quien perteneces […] es “misericordioso”; y por tanto, en cierto
-sentido verdadero, la palabra que define últimamente a Dios es “misericordia”» (01,
-143). De ahí: «“¿Cuántas veces tendremos que perdonar: siete veces?” “Setenta
-veces siete.” Es decir, siempre» (Mt 18,21-22; 01, 143).
+**El adjetivo del Padre es «misericordioso».** «L’aggettivo proprio di questo
+Padre, di questo Ultimo cui tu appartieni, di questa realtà attraente e perciò
+mobilitante il nostro essere, in cui si rivela la verità di tutto, l’aggettivo
+proprio del Padre è “misericordioso”; e, quindi, in un certo vero senso, la parola
+che definisce ultimamente Dio è “misericordia”» (01, 143). De ahí: «Quante volte
+noi dovremo perdonare: sette volte?» y «Settanta volte sette» (Mt 18,21-22; 01,
+143).
 
-**Fe y elección.** «Cristo ha elegido a los que han sido llamados a sentirlo, a
-comprenderlo, a vivirlo. Él nos ha elegido a nosotros. “No vosotros me habéis
-elegido a mí, yo os he elegido a vosotros y os he enviado”: he aquí el movimiento
-que comienza» (Jn 15,16; 03, 215).
+**Fe y elección.** «Cristo ha scelto quelli che sono stati chiamati a sentirlo, a
+capirlo, a viverlo. Lui ha scelto noi»; «Non voi avete scelto me, io ho scelto voi,
+e vi ho mandati»: ecco il movimento che inizia (Jn 15,16; 03, 215).
 
 ### Giussani — *Quasi Tischreden*, vol. 4 (QT4)
 
@@ -159,11 +160,11 @@ Pío V condenó los errores de Bayo relacionados con la fe (D‑1022, D‑1025, 
 
 **Clemente XI** (1713, D‑1376–D‑1377, D‑1392, D‑1418–D‑1419) — Constitución *Unigenitus* contra Quesnel:
 
-**D‑1376–D‑1377**: «Ninguna gracia se da sino por medio de la fe. La fe es la primera gracia y fuente de todas las otras.» Condenadas. En el contexto de Quesnel, esta proposición implicaba que la fe es condición absoluta de toda gracia, negando que Dios conceda gracias actuales a quienes no tienen fe explícita.
+**D‑1376–D‑1377**: «Ninguna gracia se da sino por medio de la fe» (D‑1376); «La fe es la primera gracia y fuente de todas las otras» (D‑1377). Condenadas. En el contexto de Quesnel, esta proposición implicaba que la fe es condición absoluta de toda gracia, negando que Dios conceda gracias actuales a quienes no tienen fe explícita.
 
 **D‑1392**: «Sólo la gracia de Cristo hace al hombre apto para el sacrificio de la fe; sin esto, sólo hay impureza, sólo hay miseria.» Condenada. En el sentido de Quesnel, negaba toda preparación natural o moral para recibir la fe.
 
-**D‑1418–D‑1419**: «La bondad de Dios abrevió el camino de la salvación, encerrándolo todo en la fe y en la oración. La fe, el uso, el acrecentamiento y el premio de la fe, todo es don de la pura liberalidad de Dios.» Condenadas. En el contexto de Quesnel, implicaban que basta la fe y la oración para la salvación, con exclusión de las buenas obras.
+**D‑1418–D‑1419**: «La bondad de Dios abrevió el camino de la salvación, encerrándolo todo en la fe y en la oración» (D‑1418); «La fe, el uso, el acrecentamiento y el premio de la fe, todo es don de la pura liberalidad de Dios» (D‑1419). Condenadas. En el contexto de Quesnel, implicaban que basta la fe y la oración para la salvación, con exclusión de las buenas obras.
 
 **Alejandro VIII** (1690, D‑1301–D‑1302) — Decreto del Santo Oficio contra errores jansenistas:
 
@@ -171,7 +172,7 @@ Pío V condenó los errores de Bayo relacionados con la fe (D‑1022, D‑1025, 
 
 **D‑1302**: «Cuando en los grandes pecadores falta todo amor, falta también la fe; y aun cuando parezca que creen, no es fe divina, sino humana.» Condenada. La condena afirma que la fe divina puede coexistir con el estado de pecado mortal: el pecador puede conservar la fe sobrenatural aunque haya perdido la caridad.
 
-**Pío VI** (1794, D‑1522) — Constitución *Auctorem Fidei*. Condenó la proposición que insinúa que «la fe, por la que empieza la serie de las gracias y por la que, como por voz primera, somos llamados a la salvación y a la Iglesia, es la misma excelente virtud de la fe, por la que los hombres se llaman fieles y lo son», «como si no fuera antes aquella gracia que, como previene la voluntad, así previene también la fe». Declarada sospechosa de herejía, errónea y condenada en Quesnel (D‑1377). La condena afirma que la fe no es la primera gracia, sino que está precedida por una gracia preveniente que dispone la voluntad para creer.
+**Pío VI** (1794, D‑1522) — Constitución *Auctorem Fidei*. Condenó la proposición que insinúa que la fe, por la que empieza la serie de las gracias y por la que, como por voz primera, somos llamados a la salvación y a la Iglesia, es la misma excelente virtud de la fe por la que los hombres se llaman fieles y lo son, «como si no fuera antes aquella gracia que, como previene la voluntad, así previene también la fe». Declarada sospechosa de herejía, errónea y condenada en Quesnel (D‑1377). La condena afirma que la fe no es la primera gracia, sino que está precedida por una gracia preveniente que dispone la voluntad para creer.
 
 ### Según EAC-18 — Word on Fire Institute
 
@@ -185,7 +186,7 @@ Fernanda Psihas confirma, desde la misión, que la fe se vive y se transmite en 
 
 **La fe como acto razonable (cap. II).** Giussani muestra que la vida humana se apoya en la fe dada a los demás: la fe en la palabra de otro es razonable cuando el otro tiene autoridad sobre la materia. La fe religiosa no es un salto irracional sino la adhesión a una persona con un motivo adecuado — como la fe que el niño deposita en sus padres o el discípulo en su maestro (SR, `09_capitolo_secondo.md`, §27-35, 54-63).
 
-**La fe en el prójimo y la autoridad (cap. I).** La experiencia cotidiana de querer a alguien —la fe en otro— es el «extremo razonable de la experiencia de la vida»: creer en la palabra de quien nos precede es la estructura básica del conocimiento humano (SR, `08_capitolo_primo.md`, §76-93).
+**La fe en el prójimo y la autoridad (cap. II).** La fe es «aderire a quello che afferma un altro»: puede ser irrazonable si no hay motivos adecuados, y es razonable si los hay. «Senza il metodo di conoscenza della fede non ci sarebbe sviluppo umano»: creer en la palabra de quien nos precede es estructura básica del conocimiento humano (SR, `09_capitolo_secondo.md`, §5).
 
 **El riesgo de la fe (cap. XIII).** La fe implica riesgo: «el riesgo no es un gesto sin razones adecuadas». La aventura de la interpretación es una travesía en la que la libertad adhiere a la evidencia de los signos, empezando por una hipótesis positiva (SR, `20_capitolo_tredicesimo.md`, §41-52, 53-65). Cita a Jacobo luchando con Dios en el oscuro (Gn 32,23-33): la fe es la estatura del hombre frente al Misterio (SR, `21_capitolo_quattordicesimo.md`, §29-45).
 
@@ -193,9 +194,9 @@ Fernanda Psihas confirma, desde la misión, que la fe se vive y se transmite en 
 
 ### Giussani — Affezione e dimora (AED)
 
-En *Affezione e dimora*, la fe es la adhesión a una Presencia que «se presenta» en lo real: «la fe, para llegar a ser realidad, debe tener que ver con la realidad», porque «la fe tiene que ver con la realidad cuando cambia el yo en su movimiento dentro de la realidad»; «en este sentido la fe se llama memoria» (AED, 11, 19-25). Lejos de ser una evasión, «la fe hace entusiastas de la realidad» (AED, 11, 89). Su aventura es la del que «descubre una presencia por la que el corazón es herido y reclamado», y por eso todo se conmueve y se pone en acción (AED, 27, 225).
+En *Affezione e dimora*, la fe es la adhesión a una Presencia que se presenta en lo real: «La fede, per diventare realtà, deve c’entrare con la realtà», porque «la fede c’entra con la realtà quando cambia l’io nella sua mossa dentro la realtà»; «e in questo senso la fede si chiama memoria» (AED, 11, 19-25). Lejos de ser una evasión, «La fede rende entusiasti della realtà» (AED, 11, 89). Su aventura es la del que «scopre una presenza da cui il cuore è colpito e richiamato», y por eso todo se conmueve y se pone en acción (AED, 27, 225).
 
-La fe culmina ante la presencia de Cristo: «hay solamente o Cristo o la nada, porque solo Cristo afirma la realidad por lo que ella es» (AED, 24, 117-119). Por eso el acto de fe se ordena al sacrificio — «el sacrificio de la pretensión» y de «preferir la afirmación de una presencia a la afirmación de uno mismo» (AED, 18, 219-229) — y nace de una opción de amor: «primero que el sacrificio está el amor a una Presencia»; de ahí el «estote parati» (Mt 24,44), la vigilia de quien vive de su presencia (AED, 19, 123). La razón misma toca su vértice afirmando la fe (AED, 29, 61-63).
+La fe culmina ante la presencia de Cristo: «c’è solo o Cristo o il nulla, perché solo Cristo afferma la realtà per quello che essa è» (AED, 24, 117-119). Por eso el acto de fe se ordena al sacrificio — «il sacrificio di non pretendere» y «preferire l’affermazione di una presenza più che l’affermazione di sé» (AED, 18, 219-229) — y nace de una opción de amor: «l’amore a una Presenza»; de ahí el «estote parati» (Mt 24,44), la vigilia de quien vive de su presencia (AED, 19, 123). La razón misma toca su vértice afirmando la fe (AED, 29, 61-63).
 
 ### Attraverso la compagnia dei credenti (TACDC)
 
@@ -203,9 +204,9 @@ En los *Esercizi* 1994-1996, Giussani presenta la fe como reconocimiento de una 
 
 - **La fe como respuesta a una correspondencia**: «C'è il documento di una corrispondenza senza paragone. Avviene un incontro… che corrisponde al tuo cuore», a la naturaleza humana «fatta di esigenze di verità, bellezza, giustizia, amore, felicità» (01, 23). La fe nace del encuentro con Juan y Andrés: «la figura di Giovanni e Andrea con Gesù è il quadro più impressionante di questa novità» (01, 23).
 
-- **La simplicidad del reconocimiento**: «se Dio s'è fatto uomo, non può essere che semplice il modo di riconoscerLo!» (03, 35). El «presentimento del vero» (03, 37) — la curiosidad y deseo de Juan y Andrés — es el inicio de la fe. No hay «otro nombre, non c'è un'altra fonte, non c'è un altro riferimento» que Cristo (03, 37).
+- **La simplicidad del reconocimiento**: «se Dio s'è fatto uomo, non può essere che semplice il modo di riconoscerLo!» (03, 35). El «presentimento del vero» (03, 37) — la curiosidad y deseo de Juan y Andrés — es el inicio de la fe. No hay «un altro nome, non c’è un’altra fonte, non c’è un altro riferimento» que Cristo (03, 37).
 
-- **La fe frente a la mentalidad mondana**: el mundo moderno «si è riuscito a costituire un mondo… senza Gesù… con la nostra connivenza, con la nostra collaborazione» (Péguy, 03, 109-111). La pedagogía del mundo es «non far più pensare a Cristo», tolerable solo «a livello della coscienza individuale» (03, 121). La fe exige ir «controcorrente» cada día (03, 169).
+- **La fe frente a la mentalidad mondana**: el mundo moderno ha logrado «costituirsi un mondo… dopo Gesù, senza Gesù», y lo ha hecho «con la nostra connivenza, con la nostra collaborazione» (Péguy, 03, 109-111). La pedagogía del mundo es «non far più pensare a Cristo», tolerable solo «a livello della coscienza individuale» (03, 121). La fe exige ir «controcorrente» cada día (03, 169).
 
 - **El «piccolo gregge» y la fe en cuestión**: Pablo VI a Jean Guitton: «ciò che è in questione è la fede… Bisogna che sussista un piccolo gregge, per quanto piccolo esso sia» (03, 129). La fe se mantiene en la minoría creativa que no se adapta al mundo sin Cristo.
 
@@ -215,25 +216,25 @@ En los *Esercizi* 1994-1996, Giussani presenta la fe como reconocimiento de una 
 
 ### F. J. Selman — St Thomas Aquinas: Teacher of Truth (STA)
 
-La fe es la primera de las teologales, pues hay que aprehender antes de amar. Su objeto: la Primera Verdad y, como camino hacia Ella, la Encarnación y los sacramentos. Es asentimiento al llegar por proposiciones (en esta vida solo conocemos complejamente lo simple), pero «el acto de fe no termina en la proposición sino en la realidad». Es conocimiento imperfecto (no ve lo que confiesa) y «enigmático» (*en ainigmati*, 1 Cor 13,12), pero de mayor certeza que la ciencia, porque se apoya en la mayor autoridad: la Palabra de Dios, «que no puede engañar ni ser engañada»; no bastan los milagros como evidencia — no todos los que los vieron creyeron: se requiere además el motivo interior que mueve la voluntad. Su perfección no está en el modo de conocer sino en la certeza y firmeza de la adhesión a la verdad no vista; es «la sustancia (argumentum) de las cosas que se esperan» (Hb 11,1): la disposición en que la vida eterna comienza en nosotros.
+La fe es la primera de las teologales, pues hay que aprehender antes de amar. Su objeto: la Primera Verdad y, como camino hacia Ella, la Encarnación y los sacramentos. Es asentimiento al llegar por proposiciones (en esta vida solo conocemos complejamente lo simple), pero «el acto de fe no termina en la proposición sino en la realidad». Es conocimiento imperfecto (no ve lo que confiesa) y «enigmático» (*en ainigmati*, 1 Cor 13,12), pero de mayor certeza que la ciencia, porque se apoya en la mayor autoridad: la Palabra de Dios, «que no puede engañar ni ser engañada»; no bastan los milagros como evidencia — no todos los que los vieron creyeron: se requiere además el motivo interior que mueve la voluntad. Su perfección no está en el modo de conocer sino en la certeza y firmeza de la adhesión a la verdad no vista; es «the substance (argumentum) of things hoped for» (Hb 11,1), el *argumentum* de lo que se espera: la disposición en que la vida eterna comienza en nosotros.
 
 ### Según *Advent Gospel Reflections 2021* (AGR21)
 
-**Una pasión por lo imposible.** Comentando la fe del centurión de Cafarnaúm, Barron recoge la definición de Kierkegaard: la fe es «una pasión por lo imposible» (AGR21, 29 de noviembre). El centurión pide una curación a distancia, con una sola palabra, en el límite de lo que puede conocer, controlar o medir; y sin embargo confía.
+**Una pasión por lo imposible.** Comentando la fe del centurión de Cafarnaúm, Barron recoge la definición de Kierkegaard: la fe es «a passion for the impossible» (AGR21, 29 de noviembre). El centurión pide una curación a distancia, con una sola palabra, en el límite de lo que puede conocer, controlar o medir; y sin embargo confía.
 
-**Fe y razón.** «¿Está Dios opuesto a la razón? En absoluto; Dios nos dio el don de la razón. ¿Quiere Dios que seamos irrealistas? No; quiere que usemos todas nuestras capacidades de imaginación y análisis. Pero la fe va más allá de la razón; es una pasión por lo que la razón no puede ver.» Por esa fe el centurión recibe una de las alabanzas más altas del Evangelio: «En nadie de Israel he encontrado tanta fe».
+**Fe y razón.** «Is God opposed to reason? Absolutely not; God gave us the gift of reason. Does God want us to be unrealistic? No; he wants us to use all of our powers of imagination and analysis. But faith goes beyond reason; it is a passion for what reason can’t see.» Por esa fe el centurión recibe una de las alabanzas más altas del Evangelio: «In no one in Israel have I found such faith».
 
-**La fe que pide visión.** En la reflexión sobre los dos ciegos, la fe se concreta en la pregunta de Jesús: «¿Creéis que puedo hacer esto?». Y la aplicación es directa: «Cuando oras, ¿crees de verdad, como los ciegos, que Dios responderá tu oración?» (3 de diciembre).
+**La fe que pide visión.** En la reflexión sobre los dos ciegos, la fe se concreta en la pregunta de Jesús: «Do you believe that I can do this?». Y la aplicación es directa: «When you pray, do you … as the blind men did, that God will answer your prayer?» (3 de diciembre).
 
 ### Según *The Cries of Jesus from the Cross* (CJC)
 
-Sheen subraya que la fe no es credulidad ni confianza emocional: «Faith is the acceptance of a truth on the authority of God revealing» y, por tanto, «it presupposes reason» (CJC, `31_faith.md`). La comparación que ofrece es la del telescopio: «Faith is related to reason as a telescope to the eye, which does not destroy vision, but opens new worlds hitherto closed to it», de modo que dos personas ante el mismo pan ácimo ven cosas distintas porque una tiene una luz que la otra no tiene. El católico queda definido con humor exacto: «one who made the startling discovery that God knows more than he does».
+Sheen subraya que la fe no es credulidad ni confianza emocional: «Faith is the acceptance of a truth on the authority of God revealing» y, por tanto, «It, therefore, presupposes reason» (CJC, `31_faith.md`). La comparación que ofrece es la del telescopio: «Faith is related to reason as a telescope to the eye, which does not destroy vision, but opens new worlds hitherto closed to it», de modo que dos personas ante el mismo pan ácimo ven cosas distintas porque una tiene una luz que la otra no tiene. El católico queda definido con humor exacto: «one who made the startling discovery that God knows more than he does».
 
 La fuente añade dos precisiones que completan el tratado clásico. La primera es que la fe no libra de la Cruz: «Faith does not mean being taken *down* from a cross; it means be *lifted* up to heaven — sometimes by a cross» (CJC, `31_faith.md`); por eso el objeto de la fe es Dios y no las cosas de la tierra, y por eso la cuarta palabra —pronunciada en la oscuridad— es a la vez grito de abandono y acto de fe: «My God, my God!». La segunda es que la fe es hábito infuso: «not an acquired habit like swimming, but an infused habit given to us by God in Baptism», que crece con la práctica hasta dar testimonio de Dios en medio del abandono.
 
 ### Según *Vivendo nella carne* (VNC)
 
-- **La fe es un juicio afirmativo de ser.** «La fede è un giudizio affermativo di essere, un giudizio che afferma un essere: questo uomo... è Dio»: no es una hipótesis, sino el reconocimiento de una Presencia concreta (cap. 1).
+- **La fe es un juicio afirmativo de ser.** «È un giudizio affermativo di essere, un giudizio che afferma un essere: questo uomo … è Dio»: no es una hipótesis, sino el reconocimiento de una Presencia concreta (cap. 1).
 - **La fe es abandono a la autoridad de otro.** «La conoscenza della fede è un abbandono certo e sicuro all'autorità di un altro»: se cree porque Alguien ha hablado y su vida se ha visto (cap. 2).
 - **La fe dice sobre la experiencia palabras más verdaderas.** La fe no se opone a la experiencia: le dice «parole sulla esperienza più vere» y es «l'aspetto più alto e profondo dell'esperienza» (cap. 2).
 - **El acto de fe.** «Riconoscere Cristo come presenza che ci costituisce, questo è l'atto di fede» (cap. 14).

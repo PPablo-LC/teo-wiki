@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Carácter
 tags: ["dogmática_—_sacramental"]
 
-timestamp: 2026-05-22
+timestamp: 2026-12-21
 description: "Signo espiritual e indeleble impreso en el alma por los sacramentos del Bautismo, Confirmación y Orden sacerdotal."
 ---
 # Carácter
 
 > Área: Dogmática — Sacramental
-> Última actualización: 2026-05-22
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -42,6 +42,18 @@ Frente a la confianza evolucionista en el progreso automático, opone la **ley d
 La **ley de la autoperfección** introduce la ascesis. Contra el prejuicio de que toda represión es nociva, responde con una distinción decisiva: el problema no es si habrá represión, sino **qué** se reprime —«if you repress evil, good comes up; if you repress good, evil comes up»— (16). Con esa base distingue tres modos de tratamiento: **amputación** de lo intrínsecamente malo (el alcoholismo, con la recomendación evangélica de cortar la mano), **mortificación** de lo mixto de bien y mal y **limitación** de lo bueno, como comer caviar (16).
 
 (LIWL, 16_character_building)
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Sheen define el carácter como hábito y como equilibrio: «Character is made by what is called the habitus.» (cap. 5). No se juzga por un acto aislado, sino por la orientación habitual de la vida (cap. 5). «The possession of one virtue in an eminent degree no more makes a man great than one wing makes a bird.» «Christian character is nothing more nor less than the reconciling of opposite virtues.» (cap. 5).
+
+El carácter maduro une virtudes complementarias: valor y ternura, majestad y mansedumbre, amor a la paz y coraje (cap. 5). La educación forma el carácter y preserva la herencia americana (cap. 6; introducción).
+
+### Según *Thinking Life Through* (TLT)
+
+En *Thinking Life Through* (1955), la crisis no fabrica el carácter, lo manifiesta: «Crisis does not create character; it reveals it.» (cap. 1). Lo mismo que el tronco en el fuego muestra sus colores, la prueba saca a luz lo que ya había en la persona.
+
+El carácter se forma en la unidad de la vida emotiva: las emociones deben estar sometidas a la razón, la conciencia, la ley de Dios (cap. 20). La disciplina y la virtud son el camino: la autoexpresión es recta solo cuando se ordena al fin más alto de la persona (cap. 16). El carácter se prueba en la crisis y se educa en la familia (cap. 14).
 
 ## Distinciones importantes
 

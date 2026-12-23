@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Sexualidad
 tags: ["moral", "antropología_teológica"]
 
-timestamp: 2026-11-03
+timestamp: 2026-12-21
 description: "Dimensión constitutiva de la persona humana, mediante la cual el hombre y la mujer se dan uno a otro con los actos propios y exclusivos de los esposos."
 ---
 # Sexualidad
 
 > Área: Moral / Antropología teológica
-> Última actualización: 2026-11-03
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -101,6 +101,18 @@ El criterio último no es la prohibición sino la vocación: el cuerpo está ord
 Ramón Lucas Lucas afronta la sexualidad desde la persona, no solo desde la biología (ELB, Parte 2, cap. 1). Distingue los componentes biológicos —sexo cromosómico (XX/XY), gonádico, ductual y genital— y subraya que la sexualidad **toca a toda la persona**: no es un ejercicio temporal de funciones ni un dato anatómico aislado, sino una dimensión constitutiva de la identidad, polivalente e integradora de lo corpóreo (*eros*), lo psíquico (*filia*) y lo espiritual (*ágape*).
 
 La sexualidad es **complementariedad y comunión**: el «yo» se constituye en relación con el «tú», y la sexualidad manifiesta la comunión del «nosotros». Es además una **alteridad fecunda**: la fecundidad no es solo predisposición biológica, sino dimensión interpersonal. De ahí la tesis central: el acto conyugal tiene dos dimensiones **inseparables**, la unitiva y la procreadora, y separarlas perjudica la verdad íntima de la sexualidad. La **paternidad responsable** consiste en asumir la sexualidad en su verdad, decidiendo los momentos de posible o no concepción sin alterar la verdad objetiva del acto.
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Frente a la reducción del sexo a pura función biológica, Sheen afirma que el sexo humano tiene dos dimensiones: «Sex in a human is both a function and a communication.» (cap. 1). Como comunicación implica a otra persona; el eros se vuelve casi divino cuando busca la unión con alguien hecho a imagen de Dios (cap. 1).
+
+Las pasiones son amorales en sí mismas; solo su abuso es pecado. «Just as dirt is matter in the wrong place, so sin is flesh in the wrong place.» El sexo tiene su lugar en el vínculo natural y sobrenatural del matrimonio, fuera del cual se pervierte (cap. 1). El cuerpo y el alma forman una unidad que Tomás de Aquino subraya en la unión conyugal (cap. 1).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 7, Sheen afirma que el sexo no es un ídolo ni un tabú: es una tendencia humana que debe entenderse desde la persona: «it is sex that must be understood in terms of man.» Las pasiones son amorales; el pecado está en su abuso: «there is nothing wrong with the flesh, but there is something wrong in the abuse of the flesh.»
+
+Sobre el pudor añade que guarda el misterio del cuerpo (cap. 7). En el capítulo 20 recuerda que «What is called "sex" today is generally love, and love is only one of eleven passions.»; las emociones deben quedar bajo la razón, la conciencia y la ley de Dios: «The emotions without right reason become like rivers without embankments.» (cap. 20).
 
 ## Distinciones importantes
 

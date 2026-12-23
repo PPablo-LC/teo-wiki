@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Matrimonio
 tags: ["sacramental"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "El matrimonio es el sacramento instituido por Nuestro Señor Jesucristo que santifica la unión legítima entre un varón y una mujer."
 ---
 # Matrimonio
 
 > Área: Sacramental
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -366,6 +366,18 @@ Sheen enumera también diferencias de temperamento —la conclusión inmediata e
 El sacramento del matrimonio puede convertirse en ocasión para redescubrir la fe. En los testimonios, un hombre de Estados Unidos se acerca a la Iglesia gracias a su novia católica que deseaba una boda católica (VAM, 130); un hombre de Japón entra en contacto con la Iglesia por su matrimonio con una esposa católica y se bautiza años después (VAM, 131); y los obispos de Angola transmiten la historia de un novio indiferente que, tras una experiencia incómoda, despertó a la fe y se casó por la Iglesia (VAM, 132).
 
 Las bodas son una de las ocasiones en que muchas personas se acercan a la Iglesia; el documento pide aprovecharlas para un anuncio del *kerygma* que conmueva el corazón (VAM, 100).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En esta antología de 1969, Sheen sostiene que «Marriage is not a contract based on mood.» La permanencia no depende del sentimiento pasajero; el matrimonio es una alianza estable, no un ajuste sexual. «Marriage is based on love, not sex, sex being one of the means God has instituted for the deepening of love between husband and wife.» (cap. 1).
+
+El amor conyugal es imagen de la Trinidad: los esposos perciben entre ellos un tercero, «our love», y «What is this but a reflection of the Triune God, where Lover, Beloved, and God are one?» (cap. 1). Los dos corazones se hacen uno, de modo que la muerte no separa dos corazones, sino que arranca uno solo (cap. 1).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 12, Sheen expone las tres etapas del amor conyugal: el placer pasajero, la crisis y la alegría permanente. La ley general: «No pleasure ever revives in a permanent form until one has passed through a moment of pain.» Y: «No love ever mounts to a higher level unless there is death to a lower one.»
+
+La etapa inicial no transforma la personalidad: «love does not create a new personality; rather it brings out what is already there». La crisis descubre la diferencia y la impenetrabilidad del otro; la sequedad puede pudrir o madurar. En la tercera etapa el matrimonio se vuelve conversión: «Love now begins to be a conversion, not so much to each other as through each other in their mutual discovery of God.» (cap. 12).
 
 ## Distinciones importantes
 

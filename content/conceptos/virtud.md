@@ -4,13 +4,13 @@ title: Virtud
 aliases: ["virtudes"]
 tags: ["moral"]
 
-timestamp: 2026-12-09
+timestamp: 2026-12-21
 description: "Disposición habitual y firme a hacer el bien. Permite a la persona no solo realizar actos buenos, sino dar lo mejor de sí misma."
 ---
 # Virtud
 
 > Área: Moral
-> Última actualización: 2026-12-09
+> Última actualización: 2026-12-21
 
 ## Definición
 Disposición habitual y firme a hacer el bien. Permite a la persona no solo realizar actos buenos, sino dar lo mejor de sí misma. Con todas sus fuerzas sensibles y espirituales, la persona virtuosa tiende hacia el bien, lo busca y lo elige a través de acciones concretas.
@@ -126,6 +126,12 @@ El volumen presenta la virtud como el «orden del amor» que hace realizable la 
 ### Según *The Epiphany of Love* (EPL)
 
 Melina (Introducción) presenta las virtudes como disposiciones estables que permiten alcanzar la plenitud oculta en la acción. El rol cognitivo y dinámico de las virtudes es esencial. Las virtudes son el camino de perfección que responde al llamado de Cristo.
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En el capítulo 5, Sheen afirma que la virtud se prueba por el hábito y por su articulación con la virtud opuesta: «Christian character is nothing more nor less than the reconciling of opposite virtues.» Una sola virtud aislada no hace grande al hombre: «The possession of one virtue in an eminent degree no more makes a man great than one wing makes a bird.» (cap. 5).
+
+La imagen del volante y del péndulo expresa el equilibrio: «Character, then, is the balanced tension between opposite virtues.» (cap. 5). La virtud no es rigidez ni extremismo, sino tensión viva entre extremos complementarios (cap. 5).
 
 ## Distinciones importantes
 - Virtud infusa (dada por Dios) ≠ virtud adquirida (por repetición de actos humanos)

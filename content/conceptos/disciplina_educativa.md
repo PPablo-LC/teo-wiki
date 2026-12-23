@@ -3,12 +3,12 @@ type: Concepto Teológico
 title: "Disciplina educativa"
 description: "Conjunto de disposiciones exteriores con que una institución educa la convivencia; tiene razón de medio y se ordena a la formación del alumno, no al orden mismo."
 tags: ["teología_pastoral", "educación", "moral"]
-timestamp: 2026-11-14
+timestamp: 2026-12-21
 ---
 # Disciplina educativa
 
 > Área: Teología pastoral / Educación
-> Última actualización: 2026-11-14
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -39,6 +39,18 @@ La familia es «un lugar apropiado para la educación de las virtudes», y esa e
 **Contar con el cansancio propio.** El mayor peligro para el mantenimiento del orden «es tu propio cansancio»: al cabo de varios meses no se tienen los mismos ánimos que al principio, y por eso conviene cierta rigidez inicial, sabiendo que después se cederá (06:55-63). ECP previene además contra el inspector de «eterna libreta»: es mejor cerrar los ojos a faltas menudas que pasar por fiscalizador permanente (06:61).
 
 **Disciplina y bienestar.** El binomio «disciplina-bienestar» es, para ECP, «síntoma inequívoco del clima ideal para la buena educación de los adolescentes» (15:83): ni la disciplina sin confianza ni la confianza sin disciplina. En el patio, la labor se resume en «vigilar, hacer jugar a todos y controlar las conversaciones» (14:93).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Contra la falsa libertad que derriba las paredes de la isla, Sheen sostiene que «The purpose of rules is not to restrain the child but to protect him against himself.» (cap. 3). La disciplina no nace del odio, sino del amor que quiere el bien del hijo: «If you do not discipline your child, your child will never love you.» (cap. 3). La autoridad paterna se funda en la bondad y la confianza, no en la fuerza (cap. 3).
+
+La obediencia cristiana arraiga en no querer herir a quien se ama, no en el miedo al castigo (cap. 3). Por eso las reglas deben explicarse y vivirse con amor; el mimo excesivo, en cambio, nace de una autoridad débil y produce rebeldía (cap. 3).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 23, Sheen contrapone dos errores: «The error of the Western world is to train youth in love without discipline; the error of Communism is to train youth in discipline without love.» El justo medio es «Freedom through Discipline»: amor y disciplina unidos, con la corrección como último recurso y sin ira.
+
+La disciplina no niega la libertad; la hace posible. Sheen responde a la objeción de que corregir aleja al hijo: «If you do not discipline your child, your child will never love you.» (cap. 23). Además, distingue lo malo de lo meramente molesto y aconseja que la autoridad paterna no multiplique órdenes (cap. 23). En el capítulo 16, la autoexpresión desordenada se corrige con el dominio de sí.
 
 ## Distinciones importantes
 

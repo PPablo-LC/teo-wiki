@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Pobreza
 tags: ["moral", "ascética"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "Desprendimiento de los bienes terrenos por amor a Cristo, que constituye la primera bienaventuranza (\"pobreza de espíritu\") y uno de los consejos evangélicos."
 ---
 # Pobreza
 
 > Área: Moral / Ascética
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -126,6 +126,12 @@ La viuda del templo es el modelo. «They gave of their superfluity: she gave all
 El testimonio concreto del amor de Dios se da al hacerse cargo de manera preferencial de los pobres, desfavorecidos y excluidos (VAM, 97). «el cristiano no puede considerar a los pobres sólo como un problema social»; son una «cuestión familiar», «de los nuestros» (*Dilexi te* 104; VAM, 97).
 
 En Myanmar, país de mayoría budista, la cercanía de la Iglesia a los más pobres, incluso en el silencio de la escucha y sin distinción de pertenencia religiosa, suscita el deseo de profundizar en los motivos de esa forma de afrontar el sufrimiento (VAM, 97). La opción preferencial por los pobres forma parte del testimonio de los creyentes junto con la santidad y la cercanía (VAM, 95).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 25, Sheen expone la pobreza de Oriente con cifras y la califica de problema espiritual: «Poverty is basically not an economic problem, but a spiritual problem.» y «Poverty is due to a want of love.».
+
+Frente al comunismo, que ama a las «masas» y no a los pobres, propone amar al Oriente con un amor que no espera retorno y que nos des-egotiza (cap. 25). La imagen de la rosa y la hoja de sweetbriar resume su criterio: «Anyone can love a rose; but it takes a great heart to love a leaf.» (cap. 25). También el ingreso superfluo debe compartirse con los pobres (cap. 5).
 
 ## Distinciones importantes
 

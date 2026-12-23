@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Mortificación
 tags: ["ascética"]
 
-timestamp: "2026-11-01"
+timestamp: 2026-12-21
 description: "La mortificación es el ejercicio deliberado de renuncia y dolor voluntario por el que el alma doma las pasiones desordenadas."
 ---
 # Mortificación
 
 > Área: Ascética
-> Última actualización: 2026-11-01
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -90,6 +90,12 @@ El Kempis añade dos matices que la distinguen de un ascetismo cerrado. El prime
 Sheen une la mortificación a la «hora» de la Cruz: entre el comienzo de una vocación y su consumación interviene un tiempo de sacrificio, disciplina y muerte al yo inferior (CJC, cap. 49). La Cruz no es accidente, sino condición de la plenitud: sin el grano que muere no hay fruto, y sin la hora no hay Pascua (Jn 12,24-25; cap. 49).
 
 Esta mortificación no es odio al cuerpo, sino ordenación del deseo. En la templanza, el cristiano ayuna no por apariencia corporal sino por el alma; en la caridad, renuncia a algo propio para darlo en nombre de Cristo (caps. 39-40). Sheen la concreta en desapego diario: «at least three unimportant mortifications every day», pequeñas renuncias hechas por amor de Dios. La medida no es la magnitud exterior, sino la caridad con que se ofrece el sacrificio (cap. 39).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 16, Sheen presenta la mortificación cristiana como medio ordenado a la caridad y no como fin: «In Christianity, mortification is a means to an end, and the end is charity.» No es pesimismo ni angustia; nace del amor, como el padre que se levanta de noche por su hijo.
+
+La práctica de la disciplina cristiana comprende el ayuno, la limosna y el dominio de sí (cap. 16); la gran obra de la mortificación es de índole relacional, porque la persona ama y por amor se sacrifica. También en el capítulo 24 propone la disciplina y el sacrificio en el hogar, la educación y la nación como remedio frente al comunismo (cap. 24).
 
 ## Distinciones importantes
 

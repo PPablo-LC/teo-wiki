@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Demonio
 tags: ["dogmática_(angelología)"]
 
-timestamp: 2026-06-12
+timestamp: 2026-12-21
 description: "El demonio (del griego *daimonion*) es un ángel caído que, por un acto de orgullo y rebelión contra Dios, fue despojado del estado de gracia y condenado al infierno eterno."
 ---
 # Demonio
 
 > Área: Dogmática (Angelología)
-> Última actualización: 2026-06-12
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -83,6 +83,12 @@ El demonio tiene poder sobre la imaginación y los sentidos, pero no puede influ
 
 Loring dedica la sección 6,2-6,3 al mundo invisible. Los demonios son ángeles caídos que se rebelaron contra Dios por soberbia y fueron condenados al infierno [PS §06,2]. La existencia de Satanás «es dogma de fe», definido en el Concilio Lateranense IV: «el diablo y demás demonios fueron creados por Dios buenos, mas ellos, por sí mismos, se hicieron malos» [PS §06,3]. El demonio es «un ser inteligente, no humano, que induce a los hombres al mal» [PS §06,3]. Su poder no es infinito: «no es más que una criatura» y «no puede impedir la edificación del Reino de Dios» [PS §06,3]. El demonio nos tienta por envidia, pues nosotros podemos salvarnos y él no. Se le vence con la ayuda de Dios, la gracia, los sacramentos y la oración [PS §06,3]. Loring advierte contra el espiritismo y la ouija como prácticas donde se manifiesta la influencia diabólica [PS §06,3].
 
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 4, Sheen explica que los demonios son ángeles caídos que fallaron en su prueba. La hipótesis más probable es que se negaron a adorar a Dios hecho hombre: consideraron indigno que Dios descendiera a la naturaleza humana (cap. 4).
+
+Una vez que el ángel decide, no puede cambiar de elección: su conocimiento es demasiado claro. El hombre, en cambio, se confunde por pasión o ignorancia y puede ser perdonado (cap. 4). En *Macbeth* (cap. 10), las brujas representan fuerzas superiores de mal que solo pueden actuar donde ya hay una filosofía mala en el corazón humano.
 
 ## Distinciones importantes
 

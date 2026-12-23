@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Comunión
 tags: ["sacramental", "eclesiología"]
 
-timestamp: 2026-12-18
+timestamp: 2026-12-21
 description: "La comunión designa tanto la recepción sacramental del Cuerpo y la Sangre de Cristo en la Eucaristía como la participación en la vida divina y la unidad de los fieles entre sí y con Dios."
 ---
 # Comunión
 
 > Área: Sacramental / Eclesiología
-> Última actualización: 2026-12-18
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -97,6 +97,12 @@ Cierra el capítulo con la presencia real y el sagrario: sin la lámpara roja de
 ### Según *This Is the Mass* (MASS)
 
 Sheen presenta la comunión como el fruto del sacrificio: «there is no such thing as Communion without a sacrifice» (MASS, introducción). En ella el cristiano recibe la vida divina y se deja incorporar a Cristo: «We give up time and we get eternity, we give up our sin and we receive grace» (ibíd.). Daniel-Rops describe la comunión como la culminación de la Misa y recuerda que el *Padre Nuestro* prepara a ella porque la Eucaristía es el sacramento de la unidad (MASS, caps. XXIV y XXVIII). El fiel puede prolongar la acción de gracias en la vida diaria (MASS, cap. XXIX).
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+La edición de 1965 registra la nueva rúbrica de la comunión de los fieles: desde el siglo XIII se decía el *Confiteor* antes de comulgar con la absolución del sacerdote, pero «This repetition has been eliminated by the new rubrics». Ahora, tras recibir la Sangre, el sacerdote levanta una hostia y dice «Behold the Lamb of God», a lo que los fieles responden «O Lord, I am not worthy», y comulgan el monaguillo y los asistentes (MASS65, cap. XXIX).
+
+Cita además la antigua costumbre de comulgar bajo las dos especies, mantenida en Oriente y suprimida oficialmente en Occidente por el Concilio de Constanza en 1418, y recuerda que se administra diciendo «The Body of Christ» y respondiendo «Amen» (MASS65, cap. XXIX; notas del traductor).
 
 ## Distinciones importantes
 

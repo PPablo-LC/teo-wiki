@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Silencio
 tags: ["ascética", "moral", "mística"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "El silencio, en la vida espiritual, es la abstención voluntaria de hablar o la suspensión del ruido exterior e interior para disponer el alma a la escucha de Dios y el cultivo de la presencia divina."
 ---
 # Silencio
 
 > Área: Ascética / Moral / Mística
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -170,6 +170,12 @@ En la vida de oración, el silencio es escucha: «God walks into your soul with 
 ### Según *La Sabiduría de Fulton Sheen* (SABID)
 
 La traducción española de WISDOM recoge el silencio como meta de la oración: «La oración comienza hablando con Dios, pero termina escuchándolo. Ante la Verdad Absoluta, el silencio es el lenguaje del alma» (SABID, 2 de mayo).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En la antología de 1969 resuena una advertencia: «One of the really great needs of our own day is silence.» La huida del silencio es huida de sí mismo, porque la conciencia inquieta y la voz de Dios no se oyen en el ruido (cap. 5). «noise drowns God's voice and stupefies conscience.» (cap. 5).
+
+El silencio no es solo ausencia de palabras: permite escuchar, reconocer el propio interior y abrirse a Dios en la oración (cap. 5).
 
 ## Relaciones doctrinales
 

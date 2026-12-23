@@ -24,7 +24,7 @@ El *Vocabulario bíblico* destaca el uso irónico de la carta de Baruc (Bar 6) c
 
 ## Relaciones doctrinales
 
-Su figura se vincula a la [[profecía]], a la [[escritura_sagrada]] y al [[canon_bíblico]]; su libro pertenece al grupo de los deuterocanónicos.
+Su figura se vincula a la [[profecía]], a la [[sagrada_escritura|escritura sagrada]] y al [[canon_bíblico]]; su libro pertenece al grupo de los deuterocanónicos.
 
 ## Ver también
 

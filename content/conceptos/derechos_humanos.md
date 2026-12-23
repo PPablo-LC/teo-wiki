@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Derechos humanos
 tags: ["doctrina_social", "moral"]
 
-timestamp: 2026-05-25
+timestamp: 2026-12-21
 description: "Conjunto de derechos fundamentales e inalienables que brotan de la dignidad de la persona humana creada a imagen de Dios."
 ---
 # Derechos humanos
 
 > Área: Doctrina Social / Moral
-> Última actualización: 2026-05-25
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -48,6 +48,10 @@ Juan Pablo II afirma que el siglo XX «ha sido hasta ahora un siglo de grandes c
 Los totalitarismos del siglo XX «habían coartado los derechos de los ciudadanos, negándoles el reconocimiento debido de los inviolables derechos del hombre» [RH §17]. A pesar de los progresos en la formulación internacional de los derechos, la Iglesia debe preguntarse si «la Declaración de los derechos del hombre y la aceptación de su "letra" significan también por todas partes la realización de su "espíritu"» [RH §17]. El deber fundamental del poder es «la solicitud por el bien común de la sociedad», que se realiza plenamente «sólo cuando todos los ciudadanos están seguros de sus derechos» [RH §17].
 
 La violación de los derechos del hombre va acompañada de la violación de los derechos de la nación. Los derechos del poder no pueden entenderse sino «en base al respeto de los derechos objetivos e inviolables del hombre» [RH §17]. Sin esto se llega a «la destrucción de la sociedad, a la oposición de los ciudadanos a la autoridad, o también a una situación de opresión, de intimidación, de violencia, de terrorismo» [RH §17]. Entre estos derechos se incluye el derecho a la libertad religiosa junto al de libertad de conciencia, cuyo desconocimiento «ofende sobre todo a la dignidad misma del hombre» [RH §17].
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Sheen pregunta de dónde vienen los derechos y libertades que la educación debe defender. Si procedieran del Estado o del Gobierno federal, esos poderes podrían quitarlos: la Declaración de Independencia los funda en el Creador y los llama inalienables (cap. 2). «A cow has no rights. Neither has a pig.» Solo el hombre tiene derechos porque posee fines trascendentes, alma inmortal y fue creado por Dios (cap. 2). Separar la cultura de esta base divina engendra tiranía (cap. 2).
 
 ## Relaciones doctrinales
 

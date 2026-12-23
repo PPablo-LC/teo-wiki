@@ -120,6 +120,12 @@ Sheen define la restitución como «the restoring of a person to that condition 
 
 (WIW-U, cap. 11)
 
+### Según *War and Guilt* (WAG)
+
+Sin un concepto fijo de justicia no hay paz: «first you have justice, then you have peace» (WAG, cap. 11, «Papacy and International Order»). La justicia de Dios en la historia se manifiesta como juicio que llama a la penitencia: «God never strikes but to heal» (WAG, cap. 7, «War as a Judgment of God»), y su ira no es pasión, sino justicia que juzga (WAG, cap. 8, «Understanding of the Judgment»).
+
+La guerra justa no es guerra santa: «a war can be just without being holy» (WAG, cap. 6, «What Are We Fighting For?»). La justicia debe unirse a la caridad.
+
 ## Relaciones doctrinales
 
 Ver artículo principal: [[virtud_de_la_justicia]]
@@ -151,3 +157,4 @@ Ver artículo principal: [[virtud_de_la_justicia]]
 - AED, 22, 143 — Tischrede 102: *L'adorazione possibile* — el signo de Dios es lo muy débil.
 - CJC (Fulton J. Sheen, *The Cries of Jesus from the Cross. A Fulton Sheen Anthology*, comp. Al Smith), cap. 47
 - WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 11 («Restoring Stolen Goods»).
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

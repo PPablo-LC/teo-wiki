@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Pecado
 tags: ["moral"]
 
-timestamp: 2026-12-13
+timestamp: 2026-12-21
 description: "El pecado es «una trasgresión voluntaria de la ley de Dios». Supone tres elementos esenciales: materia prohibida, advertencia del entendimiento y consentimiento de la voluntad."
 ---
 # Pecado
 
 > Área: Moral
-> Última actualización: 2026-12-13
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -138,7 +138,6 @@ En el anuncio cristiano el pecado no es un tema primario, sino indirecto y refle
 
 San Agustín elabora un cuerpo de doctrina sobre el pecado que, en sus trazos fundamentales, perdura todavía. Profundizando las enseñanzas de la Sagrada Escritura y la praxis de la Iglesia, y teniendo en cuenta la propia experiencia pecadora y su lucha contra los maniqueos, muestra la psicología de la culpa distinguiendo entre sugestión, delectación y consentimiento, y afirma que el pecado proviene de la libre voluntad desordenada cuando pierde el bien y la rectitud moral debida. Desarrolla la doctrina del pecado como [[aversio_a_deo]] (separación de Dios) y [[conversio_ad_creaturas]] (tendencia desordenada hacia los bienes terrenos): el hombre está ordenado al Bien absoluto, al cual se puede unir también a través de las criaturas; cuando, movido por el amor propio, busca la satisfacción en los bienes finitos contra la voluntad de Dios, contraría la ley divina y se separa de Dios, a la vez que produce un desorden en la vida eclesial y social. En armonía con la Biblia, Agustín enlaza la doctrina sobre el pecado con la fe en la redención realizada por Jesús, la posibilidad de recibir el perdón y la necesidad de la conversión personal. (Ele_Xto_Stos, Cap. XI, §2)
 
-
 ### F. J. Selman — St Thomas Aquinas: Teacher of Truth (STA)
 
 La causa del pecado no es Dios ni la naturaleza, sino la voluntad: nadie elige el mal como tal, sino un bien (el anillo) desordenado — el mal no tiene razón de fin. El pecado es discordia con la recta razón o con la ley divina. Dios no causa el pecado: no tiene causa eficaz sino defectiva; cuando «endurece» un corazón (Faraón), solo lo deja a lo que merece y retiene su gracia, que si se debiera no sería gracia — «Dios no causa más la dureza del corazón que el sol la oscuridad de un cuarto con las persianas cerradas». El pecado es aversión de Dios: apartarse de esa luz que nunca se aparta; el mal de culpa es mayor que el de pena, pues separa del bien supremo. Y el mal daña al que lo hace en el mismo hacerlo: vicia su voluntad.
@@ -236,6 +235,18 @@ La forma ordinaria del pecado es, por eso, la omisión. En la parábola de los t
 
 El hábito explica el resto del proceso. Sheen distingue el instinto, que se infunde, del hábito, que se adquiere con la voluntad. «No man becomes bad at once. Evil is not native to the soul; it has to become domesticated»: cada acto malo recibe menos atención de la conciencia hasta volverse casi automático, y puede llegarse a conservar «a memory of the knowledge of morality» sin la fuerza para obrar [WALK, 25_habit_not_instinct.md]. Frente a eso Cristo no propone una supresión gradual sino un corte: «If your eye causes you to sin, tear it out and throw it away». Y como la voluntad sola no basta, añade la gracia: «A man becomes a permanent drunkard by separate drinks, and he becomes a permanent saint by separate acts of virtue».
 
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 7, Sheen afirma que las pasiones son amorales: «there is nothing wrong with the flesh, but there is something wrong in the abuse of the flesh.» Y resume: «Just as dirt is matter in the wrong place, so sin is flesh in the wrong place.»
+
+El capítulo 8 define el alcoholismo como enfermedad moral; la Escritura llama al pecado esclavitud (cap. 8). En el capítulo 10, la culpa reprimida por el pecado produce neurosis; el remedio es reconocerlo y confesarlo. En el capítulo 19, el pecado es ruptura de la relación con Dios, no solo infracción de la ley (cap. 19).
+
+### Según *War and Guilt* (WAG)
+
+El pecado es una ofensa a una Persona, no una simple infracción abstracta. Negarlo produce tres desastres: pérdida de libertad, parálisis nacional y neurosis o frustración; la libertad verdadera es «the right to do whatever you ought», y «Whosoever committeth sin is the servant of sin» (WAG, cap. 17, «The Cross and the Double Cross»). «The Devil is triumphant when he induces his followers to say there is no Devil!» (WAG, cap. 12, «Anti-Christ»).
+
+De la herida del pecado solo hay una cura verdadera, la Cruz; Cristo dio a la Iglesia el poder de perdonar (Jn 20,23), ejercido en la Confesión (WAG, cap. 13, «The Reality of Sin»). El pecado exige penitencia: «Unless you shall do penance, you shall all likewise perish» (WAG, cap. 7, «War as a Judgment of God»).
+
 ## Distinciones importantes
 
 - Pecado mortal: muerte del alma (aversión del último fin)
@@ -265,3 +276,4 @@ El hábito explica el resto del proceso. Sheen distingue el instinto, que se inf
 - WALK, *Walk with God* (Sheen), caps. 1, 3, 4 y 20 — «Drift», «The Peril of the Second Best», «Gradual Decline», «Habit, Not Instinct»
 - [PS §11,56]
 - Ele_Xto_Stos, Cap. III, §3a; Cap. XI, §1a, §2
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

@@ -32,11 +32,11 @@ La tradición católica entiende la doctrina de la fe como parte de una matriz n
 
 ## Relaciones doctrinales
 
-Se vincula a la [[escritura_sagrada]] y a la [[revelación]], a la [[hermenéutica]] y a la [[transmisión_de_la_fe]]. La narrativa cristiana culmina en el misterio pascual y se actualiza en la [[liturgia]]; se opone a su uso ideológico como propaganda.
+Se vincula a la [[sagrada_escritura|escritura sagrada]] y a la [[revelación]], a la [[hermenéutica]] y a la [[transmisión_de_la_fe]]. La narrativa cristiana culmina en el misterio pascual y se actualiza en la [[liturgia]]; se opone a su uso ideológico como propaganda.
 
 ## Ver también
 
-- [[escritura_sagrada]]
+- [[sagrada_escritura|escritura sagrada]]
 - [[revelación]]
 - [[hermenéutica]]
 - [[comunicación]]

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Lengua litúrgica
 tags: ["liturgia"]
 
-timestamp: 2026-05-26
+timestamp: 2026-12-21
 description: "La lengua litúrgica es el idioma empleado en la celebración de la sagrada Liturgia."
 ---
 # Lengua litúrgica
 
 > Área: Liturgia
-> Última actualización: 2026-05-26
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -34,6 +34,12 @@ La lengua vernácula puede usarse en la Misa, sobre todo en las lecturas, la ora
 ### Según el Concilio Vaticano II (ConcVatII)
 
 SC 36 establece la norma fundamental: conservación del latín pero con apertura a la lengua vernácula donde sea útil. SC 54 aplica esta norma a la Misa. SC 63 la aplica a los sacramentos. SC 101 la aplica al Oficio divino. SC 76 permite que las alocuciones del Obispo en las ordenaciones se hagan en lengua vernácula. SC 78 permite la oración por la esposa en lengua vernácula.
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+Sheen acoge el paso al inglés ordenado por los obispos de Estados Unidos en 1964-1965 como un retorno a la lengua propia: «Putting part of it into English, now, is merely a return to talking to God in one’s own tongue». Recuerda que el latín fue durante siglos la lengua de muchas regiones de Europa, de modo que la Misa se celebraba en la lengua del pueblo (MASS65, prólogo de Sheen).
+
+Guinan precisa en sus notas que el uso de la lengua vernácula es permisivo y no obligatorio, y que su introducción depende del juicio prudente de la autoridad local; añade que la Constitución sobre la Liturgia manda conservar el latín en los ritos latinos y promover que los fieles puedan decir o cantar juntos en latín las partes del Ordinario (MASS65, notas del traductor).
 
 ## Distinciones importantes
 

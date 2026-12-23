@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Propiedad privada
 tags: ["moral", "doctrina_social"]
 
-timestamp: 2026-08-24
+timestamp: 2026-12-21
 description: "Derecho legítimo a poseer bienes, subordinado al principio del destino universal de los bienes."
 ---
 
 # Propiedad privada
 
 > Área: Moral / Doctrina Social
-> Última actualización: 2026-08-24
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -74,6 +74,18 @@ La RSB convierte la pobreza monástica en radicalidad superlativa: el vicio de l
 ### Según *Advent Gospel Reflections 2021* (AGR21)
 
 La reflexión sobre la predicación de Juan Bautista (Lc 3,10-18) recoge el principio clásico: «aunque la propiedad privada es un bien social, el uso de la propiedad privada debe tener siempre una orientación social» (AGR21, 12 de diciembre). La primera recomendación del Precursor —«el que tenga dos túnicas, que las comparta con el que no tiene»— es presentada como algo «elemental, básico, y sin embargo casi por completo ignorado», y se ilustra con la sentencia de san Basilio Magno: «El pan que está en tu despensa pertenece al hambriento… Cometes injusticia contra todo hombre a quien podrías ayudar y no ayudas».
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En Freedom in America, Sheen deriva el derecho de propiedad de la propia persona: «The right to property flows directly from my personality» (cap. 2). La propiedad privada es la garantía externa de la libertad: «private property is the economic guarantee of human freedom.» (cap. 2). Quien no posee nada depende de otros; por eso la concentración de la propiedad crea esclavitud y la descentralización restaura la libertad (cap. 2).
+
+La propiedad tiene doble aspecto, individual y social: el derecho es personal, pero su uso está ordenado al bien común. En caso de extrema necesidad, el derecho a la vida prevalece sobre el derecho a la propiedad, y el hambriento puede tomar lo necesario para conservarla (cap. 2).
+
+### Según *Thinking Life Through* (TLT)
+
+Sheen formula dos principios de la propiedad: «The right to property is personal.» y «The use of property is socially conditioned.» (cap. 5). El derecho deriva de la ley natural y se ordena al bien común; el uso responsable incluye atender a los pobres con el ingreso superfluo.
+
+Frente al capitalismo monopolista y al comunismo, propone la copropiedad entre capital y trabajo: «Because men are brothers, they will divide the apple.» (cap. 5). Y concluye con la tesis que también recogerá WWBS: «As the spirit is the internal guarantee of freedom, so property is the external guarantee of freedom.» (cap. 5).
 
 ## Relaciones doctrinales
 

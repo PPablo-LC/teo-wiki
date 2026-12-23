@@ -12,7 +12,7 @@ tags: ["resumen", "el amor es mas fuerte - alvaro corcuera lc"]
 
 ## Conceptos básicos referenciados
 
-[[espíritu_santo]], [[vida_espiritual]], [[oración]], [[caridad]], [[gracia]], [[santidad]], [[vocación_a_la_santidad]], [[humildad]], [[sufrimiento_redentor]], [[sentido_de_eternidad]], [[maría]]
+[[espíritu_santo]], [[vida_espiritual]], [[oración]], [[caridad]], [[gracia]], [[santidad]], [[vocación_a_la_santidad]], [[humildad]], [[sufrimiento_redentor]], [[sentido_de_la_eternidad|sentido de eternidad]], [[maría]]
 
 ## Contenido
 

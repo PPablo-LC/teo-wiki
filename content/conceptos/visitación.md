@@ -47,6 +47,10 @@ Scott Hahn (BMV, lección 5) presenta la Visitación como el momento en que Mar�
 
 **Isabel, la primera en proclamar.** Llena del Espíritu Santo, Isabel es «la primera en proclamar la plenitud del Evangelio»: «¿De dónde a mí que la madre de mi Señor venga a mí?» —el Señor, es decir, el Dios de Israel—. Y el salto del niño es la danza del precursor ante el Arca. Barron cierra la reflexión señalando que «sin el Espíritu Santo, este intercambio entre María e Isabel no habría sido posible».
 
+### Según *This Is the Holy Land* (TIHL)
+
+El capítulo de la Visitación describe Ain Karem, con la iglesia de la Visitación, obra de [[antonio_barluzzi]], y cuarenta placas de porcelana con el Magnificat en otras tantas lenguas (cap. II). En la gruta del nacimiento del Bautista se lee «Hic Praecursor Domini Natus Est» (cap. II).
+
 ## Relaciones doctrinales
 
 Se relaciona con la [[encarnación]], la [[virgen_maría]], el [[magníficat]], Isabel (como modelo de acogida del Espíritu), la santificación de Juan Bautista, y los [[misterios_del_rosario]].
@@ -63,3 +67,4 @@ Se relaciona con la [[encarnación]], la [[virgen_maría]], el [[magníficat]], 
 
 - CEC §448, §523, §2679
 - Lc 1,39-56
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

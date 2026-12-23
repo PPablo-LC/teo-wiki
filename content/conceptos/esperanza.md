@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Esperanza
 tags: ["moral", "dogmática"]
 
-timestamp: 2026-12-19
+timestamp: 2026-12-21
 description: "La esperanza es la virtud teologal que espera de Dios la vida eterna; la vida como promesa que remite al Misterio según Giussani."
 ---
 
 # Esperanza
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-12-19
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -377,6 +377,12 @@ La traducción española de WISDOM subraya la mirada esperanzada de Cristo: «Nu
 Fulton J. Sheen diagnostica una melancolía moderna fruto del egoísmo, pero afirma que «No hay casos sin esperanza» (DBH, cap. 7). El desesperado puede encontrar a Dios por la vía negativa: al descubrir el desorden de su alma y su necesidad de un salvador (cap. 7).
 
 La esperanza nace de la misericordia: «Ese hombre moderno ve que hay un abismo dentro de él, el abismo de la miseria; y ese abismo de miseria clama al abismo de la misericordia» (cap. 7). Cristo carga con la miseria humana y la vence (cap. 7).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 9, Sheen concluye la cura del alcoholismo con una afirmación de esperanza: «For all sinners there is hope.» El amor del Padre sale al encuentro del hijo que vuelve (cap. 9).
+
+En el capítulo 22 muestra que la fe cristiana renace incluso bajo la persecución: «Christianity is something that is always dying to be reborn.» (cap. 22). La esperanza no es optimismo humano, sino confianza en la victoria de la Resurrección (cap. 21).
 
 ## Distinciones importantes
 

@@ -154,6 +154,10 @@ Su lectura tiene dos aportaciones propias. La primera es el **inventario de las 
 - Cada bienaventuranza se verifica en la Pasión —el pobre sin sepulcro propio, el manso abofeteado, el limpio de corazón desnudo en la Cruz—, y a las ocho siguen las cuatro «woes» de Lc 6,24-26: «Crucifixion cannot be far away when a Teacher says “woe” to the rich».
 - Síntesis: «What He taught was self-crucifixion»; no caben dos cielos, uno falsificado abajo y otro verdadero arriba.
 
+### Según *This Is the Holy Land* (TIHL)
+
+El libro sitúa el Sermón de la Montaña en el Monte de las Bienaventuranzas, donde [[antonio_barluzzi]] construyó en 1938 una iglesia octogonal con las ocho Bienaventuranzas en las ventanas (cap. III). Sheen subraya que las Bienaventuranzas son inseparables de la Cruz: la predicación personal de Cristo conduce al Calvario (TIHL, prólogo, «A Foreword»).
+
 ## Analizado para
 
 - [[adam_farber_fortitude_through_excellence_in_patience]]
@@ -170,3 +174,4 @@ Su lectura tiene dos aportaciones propias. La primera es el **inventario de las 
 - WoF, Lección 2: "Somos bienaventurados"
 - Ele_Xto_Stos, Cap. III, §4a
 - STC, *Sulle tracce di Cristo* (Luigi Amicone): peregrinaje de Giussani a Tierra Santa (1986)
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

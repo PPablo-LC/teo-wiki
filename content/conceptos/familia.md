@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Familia
 tags: ["doctrina_social"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "La familia es la primera sociedad natural, fundada sobre el matrimonio entre un hombre y una mujer, comunidad de vida y amor conyugal, célula primera y vital de la sociedad."
 ---
 # Familia
 
 > Área: Doctrina Social
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -234,6 +234,18 @@ La familia es el primer y más esencial lugar de transmisión de la fe (VAM, 31)
 Con el bautismo de los niños, comunidad y familia se unen en la responsabilidad de introducir a los pequeños en el encuentro con el Señor (VAM, 32). *Lumen fidei* 43 destaca la sinergia entre Iglesia y familia: a los padres corresponde engendrar a los hijos y llevarlos a Dios para que sean regenerados por el bautismo (VAM, 33). Francisco habla de transmitir la fe «en dialecto», en el dialecto de la familia; León XIV añade que los primeros catequistas son los padres (VAM, 36).
 
 Sin embargo, la transmisión familiar se ha interrumpido en muchas partes del mundo y ya no se produce de manera automática (VAM, 38). La crisis de la transmisión generacional afecta a Europa, América del Norte, América Latina, Asia y África (VAM, 47-52). La evangelización de los adultos es hoy una exigencia especial (VAM, 42, 101).
+
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En el capítulo 3, Sheen llama «half orphans» a los jóvenes que sufren la ausencia o el desorden de sus padres: «The want of fidelity and love in the home makes them despair as much of loyalty in private matters as of honesty in public.» (cap. 3). El hogar educa en la fidelidad y en la ley moral.
+
+En el capítulo 3 recuerda que la causa principal de la delincuencia juvenil está en los padres: «The principal cause of juvenile delinquency, in the final analysis, is delinquent parents in the home.» (cap. 3). Los hijos necesitan padres que escuchen y que ejerzan la autoridad con amor (cap. 3).
+### Según *Thinking Life Through* (TLT)
+
+Para Sheen, el hogar es la primera escuela de la persona. El capítulo 14 atribuye la delincuencia juvenil a tres tipos de padres: mimadores, bebedores y discordantes; la conclusión es que «Criminal behavior is learned behavior.» y que «The principal cause of delinquent children is delinquent parents.»
+
+El capítulo 17 presenta a los padres como imagen viva de la ley y la misericordia de Dios: el padre como ley y la madre como misericordia. La familia es el lugar donde el amor precede al hijo: «Love existed before you were born.» (cap. 17). Un hogar roto daña la confianza del hijo en la ley, la religión y la patria (cap. 14).
 
 ## Relaciones doctrinales
 

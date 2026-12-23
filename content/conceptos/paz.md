@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Paz
 tags: ["moral"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "Fruto del Espíritu Santo que consiste en la tranquilidad del orden (tranquillitas ordinis): orden del hombre con Dios, consigo mismo y con el prójimo."
 ---
 # Paz
 
 > Área: Moral
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -130,6 +130,18 @@ Sheen rechaza la paz como mera tranquilidad: «Peace is impossible without justi
 
 A la acción horizontal de la fuerza opone Sheen la acción vertical de la oración: el hombre entra en contacto con Dios para que su influencia alcance a otro, como una lupa concentra los rayos del sol (Parte IV).
 
+### Según *Thinking Life Through* (TLT)
+
+Para Sheen la paz no es un simple acuerdo entre Estados: es «Pax opus justitiae» (cap. 6), la tranquilidad del orden bajo la soberanía de Dios. En la ONU propone reformas para que la justicia prevalezca sobre la fuerza (cap. 6).
+
+En el capítulo 24 rechaza la «coexistencia pacífica» como mero equilibrio del miedo: «The basis of coexistence is fear, mutual antagonism in which each tolerates the other because it dare not risk perishing.» (cap. 24). La paz verdadera «is more like a tree than a pyramid»: raíces en el pueblo y ramas en Dios (cap. 24). Y no se recibe, se hace: «Peace is not something that is given; peace is something that is made» (cap. 19), mediante la guerra contra el propio pecado.
+
+### Según *War and Guilt* (WAG)
+
+La paz exige un concepto fijo de justicia, una autoridad supranacional y una autoridad desarmada y responsable; por eso Sheen subraya que «first you have justice, then you have peace» (WAG, cap. 11, «Papacy and International Order»). «Blessed are the peacemakers»: la paz no es simple ausencia de guerra, sino fruto de la justicia y la caridad.
+
+La paz verdadera no se alcanza con la neutralidad ni con la negación del mal, sino con la conversión y la penitencia. La Pascua da la esperanza de que «the shell will be broken» (WAG, cap. 19, «Easter»).
+
 ## Distinciones importantes
 
 - La paz cristiana no es pasividad o indiferencia, sino fruto de la victoria sobre el pecado.
@@ -151,3 +163,4 @@ Se relaciona con [[frutos_del_espíritu_santo]], [[caridad]], [[don_de_sabidurí
 - CJC (Fulton J. Sheen, *The Cries of Jesus from the Cross. A Fulton Sheen Anthology*, comp. Al Smith), cap. 44
 - [EjEsp2026, cap. 1: «Entrar en la Cuaresma»]
 - WIW, *Way to Inner Peace* (Fulton J. Sheen, 1954): `13_wars_and_rumors_of_wars.md` («Wars and Rumors of Wars», cap. 18).
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

@@ -4,12 +4,12 @@ title: "Henri Daniel-Rops"
 aliases: ["Daniel-Rops"]
 description: "Henri Daniel-Rops (1901-1965), escritor católico francés, autor de This Is the Mass y de grandes obras de historia religiosa."
 tags: ["escritor", "historia_de_la_iglesia", "liturgia", "literatura_católica"]
-timestamp: 2026-12-18
+timestamp: 2026-12-21
 ---
 # Henri Daniel-Rops
 
 > Área: Personas / Escritores católicos
-> Última actualización: 2026-12-18
+> Última actualización: 2026-12-21
 
 ## Contexto histórico
 
@@ -17,11 +17,11 @@ Henri Daniel-Rops, nombre de pluma de Henri Jules Charles Petiot, nació el 19 d
 
 ## Obras principales
 
-Escribió más de setenta libros, entre ellos veinte novelas, estudios históricos, obras de arte y ciencia, poesía y literatura infantil. Su mayor éxito fue *Jesús y su tiempo* (*Jesus and His Times*, 1954), traducido a catorce lenguas; entre sus obras publicadas en inglés figuran *The Poor and Ourselves*, *Saint Paul: Apostle of Nations*, *Book of Books*, *Book of Life* y *Cathedral and Crusade*. Fue elegido miembro de la Academia Francesa en 1955 y recibió la Gran Cruz de la Orden de San Gregorio Magno en 1956. En 1958 escribió el comentario de *This Is the Mass* [MASS, archivo `34_about_this_book.md`; `00_portada.md`].
+Escribió más de setenta libros, entre ellos veinte novelas, estudios históricos, obras de arte y ciencia, poesía y literatura infantil. Su mayor éxito fue *Jesús y su tiempo* (*Jesus and His Times*, 1954), traducido a catorce lenguas; entre sus obras publicadas en inglés figuran *The Poor and Ourselves*, *Saint Paul: Apostle of Nations*, *Book of Books*, *Book of Life* y *Cathedral and Crusade*. Fue elegido miembro de la Academia Francesa en 1955 y recibió la Gran Cruz de la Orden de San Gregorio Magno en 1956. En 1958 escribió el comentario de *This Is the Mass* [MASS, archivo `34_about_this_book.md`; `00_portada.md`]. La semblanza de la edición de 1965 añade que dirigió *The Twentieth Century Encyclopedia of Catholicism* (150 volúmenes, traducida a nueve lenguas), que se casó en 1923 con Madeleine Bouvier y adoptó un hijo, Francis, y que murió el 27 de julio de 1965 [MASS65, «About This Book»].
 
 ## Relevancia teológica
 
-Daniel-Rops aportó a *This Is the Mass* una explicación histórica y espiritual de cada parte de la Misa romana: sitúa su origen en la Última Cena y en la liturgia sinagogal, describe el desarrollo del Misal hasta san Pío V (1570) y propone leer la celebración como un drama en cinco actos. Su obra divulgativa unió el rigor histórico con la piedad, y ayudó a muchos lectores a comprender el sentido del sacrificio eucarístico y de la participación de los fieles [MASS, archivos `02_authors_preface.md` a `32_in_the_glory_of_the_word.md`].
+Daniel-Rops aportó a *This Is the Mass* una explicación histórica y espiritual de cada parte de la Misa romana: sitúa su origen en la Última Cena y en la liturgia sinagogal, describe el desarrollo del Misal hasta san Pío V (1570) y propone leer la celebración como un drama en cinco actos. Su obra divulgativa unió el rigor histórico con la piedad, y ayudó a muchos lectores a comprender el sentido del sacrificio eucarístico y de la participación de los fieles [MASS, archivos `02_authors_preface.md` a `32_in_the_glory_of_the_word.md`]. Para la edición revisada de 1965 actualizó el prólogo y amplió la historia del rito, la Pascua judía, la reforma conciliar y el arte sacro [MASS65, prólogo del autor].
 
 ## Distinciones importantes
 

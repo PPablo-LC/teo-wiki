@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: "Culpa"
 description: "Desorden moral del acto libre en cuanto imputado a su autor: la culpa hace reo de culpa al sujeto, y se distingue del reato de pena que de ella deriva."
 tags: ["moral", "tomismo", "pecado"]
-timestamp: 2026-11-23
+timestamp: 2026-12-21
 ---
 
 # Culpa
 
 > Área: Moral / Pecado
-> Última actualización: 2026-11-23
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -50,6 +50,18 @@ Sobre la culpa grave: «Es pecado mortal lo que tiene como objeto una materia gr
 ### Según la formación religiosa de jóvenes (JvC-Rel)
 
 Mons. Tihámer Tóth pide, al tratar cuestiones delicadas de la maduración sexual, «distinguir los conceptos de normalidad y anomalía, de culpa subjetiva y de desorden objetivo» (JvC-Rel, «La pubertad»). La fórmula resume bien la doctrina: el desorden objetivo del acto o de la tendencia no se identifica sin más con la culpa del sujeto, cuya imputabilidad depende del conocimiento y del consentimiento (cf. CEC §1735).
+
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En el capítulo 6, Sheen distingue la culpa normal de los complejos de culpa: «Guilt is normal to one who has broken a law.» «There are indeed guilt complexes, but they are abnormal.» (cap. 6). Negar toda culpa es negar la responsabilidad y la libertad: «A denial of guilt is a denial of responsibility, and a denial of responsibility is a denial of freedom.» (cap. 6).
+
+La confesión es el lugar donde la culpa se reconoce y se perdona, porque «the confessional is the communication of conscience with conscience.» (cap. 5). El reconocimiento sincero de la culpa abre el camino a la misericordia (cap. 6).
+### Según *Thinking Life Through* (TLT)
+
+Sheen dedica el capítulo 10 a la culpa: una edad que niega el pecado no elimina la culpa, la desplaza al subconsciente y la expresa en violencia, crímenes de ficción y neurosis. «Guilt is something that belongs to the soul.» (cap. 10).
+
+La culpa reprimida da origen a la neurosis de Lady Macbeth, que se lava las manos inútilmente; la psicosis de Macbeth nace del conflicto entre su conciencia y su crimen (cap. 10). El remedio no es negar la culpa, sino reconocerla y confesarla ante Dios; aun así, Sheen advierte que parte de las neurosis modernas pueden tener raíces en una culpa reprimida (cap. 10). El capítulo 21 muestra la respuesta a la culpa en la inocencia de Cristo y en la Resurrección.
 
 ## Distinciones importantes
 

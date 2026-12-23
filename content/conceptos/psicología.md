@@ -3,12 +3,12 @@ type: Concepto Teológico
 title: Psicología
 description: "Disciplina moderna que estudia los procesos psíquicos; su competencia es real pero limitada: no sustituye el discernimiento espiritual ni la conversión."
 tags: ["psicología", "antropología_teológica", "ascética"]
-timestamp: 2026-12-19
+timestamp: 2026-12-21
 ---
 # Psicología
 
 > Área: Antropología teológica / Ascética
-> Última actualización: 2026-12-19
+> Última actualización: 2026-12-21
 
 > **Aviso de método:** «psicología» no es un término de la Revelación, sino el nombre de una disciplina científica moderna. El artículo expone primero lo que la disciplina describe, después las conclusiones antropológicas y normativas que la cultura extrae de ella y, por último, el juicio antropológico y moral católico. La descripción de los procesos psíquicos no es doctrina de la Iglesia y de ella no se siguen por sí mismas conclusiones morales.
 
@@ -51,6 +51,18 @@ Tóth usa «psicología» en el sentido amplio del conocimiento del alma. El dir
 Fulton J. Sheen distingue en psiquiatría entre método y teoría: el psicoanálisis como método de acceso al inconsciente es válido, pero las teorías de Adler (poder), Freud (sexo) y Jung (seguridad) toman cada una solo un tercio del hombre (DBH, caps. 5-6). «el hombre es una unidad psicosomática»: cuerpo y mente se influyen mutuamente y algunos trastornos tienen base fisiológica (cap. 5).
 
 La nueva psiquiatría que describe Sheen recupera la conciencia, la libertad y los valores, «recuperando la verdadera naturaleza espiritual del hombre» (cap. 5). La psicología normal se define por tener un propósito último; la anormal vive en el subconsciente y las emociones (cap. 6).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En el capítulo 5, Sheen compara la confesión y el psicoanálisis: «The confession cannot be supplanted by psychoanalysis.» Las dos diferencias son lo que se cuenta y el motivo por el que se cuenta: «Psychoanalysis is the communication of mind with mind; the confessional is the communication of conscience with conscience.» (cap. 5).
+
+La psicología ayuda a comprender los mecanismos del alma, pero no puede sustituir el perdón ni la relación con Dios (cap. 5). El inconsciente no es solo un depósito de recuerdos, sino un espacio que debe abrirse a la gracia (cap. 5).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 10, Sheen lee *Macbeth* como ejemplo de cómo la culpa reprimida puede producir psicosis y neurosis: «The submerged sense of guilt in Macbeth produces a psychosis, and in Lady Macbeth, a neurosis.» Añade una advertencia: «let not psychiatrists completely eliminate the tremendous possibility that some of the psychoses and neuroses of the modern world are due to a repressed sense of guilt.»
+
+En el capítulo 13 critica una psicología cerrada a Dios, que encierra al hombre en superego, id y ego y promete lo que solo la gracia puede dar (cap. 13). La psicología es útil, pero no sustituye la confesión ni el sentido de responsabilidad (cap. 10).
 
 ## Distinciones importantes
 

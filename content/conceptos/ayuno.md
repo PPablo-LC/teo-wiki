@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Ayuno
+aliases: ["ayuno cuaresmal"]
 tags: ["ascética"]
 
 timestamp: 2026-06-11

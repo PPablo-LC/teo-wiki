@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Caridad
 description: "La caridad es la más excelente de las virtudes teologales, virtud infusa sobrenatural por la que amamos a Dios sobre todas las cosas por Sí mismo."
 tags: ["moral", "dogmática"]
-timestamp: 2026-12-19
+timestamp: 2026-12-21
 ---
 
 # Caridad
 
 > Área: Moral / Dogmática
-> Última actualización: 2026-12-19
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -443,6 +443,18 @@ El testimonio concreto del amor de Dios se da al hacerse cargo de manera prefere
 
 La cercanía se construye con hospitalidad, amabilidad, escucha, mansedumbre y ternura, y se vuelve testimonio sobre todo ante el sufrimiento físico o mental (VAM, 96). En Myanmar, la cercanía de la Iglesia a los más pobres, incluso en el silencio de la escucha y sin distinción de pertenencia religiosa, suscita el deseo de profundizar en los motivos de esa forma de afrontar el sufrimiento (VAM, 97).
 
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 25, Sheen sostiene que la caridad no es estrategia ni ayuda interesada: «Love does not give to be given in return; love does not aid to be aided.» El amor al pobre es participación en el amor de Dios y camino para salir del egoísmo (cap. 25).
+
+Ilustra la caridad con la rosa y la hoja de *sweetbriar*: «Anyone can love a rose; but it takes a great heart to love a leaf.» (cap. 25). En el capítulo 2 la caridad vence la impopularidad: poner el propio amor en los demás, como hace Dios (cap. 2). En el capítulo 16 la mortificación tiene sentido solo si está ordenada a la caridad (cap. 16).
+
+### Según *War and Guilt* (WAG)
+
+La justicia debe ir acompañada de la caridad: la causa justa no autoriza el odio, y quien lucha por la justicia debe ser «Crusaders of Justice and Charity» (WAG, cap. 6, «What Are We Fighting For?»). En el amor al pecador y al odio al pecado se distingue el deber personal del deber del Estado (WAG, cap. 5, «Militarism and Pacifism»).
+
+Entre las cuatro columnas que socavan las civilizaciones está la que mina la caridad: capital y trabajo, antisemitismo, anticatolicismo, ateísmo e inmoralidad (WAG, cap. 16, «The Four Columns»).
+
 ## Analizado para
 
 [[pascasio_quesnel]], [[unigenitus]]
@@ -480,3 +492,4 @@ La cercanía se construye con hospitalidad, amabilidad, escucha, mansedumbre y t
 - [SFrAs, CFi. 25 — Doble mandamiento]
 - EPL, *The Epiphany of Love* (Livio Melina, Eerdmans, 2010), índice en `raw/Bases_doctrinales-raw/The_Epiphany_of_Love/índice.md`.
 - CJC (Fulton J. Sheen, *The Cries of Jesus from the Cross. A Fulton Sheen Anthology*, comp. Al Smith), cap. 55
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

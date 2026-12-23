@@ -47,6 +47,10 @@ El Calvario se prolonga también en los fieles. El Señor, que ya no puede sufri
 
 Sheen resume allí la misma identidad: «la Misa es el sacrificio del Cuerpo místico de Cristo y es una con el Calvario, que fue el sacrificio de su Cuerpo físico»; «la Cruz compra la redención, la Misa la aplica» (IFT, cap. XVIII).
 
+### Según *This Is the Holy Land* (TIHL)
+
+Morton describe el Calvario dentro de la basílica del Santo Sepulcro y recuerda que, en la basílica constantiniana, «the rock of Calvary was cut down to a convenient size» para enlazar la rotonda con el patio del Calvario (cap. IV). El libro recuerda que, bajo el templo de Venus, «Beneath the temple of Venus were concealed the Holy Sepulchre and the Rock of Calvary» (cap. I).
+
 ## Distinciones importantes
 
 - **Calvario como hecho histórico** ≠ **Calvario como misterio litúrgico presente**: no son dos realidades, sino la misma ofrenda en dos modos (cruento / incruento).
@@ -67,3 +71,4 @@ Sheen resume allí la misma identidad: «la Misa es el sacrificio del Cuerpo mí
 - CEC §1362-1372; Concilio de Trento, ses. 22
 - CAM (Fulton J. Sheen, *Calvary and the Mass*), prólogo y caps. 1-7
 - IFT (Fulton J. Sheen, *In the Fullness of Time*), cap. XVIII
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

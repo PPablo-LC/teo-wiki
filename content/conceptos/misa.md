@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Misa
 tags: ["sacramental", "liturgia"]
 
-timestamp: 2026-12-18
+timestamp: 2026-12-21
 description: "El sacrificio eucarístico, también llamado Santo Sacrificio de la Misa, en el que se hace presente el único sacrificio de Cristo en la cruz bajo las especies eucarísticas."
 ---
 # Misa
 
 > Área: Sacramental / Liturgia
-> Última actualización: 2026-12-18
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -136,6 +136,12 @@ En la capilla de los Papas de la catacumba de San Calixto, Jerry sirvió la misa
 ### Según *This Is the Mass* (MASS)
 
 Daniel-Rops explica la Misa romana como un drama en cinco actos y Sheen formula su tesis central: «The Mass is not a new sacrifice but another enactment of the one supreme sacrifice of Calvary» (MASS, introducción). La consagración reproduce la Última Cena y hace presente el único sacrificio de Cristo, sacerdote y víctima; la Misa es incruenta y el sacerdote actúa en persona de Cristo. La Comunión es parte integral del sacrificio: «there is no such thing as Communion without a sacrifice» (MASS, introducción). El prólogo de Daniel-Rops insiste en que la Misa es oración de toda la Iglesia y que une el amor a Dios con el amor al prójimo (MASS, prólogo).
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+El prólogo de Sheen a la nueva edición resume el criterio del libro: «Liturgy changes, but the Mass is the same». Las reformas de 1964-1965 en Estados Unidos, con el uso del inglés, son un retorno a hablar a Dios en la lengua propia; buscan una participación mayor de los laicos. El comulgatorio, que a algunos parecía un «footlight» que separaba al sacerdote y del pueblo, no puede separar el Sacrificio del pueblo, porque la Misa es el sacrificio del Cuerpo Místico de Cristo, el «People of God» (MASS65, prólogo de Sheen).
+
+En los añadidos de 1965 a la introducción, Sheen subraya que el Concilio Vaticano II rompió el «wall of division» y convirtió a los fieles en actores vivos del drama del Calvario, y que la nueva liturgia restaura la comunión como comunidad cristiana (MASS65, introducción). El prólogo revisado de Daniel-Rops insiste en que la reforma no cambia la esencia: «Basically, the Mass is to remain what it always has been; the changes are designed not to revolutionize its content but to make that content more readily comprehensible to the man of the day» (MASS65, prólogo del autor).
 
 ## Distinciones importantes
 

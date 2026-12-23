@@ -46,6 +46,10 @@ La Vida de Jesús subraya que Belén es la patria de David, de la que había de 
 
 Hahn peregrina a la Basílica de la Natividad, donde la costumbre local canta villancicos todo el año y los peregrinos besan la estrella de catorce puntas que marca el lugar del nacimiento. Belén era un pueblecito sin importancia, pero precisamente por eso fue el lugar exigido por las profecías para el nacimiento del Mesías: «Tú, Belén, tierra de Judá, no eres ni mucho menos la última de las ciudades de Judá; pues de ti saldrá un jefe que será el pastor de mi pueblo Israel» (Miq 5,1-3; cf. Mt 2,6). El nombre inglés *bedlam* (desorden, confusión) nació como mala pronunciación de *Bethlehem*, por el Hospital de Santa María de Belén de Londres (siglo XIII); Hahn contrasta ese nombre del caos con el pueblecito que yace «quieto» en su «sueño profundo y sin sueños». La elección de Belén manifiesta la lógica del Reino: el verdadero Pastor de Israel nace fuera de toda grandeza humana, en la pobreza de un establo. Belén significa «casa de pan», figura de Cristo como Pan vivo bajado del cielo (cf. SmTh IIIª q.35 a.7).
 
+### Según *This Is the Holy Land* (TIHL)
+
+El capítulo de la Natividad describe Belén y su basílica: la basílica de Constantino, restaurada por Justiniano en 531, es el único edificio de su tamaño que se conserva sustancialmente intacto; los persas la respetaron porque su mosaico exterior mostraba «the Magi in Persian dress» (cap. II). En la Gruta de la Natividad, «a fourteen-pointed star beneath the altar marks the traditional site of the Nativity», rodeada de la inscripción «Hic De Virgine Maria, Jesus Christus Natus Est» (cap. II). En el campo de los pastores, la capilla de los Ángeles y los Pastores es obra de [[antonio_barluzzi]] (1954) (cap. II).
+
 ## Distinciones importantes
 
 - **Belén histórica vs. Belén teológica:** La ciudad de Judá es lugar histórico, pero su significado reside en ser el cumplimiento de la promesa divina.
@@ -67,3 +71,4 @@ Belén es el lugar de la [[natividad]] y, por tanto, del misterio de la [[encarn
 - [Lc 2,1-7]
 - [JdN_III, cap. III-IV]
 - SmTh IIIª q.35 a.7
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Sufrimiento
 tags: ["dogmática", "moral"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "El sufrimiento es la experiencia del mal en cuerpo y espíritu; en la cruz se revela valor redentor, testimoniado en el deporte como gracia a través del dolor."
 ---
 # Sufrimiento
 
 > Área: Dogmática / Moral
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -136,6 +136,12 @@ La conclusión es ascética y no estoica: «perfection is attained through work,
 Sheen no promete la ausencia de dolor, sino su sentido: «Pain in itself is not unbearable; it is the failure to understand its meaning that is unbearable.» (Parte II). Las lágrimas tienen valor si se ve un propósito en ellas, y a menudo se ve a Dios a través de las lágrimas (Parte II). La aflicción puede ser ocasión de generosidad y de fuerzas nuevas, como la planta a la que se cubre con una maceta para que gane fuerza (Parte I).
 
 En la vida espiritual, la sequedad no siempre es señal de esterilidad: «Dryness in the spiritual life and in marriage are actually graces.» (Parte IV). Hay una sequedad que pudre, la del amor sin Dios, y otra que madura a través del fuego del sacrificio (Parte IV). Y Dios puede sacar bien del mal porque los efectos de nuestros actos quedan fuera de nuestro control, en sus manos (Parte II).
+
+### Según *Thinking Life Through* (TLT)
+
+Sheen presenta el sufrimiento como paso necesario para un amor más alto: «No love ever mounts to a higher level unless there is death to a lower one.» (cap. 12). La crisis matrimonial no es el fracaso del amor; hay una sequedad que pudre y otra que madura.
+
+En el capítulo 21, el justo sufriente ante Pilato cuestiona el sentido de la justicia humana: si no hubiera Resurrección, «If this is the end of Goodness, then why be good at all?». La Resurrección responde al sufrimiento inocente y da sentido a la Cruz (cap. 21). El dolor del soldado y del misionero se ofrece en unión con Cristo (cap. 3).
 
 ## Distinciones importantes
 

@@ -2,14 +2,14 @@
 type: Concepto Teológico
 title: "Ofertorio"
 description: "Parte de la Misa en la que se presentan a Dios el pan y el vino y el fiel se ofrece a sí mismo con Cristo en el sacrificio."
-timestamp: 2026-12-18
+timestamp: 2026-12-21
 tags: ["liturgia", "misa", "eucaristía", "sacrificio", "espiritualidad"]
 ---
 
 # Ofertorio
 
 > Área: Liturgia / Eucaristía
-> Última actualización: 2026-12-18
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -38,6 +38,10 @@ La colecta actual —los dones que traemos— es el equivalente del pan y el vin
 ### Según *This Is the Mass* (MASS)
 
 Daniel-Rops describe el Ofertorio como el primer acto sacramental de la Misa: «The congregation indicated unmistakably their share in the act of offering by going themselves, in procession, to present their gifts» (MASS, cap. XI). Los fieles traían pan y vino —y otros bienes para los pobres—, signos de su propia vida ofrecida con Cristo. El Ofertorio no es todavía la consagración, pero la anticipa: «The Offertory anticipates, as it were, the Consecration» (MASS, cap. XII). El agua añadida al vino significa la unión de la humanidad y la divinidad en Cristo y la unidad de Cristo con su Iglesia.
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+La revisión de 1965 describe el Ofertorio como «the first sacramental act of the Mass» y lo presenta articulado en seis oraciones: una variable y cinco fijas. Recuerda que el Misal de Trento sólo conservó el *Dominus vobiscum* y el *Oremus* y que se ha previsto restaurar las antiguas oraciones donde el obispo lo juzgue conveniente. Evoca la procesión de dones y el papel de los diáconos, que separaban lo destinado al sacrificio y lo destinado a los pobres (MASS65, cap. XII).
 
 ## Distinciones importantes
 

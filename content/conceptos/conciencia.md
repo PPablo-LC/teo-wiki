@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Conciencia
 tags: ["moral"]
 
-timestamp: 2026-12-19
+timestamp: 2026-12-21
 description: "La conciencia es el juicio de la razón práctica por el que la persona humana reconoce la cualidad moral de un acto concreto."
 ---
 # Conciencia
 
 > Área: Moral
-> Última actualización: 2026-12-19
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -100,6 +100,18 @@ La culpa no se supera negándola: el que se cree bueno por sus méritos o malo p
 Sheen presenta la conciencia como ley, testigo y juez: una voz que dice «harás esto y no harás aquello», que recuerda lo hecho y lo juzga con alegría o tristeza de padre (DBH, cap. 11). La ley no viene de la sociedad ni del propio yo, porque «a veces la conciencia me alaba, cuando la sociedad me condena; y a veces la conciencia me condena, cuando la sociedad me alaba»; detrás de ella hay una Persona (cap. 11).
 
 La ilustra con Macbeth y Lady Macbeth: el escepticismo y la incredulidad nacen muchas veces de una rebelión contra la conciencia, y la culpa siempre sale a la luz (cap. 11). En el cuadro de Holman Hunt, Cristo llama a una puerta sin pestillo exterior, porque «nos llama a través de una puerta que solo se abre desde adentro» (cap. 11).
+
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En el capítulo 5, Sheen compara el psicoanálisis y la confesión: «Psychoanalysis is the communication of mind with mind; the confessional is the communication of conscience with conscience.» La confesión trata la relación con Dios, no solo el equilibrio mental (cap. 5).
+
+Añade que la culpa no se elimina negándola: «A denial of guilt is a denial of responsibility, and a denial of responsibility is a denial of freedom.» (cap. 6). La conciencia recta reconoce la responsabilidad personal ante Dios y ante el prójimo (cap. 5).
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 10, Sheen lee *Macbeth* como la tragedia de la conciencia adormecida. Macbeth la mata con una filosofía equivocada y con su crimen; Lady Macbeth, por un acto de voluntad. La culpa negada se expresa en la violencia o en los crímenes ficticios, y cuando se reprime produce neurosis.
+
+En el capítulo 21 muestra a Pilato ante el interrogatorio de la Verdad; ante Herodes, el silencio de Cristo es el castigo de una conciencia muerta. La conciencia recta se forma con la razón y la ley de Dios; las emociones sin ella se desbordan como ríos sin dique (cap. 20). «Guilt is something that belongs to the soul.» (cap. 10).
 
 ## Relaciones doctrinales
 

@@ -12,7 +12,7 @@ tags: ["resumen", "pureza y hermosura - tihamer toth"]
 
 ## Conceptos básicos referenciados
 
-[[pureza]], [[castidad]], [[voluntad]], [[carácter]], [[libertad]], [[conciencia]], [[alegría]], [[maternidad]], [[matrimonio]], [[devoción_mariana|devoción mariana]], [[conversión]], [[eve_lavallière|Eve Lavallière]], [[blanca_de_castilla|Blanca de Castilla]], [[san_luis|San Luis]], [[blanca_de_navarra|Blanca de Navarra]], [[schiller|Schiller]], [[cicerón|Cicerón]], [[séneca|Séneca]], [[platón|Platón]], [[goethe|Goethe]], [[san_alfonso_maría_de_ligorio|San Alfonso María de Ligorio]]
+[[pureza]], [[castidad]], [[voluntad]], [[carácter]], [[libertad]], [[conciencia]], [[alegría]], [[maternidad]], [[matrimonio]], [[devoción_mariana|devoción mariana]], [[conversión]], [[eve_lavallière|Eve Lavallière]], [[blanca_de_castilla|Blanca de Castilla]], [[san_luis_de_francia|San Luis]], [[blanca_de_navarra|Blanca de Navarra]], [[schiller|Schiller]], [[cicerón|Cicerón]], [[séneca|Séneca]], [[platón|Platón]], [[goethe|Goethe]], [[san_alfonso_maría_de_ligorio|San Alfonso María de Ligorio]]
 
 ## Contenido
 

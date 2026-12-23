@@ -12,7 +12,7 @@ tags: ["resumen", "pureza y hermosura - tihamer toth"]
 
 ## Conceptos básicos referenciados
 
-[[pureza]], [[castidad]], [[pecado]], [[tentación]], [[caída]], [[conciencia]], [[templo_del_espíritu_santo|templo del Espíritu Santo]], [[masturbación]], [[fantasía]], [[vicio]], [[gracia]], [[santo]], [[muerte_espiritual|muerte espiritual]], [[blanca_de_castilla|Blanca de Castilla]], [[san_luis|San Luis]]
+[[pureza]], [[castidad]], [[pecado]], [[tentación]], [[caída]], [[conciencia]], [[templo_del_espíritu_santo|templo del Espíritu Santo]], [[masturbación]], [[fantasía]], [[vicio]], [[gracia]], [[santo]], [[muerte_espiritual|muerte espiritual]], [[blanca_de_castilla|Blanca de Castilla]], [[san_luis_de_francia|San Luis]]
 
 ## Contenido
 

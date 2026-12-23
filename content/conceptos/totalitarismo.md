@@ -3,11 +3,11 @@ type: Concepto Teológico
 title: "Totalitarismo"
 description: "Sistema político que suprime la dimensión comunitaria y la libertad religiosa: el poder que se erige en principio absoluto, fruto de la idolatría del punto de vista."
 tags: ["filosofía_política", "ideología", "libertad_religiosa", "teología_fundamental"]
-timestamp: 2026-12-15
+timestamp: 2026-12-21
 ---
 
 > Área: Filosofía política / Doctrina social
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-21
 
 # Totalitarismo
 
@@ -33,6 +33,16 @@ Giussani analiza el totalitarismo en su dimensión religiosa: la pretensión del
 Sheen aporta dos descripciones complementarias. El cap. 36 sitúa el nacimiento de los totalitarismos del siglo XX en la reacción contra el falso liberalismo: tras «a century and half of false liberalism, in which it was denied that anything is true», el hombre «grew tired of its freedom» y buscó «some false god into whose hands they can throw themselves, so they will never have to think or make decisions for themselves». «Nazism, Fascism and Communism came into being during the twentieth century, as a reaction against false liberalism». El cap. 20 describe el mecanismo interior: la entrega de la elección a quien piense por nosotros explica «the facile surrender of minds to totalitarianism», y el comunismo ofrece en democracias «an object of dedication in which myth and mental slavery are wed like two evil genii». La libertad se pierde menos por conquista que por abdicación: «it must be remembered that every flight from responsibility is a flight from liberty».
 
 (WIW-U, caps. 36 y 20)
+
+### Según *Thinking Life Through* (TLT)
+
+Sheen analiza el totalitarismo como imposición del Estado sobre la nación y la persona: estados títeres sin elecciones libres (cap. 6) y Estados que no nacen del pueblo sino de una potencia extranjera (cap. 18). Describe la conquista por desgaste: la coexistencia como tregua táctica hacia la revolución mundial, pues «coexistence in the minds of the Soviets always end in uni-existence.» (cap. 24).
+
+El límite del totalitarismo es la persona: el Estado no puede poseer al hombre entero mientras el hombre tenga alma y conciencia (cap. 22). La respuesta cristiana es la libertad interior y la fidelidad a la verdad (cap. 15).
+
+### Según *War and Guilt* (WAG)
+
+El hombre moderno no escapó de la cruz: recibió la «double cross» de las esvásticas, la hoz y el martillo y las fasces. La elección es entre esa doble cruz y la Cruz de Cristo: «There is no escaping the Cross» (WAG, cap. 17, «The Cross and the Double Cross»). Frente al totalitarismo, Sheen reivindica la conciencia del pecado, la libertad moral y la autoridad de Dios sobre las naciones.
 
 ## Distinciones importantes
 
@@ -60,3 +70,4 @@ Sheen aporta dos descripciones complementarias. El cap. 36 sitúa el nacimiento 
 - SR, caps. VIII, XIII y XIV (archivos `15_capitolo_ottavo.md`, `20_capitolo_tredicesimo.md`, `21_capitolo_quattordicesimo.md`)
 - SR, archivo `23_note.md` (Solženicyn, *Archipiélago Gulag*; Rm 1,22-31; Sal 115,5-7)
 - WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), caps. 36 y 20.
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

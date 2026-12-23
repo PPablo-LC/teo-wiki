@@ -34,6 +34,9 @@ En el NT, Jesús da cumplimiento a la pascua judía: los Sinópticos presentan l
 
 Royo Marín trata el misterio pascual como fundamento de la vida cristiana y de la perfección. La participación en la muerte y resurrección de Cristo mediante el Bautismo es el principio de la vida sobrenatural. La unión con Cristo crucificado y resucitado es el modelo de toda perfección cristiana. La ascensión de Cristo abre el cielo a los justos y es prenda de nuestra propia glorificación.
 
+### Según *War and Guilt* (WAG)
+
+Sheen repite que «Easter was not within three days of the Transfiguration, it was within three days of Good Friday» (WAG, cap. 19, «Easter»). La victoria pascual es del espíritu sobre la materia, y la Iglesia ha sobrevivido a cien crucifixiones. Frente a la tumba de Lenin en Moscú, el sepulcro vacío de Jerusalén: «the shell will be broken».
 
 ## Distinciones importantes
 
@@ -43,7 +46,6 @@ Royo Marín trata el misterio pascual como fundamento de la vida cristiana y de 
 ## Relaciones doctrinales
 
 El misterio pascual se relaciona con la [[redención]], la [[encarnación]], la [[pasión_de_cristo]], la [[resurrección]], la [[ascensión]], la [[eucaristía]], el [[bautismo]] y la [[liturgia]].
-
 
 ## Analizado para
 
@@ -58,3 +60,4 @@ El misterio pascual se relaciona con la [[redención]], la [[encarnación]], la 
 
 - [CEC §571-664, §1067, §1168-1173, §1362-1372]
 - [TPCr, Primera Parte, Cap. 2; Segunda Parte, Cap. 3]
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

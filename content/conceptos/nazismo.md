@@ -37,6 +37,12 @@ Führer, neopaganismo de estado que condicionó a la Iglesia desde dentro.
   ([[ocultismo]], [[kundalini]]), lo que convierte la memoria del nazismo en
   advertencia pastoral.
 
+## Perspectivas por fuente
+
+### Según *War and Guilt* (WAG)
+
+Sheen llama al nazismo una de las fuerzas totalitarias que ofrecen la «double cross» frente a la Cruz de Cristo (WAG, cap. 17, «The Cross and the Double Cross»). Advierte contra el paganismo de Hitler, que solo difiere en grado del paganismo práctico de América (WAG, cap. 9, «Universality of Judgment»), y sostiene que la guerra no es una cruzada por el cristianismo: «a war can be just without being holy» (WAG, cap. 6, «What Are We Fighting For?»).
+
 ## Distinciones importantes
 
 - Nazismo ≠ [[comunismo]]: ambos totalitarismos, pero el primero de matriz
@@ -64,3 +70,4 @@ Führer, neopaganismo de estado que condicionó a la Iglesia desde dentro.
 - Pío XI, Encíclica *Mit brennender Sorge* (14-III-1937)
 - AMS (Sicari), cap. I: mártires frente al nazismo
 - Documental *Dioses de la nueva era* (análisis cultural del wiki): paralelo histórico
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

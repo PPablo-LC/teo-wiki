@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: "Egoísmo"
 description: "Amor desordenado a sí mismo que pone el propio interés por encima del bien de los demás y de la voluntad de Dios."
 tags: ["moral", "ascética"]
-timestamp: 2026-12-19
+timestamp: 2026-12-21
 ---
 
 # Egoísmo
 
 > Área: Moral / Ascética
-> Última actualización: 2026-12-19
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -41,6 +41,12 @@ Para Fulton J. Sheen, el egoísmo es la afirmación de que el hombre es su propi
 
 Denuncia dos desequilibrios: el mundo occidental quiere un Cristo sin cruz y el comunista una cruz sin Cristo; solo la cruz con amor es sacrificio auténtico (cap. 8). «La cruz más grande del mundo es estar sin cruz y el amor hace la paz» (cap. 6).
 
+
+### Según *Thinking Life Through* (TLT)
+
+Sheen define el egoísmo como infantilismo: el niño no tolera la espera entre el deseo y su satisfacción, y el adulto egoísta sigue la misma lógica (cap. 19). Su filosofía es «first the feast, then the hangover»; frente a ella propone «first the fast, then the feast».
+
+El remedio es la ley del sacrificio: el yo debe dejar de ser centro para que lo sean los demás y, en último término, Dios (cap. 19). Cita el grano de trigo que muere para dar fruto y concluye que la paz se hace combatiendo el pecado propio: «Peace is not something that is given; peace is something that is made» (cap. 19). El capítulo 2 añade que la impopularidad nace del egoísmo y se vence con humildad y caridad (cap. 2).
 
 ## Relaciones doctrinales
 

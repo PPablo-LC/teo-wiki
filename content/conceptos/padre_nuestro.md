@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: "Padre Nuestro"
 aliases: ["nuestro_padre"]
 tags: ["dogmática", "ascética", "liturgia"]
-timestamp: 2026-12-18
+timestamp: 2026-12-21
 description: "Oración dominical que el Señor Jesús enseñó a sus discípulos (Mt 6,9-13; Lc 11,2-4), modelo perfecto de toda oración cristiana y resumen del Evangelio."
 ---
 
 # Padre Nuestro
 
 > Área: Dogmática / Ascética / Liturgia
-> Última actualización: 2026-12-18
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -91,6 +91,10 @@ Giussani lee el Padrenuestro desde la experiencia de los Esercizi: «Ahora tenem
 ### Según *This Is the Mass* (MASS)
 
 Daniel-Rops llama al Padre Nuestro «the prayer that encompasses all others» (MASS, cap. XXIV): es la oración enseñada por Jesús, breve y central en el Evangelio. En la Misa se reza antes de la comunión porque la Eucaristía es el sacramento de la unidad; el Pater aviva la caridad con Dios y con los hermanos, y prepara el encuentro con Cristo (ibíd.). La oración final del capítulo pide pronunciarlo con atención, como quien escucha de nuevo al Señor que lo enseñó.
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+La revisión de 1965 subraya que, tras la introducción —«were it not for the express command of Our Lord we should by no means presume to utter what we are about to say»—, el sacerdote extiende las manos y dice solemnemente el Padre Nuestro, «in which he may be joined by the congregation». Lo describe como la oración del Señor que abarca todas las demás, recuerda su uso antiguo y la disposición de san Gregorio Magno de rezarlo antes de la comunión (MASS65, cap. XXV).
 
 ## Distinciones importantes
 

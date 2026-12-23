@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Resurrección
 tags: ["escatología", "cristología"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-21
 description: "El misterio central de la fe cristiana: la vuelta a la vida de Jesucristo, verdadero Dios y verdadero hombre, al tercer día después de su muerte en cruz, con su mismo cuerpo glorificado."
 ---
 # Resurrección
 
 > Área: Escatología / Cristología
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -127,6 +127,16 @@ El capítulo añade el caso de Frank Morison, escéptico que en *Who Moved the S
 
 (WIW-U, cap. 58)
 
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 21, Sheen responde al problema del mal con la Resurrección: «The worst thing that sin can do is not to torture women, bomb cities, kill children; the worst thing that evil can do is to slay goodness.» Pero el mal no queda victorioso: «Having been defeated in its moment of greatest power by the Resurrection, evil can never be completely victorious again.» (cap. 21).
+
+La Resurrección es la respuesta de Dios al poder y a la injusticia: «the wound of a gaping grave and the scar of an empty sepulcher» (cap. 21). Si no hubiera Resurrección, dice Sheen, «If this is the end of Goodness, then why be good at all?» (cap. 21).
+
+### Según *This Is the Holy Land* (TIHL)
+
+En el Santo Sepulcro, la capilla del Ángel recuerda el anuncio de la Resurrección: «it was here that the Angel told the weeping women that Christ had risen» (cap. IV), y el sepulcro proclama las palabras de Lucas: «He is not here, he has risen again; remember how he told you, while he was still in Galilee» (cap. IV). En el epílogo, Jerry elige el Santo Sepulcro y Sheen concluye que la Resurrección es «the proof of His victory over sin» (TIHL, epílogo, «An Afterword»).
+
 ## Distinciones importantes
 
 - No es una reanimación (como la de Lázaro, que volvió a morir)
@@ -156,3 +166,4 @@ El capítulo añade el caso de Frank Morison, escéptico que en *Who Moved the S
 - LCh (Fulton J. Sheen, *Life of Christ*), caps. 54-57 (el sepulcro vacío, Magdalena, Emaús, las puertas cerradas y Tomás)
 - TBRB, *The Theology of Robert Barron* (Matthew Levering, 2023), cap. 3
 - WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), cap. 58.
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

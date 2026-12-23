@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: Santa Teresa de Jesús
+aliases: ["Santa Teresa de Ávila", "Teresa de Ávila"]
 tags: ["persona"]
 
 timestamp: 2026-05-20

@@ -34,6 +34,10 @@ El cap. 22 narra el sitio de Samaria por Ben-Hadad II y la doble derrota siria; 
 
 KOC ofrece también la clave teológica: la caída fue el resultado de la ruptura de la alianza y del rechazo de los profetas, no de la simple superioridad militar de Asiria.
 
+### Según *This Is the Holy Land* (TIHL)
+
+Junto a Sichar, el pozo de Jacob es el lugar donde Jesús habló con la mujer samaritana; la Iglesia griega la conoce como Photina y la recuerda el 20 de marzo (cap. III). El libro recoge la pequeña comunidad samaritana de Nablus, con su Pentateuco de rollos de plata, y el comentario de Sheen sobre los pecadores y los intelectuales orgullosos (cap. III).
+
 ## Distinciones importantes
 
 - **Samaria ciudad vs. Samaria región:** el nombre designa primero la capital fundada por Omri y luego el territorio y la comunidad que la rodea.
@@ -54,3 +58,4 @@ Se relaciona con [[reino_de_israel]], [[omri]], [[ajab]], [[ben_hadad]], [[samar
 
 - [1 Re 16,23-28; 20,1-43; 22,1-40; 2 Re 6,24-33; 17,1-6; 18,9-12]
 - [Kings and Prophets (KOC), caps. 13, 22, 27 y 44]
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

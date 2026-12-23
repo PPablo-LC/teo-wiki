@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Sacrificio
 tags: ["dogmática", "sacramental"]
 
-timestamp: 2026-12-18
+timestamp: 2026-12-21
 description: "El sacrificio es la ofrenda hecha a Dios en señal de adoración, gratitud, súplica y comunión."
 ---
 # Sacrificio
 
 > Área: Dogmática / Sacramental
-> Última actualización: 2026-12-18
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -108,6 +108,18 @@ El secreto 6 define el sacrificio por su etimología —*sacer* y *facere*, «ha
 ### Según *This Is the Mass* (MASS)
 
 Sheen define la Misa como «the application and the projection through space and time of the redemptive love of Christ on the Cross» (MASS, introducción). El sacrificio de la Cruz no es un recuerdo antiguo: «The sacrifice of the Cross, therefore, is not something that happened more than 1900 years ago, it is something that is still happening» (ibíd.). En la Misa el sacerdote y la víctima son el mismo Cristo; el rito es incruento, pero comunica los mismos méritos que se obtendrían asistiendo al Calvario (ibíd.). Daniel-Rops subraya que la Misa es el drama de la Pasión actualizado y la ofrenda de toda la Iglesia (MASS, prólogo).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+En el capítulo 4, Sheen explica que la Cruz no fue debilidad: «It was not weakness which made Christ hang on the Cross; it was obedience to the law of sacrifice, of love.» El sacrificio de Cristo manifiesta el amor con que Dios se entrega a los hombres (cap. 4).
+
+Ese amor se convierte en ley para el discípulo: el que sigue a Cristo aprende a morir a sí mismo y a ofrecer la propia vida como el grano de trigo (cap. 4). El sacrificio cristiano no es un fin, sino la respuesta al amor recibido (cap. 4).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 19, Sheen expone la ley del grano de trigo: «a grain of wheat must fall into the ground and die, or else it remains nothing more than a grain of wheat; but if it dies, then it yields rich fruit.» La vida cristiana se edifica sobre la muerte al egoísmo (cap. 19).
+
+El sacrificio no es un fin en sí mismo, sino camino de amor: «unless there is a Good Friday in our lives, there will never be an Easter Sunday» (cap. 19). En el capítulo 16 explica que la mortificación cristiana es medio para la caridad y nace del amor, no del dolor por el dolor (cap. 16).
 
 ## Relaciones doctrinales
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Patriotismo
 tags: ["moral", "doctrina_social"]
 
-timestamp: 2026-06-18
+timestamp: 2026-12-21
 description: "El patriotismo es el amor profundo a la patria que inclina al ciudadano a servirla y a trabajar por su bien."
 ---
 # Patriotismo
 
 > Área: Moral / Doctrina Social
-> Última actualización: 2026-06-18
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -34,6 +34,12 @@ La patria es «un bien común de todos los ciudadanos y, como tal, también un g
 ### Según la Doctrina Social de la Iglesia
 
 La doctrina social católica considera tanto la familia como la nación como sociedades «naturales», no como fruto de una simple convención. La nación es insustituible en la formación de la identidad cultural e histórica de los pueblos.
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Sheen une la herencia americana a la religión: «If you wish to keep your light and heat, you must also keep your sun. If you wish to keep your perfume, you must also keep your flowers. If you wish to keep your forests, you must keep your trees, and if you wish to keep your rights and liberties in education, you must also keep your God. That is the American heritage.» (cap. 2; introducción). El patriotismo no es culto a la nación, sino responsabilidad por los derechos que la fundan.
+
+Advierte, sin embargo, que «Patriotism is rapidly becoming a lost virtue» y deplora que muchos ciudadanos entiendan la libertad solo como derecho a hablar, la tolerancia como indiferencia ante el bien y el mal, y la democracia como simple palabra de moda (cap. 2). La educación debe transmitir el amor a la patria unido al amor a la verdad.
 
 ## Distinciones importantes
 

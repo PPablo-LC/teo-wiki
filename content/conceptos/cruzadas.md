@@ -51,6 +51,10 @@ Rivero presenta un balance matizado: las cruzadas encauzaron el espíritu caball
 
 En la Península Ibérica, la lucha contra el Islam se vivió como cruzada propia. La batalla de las Navas de Tolosa (1212) fue un punto de inflexión. San Fernando III (1252) completó la Reconquista de Andalucía (Córdoba, Sevilla), uniendo la empresa militar con la evangelización.
 
+### Según *This Is the Holy Land* (TIHL)
+
+El capítulo I recuerda el reino latino de las Cruzadas (1099-1187) y cuenta que los franciscanos, al frente de la Custodia desde 1218, recibieron en 1291 la bandera de los reyes latinos (cap. I). En 1551 los franciscanos fueron expulsados del Cenáculo y el lugar pasó a manos musulmanas (cap. IV).
+
 ## Distinciones importantes
 
 - **Cruzada vs. guerra feudal:** La cruzada era convocada por la autoridad pontificia, con indulgencias y reglas canónicas; la guerra feudal era iniciativa de los señores.
@@ -70,3 +74,4 @@ Se relaciona con la [[guerra_justa]], la [[indulgencias]], el [[monacato]] (much
 - [HI, Archivo 22 — Primera cruzada y contexto]
 - [HI, Archivo 24 — Segunda y tercera cruzadas]
 - [HI, Archivo 26 — Cuarta a octava cruzadas, balance y cruzadas españolas]
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

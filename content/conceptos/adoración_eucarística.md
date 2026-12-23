@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Adoración eucarística
 tags: ["dogmática_—_litúrgica"]
 
-timestamp: 2026-11-21
+timestamp: 2026-12-21
 description: "Culto de latría dirigido a Jesucristo realmente presente en la Sagrada Eucaristía bajo las especies del pan y del vino."
 ---
 # Adoración eucarística
 
 > Área: Dogmática — Litúrgica
-> Última actualización: 2026-11-21
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -142,6 +142,12 @@ Barron recomienda «the classically Catholic discipline of Eucharistic Adoration
 ### Según A Month With Archbishop Fulton Sheen (AMSh)
 
 El folleto de Wasikowski hace de la Hora Santa el sello de la novena. La introducción recuerda que Sheen dedicaba **una hora al día a estar con Jesús en la adoración eucarística**, ejemplo que inspiró a miles de personas, y recoge su dicho: «A Holy Hour of Adoration in our modern rat race is necessary for authentic prayer» [AMSh, `01_introduction.md`]. El día 23 subraya el contraste con la fama: pese a ser un sacerdote muy conocido, «you spent an hour of your day on your knees worshipping Jesus in the Holy Eucharist», y reconocía que toda influencia sobre los demás era un don que Cristo le daba para servirlo [AMSh, `24_day_twenty_three.md`]. La guía final del rosario vuelve sobre la misma costumbre y propone concluir la novena con una hora ante el Santísimo como acción de gracias: «What a fitting tribute of thanksgiving it would be to our future saint!» [AMSh, `35_how_to_pray_the_rosary_a_particular_love_of.md`]. Estos testimonios ofrecen un modelo concreto de lo que el Catecismo enseña sobre la visita al Santísimo: «La visita al Santísimo Sacramento es una prueba de gratitud, un signo de amor y un deber de adoración hacia Cristo, nuestro Señor» (CEC §1418).
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+El postludio de 1965 presenta la adoración tras la Misa como prolongación del Calvario. Los primeros testigos velaban ante el Maestro muerto; el cristiano tiene el gozo de arrodillarse ante el Señor de la vida, presente no sólo en la Misa o en la comunión sacramental: «He always abides, in a special sense, in our churches, ever interceding for us with the Father» (MASS65, postludio).
+
+Por eso aconseja no salir apresuradamente al terminar la Misa: «instead of hastily rushing forth at the conclusion of Mass, we stay a little longer in profound adoration of the mystery of the Eucharist, in heartfelt gratitude for the graces we have been given, in sincere petition for the help we need». Cita también las oraciones eucarísticas del Misal, como el *Adoro te* y el *Anima Christi* (MASS65, postludio).
 
 ## Distinciones importantes
 

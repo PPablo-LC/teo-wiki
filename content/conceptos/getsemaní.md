@@ -29,6 +29,10 @@ La oración de Jesús en Getsemaní es el modelo de la oración cristiana: filia
 
 El autor de la Carta a los Hebreos (5,7) describe esta oración como «gritos y lágrimas»: «Cristo, en los días de su vida mortal, elevó gritos y lágrimas con poder y reverencia ante el que podía librarlo de la muerte». Getsemaní es el ejercicio del sumo sacerdocio de Jesús: ofrece su humanidad turbada al Padre, aprendiendo «la obediencia con lo que sufrió» (Hb 5,8).
 
+### Según *This Is the Holy Land* (TIHL)
+
+Morton describe el huerto de los ocho olivos antiquísimos, que los franciscanos poseen desde 1681 y de los que aún extraen aceite (cap. IV). La iglesia de las Naciones, diseñada por [[antonio_barluzzi]], es «the darkest of all his churches», para expresar la tristeza de la Pasión (cap. IV); bajo el altar se conserva la roca de la agonía. En la agonía, Jesús dice a Pedro y a los hijos de Zebedeo: «do you abide here and watch with me» (cap. IV).
+
 ## Distinciones importantes
 
 - Oración de Jesús en Getsemaní vs. otras oraciones de Jesús
@@ -50,3 +54,4 @@ Se relaciona con [[oración]], [[pasión_de_cristo]], [[voluntad_de_cristo]], [[
 - Hb 5,7-8
 - Sal 43,5
 - JdN_II, caps. 6-7: «Getsemaní» y «La oración del Señor»
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

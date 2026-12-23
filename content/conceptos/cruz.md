@@ -4,13 +4,13 @@ title: Cruz
 aliases: ["crucifijo"]
 tags: ["cristología", "soteriología"]
 
-timestamp: "2026-12-09"
+timestamp: 2026-12-21
 description: "La cruz es el instrumento de la muerte redentora de Cristo y símbolo central de la fe, presente en el deporte como transfiguración del sufrimiento y límite del ídolo."
 ---
 # Cruz
 
 > Área: Cristología / Soteriología
-> Última actualización: 2026-12-09
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -203,6 +203,18 @@ En los capítulos centrales del libro (24-30) la Cruz aparece como el argumento 
 
 En el discurso de misión (cap. 27), la Cruz es el patrón de la vida del discípulo y no sólo el precio de la redención: ningún maestro hizo de su muerte el modelo de la de sus discípulos, y Cristo sí. De ahí la afirmación de que la Cruz no fue accidente ni en Él ni en los suyos, y la lectura de Mt 10,39 como resumen anticipado de Cruz y Resurrección. En el capítulo 30 la Cruz se presenta como «consumación»: Sheen subraya que llegaría al tercer día, «That I am to reach My consummation» (Lc 13,32), y precisa que iría a ella «not as a martyr but as a Victor», porque «it would be a perfecting, a consummation, a glory».
 
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 21, Sheen sigue el juicio de Cristo ante Pilato: «What is Truth?», «Behold the Man!», «I have no part in the death of this Innocent Man.» La Crucifixión no es solo un hecho pasado; es acontecimiento que sigue ocurriendo en la humanidad (cap. 21).
+
+El peor mal no es matar niños ni destruir ciudades, sino matar la bondad; aun así fue vencido por la Resurrección (cap. 21). En el capítulo 19 denuncia el divorcio entre Cristo y su Cruz: «The greatest of all divorces is that of Christ from His Cross.» Occidente se queda con Cristo sin Cruz; el comunismo, con la cruz sin Cristo. La ley del grano de trigo culmina en el Viernes Santo: «unless there is a Good Friday in our lives, there will never be an Easter Sunday» (cap. 19).
+
+### Según *War and Guilt* (WAG)
+
+La Cruz no es increíble sino irrelevante para quien niega el pecado; el hombre moderno recibió la «double cross» de los totalitarismos, pero «There is no escaping the Cross» (WAG, cap. 17, «The Cross and the Double Cross»). El pecado es la herida que solo la Cruz cura (WAG, cap. 13, «The Reality of Sin»). Creer en América es creer en Pascua «only as I believe in Easter—after it has passed through Good Friday».
+
+En la Cruz, el remordimiento se convierte en arrepentimiento: «Remorse is sin without repentance; repentance is remorse with love» (WAG, cap. 18, «Remorse and Repentance»).
+
 ## Distinciones importantes
 
 - **Cruz material**: instrumento de la pasión.
@@ -217,7 +229,6 @@ La cruz es el acto consumativo de la [[redención]] y el sacrificio de la [[alia
 ## Analizado para
 
 - [[clarkson_gospels_human_suffering]] — convergencia en la cruz como kenosis y poder transformante; aporta la contraposición entre el poder kenótico de Cristo y el poder mundano, la crítica de Nietzsche a la cruz, y la teodramática de Balthasar sobre el poder trinitario como autodonación
-
 
 - [CEC §616-623]
 - [TPCr, Parte III, Libro I]
@@ -246,3 +257,4 @@ La cruz es el acto consumativo de la [[redención]] y el sacrificio de la [[alia
 - AED, 17, 227 — Tischrede 45: *L'affermazione amorosa* — abrazar la cruz como origen de la resurrección.
 - AED, 07, 177 — Tischrede 147: *Incollamenti e strappi* — quien se desprende por Cristo guarda la cosa para la vida eterna.
 - Tomás de Kempis, *La imitación de Cristo*, II, 11-12; III, 18-19, 56 (ImC)
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

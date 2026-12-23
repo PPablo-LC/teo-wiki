@@ -2,7 +2,7 @@
 type: Concepto Teológico
 title: "Humor"
 description: "El humor como don humano y señal de salud espiritual: participación en la alegría de Dios, antídoto contra la soberbia y vía de evangelización."
-timestamp: 2026-08-22
+timestamp: 2026-12-21
 tags:
   - teología_pastoral
   - espiritualidad
@@ -12,7 +12,7 @@ tags:
 # Humor
 
 > Área: Teología pastoral / Espiritualidad / Moral
-> Última actualización: 2026-08-22
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -51,6 +51,12 @@ TPCr no trata el humor como tal, pero fundamenta su dimensión virtuosa en la [[
 
 **Señal de Dios vivo.** «La señal segura de que Dios vive en ti es la alegría» (Barron, citando Jn 15,11 y Flp 4,4). Benedicto XVI: «La pérdida de alegría no mejora el mundo… [hace falta] coraje para regocijarse». Fulton Sheen: «Un santo puede definirse como alguien con divino sentido del humor». Chesterton cierra el arco: quizá Dios retuvo un poco su jovialidad para protegernos de su éxtasis; «nuestra risa es eco del gozo inestimable de nuestro Padre».
 
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Para Sheen, el sentido del humor es capacidad de ver a través de las cosas: «God made the world with a Divine Sense of Humor.» (cap. 4). El universo es transparente y deja ver a Dios; el poeta y el hombre con humor ven lo invisible en lo visible (cap. 4). El humor no se opone a la verdad: la ilumina con brevedad y la vuelve memorable (cap. 6).
+
+El sexto capítulo reúne anécdotas y respuestas ingeniosas, desde la limonada de una niña hasta la respuesta a un astrónomo o la Encarnación como abrazo de Dios (cap. 6). Sheen lamenta, con todo, que el mundo haya comercializado la risa y perdido el sentido del humor (cap. 5). «Baloney is the unvarnished lie laid on so thick you hate it. Blarney is flattery laid on so thin you love it.» (cap. 6).
 
 ## Distinciones importantes
 

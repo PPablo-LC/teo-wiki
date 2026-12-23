@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Soledad
 tags: ["ascética", "mística"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-21
 description: "La soledad es la condición de quien permanece apartado de la compañía humana; lugar de la pregunta por el sentido y apertura al Tú absoluto según Giussani."
 ---
 
 # Soledad
 
 > Área: Ascética / Mística
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -93,6 +93,12 @@ El desenlace revela la raíz. El ermitaño, que sabe con san Agustín que hemos 
 ### Según *La Sabiduría de Fulton Sheen* (SABID)
 
 La traducción española de WISDOM ofrece la formulación castellana de la soledad fecunda: «La soledad puede ser muy gratificante y estar llena de bendiciones porque en el silencio del ser interior se encuentra a Dios» (SABID, 9 de abril).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Sheen diagnostica la soledad como un círculo de egocentrismo: «The basic cause of loneliness is the excessive desire to be loved, for this creates an atmosphere of lovelessness.» El que busca ser amado se vuelve menos amable y menos capaz de amar (cap. 5). «the most immediate cure for loneliness is to show kindness to others.» (cap. 5).
+
+A ello se suma el miedo a la traición, que impide comprometerse, y la reducción de la mujer a función o máquina (cap. 5). El remedio no es ensimismarse, sino salir de sí y servir: los hospitales, las misiones y los pobres son caminos concretos de amor (cap. 5).
 
 ## Distinciones importantes
 

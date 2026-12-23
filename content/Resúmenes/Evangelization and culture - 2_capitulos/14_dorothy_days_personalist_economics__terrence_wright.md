@@ -16,7 +16,7 @@ tags: ["resumen", "evangelization_and_culture", "personalismo", "distributismo"]
 - [[distributismo]] — modelo económico de Belloc y Chesterton
 - [[bien_común]] — economía al servicio de la comunidad
 - [[subsidiariedad]] — crítica al estado paternalista
-- [[pobreza_voluntaria]] — ascetismo saludable como camino espiritual
+- [[pobreza_evangélica|pobreza voluntaria]] — ascetismo saludable como camino espiritual
 - [[trabajo]] — dignificación del trabajador
 
 ## Contenido

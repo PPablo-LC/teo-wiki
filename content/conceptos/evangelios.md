@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Evangelios
 tags: ["sagrada_escritura"]
 
-timestamp: 2026-05-26
+timestamp: 2026-12-21
 description: "Los cuatro Evangelios (Mateo, Marcos, Lucas y Juan) son los escritos del Nuevo Testamento que ocupan el lugar preeminente entre todas las Escrituras."
 ---
 # Evangelios
 
 > Área: Sagrada Escritura
-> Última actualización: 2026-09-15
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -49,6 +49,12 @@ El Dr. Grant Petrie (Augustine Institute) presenta la evidencia interna y extern
 ### Giussani — All'origine della pretesa cristiana (ODPC)
 
 ODPC 08 (cap. 4) desarrolla una hermenéutica completa de los Evangelios. Lo que no son: «rapporti stenografici» ni «resoconti o protocolli storici» (Schnackenburg). Lo que son: según Dei Verbum 19, los evangelistas, con la inteligencia más completa iluminada por el Espíritu, escogen, sintetizan, explican «en relación a la situación de las iglesias», conservando «el carácter de anuncio», refiriendo sobre Gesù «con sinceridad y verdad». Su género: memoria y anuncio — «el recuerdo de un hecho excepcional transmitido por quien lo considera vital comunicar» (la analogía del coche robado y la llamada del amigo: dos formas de noticia razonable con métodos distintos). Regla hermenéutica: hacerse provocar por la totalidad del hecho — «se fin dall'inizio vengono operati dei tagli nel Vangelo, il fenómeno non resta integro» (von Balthasar: el «Jesús histórico» recortado es una invención profesoral); de Lubac: el objeto de la Revelación no es una lista de verdades sino «l'abbraccio di una Persona vivente»; «È impossibile dissociare Lui dal suo Vangelo» ([[memoria]], [[hecho_de_cristo]], [[certeza]]).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 11, Sheen presenta a los cuatro evangelistas como sus «cuatro escritores»: Mateo, el recaudador; Marcos, el reportero; Lucas, el médico; y Juan, el testigo de la gloria. Fechas: Mateo hacia 42 (griego hacia 55), Marcos 53-63, Lucas 60-63 y Juan hacia 100 (cap. 11).
+
+Cada Evangelio responde a una audiencia: Mateo a los judíos (Cristo Mesías Rey), Marcos a los romanos (Cristo Obrero divino), Lucas a los griegos (Cristo universal) y Juan a todos los cristianos (Cristo Dios y Hombre) (cap. 11). Concluye: «These are our four writers, and they are available to everyone, free.» (cap. 11).
 
 ## Distinciones importantes
 

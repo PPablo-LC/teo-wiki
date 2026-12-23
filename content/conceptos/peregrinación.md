@@ -47,6 +47,10 @@ Las peregrinaciones de antigua y reciente creación ejercen un poder de atracci�
 
 El documento invita a preguntarse cómo convertir esas preguntas y necesidades en un canal para que la luz de Cristo inunde las existencias de los jóvenes (VAM, 113).
 
+### Según *This Is the Holy Land* (TIHL)
+
+*This Is the Holy Land* presenta la peregrinación como una procesión histórica que se remonta a los primeros siglos: «Pilgrims began to arrive in the Holy Land in the heyday of the Roman Empire, a good century before Christianity was a tolerated religion» (cap. I). El primer peregrino registrado fue Alejandro (212); el capítulo I recorre a Orígenes, santa Helena, el Peregrino de Burdeos (333), Paula y san Jerónimo, y Silvia de Aquitania (385). La Custodia franciscana, al frente de los santos lugares desde 1218, «guard and redeem the holy places and to help and succor the pilgrim» (cap. I). El libro narra la peregrinación de Sheen, Jerry y Fulton a la Tierra Santa dividida de 1960-61, con la fe como «another pair of eyes» (TIHL, prólogo, «A Foreword»).
+
 ## Relaciones doctrinales
 
 Se relaciona con el [[santuario]], la [[romería]] (peregrinación local), la [[piedad_popular]], el [[año_jubilar]], la [[conversión]], la [[penitencia]] y las [[advocaciones_marianas]].
@@ -58,3 +62,4 @@ Se relaciona con el [[santuario]], la [[romería]] (peregrinación local), la [[
 ## Referencias
 
 - CEC §1674, §2691
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

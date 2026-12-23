@@ -52,6 +52,10 @@ La diferencia con Judas es el eje de su conclusión: ambos pecaron gravemente y 
 - **Las promesas del primado:** en Cesarea de Filipo le fueron dadas las llaves («I will build My Church») y en Tiberias el encargo de apacentar corderos y ovejas (Introducción).
 - **La piedad de los peregrinos:** la estatua de bronce del Apóstol en la nave de la basílica —atribuida por tradición a tiempos de León I (hacia 440)— tiene el pie derecho gastado por el beso de los peregrinos; las cruces doradas de los zapatos papales recuerdan que la reverencia se dirige al Hijo de Dios (cap. IV, «St. Peter's Toe»).
 
+### Según *This Is the Holy Land* (TIHL)
+
+El libro recoge la confesión de Pedro, «Thou art the Christ, the Son of God» (cap. III), y la escena junto al lago de Tiberias: Jesús resucitado da de comer a sus discípulos y entrega a Pedro la misión de apacentar sus corderos y ovejas («A Foreword»; cap. III). En Cafarnaúm, la confesión de Pedro se sitúa junto a la sinagoga donde Jesús pronunció el discurso del pan de vida (cap. III).
+
 ## Relaciones doctrinales
 
 Se relaciona con el [[romano_pontífice]], los [[apóstoles]], el [[primado_petrino]], el [[ministerio_petrino]], la [[sucesión_apostólica]], la [[santa_sede]] y el [[colegio_episcopal]].
@@ -65,3 +69,4 @@ Se relaciona con el [[romano_pontífice]], los [[apóstoles]], el [[primado_petr
 - CEC §440-442, §552-553, §765
 - CIC c. 331
 - Mt 16,18-19; Jn 21,15-17; Lc 22,31-32
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

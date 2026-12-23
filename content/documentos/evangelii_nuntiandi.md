@@ -34,7 +34,7 @@ Ideas centrales:
   cultura es sin duda alguna el drama de nuestro tiempo».
 - **Medios sociales de comunicación** (EN 45) y **nueva evangelización de los
   bautizados alejados**.
-- La Iglesia [[iglesia_en_estado_de_misión|en estado de misión]] como sujeto
+- La Iglesia [[iglesia_misionera|en estado de misión]] como sujeto
   entero: todos los bautizados, no solo los especialistas.
 
 ## Relevancia doctrinal
@@ -48,13 +48,13 @@ apostólicas actuales y cita obligada en la teología pastoral.
 
 ## Relaciones doctrinales
 
-[[evangelización]], [[nueva_evangelización]], [[iglesia_en_estado_de_misión]],
+[[evangelización]], [[nueva_evangelización]], [[iglesia_misionera]],
 [[testimonio_cristiano]], [[san_pablo_vi]], [[catequesis]], [[cultura]],
 [[concilio_vaticano_ii]]
 
 ## Ver también
 
-[[evangelización]], [[nueva_evangelización]], [[iglesia_en_estado_de_misión]],
+[[evangelización]], [[nueva_evangelización]], [[iglesia_misionera]],
 [[san_pablo_vi]], [[testimonio_cristiano]], [[cultura]]
 
 ## Referencias

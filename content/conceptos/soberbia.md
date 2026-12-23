@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Soberbia
 tags: ["moral"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-21
 description: "La soberbia es el apetito desordenado de la propia excelencia."
 ---
 # Soberbia
 
 > Área: Moral
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -116,6 +116,12 @@ La aportación más original es la tesis de que «humility is truth» (CJC, `30_
 El capítulo 1 (`02_way_to_inner_peace.md`) presenta el egoísmo como enemigo de la paz interior. Sheen resume la humildad en cinco consignas prácticas: «Never brag; never talk about yourself; never rush to first seats at table or in a theatre; never use people for your own advantage; never lord it over others as if you were better than they». La raíz es el olvido de la grandeza de Dios: «Pride is the child of ignorance, humility the offspring of knowledge» (WIW, cap. 1).
 
 El soberbio se hace una medida falsa de sí mismo. «A proud man thinks himself better than he is, and when criticized always believes his neighbor is jealous or has a grudge against him»; el humilde, en cambio, «knows himself as he really is, for he judges himself as he judges time, by a standard outside himself, namely, God and His Moral Law». Por eso el orgullo no solo daña la relación con los demás: encierra en una independencia ilusoria, pues todo lo recibido es don. Citando a Pablo, Sheen pregunta: «What have you that you have not received? If so, then why glory as if you had not received» (WIW, cap. 1).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 2, Sheen señala la soberbia como raíz de la impopularidad, junto con el egoísmo. El complejo de inferioridad esconde un deseo desordenado de grandeza; el vanidoso necesita hablar de sí porque carece de poder real (cap. 2).
+
+La soberbia se manifiesta también en la burla y el cinismo, que proyectan sobre otros el propio disgusto. El remedio es la humildad: «I must decrease; He must increase.» (cap. 2). En el capítulo 9, el orgullo del alcohólico que cree poder curarse solo es una forma de soberbia que debe romperse (cap. 9).
 
 ## Distinciones importantes
 

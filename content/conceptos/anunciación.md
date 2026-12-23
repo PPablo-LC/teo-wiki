@@ -61,6 +61,10 @@ La homilía sobre Lc 1,26-38 contrapone a Eva y a María, como hace la liturgia 
 
 La prohibición del árbol del centro no se lee como la lee la serpiente —Dios guarda celosamente algo por rivalidad—, sino como una invitación a dejarse atraer: Dios quiere que, al final del esfuerzo, sus criaturas se enamoren de él, como el músico deja que el instrumento lo toque. Al agarrar, entró el pecado; y de esa negativa primordial fluye toda la disfunción de la historia humana. María, concebida sin ese pecado, recibe el anuncio del ángel, se turba ante las consecuencias que no puede medir —vergüenza, destierro, Calvario— y responde «hágase en mí según tu palabra»: **la tragedia humana comenzó con un agarrar; la comedia divina comienza con un soltar**. De ahí la observación medieval de que el *Ave* del ángel invierte el *Eva* de la madre de los vivientes, y la conclusión de que la salvación es devolver el favor de una creación que es gracia purísima.
 
+### Según *This Is the Holy Land* (TIHL)
+
+El capítulo de la Anunciación describe Nazaret y la gruta de la Anunciación, sobre la que se edificó la cuarta basílica; bajo el altar se lee «Verbum Caro Hic Factum Est» (cap. II). Morton cita las palabras del ángel según Lucas: «Hail, thou who art full of grace; the Lord is with thee; blessed art thou among women» (cap. II).
+
 ## Distinciones importantes
 
 - La Anunciación es un acontecimiento histórico, no una alegoría.
@@ -86,3 +90,4 @@ Se relaciona con la [[encarnación]] (la Anunciación es su momento histórico),
 - [JdN_III, Cap. II]
 - [San Bernardo, *Homilía II sobre el Adviento*]
 - [San Ireneo, *Adversus haereses* IV, 33,4]
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

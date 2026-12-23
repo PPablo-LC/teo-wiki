@@ -2,13 +2,13 @@
 type: Concepto Teológico
 title: "Confesión"
 tags: ["sacramental", "penitencia"]
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "Acusación de los propios pecados al confesor como parte esencial del sacramento de la penitencia, por la que el fiel obtiene la absolución."
 ---
 # Confesión
 
 > Área: Sacramental / Penitencia
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -116,6 +116,22 @@ El fruto que destaca no es jurídico sino sapiencial: quien sale del confesionar
 
 Sheen responde a la objeción de por qué hace falta un confesor entre Dios y el alma: «Why should a confessor stand between my God and me? For the same reason that the human nature of Christ stands between His divinity and me.» (Parte I). La mediación sacramental se apoya, así, en la mediación de la humanidad de Cristo.
 
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Sheen afronta la pretensión de sustituir la confesión por el psicoanálisis: «The confession cannot be supplanted by psychoanalysis.» La diferencia está en lo que se comunica y en el motivo: «Psychoanalysis is the communication of mind with mind; the confessional is the communication of conscience with conscience.» (cap. 5).
+
+La confesión de ideas cuesta poco; la de los pecados humilla la voluntad y recibe el perdón. El psicoanálisis puede llevar al orgullo; la confesión conduce a la humildad y al perdón (cap. 5). El confesionario es, por tanto, un lugar de verdad y de misericordia, no una técnica psicológica.
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 9, Sheen describe el tercer paso de la conversión del alcohólico como reconocimiento de la culpa: «He now confesses his guilt, as he passes from the idea of disease to the idea of sin.» La confesión no es acusarse sin esperanza, sino abrirse a la misericordia (cap. 9).
+
+«Sin now is seen not just as the breaking of a law, but as the breaking of a relationship.» (cap. 9). La confesión restaura la relación con Dios y con los hermanos, y exige reparación (cap. 9).
+
+### Según *War and Guilt* (WAG)
+
+Sheen recuerda que Cristo dio a la Iglesia el poder de perdonar (Jn 20,23), que se ejerce en la Confesión. Ante la herida del pecado hay tres escapes —mantenerla abierta, cubrirla o curarla—, y solo la cura verdadera viene de la Cruz (WAG, cap. 13, «The Reality of Sin»). Negar el pecado dejaría al hombre sin remedio y sin la alegría del perdón.
+
 ## Distinciones importantes
 
 - **Confesión de los pecados ≠ confesión de fe:** la primera acusa las propias faltas ante el sacerdote y pertenece a la virtud de la [[penitencia]]; la segunda profesa las verdades reveladas y pertenece a la [[fe]] (véase [[confesión_de_fe]]).
@@ -149,3 +165,4 @@ Se ordena al [[sacramento_de_la_reconciliación]] como su acto esencial y presup
 - [TACDC, 02, 225; 03, 227, 315-319; 04, 53]
 - [EAC-8, Issue 8 «Humor», archivos 05, 16]
 - PWL, *Priests—What Lies Ahead?* (Carlos Granados, ed., Ignatius Press), índice en `raw/Bases_doctrinales-raw/Priests_What_Lies_Ahead/índice.md`.
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

@@ -32,6 +32,10 @@ En los Evangelios sinópticos y en Juan se manifiesta que el «salir del Padre y
 
 Es en el momento del bautismo en el Jordán cuando los Evangelios hablan mucho más expresamente de la actividad de Cristo en la potencia del Espíritu: «enseguida (después del bautismo) el Espíritu le empujó hacia el desierto» (Mc 1,12). En el desierto, después de cuarenta días de ayuno, el Espíritu de Dios permitió que Jesús fuese tentado, de forma que obtuviese sobre el tentador la primera victoria mesiánica (Lc 4,1-14; CrSJP, «Jesús, ungido por el Espíritu Santo», §5).
 
+### Según *This Is the Holy Land* (TIHL)
+
+Desde el Peregrino de Burdeos, «the traditional place of the Baptism has been a stretch of the river about five miles from the northern end of the Dead Sea» (cap. III). En «this quiet spot, where the birds sing among the reeds and the gardens, is the place where Jesus was baptized» (cap. III). El bautismo de agua anticipa el bautismo de la Pasión: «The baptism of Jordan was a prelude to the baptism of which He would later speak, the baptism of His Passion» (cap. III).
+
 ## Distinciones importantes
 
 - El bautismo de Jesús no es un bautismo de penitencia para perdón de pecados —Él es impecable—, sino una teofanía y una investidura mesiánica.
@@ -49,3 +53,4 @@ Se relaciona con el [[espíritu_santo_en_cristo]] (el Espíritu desciende sobre 
 ## Referencias
 
 - CrSJP, Catequesis «Jesús, ungido por el Espíritu Santo» (5 de agosto de 1987), §§3-5
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

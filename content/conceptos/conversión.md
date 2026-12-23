@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Conversión
 tags: ["moral", "ascética"]
 
-timestamp: 2026-12-19
+timestamp: 2026-12-21
 description: "Movimiento del alma que, movida por la gracia, se vuelve a Dios apartándose del pecado."
 ---
 # Conversión
 
 > Área: Moral / Ascética
-> Última actualización: 2026-12-19
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -261,6 +261,12 @@ La conversión no brota únicamente de un contenido doctrinal, sino también de 
 Fulton J. Sheen entiende la conversión como respuesta a la «invasión divina»: «en realidad no es el hombre quien está en la búsqueda de Dios, sino que es Dios quien está en la búsqueda del hombre. Su búsqueda es incesante» (DBH, cap. 12). El libro entero desarrolla «la búsqueda implacable que Dios lleva a cabo por el corazón de cada ser humano» (prefacio).
 
 La respuesta a esa búsqueda pide romper la cáscara del egoísmo y abrirse a la gracia, sin olvidar la mediación del prójimo y de la conciencia (caps. 9-11). Sheen ilustra la conversión con San Agustín, Charles de Foucauld y el enfermo William (cap. 12).
+
+### Según *Thinking Life Through* (TLT)
+
+Sheen aplica en el capítulo 9 la parábola del hijo pródigo a la cura del alcoholismo en cinco pasos: reconocimiento de la propia impotencia («He came to himself»), búsqueda del poder de Dios, sentido de la culpa, reparación y reconciliación total con el Padre (cap. 9).
+
+La conversión no es solo apartarse del mal, sino dejarse amar: el padre corre al encuentro del hijo que vuelve (cap. 9). La frase que resume el proceso: «Alcoholism cannot be driven out; it must be crowded out.» (cap. 9). La puerta es la confianza: «For all sinners there is hope.» (cap. 9).
 
 ## Distinciones importantes
 

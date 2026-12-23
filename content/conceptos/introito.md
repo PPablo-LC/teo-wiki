@@ -2,13 +2,13 @@
 type: Concepto Teológico
 title: Introito
 tags: ["liturgia", "misa", "rito_romano"]
-timestamp: 2026-12-18
+timestamp: 2026-12-21
 description: "Canto y oración con que se abre la Misa romana, vestigio de la antigua procesión de entrada; introduce el tema de la celebración."
 ---
 # Introito
 
 > Área: Liturgia / Misa
-> Última actualización: 2026-12-18
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -27,6 +27,12 @@ Mientras dice el Introito, el celebrante hace la señal de la cruz, «the mark o
 ### Según *This Is the Mass* (MASS)
 
 Daniel-Rops explica el Introito como memoria viva de la procesión de entrada romana y como apertura de la Misa: el signo de la cruz sobre la frente y el pecho pide que el Nombre de las tres Personas guíe los pensamientos y afectos del día (MASS, cap. IV).
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+La revisión de 1965 explica que «The new *Ordo Missae* of 1965 offers alternate modes of its recitation in order to emphasize more dramatically the separation of the synaxis or Liturgy of the Word from the anaphora, the Eucharistic Liturgy, which will follow it». El celebrante puede leerlo desde el altar, el ambón o su asiento; en la Misa cantada, si el coro lo canta, ya no lo lee, y se suprime la señal de la cruz (MASS65, cap. IV).
+
+El capítulo añade un formulario completo del día de Pascua (estación en Santa María la Mayor), con antífona, salmo, oración, epístola, gradual, secuencia *Victimae paschali* en inglés, Evangelio de Marcos 16, ofertorio, secreta, comunión y postcomunión (MASS65, cap. IV).
 
 ## Distinciones importantes
 

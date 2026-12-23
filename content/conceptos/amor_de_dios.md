@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Amor de Dios
 tags: ["dogmática", "teología_moral"]
 
-timestamp: 2026-06-20
+timestamp: 2026-12-21
 description: "El amor de Dios (*amor Dei*) es el amor con el cual Dios se ama a sí mismo infinitamente y se inclina hacia sus criaturas con amor de benevolencia."
 ---
 # Amor de Dios
 
 > Área: Dogmática / Teología moral
-> Última actualización: 2026-06-20
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -92,6 +92,18 @@ El amor divino no entra en el circuito del intercambio: porque Dios no puede ben
 La Quinta Palabra desde la Cruz, «I thirst» (Jn 19,28), revela para Sheen «the sufferings of God without man», contrapunto de la Cuarta Palabra, que mostró «the sufferings of a man without God» (CJC, cap. 35). El Dios que creó, reveló, sufrió y se dio en la Eucaristía no ha agotado su amor, sino que pide al hombre el agua de la correspondencia: «I thirst — for love!» (cap. 35.9). La sed no es necesidad en Dios, sino manifestación de la necesidad humana: Dios tiene sed de nosotros porque nosotros lo necesitamos para nuestra felicidad (cap. 38).
 
 Este amor herido no se vuelve violencia. En la Sexta Palabra, «It is finished» (Jn 19,30), la obra de redención queda consumada: el mal se agota en la crucifixión y la justicia queda satisfecha por el amor que se entrega (cap. 43; cap. 47). CJC subraya así un amor divino que busca, llama y sufre el rechazo, pero no fuerza la libertad: «Behold, I stand at the door and knock» (Ap 3,20, citado en cap. 40). La respuesta humana es la sed contraria: hambre y sed de justicia, celo por las almas y mortificación que ordena los deseos inferiores al amor de Dios (caps. 36-41).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Sheen contempla la creación como desbordamiento de amor: «God created the world for something like the same reason that we find it hard to keep a secret!» (cap. 4). El amor divino no se contiene y se dice creando. En esa luz, el culto no perfecciona a Dios, sino al hombre: es ocasión de expresar devoción, dependencia y amor (cap. 4).
+
+Dios da lo que necesitamos para la perfección, no lo que queremos para el placer; como escultor y músico, quita lo que sobra y tensa las cuerdas (cap. 4). El amor de Dios no anula la libertad: el ateo lo encuentra en el odio, mientras el santo lo encuentra en el amor (cap. 4). El mundo creado es transparente y deja ver su poder, belleza y pureza (cap. 4).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 7, Sheen presenta el amor humano como reflejo del amor divino: el amor conyugal se cumple cuando busca el infinito en Dios y no en el otro. «it takes three to make love that does not fail—you and you and God!» El Espíritu Santo es el «suspiro» del amor entre el Padre y el Hijo (cap. 7).
+
+En el capítulo 17, el amor que rodea al niño es reflejo del amor de Dios: los padres deben devolverlo hacia Él. «God loved us first.» (cap. 17). En el capítulo 19, el amor de Dios exige el sacrificio del propio yo y culmina en la Cruz (cap. 19).
 
 ## Distinciones importantes
 

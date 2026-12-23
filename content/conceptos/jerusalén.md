@@ -36,6 +36,10 @@ El capítulo V recorre la ciudad santa y, junto al reportaje histórico y polít
 
 Referencia: `wiki/Resúmenes/Sulle_tracce_di_Cristo_capitulos/09_jerusalen.md`.
 
+### Según *This Is the Holy Land* (TIHL)
+
+El libro describe la Jerusalén de 1960-61: la Ciudad Vieja amurallada, el Monte Sion, el Cenáculo separado por la alambrada de tierra de nadie, la Vía Dolorosa, la piscina de Bethesda y el Santo Sepulcro. La Jerusalén de los Evangelios «had been entirely destroyed by Titus in A.D. 70» y sobre sus ruinas se levantó la Aelia Capitolina de Adriano (cap. I). El plano del libro, titulado «The Old City of Jerusalem» y subtitulado «Indicating Location of Photographic Sites», enumera quince lugares fotográficos de la Ciudad Vieja (`00_portada.md`).
+
 ## Distinciones importantes
 
 - Jerusalén terrenal vs. Jerusalén celestial (Gal 4,24-31).
@@ -55,3 +59,4 @@ Se relaciona con [[templo]], [[sión]], [[iglesia]], [[david]], [[pueblo]], [[re
 
 - [VocTeoBib, «Jerusalén»]
 - STC, *Sulle tracce di Cristo* (Luigi Amicone): peregrinaje de Giussani a Tierra Santa (1986)
+- TIHL, *This Is the Holy Land: A Pilgrimage in Words and Pictures* (H. V. Morton, prólogo y epílogo de Fulton J. Sheen; Hawthorn Books, 1961).

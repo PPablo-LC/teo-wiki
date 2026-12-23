@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Educación
 tags: ["doctrina_social", "moral"]
 
-timestamp: 2026-09-12
+timestamp: 2026-12-21
 description: "Proceso de formación integral de la persona humana que desarrolla armónicamente sus dotes físicas, morales e intelectuales; adecuación del hombre a la realidad según Giussani."
 ---
 # Educación
 
 > Área: Doctrina Social / Moral
-> Última actualización: 2026-09-12
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -163,6 +163,22 @@ Giussani desarrolla la educación en el capítulo 8 de las Tischreden: el desarr
 
 El libro propone una pedagogía de la presencia más que de las técnicas. Sus tres modos de ser «rostro del Padre» son mirar, escuchar y tocar, y sus tres contextos, jugar, trabajar y orar (cap. 7). Señala dos errores simétricos: cargar al hijo con expectativas superiores a sus fuerzas —con riesgo de «agotamiento espiritual» y rechazo de la fe— y dejar pasar los años de formación hasta que el hijo se va sin sentido de misión (cap. 7). En la mesa propone preguntas abiertas («¿qué has aprendido hoy?») y un clima de afirmación, no de interrogatorio (cap. 5); y en el trabajo compartido, paciencia con la inexperiencia: no se trata de que la tarea salga bien, sino de trabajar al lado del hijo (cap. 7).
 
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Sheen ordena las materias como piedras de una pirámide, no como botellas en una estantería: las ciencias inferiores se apoyan en las superiores y la filosofía corona el conjunto (cap. 3). Aprender no es acumular asignaturas, sino relacionarse con el universo, la sociedad, consigo mismo y con Dios (cap. 3). «Teaching should cause a personal discovery by the pupil»: el maestro debe pensar mientras enseña, como el inventor que inventa, según Tomás de Aquino (cap. 3).
+
+En Freedom in America añade que «The whole purpose of education is to train minds to use freedom rightly.» (cap. 2). La educación no puede ser uniformidad: necesita unidad en la diversidad y una base religiosa que sostenga los derechos y las libertades (cap. 2).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 17, Sheen subraya que la educación comienza en la familia y que los padres transmiten valores con su ejemplo: la gran tragedia es que «parents themselves are so often without any convincing standards to offer for the guidance of their children». Cita a Kipling: «Give me the first six years of a child's life; you can have the rest.»
+
+La educación no es solo instrucción: forma la persona entera en el amor, la verdad y el sentido de Dios (cap. 17). En el capítulo 23 propone el equilibrio entre amor y disciplina como camino de libertad: «Freedom through Discipline» (cap. 23). En el capítulo 11 presenta a los Evangelios como la fuente de la sabiduría que orienta toda enseñanza (cap. 11).
+
+### Según *War and Guilt* (WAG)
+
+La educación que niega el mal y la política que condena a los dictadores se contradicen: «Woe to you that call evil good, and good evil» (WAG, cap. 12, «Anti-Christ»). La educación no quita el pecado. Sheen denuncia el pragmatismo universitario, para el cual «truth and goodness and justice are relative to the utility of the individual» (WAG, cap. 9, «Universality of Judgment»), y la traición de los educados que desprecian a las masas (WAG, cap. 14, «The Masses and God»).
+
 ## Relaciones doctrinales
 
 Se relaciona con [[educación_católica]], [[cultura]], [[familia]], [[escuela_católica]], [[formación]], [[verdad]]
@@ -184,3 +200,4 @@ Se relaciona con [[educación_católica]], [[cultura]], [[familia]], [[escuela_c
 
 - ConcVatII, GS §31, §60-62, §75
 - EAC-17, *Evangelization & Culture, Issue 17 — Education* (Autumn 2023), Word on Fire Institute (Barron, 02_from_the_desk.md; Youngblood, 20_spotlight_youngblood.md; Schindler, 14_feature_schindler.md; Minnis, 19_special_feature_minnis.md)
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

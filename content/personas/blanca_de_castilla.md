@@ -24,11 +24,11 @@ En *La joven de carácter* aparece entre las grandes mujeres que llegaron a la c
 
 ## Legado
 
-Su figura une dos líneas: la educación cristiana de los hijos, que ella llevó hasta preferir la santidad de su hijo a su vida, y la [[pureza]] como ideal femenino. Es madre de [[san_luis]] y ejemplo de la [[castidad]] vivida en el estado matrimonial.
+Su figura une dos líneas: la educación cristiana de los hijos, que ella llevó hasta preferir la santidad de su hijo a su vida, y la [[pureza]] como ideal femenino. Es madre de [[san_luis_de_francia|san Luis]] y ejemplo de la [[castidad]] vivida en el estado matrimonial.
 
 ## Ver también
 
 - [[pureza]]
 - [[castidad]]
 - [[tihamer_toth]]
-- [[san_luis]]
+- [[san_luis_de_francia|san Luis]]

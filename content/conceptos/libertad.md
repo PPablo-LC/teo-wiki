@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Libertad
 tags: ["moral_fundamental", "antropología_teológica"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "Facultad de la voluntad por la cual el hombre puede determinar sus propios actos hacia su fin último sin coacción externa ni necesidad interna. Pinckaers distingue dos concepciones antitéticas: libertad de indiferencia y libertad de calidad; Giussani la presenta como capacidad del fin último."
 ---
 
 # Libertad
 
 > Área: Moral Fundamental / Antropología Teológica
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -296,6 +296,22 @@ Sheen vincula libertad y verdad moral: «Freedom that ignores the transcendent d
 
 Hay además una tarea: «There is never any self-expression without self-repression.» (Parte IV). Reprimir el pensamiento de robar expresa honestidad; reprimir un deseo desordenado expande la libertad interior.
 
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Sheen distingue la libertad como poder moral: «Freedom does not mean the right to do whatever we please, but rather to do whatever we ought.» (cap. 2). No es ausencia de límites ni abundancia de bienes; es capacidad de elegir el bien dentro de la ley. «The whole purpose of education is to train minds to use freedom rightly.» (cap. 2). La libertad tiene su raíz en Dios y se ordena a la verdad.
+
+Ya en *The Wit and Wisdom* (1969) aparece su tesis de que la libertad requiere responsabilidad y autocontrol: el que se entrega a sus pasiones acaba esclavo de ellas; el dominio de sí libera (cap. 2). La libertad religiosa y los derechos inalienables se entienden desde esta base trascendente (cap. 2).
+
+### Según *Thinking Life Through* (TLT)
+
+En *Thinking Life Through* (1955), Sheen distingue dos aspectos de la libertad: libertad **de** algo (ausencia de coacción) y libertad **para** algo (fin y perfección). La define como «the right to choose between good things without hindrance for the sake of the highest law of our being» (cap. 15). El error de Occidente es separar la elección del fin; el error del comunismo, imponer el fin y negar la elección.
+
+La síntesis de Sheen: «The true definition of freedom is the right to do whatever one ought, and oughtness implies law, goals, purposes, and perfection.» (cap. 15). La ley no coarta la libertad: la verdad la realiza, pues «The truth will make you free.» (cap. 15). Frente a la falsa libertad ilimitada, recuerda que «Unlimited freedom leads to unlimited tyranny.» (cap. 15) y que la libertad más alta es «the freedom to be a saint.» (cap. 15).
+
+### Según *War and Guilt* (WAG)
+
+La libertad es poder moral: «the right to do whatever you ought», no licencia para hacer lo que se quiere (WAG, cap. 10, «A Declaration of Dependence»). Negar el pecado produce pérdida de libertad, y la Escritura advierte que «Whosoever committeth sin is the servant of sin» (Jn 8,34) (WAG, cap. 17, «The Cross and the Double Cross»).
+
 ## Relaciones doctrinales
 
 La libertad se relaciona con el [[libre_albedrío]] (su fundamento ontológico), con el [[acto_humano]] (su ejercicio), con la [[gracia]] (su elevación), con la [[libertad_humana]] (su dimensión natural) y con la [[conciencia_moral]] (su regla próxima). Las reglas y la ley, lejos de coartarla, protegen y perfeccionan la [[libertad_cristiana]], en la línea de la [[ley_nueva_como_ley_de_libertad]].
@@ -323,3 +339,4 @@ La libertad se relaciona con el [[libre_albedrío]] (su fundamento ontológico),
 - [PyH, Cap. 7]
 - EPL, *The Epiphany of Love* (Livio Melina, Eerdmans, 2010), índice en `raw/Bases_doctrinales-raw/The_Epiphany_of_Love/índice.md`.
 - CJC (Fulton J. Sheen, *The Cries of Jesus from the Cross. A Fulton Sheen Anthology*, comp. Al Smith), caps. 52, 53 y 57
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

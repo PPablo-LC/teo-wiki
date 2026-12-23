@@ -12,7 +12,7 @@ tags: ["resumen", "pureza y hermosura - tihamer toth"]
 
 ## Conceptos básicos referenciados
 
-[[impureza]], [[pecado]], [[castidad]], [[pureza]], [[tentación]], [[caída]], [[conciencia]], [[voluntad]], [[enfermedad_venérea|enfermedad venérea]], [[sífilis]], [[herencia]], [[maternidad]], [[matrimonio]], [[responsabilidad]], [[suicidio]], [[blanca_de_castilla|Blanca de Castilla]], [[san_luis|San Luis]], [[cornelia|Cornelia]], [[gracos|Gracos]], [[leonardo_da_vinci|Leonardo da Vinci]], [[judas_iscariote|Judas]], [[pietro_bandinelli|Pietro Bandinelli]]
+[[impureza]], [[pecado]], [[castidad]], [[pureza]], [[tentación]], [[caída]], [[conciencia]], [[voluntad]], [[enfermedad_venérea|enfermedad venérea]], [[sífilis]], [[herencia]], [[maternidad]], [[matrimonio]], [[responsabilidad]], [[suicidio]], [[blanca_de_castilla|Blanca de Castilla]], [[san_luis_de_francia|San Luis]], [[cornelia|Cornelia]], [[gracos|Gracos]], [[leonardo_da_vinci|Leonardo da Vinci]], [[judas_iscariote|Judas]], [[pietro_bandinelli|Pietro Bandinelli]]
 
 ## Contenido
 

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Amor conyugal
 tags: ["moral", "sacramental"]
 
-timestamp: 2026-06-20
+timestamp: 2026-12-21
 description: "Amor total, exclusivo y definitivo entre los esposos, fundado en la entrega sincera de sí mismos, que constituye la realidad esencial para definir el matrimonio y la familia."
 ---
 # Amor conyugal
 
 > Área: Moral / Sacramental
-> Última actualización: 2026-06-20
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -71,6 +71,18 @@ En la Parte VI, el amor conyugal es descrito como «fuerza» y «capacidad de ca
 
 Cuando el amor se vive en el matrimonio «comprende y supera la amistad y se plasma en la entrega total de un hombre y una mujer», que con el pacto conyugal fundan la comunión de personas en la que nace la vida humana. A este amor conyugal, y sólo a él, pertenece la donación sexual, que «se realiza de modo verdaderamente humano, solamente cuando es parte integrante del amor con el que el hombre y la mujer se comprometen entre sí hasta la muerte» (SHVS 14). Sus cuatro características, según la *Humanae vitae*, son: humano (sensible y espiritual), total, fiel y fecundo (SHVS 29). Signo revelador de su autenticidad es la apertura a la vida: los esposos «se convierten en cooperadores de Dios en el don de la vida a una nueva persona humana; el hijo, reflejo viviente de su amor... síntesis viva e inseparable del padre y de la madre» (SHVS 15). La castidad conyugal de los padres es el mejor presupuesto para educar a los hijos en el amor casto (SHVS 20). «Las dos dimensiones de la unión conyugal, la unitiva y la procreativa, no pueden separarse artificialmente sin alterar la verdad íntima del mismo acto conyugal» (SHVS 32, 102). El documento cierra con San Agustín: «¿Cómo lograré exponer la felicidad de ese matrimonio que la Iglesia favorece, que la ofrenda eucarística refuerza, que la bendición sella?» (SHVS 33).
 
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+Sheen presenta el amor conyugal como participación en el Amor increado: el amor humano es «a sign, a symbol, a messenger, a telltale of the Divine» (cap. 1). En la unión de los esposos, dos corazones llegan a ser uno; por eso la muerte del cónyuge no es separación de dos corazones, sino «the tearing apart of one heart» (cap. 1).
+
+El amor nace de dos raíces: la necesidad propia de la criatura y la simpatía que refleja la bondad de Dios. Quien busca solo ser amado se encierra; el amor verdadero se entrega y descubre en el otro a la persona amada por Dios (cap. 1).
+
+### Según *Thinking Life Through* (TLT)
+
+En *Thinking Life Through* (1955), Sheen presenta el amor conyugal como un camino: de la ilusión inicial a la persona amada con todos sus defectos, y de aquí a Dios. El amor verdadero no es un círculo que vuelve al mismo punto, sino una espiral que asciende: «I love you for God's sake.» (cap. 12).
+
+En el capítulo 7 define el amor que no falla como el que busca el infinito fuera de los propios esposos: «it takes three to make love that does not fail—you and you and God!» El amor humano es chispa de la llama divina; la unidad de dos en una carne es prenda de dos en un espíritu (cap. 7).
 
 ## Relaciones doctrinales
 

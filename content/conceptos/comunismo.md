@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Comunismo
 tags: ["doctrina_social", "teología_de_la_historia"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-21
 description: "Sistema ideológico, político y económico fundado en el materialismo dialéctico e histórico, caracterizado por la abolición de la propiedad privada."
 ---
 # Comunismo
 
 > Área: Doctrina social / Teología de la historia
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -53,6 +53,16 @@ El cap. 22 reduce a cinco clases a quienes tragan el anzuelo comunista: (1) los 
 
 (WIW-U, caps. 20 y 22)
 
+### Según *Thinking Life Through* (TLT)
+
+En *Thinking Life Through* (1955), Sheen distingue entre el pueblo ruso y la ideología comunista: «Russia is a people; Communism is an ideology.» (cap. 18). El comunismo nació en Occidente, es ateo por principio y sustituye la conciencia y la familia por el Partido.
+
+Lo describe como un sistema de esclavitud coordinada: «unlimited freedom leads to unlimited tyranny.» (cap. 18). Su fuerza en Oriente está en el escaso respeto a la persona y a la libertad; su debilidad, en que promete salvar a los pobres sin amarlos: «Communism builds anthills, and ants are not persons» (cap. 25). Ante la coexistencia pacífica, advierte de que «coexistence in the minds of the Soviets always end in uni-existence.» (cap. 24).
+
+### Según *War and Guilt* (WAG)
+
+Sheen señala que el comunismo capta a intelectuales, no a las masas, que tienen mejor juicio moral y mayor capacidad de sacrificio (WAG, cap. 14, «The Masses and God»). Critica también a la Rusia soviética como uno de los totalitarismos que sustituyen la Cruz de Cristo por la hoz y el martillo (WAG, cap. 17, «The Cross and the Double Cross»).
+
 ## Distinciones importantes
 
 - Comunismo (ateísmo militante, materialismo dialéctico) vs. socialismo democrático (puede ser compatible con principios cristianos)
@@ -73,3 +83,4 @@ Se relaciona con [[doctrina_social_de_la_iglesia]], [[providencia_divina]], [[re
 - León XIII, *Rerum Novarum* (1891)
 - Juan Pablo II, *Slavorum Apostoli* (1985)
 - WIW-U, *Way to Inner Peace* (edición unificada, Garden City 1955), caps. 20 y 22.
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

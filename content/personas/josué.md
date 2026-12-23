@@ -57,7 +57,7 @@ EAC-13 presenta a Cristo como «Nuevo Josué»: el bautismo en el Jordán recapi
 
 ## Relaciones doctrinales
 
-Se relaciona con [[moisés]], [[éxodo]], [[tierra_prometida]], [[conquista_de_canaán]], [[historia_deuteronomista]], [[alianza]], [[deuteronomio]], [[jueces]], [[jericó]], [[david]], [[josías]].
+Se relaciona con [[moisés]], [[éxodo]], [[tierra_prometida]], [[conquista_de_canaán]], [[historia_deuteronomista]], [[alianza]], [[deuteronomio]], [[jueces]], [[jerico|Jericó]], [[david]], [[josías]].
 
 ## Ver también
 

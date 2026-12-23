@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Democracia
 tags: ["doctrina_social"]
 
-timestamp: 2026-09-09
+timestamp: 2026-12-21
 description: "Sistema político que asegura la participación de los ciudadanos en las opciones políticas y garantiza la posibilidad de elegir."
 ---
 # Democracia
 
 > Área: Doctrina Social
-> Última actualización: 2026-09-09
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -67,6 +67,14 @@ El Papa mismo responde en diversos capítulos sobre la necesidad de fundamentar 
 
 **La ciudadanía celestial relativiza la política terrena.** Fr. Leonard Andrie recuerda que la primera Carta de Pedro exhorta a los cristianos como «extranjeros y peregrinos» (1 P 2,11), y que Pablo advirtió a los filipenses que «nuestra ciudadanía está en los cielos» (Fil 3,20). Los cristianos tienen el deber de participar en la vida política, pero su lealtad última es para con Cristo. La política es importante, pero no lo es todo; los candidatos y los sistemas políticos quedan relativizados a la luz del reino eterno de Dios. El campo de batalla principal no es el legislativo sino «el alma humana individual», el centro de la lucha entre el reino de Dios y el del maligno [EAC-21, 22].
 
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+La democracia no puede sobrevivir con la uniformidad de opinión: «Democracy cannot survive where there is such uniformity that everyone wears exactly the same intellectual uniform or point of view.» (cap. 2). Exige diversidad de enfoques y unidad en torno al bien común; las escuelas religiosas contribuyen a esa unidad porque no dependen de la opinión estandarizada (cap. 2). Contra el totalitarismo que reduce al hombre a la raza, el partido o la clase, Sheen defiende una democracia fundada en derechos recibidos del Creador (cap. 2).
+
+### Según *War and Guilt* (WAG)
+
+La Declaración de Independencia es también Declaración de Dependencia de Dios y de su ley: «Democracy is based not on the Divine Right of Kings but on the Divine Right of Persons» (WAG, cap. 10, «A Declaration of Dependence»). La democracia no se sostiene sin religión, pues «First save the man and you will save his teeth». Su crisis viene de dentro.
+
 ## Relaciones doctrinales
 
 Se relaciona con [[estado]], [[participación]], [[bien_común]], [[derechos_humanos]], [[sociedad_civil]], [[partidos_políticos]], [[ciudadanía]]
@@ -79,3 +87,4 @@ Se relaciona con [[estado]], [[participación]], [[bien_común]], [[derechos_hum
 [[estado]], [[participación]], [[bien_común]], [[sociedad_civil]]
 
 ## Referencias
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

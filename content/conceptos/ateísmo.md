@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Ateísmo
 tags: ["dogmática", "moral"]
 
-timestamp: 2026-12-17
+timestamp: 2026-12-21
 description: "Fenómeno que designa realidades muy diversas; negación o vaciamiento irracional de la pregunta última según Giussani."
 ---
 # Ateísmo
 
 > Área: Dogmática / Moral
-> Última actualización: 2026-12-17
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -87,6 +87,12 @@ Barron y Trent Horn definen el ateísmo en el contexto post-11-S y de los «nuev
 ### Según *The Wisdom of Fulton Sheen* (WISDOM)
 
 Para Sheen, el ateísmo moderno no nace sobre todo de un problema intelectual, sino de una decisión de la voluntad: «The new atheism is not of the intellect, but of the will» (WISDOM, 7 de agosto); el ateo moderno no descreería por su inteligencia, sino porque desea que no haya Ley ni Juez (WISDOM, 16 de diciembre), de modo que la incredulidad se vuelve una pose que justifica la conducta (WISDOM, 28 de octubre). La compilación añade el argumento por contraste: «It is not easy to explain why God permits evil; but it is impossible for an atheist to explain the existence of goodness.» (WISDOM, 11 de septiembre). Y señala que el mal solo se reconoce como desorden frente a un orden y un bien que no se explican sin Dios (WISDOM, 23 de septiembre).
+
+### Según *Thinking Life Through* (TLT)
+
+Sheen distingue el ateísmo burgués de Occidente, que en realidad es idolatría del yo, del ateísmo militante comunista, que es una forma invertida de experiencia de Dios: «Militant atheism is an experience of God, just as much as wife-beating is an experience of marriage.» (cap. 13).
+
+El comunismo debe ser ateo porque, si el hombre tiene alma, el Estado no lo posee todo (cap. 22). En el capítulo 18, Dostoievski sostiene que donde no hay Dios el hombre se pierde a sí mismo: «If there is no God, then all things are allowable.» El capítulo 2 muestra el ateísmo de quienes no tienen medios invisibles de apoyo: la fe como sostén invisible (cap. 2).
 
 ## Distinciones importantes
 

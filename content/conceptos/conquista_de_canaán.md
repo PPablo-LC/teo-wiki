@@ -40,7 +40,7 @@ IAT (cap. 13) presenta una lectura guiada del libro: distingue preparativos y co
 
 ## Relaciones doctrinales
 
-Se relaciona con [[josué]], [[tierra_prometida]], [[éxodo]], [[alianza]], [[historia_deuteronomista]], [[jericó]], [[patriarcas]], [[deuteronomio]], [[jueces]].
+Se relaciona con [[josué]], [[tierra_prometida]], [[éxodo]], [[alianza]], [[historia_deuteronomista]], [[jerico|Jericó]], [[patriarcas]], [[deuteronomio]], [[jueces]].
 
 ## Ver también
 

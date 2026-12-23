@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Pudor
 tags: ["moral"]
 
-timestamp: 2026-10-13
+timestamp: 2026-12-21
 description: "Parte integrante de la virtud de la templanza que preserva la intimidad de la persona y protege su dignidad."
 ---
 # Pudor
 
 > Área: Moral
-> Última actualización: 2026-10-13
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -56,6 +56,12 @@ En el camino de la caída, la joven va perdiendo ese delicado sentido: llega a p
 
 «La práctica del pudor y de la modestia, al hablar, obrar y vestir, es muy importante para crear un clima adecuado para la maduración de la castidad», arraigada en el respeto del propio cuerpo y de la dignidad de los demás (SHVS 56). El pudor es «espontánea defensa de la persona que se niega a ser vista y tratada como objeto de placer en vez de ser respetada y amada por sí misma»; en estrecha conexión con él, el respeto de la *justa intimidad*: si un niño ve que se respeta su intimidad, «sabrá que se espera de él igual comportamiento con los demás» (SHVS 57). El dominio de sí «presupone virtudes como el pudor» (SHVS 55). Los padres han de proteger a sus hijos de la información sexual prematura y de los mass-media, educando en la modestia y la reserva (SHVS 56, 84-85); el cuarto principio operativo prohíbe invitar u obligar a nadie a actuar «en modo que pueda ofender objetivamente la modestia o lesionar subjetivamente la propia delicadeza y el sentido de "su intimidad"» (SHVS 127).
 
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 7, Sheen presenta el pudor como prueba de que el hombre tiene alma: «Shame draws a veil over the deepest instincts, holding them in check until they can satisfy both body and soul.» El pudor guarda el misterio del cuerpo y de la persona (cap. 7).
+
+Cita a Pablo: «The body is for the Lord.» (cap. 7). El pudor no es represión victoriana ni tabú, sino reverencia ante la dignidad del amor y del cuerpo (cap. 7).
 
 ## Distinciones importantes
 

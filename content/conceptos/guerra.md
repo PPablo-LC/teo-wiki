@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Guerra
 tags: ["moral"]
 
-timestamp: 2026-12-15
+timestamp: 2026-12-21
 description: "La guerra es un conflicto armado entre comunidades políticas. No toda guerra es pecado: la guerra justa requiere tres condiciones: autoridad legítima del príncipe, causa justa y recta intención."
 ---
 # Guerra
 
 > Área: Moral
-> Última actualización: 2026-12-15
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -69,6 +69,18 @@ De ahí su tesis: «Wars are consequences of a moral rebellion», y «War is the
 
 Sheen añade un diagnóstico histórico. Nietzsche, tras proclamar la muerte de Dios, anunció un siglo de guerras; y cuando la política se convierte en el interés principal, la guerra se vuelve la consecuencia principal (WIW, cap. 18). Los datos de Sorokin —227 años de paz frente a 3.130 de guerra entre 1496 a.C. y 1861 d.C., y 8.000 tratados de paz con una duración media de dos años— desmienten la fe ilustrada en el progreso indefinido (WIW, cap. 18). La conclusión no es pesimista, sino penitencial: hay una tendencia al mal que, sin moral ni gracia, «will devolve more rapidly than it will evolve» (WIW, cap. 18).
 
+### Según *Thinking Life Through* (TLT)
+
+Sheen escribe desde la Guerra Fría y la era atómica. Ante la bomba de hidrógeno, sostiene que toda crisis revela el carácter: «Crisis does not create character; it reveals it.» (cap. 1). La bomba es fuego como toda prueba: lo que ocurra dependerá de la materia moral de cada uno (cap. 1).
+
+En el capítulo 24 advierte de que la guerra total ya no es un medio, sino un fin, y que los instrumentos de destrucción no eliminan por sí solos la guerra: el único freno es la fuerza moral y espiritual (cap. 24). La guerra justa de las democracias es defensiva; el elogio del soldado (cap. 3) termina en una llamada a honrar en la paz la obediencia y la virtud que se admiran en la guerra.
+
+### Según *War and Guilt* (WAG)
+
+Sheen analiza el espíritu que hace la guerra como irracional, violento y ateo, y afirma que «Atheism is not a doctrine, it is a cry of wrath» (WAG, cap. 1, «The Spirit that Makes War»). La guerra es un acto moral que se juzga por su objeto, intención y circunstancias: «The end never justifies the means» (WAG, cap. 4, «Conditions of a Just War»). No es una cruzada religiosa, pues «a war can be just without being holy» (WAG, cap. 6, «What Are We Fighting For?»).
+
+La guerra puede ser también juicio de Dios sobre las naciones, pero un juicio medicinal: «God never strikes but to heal» (WAG, cap. 7, «War as a Judgment of God»). El hombre moderno no escapa de la Cruz: recibe la «double cross» de los totalitarismos, porque «There is no escaping the Cross» (WAG, cap. 17, «The Cross and the Double Cross»).
+
 ## Distinciones importantes
 
 - **Guerra justa vs. guerra injusta:** La primera tiene autoridad, causa y intención rectas; la segunda carece de alguna de estas condiciones.
@@ -87,3 +99,4 @@ Se relaciona con la [[paz_cristiana]] (fin de toda guerra justa), con la [[justi
 
 - [SmTh II-II q.40 a.1-4]
 - WIW, *Way to Inner Peace* (Fulton J. Sheen, 1954): `13_wars_and_rumors_of_wars.md` («Wars and Rumors of Wars», cap. 18).
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

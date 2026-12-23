@@ -2,14 +2,14 @@
 type: Concepto Teológico
 title: Acción de Gracias
 tags: ["teología_bíblica", "liturgia"]
-timestamp: 2026-07-01
+timestamp: 2026-12-21
 description: "Actitud de alabanza y gratitud a Dios por sus dones, que impregna toda la oración bíblica y litúrgica, especialmente la Eucaristía."
 ---
 
 # Acción de Gracias
 
 > Área: Teología Bíblica, Liturgia
-> Última actualización: 2026-07-01
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -34,6 +34,12 @@ El VocTeoBib desarrolla la acción de gracias en el contexto del don. El don de 
 ### Según la Catequesis de Juan Pablo II (CrSJP)
 
 Jesús vive en permanente acción de gracias al Padre. Su oración en la Última Cena, al tomar el pan y el vino, da gracias antes de instituir la Eucaristía. La acción de gracias de Jesús es filial y abarca toda su vida: bendice al Padre por revelar los misterios del Reino a los pequeños (Mt 11,25) y da gracias antes de la resurrección de Lázaro (Jn 11,41).
+
+### Según *This Is the Mass* (edición revisada de 1965) (MASS65)
+
+El postludio nuevo (1965) recuerda que la Iglesia aconseja dar gracias después de la Misa y que los Misales ofrecen oraciones para ello —el cántico de Daniel, el *Adoro te*, el *Anima Christi*, la oración ante el Crucifijo—, además del prólogo del cuarto Evangelio, antes último Evangelio (MASS65, postludio).
+
+El capítulo XXX añade que los primeros cristianos veían toda la Misa como una continua acción de gracias y que el cristiano prolonga esa acción de gracias por el amor al prójimo y la aceptación de su propia suerte. La *Postcommunion* pide que los frutos del Sacrificio permanezcan en nosotros (MASS65, cap. XXX). El postludio invita a no salir apresuradamente y a permanecer en adoración, gratitud y súplica: «the Church counsels her ministers to give thanks after Mass» (MASS65, postludio).
 
 ## Distinciones importantes
 

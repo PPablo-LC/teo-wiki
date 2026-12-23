@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: San Giuseppe Benedetto Cottolengo
+aliases: ["San José Cottolengo", "José Benedicto Cottolengo", "San José Benedicto Cottolengo"]
 tags: ["hagiografía", "santos", "caridad", "providencia"]
 timestamp: 2026-09-14
 description: "San Giuseppe Benedetto Cottolengo (1786-1842), fundador de la Piccola Casa della Divina Provvidenza; el «manovale della Divina Provvidenza» que hizo de la caridad con los últimos la prueba viviente de la fe."

@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Materialismo
 tags: ["filosofía", "moral"]
 
-timestamp: 2026-05-26
+timestamp: 2026-12-21
 description: "El materialismo es una doctrina filosófica que reduce toda realidad a la materia, negando la existencia de realidades espirituales como Dios, el [[alma]]."
 ---
 # Materialismo
 
 > Área: Filosofía / Moral
-> Última actualización: 2026-05-26
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -47,6 +47,12 @@ Lucas Lucas define el materialismo como «la absolutización de una característ
 - **Psicoanalítico**: Freud reduce la vida psíquica a la *libido* y al instinto de muerte, con la censura social y la sublimación; la psicología sería la tercera desmitificación tras Copérnico y Darwin.
 - **Sus tres caracteres**: **cientificismo** (sólo es verdadero lo medible), **ateísmo** (niega creación, inmortalidad y trascendencia) y **dogmatismo** (absolutiza un valor parcial) (cap. X, «Características generales del materialismo»).
 - **La crítica decisiva.** No se niega su verdad parcial —el hombre pertenece al mundo material y las condiciones económicas influyen realmente; hay en él sentido de la justicia y voluntad de humanización—, sino su **unilateralidad**: convertir un principio metodológico en tesis metafísica no es científico. Y cuando se destrona a Dios «a quien de verdad se ha asesinado es al hombre», que queda expuesto a las ideologías totalizantes y al permisivismo consumista, «un verdadero absolutismo del libertinaje» (cap. X, «Insuficiencia de las interpretaciones materialistas»).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 4, Sheen diagnostica el materialismo como un universo cerrado al espíritu: el hombre cree ser solo un animal sin alma inmortal. La arquitectura sin ornamento y la decadencia de la cortesía son síntomas de esa pérdida (cap. 4).
+
+El materialismo deja un hueco que se llena con sustitutos: el «Id», el complejo de inferioridad, los platillos volantes o los habitantes de Marte (cap. 4). Frente a él, Sheen afirma que la existencia de los ángeles y del mundo espiritual responde a una necesidad profunda del ser humano (cap. 4).
 
 ## Distinciones importantes
 

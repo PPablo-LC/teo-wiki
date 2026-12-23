@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Juventud
 tags: ["pastoral", "moral"]
 
-timestamp: 2026-08-24
+timestamp: 2026-12-21
 description: "La juventud es la etapa de la vida humana comprendida entre la adolescencia y la edad adulta, caracterizada por la búsqueda de identidad, la consolidación de la personalidad."
 ---
 # Juventud
 
 > Área: Pastoral / Moral
-> Última actualización: 2026-08-24
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -72,6 +72,18 @@ Elementos centrales en REG:
 - **El joven se educa en la [[compañía]]** y en el [[encuentro]] con una
   presencia; el «[[mirada_de_cristo|sguardo amorevole]]» y la consciencia
   de ser amado y elegido desde la eternidad son lo que lo sostiene (01).
+
+### Según *The Wit and Wisdom of Bishop Fulton J. Sheen* (WWBS)
+
+La juventud sin raíces, sin memoria y sin tradición vive un presente sin sentido y corre tras los «kicks» (cap. 3). Sheen la compara con el trigo que no debe arrancarse antes de madurar y recuerda que hay tres edades juveniles: nacimiento, pubertad y madurez; por eso defendía retrasar la confirmación hasta la graduación de secundaria (cap. 3).
+
+En la misma línea, el capítulo 6 advierte que el adolescente cree enamorarse de una persona cuando en realidad se enamora de la experiencia de amar (cap. 6), y El mundo joven denuncia la decadencia moral que pesa sobre los jóvenes en la vida pública y en la familia (cap. 3).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 17, Sheen describe la gran prueba de la juventud: «The greatest shock of youth is disillusionment in the parents.» El joven descubre que sus padres no son perfectos; si estos le transmitieron la imagen de Dios, la desilusión no destruye su fe (cap. 17).
+
+En el capítulo 23 advierte a los jóvenes: «Your youth is the only arrow in your quiver; it can be shot only once.» La juventud es tiempo de elección y de formación del carácter (cap. 23). En el capítulo 2 señala el cinismo como una de las tres vías seguras para volverse impopular (cap. 2).
 
 ## Distinciones importantes
 

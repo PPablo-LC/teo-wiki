@@ -35,6 +35,12 @@ La contrición o arrepentimiento es la disposición fundamental para el sacramen
 
 [TPCr, Parte III, Libro II, Cap. I, Art. 4, n.308-311; n.521-523]
 
+### Según *War and Guilt* (WAG)
+
+En la alocución de Viernes Santo, Sheen distingue el remordimiento del arrepentimiento: «Remorse is sin without repentance; repentance is remorse with love» (WAG, cap. 18, «Remorse and Repentance»). Judas es el remordimiento que desespera; Pedro, el arrepentimiento que ama. La visión de la Cruz convierte el remordimiento en arrepentimiento.
+
+La penitencia es la condición de los juicios de Dios, como mostró Nínive (WAG, cap. 8, «Understanding of the Judgment»); «Unless you shall do penance, you shall all likewise perish» (WAG, cap. 7, «War as a Judgment of God»).
+
 ## Distinciones importantes
 
 - **Arrepentimiento perfecto vs. imperfecto**: el perfecto nace de la caridad; el imperfecto (atrición) del temor
@@ -44,7 +50,6 @@ La contrición o arrepentimiento es la disposición fundamental para el sacramen
 ## Relaciones doctrinales
 
 El arrepentimiento se relaciona con la [[contrición]], la [[conversión]], la [[penitencia]], el [[perdón]] y la [[misericordia]].
-
 
 ## Analizado para
 
@@ -59,3 +64,4 @@ El arrepentimiento se relaciona con la [[contrición]], la [[conversión]], la [
 - [CEC §1429, §1431, §1490-1493, §1861]
 - [TPCr, Parte III, Libro II, Cap. I, Art. 4]
 - [Concilio de Trento, Ses. XIV, cap. 4]
+- WAG, *War and Guilt* (Fulton J. Sheen; Catholic Hour, 1940-1941), 19 alocuciones.

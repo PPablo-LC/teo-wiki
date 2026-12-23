@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Gracia
 tags: ["dogmática"]
 
-timestamp: 2026-12-19
+timestamp: 2026-12-21
 description: "Don gratuito que Dios nos da para responder a su llamada: llegar a ser hijos de Dios, partícipes de la naturaleza divina y de la vida eterna; el creer mismo es ya obra de la gracia."
 ---
 
 # Gracia
 
 > Área: Dogmática
-> Última actualización: 2026-12-19
+> Última actualización: 2026-12-21
 
 ## Definición
 
@@ -250,6 +250,12 @@ Como regeneración, la gracia hace nueva la naturaleza: la vida del cuerpo es el
 Sheen distingue una gracia que se siente como presencia y otra como ausencia: hay una «gracia blanca» que nos hace agradables a Dios y una «gracia negra» en la que sentimos la ausencia de Dios (DBH, cap. 12).
 
 La gracia eleva al hombre por encima de la naturaleza: «si el hombre, que por naturaleza es solo una criatura, se convierte en hijo de Dios y comienza a compartir la naturaleza divina», eso no pertenece a su naturaleza, sino que es don gratuito de Dios (cap. 9).
+
+### Según *Thinking Life Through* (TLT)
+
+En el capítulo 8, Sheen afirma que el alcohólico debe salir de su impotencia mediante una fuerza de fuera: la gracia. Nombra la *potentia obedientalis*, la capacidad de recibir la energía divina que hay en toda persona (cap. 8).
+
+La cura del alcohólico requiere la cooperación de médicos y de la gracia, porque la enfermedad es moral (cap. 8). En el capítulo 9, la conversión del hijo pródigo es obra del amor del Padre que sale al encuentro (cap. 9). En el capítulo 13, la «Gracia Negra» es el sentimiento de la ausencia de Dios que puede abrir a la gracia (cap. 13).
 
 ## Distinciones importantes
 
