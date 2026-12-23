@@ -13,7 +13,7 @@ description: "Tradición teológica y exegética desarrollada en Alejandría (si
 
 ## Definición
 
-Corriente teológica y exegética que floreció en la ciudad de Alejandría entre los siglos II y V, caracterizada por su método de interpretación alegórica y espiritual de la Sagrada Escritura, su énfasis en la divinidad de Cristo y su influencia del pensamiento platónico mediado por Filón de Alejandría. Sus principales exponentes son Clemente de Alejandría, Orígenes, San Atanasio y San Cirilo de Alejandría. Se opone en muchos aspectos a la [[escuela_antioquena]].
+Corriente teológica y exegética que floreció en la ciudad de Alejandría entre los siglos II y V, caracterizada por su método de interpretación alegórica y espiritual de la Sagrada Escritura, su énfasis en la divinidad de Cristo y su influencia del pensamiento platónico mediado por Filón de Alejandría. Sus principales exponentes son Clemente de Alejandría, Orígenes, San Atanasio y San Cirilo de Alejandría. Se opone en muchos aspectos a la [[escuela_exegética_de_antioquía|escuela antioquena]].
 
 ## Desarrollo doctrinal
 
@@ -31,7 +31,7 @@ La escuela alejandrina se distingue de la escola antioquena por su método exeg�
 
 ## Ver también
 
-[[escuela_antioquena]], [[orígenes]], [[cirilo_de_alejandría]], [[san_atanasio]], [[exégesis_alegórica]], [[concilio_de_éfeso]], [[didaskaleion]]
+[[escuela_exegética_de_antioquía|escuela antioquena]], [[orígenes]], [[cirilo_de_alejandría]], [[san_atanasio]], [[exégesis_alegórica]], [[concilio_de_éfeso]], [[didaskaleion]]
 
 ## Referencias
 

@@ -43,11 +43,11 @@ Desde el sí de la Anunciación, mantenido sin vacilar al pie de la Cruz, la mat
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[maternidad_de_maría]], la [[cruz]], la [[pasión_de_cristo]], la [[redención]], la [[maternidad_de_la_iglesia]], la [[santidad_de_maria]] y la [[realeza_de_maria]].
+Se relaciona con la [[maternidad_divina|maternidad de María]], la [[cruz]], la [[pasión_de_cristo]], la [[redención]], la [[maternidad_de_la_iglesia]], la [[santidad_de_maria]] y la [[realeza_de_maria]].
 
 ## Ver también
 
-[[maría]], [[cruz]], [[pasión_de_cristo]], [[redención]], [[maternidad_de_maría]], [[santidad_de_maria]], [[realeza_de_maria]], [[iglesia]]
+[[maría]], [[cruz]], [[pasión_de_cristo]], [[redención]], [[maternidad_divina|maternidad de María]], [[santidad_de_maria]], [[realeza_de_maria]], [[iglesia]]
 
 ## Referencias
 

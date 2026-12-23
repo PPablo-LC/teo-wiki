@@ -15,7 +15,7 @@ tags: ["resumen", "pinocchio", "perdon", "misericordia", "sacrificio"]
 - [[misericordia]] — Mangiafoco se compadece de Pinocho; el estornudo como señal de corazón blando.
 - [[sacrificio]] — Pinocho se ofrece a morir en lugar de su amigo Arlecchino.
 - [[amistad]] — La lealtad de Pinocho hacia Arlecchino.
-- [[agradecimiento]] — Pinocho quiere recompensar el perdón de Mangiafoco.
+- [[acción_de_gracias|agradecimiento]] — Pinocho quiere recompensar el perdón de Mangiafoco.
 
 ## Contenido
 

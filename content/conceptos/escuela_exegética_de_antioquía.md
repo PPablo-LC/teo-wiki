@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Escuela exegética de Antioquía
+aliases: ["Escuela exegética de Antioquía", "Escuela antioquena"]
 tags: ["teología_bíblica", "hermenéutica"]
 timestamp: 2026-07-02
 description: "Corriente de interpretación bíblica desarrollada en Antioquía entre los siglos IV y V, caracterizada por su énfasis en el sentido literal e histórico de la Escritura frente al alegorismo alejandrino."

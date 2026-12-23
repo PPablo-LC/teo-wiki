@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: "San Josemaría Escrivá"
+aliases: ["San Josemaría Escrivá", "José María Escrivá"]
 description: "Fundador del Opus Dei (1902-1975); predicador de la «llamada universal a la santidad en medio del mundo»; murió ante la Virgen de Guadalupe."
 tags: [santos, laicado, sacerdocio, siglo_xx]
 timestamp: 2026-09-19

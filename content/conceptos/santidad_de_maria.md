@@ -45,11 +45,11 @@ La respuesta de María al anuncio fue la obediencia de la fe: «He aquí la escl
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[gracia]], la [[inmaculada_concepción]], la [[maternidad_de_maría]], la [[realeza_de_maria]], la [[fe]] y la [[santidad]].
+Se relaciona con la [[gracia]], la [[inmaculada_concepción]], la [[maternidad_divina|maternidad de María]], la [[realeza_de_maria]], la [[fe]] y la [[santidad]].
 
 ## Ver también
 
-[[maría]], [[gracia]], [[maternidad_de_maría]], [[realeza_de_maria]], [[inmaculada_concepción]], [[fe]], [[santidad]], [[oración]]
+[[maría]], [[gracia]], [[maternidad_divina|maternidad de María]], [[realeza_de_maria]], [[inmaculada_concepción]], [[fe]], [[santidad]], [[oración]]
 
 ## Referencias
 

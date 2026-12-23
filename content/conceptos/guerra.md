@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Guerra
 tags: ["moral"]
 
-timestamp: 2026-12-21
+timestamp: 2026-12-23
 description: "La guerra es un conflicto armado entre comunidades políticas. No toda guerra es pecado: la guerra justa requiere tres condiciones: autoridad legítima del príncipe, causa justa y recta intención."
 ---
 # Guerra
 
 > Área: Moral
-> Última actualización: 2026-12-21
+> Última actualización: 2026-12-23
 
 ## Definición
 
@@ -41,13 +41,13 @@ La doctrina tomista de la guerra justa establece que los príncipes tienen la ob
 
 ### Según Il senso religioso (SR)
 
-**La guerra como resultado de la idolatría (cap. XIV).** En el capítulo sobre la energía de la razón, Giussani describe la guerra como consecuencia de la idolatría y de la pretensión de ejercer el poder absoluto: «la violencia y la guerra» son el fruto del ídolo (Lenin, Stalin, Hitler) — cuando el hombre se hace dios, aplasta al prójimo (Gen 3,1-7; Rm 1,22-31) (SR, `21_capitolo_quattordicesimo.md`, §101-115, 116-130).
+**La guerra como resultado de la idolatría (cap. XIV).** En el capítulo sobre la energía de la razón, Giussani describe la guerra como consecuencia de la idolatría y de la pretensión de ejercer el poder absoluto: para la Biblia «l’origine della violenza come sistema dei rapporti, cioè della guerra, è l’idolo»; cuando el hombre se hace dios, aplasta al prójimo (Gen 3,1-7; Rm 1,22-31) (SR, `21_capitolo_quattordicesimo.md`, §101-115, 116-130).
 
 **La violencia del poder totalitario (cap. VIII).** La eliminación de la pregunta de fondo lleva al poder totalitario, que suprime la libertad y la conciencia; en esa lógica la guerra es el instrumento del Estado-ídolo (SR, `15_capitolo_ottavo.md`, §101-119).
 
 ### Según el Viaje Apostólico a España 2026 (L_XIV-ViajeEspaña-2026)
 
-León XIV denunció en su discurso ante las Cortes la normalización de la guerra: «Vivimos tiempos en que la guerra ha vuelto a ser considerada un instrumento viable para resolver las controversias internacionales. No podemos aceptarlo. La guerra es siempre una derrota de la humanidad» [L_XIV-ViajeEspaña-2026, 06-Parlamento]. Exhortó al desarme, al fortalecimiento de las instituciones internacionales y a la reflexión ética sobre el comercio de armas [L_XIV-ViajeEspaña-2026, 06-Parlamento].
+León XIV afirmó en su discurso ante las Cortes que «Toda guerra constituye, en última instancia, una dolorosa derrota de la capacidad de negociar y también de aquella conciencia común de la humanidad que reconoce vínculos de justicia entre las naciones», y advirtió de que «Las armas pueden imponer un silencio temporal; pero nunca podrán edificar una paz auténtica y duradera» [L_XIV-ViajeEspaña-2026, 07-Parlamento]. Le preocupó que «vuelva a presentarse el rearme como respuesta casi inevitable ante la fragilidad del escenario internacional» y pidió una vigilancia ética rigurosa sobre las nuevas tecnologías y la inteligencia artificial en el ámbito militar [L_XIV-ViajeEspaña-2026, 07-Parlamento].
 
 ### Robert Barron, *2 Samuel* (Brazos, 2015)
 

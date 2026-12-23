@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Acción de Gracias
+aliases: ["Acción de Gracias", "Agradecimiento"]
 tags: ["teología_bíblica", "liturgia"]
 timestamp: 2026-12-21
 description: "Actitud de alabanza y gratitud a Dios por sus dones, que impregna toda la oración bíblica y litúrgica, especialmente la Eucaristía."

@@ -127,7 +127,7 @@ importante en una sociedad que está habituada a monetizar todo» (12, 87).
 
 ## Relaciones doctrinales
 
-Se relaciona con [[caridad]], [[gracia]], [[justicia_social]], [[solidaridad]], [[año_jubilar]], [[don]], [[agradecimiento|gratitud]]
+Se relaciona con [[caridad]], [[gracia]], [[justicia_social]], [[solidaridad]], [[año_jubilar]], [[don]], [[acción_de_gracias|gratitud]]
 
 ## Ver también
 

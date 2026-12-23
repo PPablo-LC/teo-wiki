@@ -2,13 +2,13 @@
 type: Concepto Teológico
 title: "Confesión"
 tags: ["sacramental", "penitencia"]
-timestamp: 2026-12-21
+timestamp: 2026-12-23
 description: "Acusación de los propios pecados al confesor como parte esencial del sacramento de la penitencia, por la que el fiel obtiene la absolución."
 ---
 # Confesión
 
 > Área: Sacramental / Penitencia
-> Última actualización: 2026-12-21
+> Última actualización: 2026-12-23
 
 ## Definición
 
@@ -78,7 +78,7 @@ a.5 — Una confesión general basta para los pecados mortales olvidados: presup
 
 ### Según el Enchiridion Symbolorum (Denzinger)
 
-El **IV Concilio de Letrán** (1215), en el canon 21 *Omnis utriusque sexus* (D-437), establece el precepto pascual: «Todo fiel de uno y otro sexo, después de llegar a la edad de discreción, confiese fielmente todos sus pecados al menos una vez al año a su propio sacerdote, y procure cumplir la penitencia impuesta, recibiendo reverentemente, al menos en Pascua, el sacramento de la Eucaristía». El mismo concilio, en D-438, impone el sigilo sacramental: «Guárdese absolutamente el sacerdote de descubrir al pecador por palabra, por señal o por cualquier otro medio»; su violación acarrea la deposición y la reclusión en un monasterio para hacer perpetua penitencia.
+El **IV Concilio de Letrán** (1215), en el canon 21 *Omnis utriusque sexus* (D-437), establece el precepto pascual: «Todo fiel de uno u otro sexo, después que hubiere llegado a los años de discreción, confiese fielmente él solo por lo menos una vez al año todos sus pecados al propio sacerdote, y procure cumplir según sus fuerzas la penitencia que le impusiere, recibiendo reverentemente, por lo menos en Pascua, el sacramento de la Eucaristía». El mismo concilio, en D-438, impone el sigilo sacramental: «Mas evite de todo punto traicionar de alguna manera al pecador, de palabra, o por señas, o de otro modo cualquiera»; quien osare revelar el pecado descubierto en el juicio de la penitencia «ha de ser no sólo depuesto de su oficio sacerdotal, sino también relegado a un estrecho monasterio para hacer perpetua penitencia» (D-438).
 
 **Clemente VIII** (1602, D‑1088‑D‑1089) condenó como «falsa, temeraria y escandalosa» la proposición de que es lícito confesar sacramentalmente los pecados por carta o mensajero a un confesor ausente y recibir la absolución del mismo ausente. Prohibió enseñar, predicar, defender o practicar esta opinión. Posteriormente (D‑1089), el Santo Oficio precisó que la condena vale también «en sentido dividido», esto es, para la confesión o la absolución separadamente. Se exceptuó el caso del moribundo que da señales de penitencia a un sacerdote que llega, por ser «totalmente diverso».
 
@@ -90,7 +90,7 @@ Esta lectura se ilumina con el lugar que el perdón ocupa en la moral: el «sì�
 
 ### Según Evangelization & Culture n.º 8 «Humor» (EAC-8)
 
-- **Amor al confesonario de Felipe Neri:** «Es el mayor placer… sentarme en el confesonario»: pasaba horas oyendo confesiones, con conversiones célebres (entre otros, el joven Federico Borromeo). El sacramento como lugar de encuentro y gozo pastoral.
+- **Amor al confesonario de Felipe Neri:** decía que «It is the greatest pleasure to me, even to sit in the confessional» (EAC-8, `05_04_lives.md`). Pasaba mucho tiempo oyendo confesiones y reunía en su habitación a los jóvenes de la zona para instruirlos y conversar sobre obras espirituales como las *Conferencias* de Casiano o las vidas de los santos. El sacramento como lugar de encuentro y gozo pastoral.
 - **Humor sacramental:** Elizabeth Scalia recoge anécdotas de ironía en el confesionario y el chiste clásico sobre oír las confesiones de monjas: «es como lapidación con palomitas». La cultura católica sabe reírse de sí misma precisamente porque confía en la misericordia del sacramento.
 - **Absolución instantánea (comedia):** *Everybody Loves Raymond* retrata con humor la dinámica familiar que pide perdón sin conversión — contraste involuntario con la verdadera contrición que exige el sacramento.
 
@@ -100,11 +100,11 @@ Ladaria muestra el confesionario como lugar donde el sacerdote es pastor y guía
 
 ### Según The Strangest Way (STR)
 
-Barron constata la desaparición casi instantánea de la práctica confesional en torno a 1967-1968 y la interpreta con la «ley de Greeley»: «todo lo que los católicos sueltan, alguien lo recoge». La cultura la recogió en los platós televisivos, en el «inventario moral minucioso» de los programas de doce pasos y, sobre todo, en la psicoterapia: con MacIntyre, los arquetipos de nuestro tiempo son el gestor y el terapeuta, y lo que antes se susurraba al confesor se dice ahora al terapeuta. Nada de eso sustituye la confesión eclesial «al estilo de Pedro, Isaías y Pablo»; no confesar y buscar el perdón de Dios «es ponerse en peligro mortal», y la ruptura de esta práctica «ha enfermado a la Iglesia por negligencia».
+Barron constata la desaparición casi instantánea de la práctica confesional en torno a 1967-1968 y la interpreta con la ley de Greeley: «Whatever Catholics drop, someone else inevitably picks up». La cultura la recogió en los platós televisivos, en el «searching moral inventory» de los programas de doce pasos y, sobre todo, en la psicoterapia: con MacIntyre, los arquetipos de nuestro tiempo son el gestor y el terapeuta, y lo que antes se susurraba al confesor se dice ahora al terapeuta. Nada de eso sustituye la confesión eclesial «in the style of Peter, Isaiah, and Paul»; no confesar y buscar el perdón de Dios «is to put oneself in mortal danger», y la ruptura de esta práctica «has made the church sick by neglect» (STR, cap. 2).
 
 La condición de posibilidad es el examen de conciencia. Barron recomienda el examen ignaciano —aislar una falta concreta y observar cuántas veces se ha cedido en un periodo determinado—, con la advertencia de que su abuso produce obsesión, y recuerda que la liturgia eucarística comienza invitando a recordar los pecados, versión litúrgica del «apártate de mí, que soy un pecador» de Pedro.
 
-Su ejemplo literario es el epílogo «Fire Watch» de *The Sign of Jonas*, de Thomas Merton, que Maritain consideró el texto espiritual más poderoso del siglo XX. La ronda nocturna por el monasterio —linterna y zapatillas— es una metáfora dantesca del examen interior: el sótano con suelo de tierra y cables desnudos, el horno donde se quemaron papeles, el Santo Rostro que aparece en el lugar más infernal, el noviciado, la biblioteca con su «infierno» de libros prohibidos, el dormitorio —ámbito del inconsciente— y la torre, escalera vieja y peligrosa que abre al misterio. La conclusión de Merton, que Barron hace suya: la ronda es «un examen de conciencia en el que tu tarea de vigía aparece de pronto en su verdadera luz: un pretexto ideado por Dios para aislarte y escudriñar tu alma con lámparas y preguntas en el corazón de las tinieblas».
+Su ejemplo literario es el epílogo «Fire Watch» de *The Sign of Jonas*, de Thomas Merton, que Maritain consideró el texto espiritual más poderoso del siglo XX. La ronda nocturna por el monasterio —linterna y zapatillas— es una metáfora dantesca del examen interior: el sótano con suelo de tierra y cables desnudos, el horno donde se quemaron papeles, el Santo Rostro que aparece en el lugar más infernal, el noviciado, la biblioteca con su «infierno» de libros prohibidos, el dormitorio —ámbito del inconsciente— y la torre, escalera vieja y peligrosa que abre al misterio. La conclusión de Merton, que Barron hace suya: la ronda es «the fire watch is an examination of conscience in which your task as watchman suddenly appears in its true light: a pretext devised by God to isolate you and to search your soul with lamps and questions in the heart of darkness» (STR, cap. 2).
 
 ### Según *You* (YOU)
 

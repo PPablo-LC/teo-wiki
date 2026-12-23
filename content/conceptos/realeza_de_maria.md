@@ -43,11 +43,11 @@ María colaboró de manera singular a la obra del Salvador por su obediencia, su
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[maternidad_de_maría]], la [[asunción_de_maría]], la [[resurrección]], la [[misericordia]], la [[reina_de_la_paz]] y la [[advocaciones_marianas]].
+Se relaciona con la [[maternidad_divina|maternidad de María]], la [[asunción_de_maría]], la [[resurrección]], la [[misericordia]], la [[reina_de_la_paz]] y la [[advocaciones_marianas]].
 
 ## Ver también
 
-[[maría]], [[maternidad_de_maría]], [[reina_de_la_paz]], [[maría_auxiliadora]], [[advocaciones_marianas]], [[resurrección]], [[jesús]], [[oración]]
+[[maría]], [[maternidad_divina|maternidad de María]], [[reina_de_la_paz]], [[maría_auxiliadora]], [[advocaciones_marianas]], [[resurrección]], [[jesús]], [[oración]]
 
 ## Referencias
 

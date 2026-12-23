@@ -49,7 +49,7 @@ Se relaciona con la [[anunciación]], la [[encarnación]], la [[maría]], la [[o
 
 ## Ver también
 
-[[maría]], [[anunciación]], [[encarnación]], [[oración]], [[jesús]], [[maternidad_de_maría]], [[liturgia]], [[espíritu_santo]]
+[[maría]], [[anunciación]], [[encarnación]], [[oración]], [[jesús]], [[maternidad_divina|maternidad de María]], [[liturgia]], [[espíritu_santo]]
 
 ## Referencias
 

@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Maternidad divina
+aliases: ["Maternidad de María"]
 tags: ["mariología", "dogmática"]
 
 timestamp: 2026-06-20

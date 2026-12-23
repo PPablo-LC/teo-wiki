@@ -43,11 +43,11 @@ La piedad de la Iglesia hacia la Santísima Virgen es un elemento intrínseco de
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[maternidad_de_maría]], la [[intercesión]], la [[oración]], la [[gracia]], la [[realeza_de_maria]], la [[advocaciones_marianas]] y el [[culto]].
+Se relaciona con la [[maternidad_divina|maternidad de María]], la [[intercesión]], la [[oración]], la [[gracia]], la [[realeza_de_maria]], la [[advocaciones_marianas]] y el [[culto]].
 
 ## Ver también
 
-[[maría]], [[maternidad_de_maría]], [[realeza_de_maria]], [[advocaciones_marianas]], [[oración]], [[gracia]], [[salvación]], [[culto]]
+[[maría]], [[maternidad_divina|maternidad de María]], [[realeza_de_maria]], [[advocaciones_marianas]], [[oración]], [[gracia]], [[salvación]], [[culto]]
 
 ## Referencias
 

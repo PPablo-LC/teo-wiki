@@ -43,11 +43,11 @@ La piedad hacia la Virgen forma parte del culto cristiano y encuentra expresión
 
 ## Relaciones doctrinales
 
-Se relaciona con la [[oración]], la [[liturgia]], la [[maternidad_de_maría]], la [[realeza_de_maria]], la [[advocaciones_marianas]] y el [[rosario]].
+Se relaciona con la [[oración]], la [[liturgia]], la [[maternidad_divina|maternidad de María]], la [[realeza_de_maria]], la [[advocaciones_marianas]] y el [[rosario]].
 
 ## Ver también
 
-[[maría]], [[oración]], [[maternidad_de_maría]], [[realeza_de_maria]], [[maría_auxiliadora]], [[advocaciones_marianas]], [[rosario]], [[culto]]
+[[maría]], [[oración]], [[maternidad_divina|maternidad de María]], [[realeza_de_maria]], [[maría_auxiliadora]], [[advocaciones_marianas]], [[rosario]], [[culto]]
 
 ## Referencias
 

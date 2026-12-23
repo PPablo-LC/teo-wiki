@@ -8588,3 +8588,31 @@ Procesada la fuente `raw/Bases_doctrinales-raw/Explícame la bioética -- Ramón
 - **Parte 2 (`72a1ff48`):** [[zarza_ardiente]], [[monoteismo]], [[fideismo]], [[aburrimiento]] y [[oveja_perdida]].
 - **Parte 3 (`f9468785`):** [[grano_de_trigo]], [[fatalismo]], [[orden_social]], [[conformismo]] y [[barrabas]] (persona).
 - `verificar-citas.py` sobre los 15 artículos: **236 citas, 0 «sin respaldo»**. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3290 huérfanos** (base 3635; cerrados 345; 15 menos que los 3305 previos). Tracking de prompts completado en la revisión de calidad del 22-dic; índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 25 de huérfanos maduros — parte 1 (2026-12-23)
+
+- **Artículos nuevos (4):** [[parabolas_de_la_misericordia]] (CEC §605, §1439 y §1465, DM 4 y 6, VocTeoBib, TPCr; 22 citas, 0 sin respaldo), [[fatiga]] (CEC §1044 y §2184-2185, LIWL cap. 23; 19 citas, 0 sin respaldo), [[vacio_existencial]] (con aviso de método y `## Juicio antropológico y moral`: CEC §27-30, EG 1, CJeS 22, Rivero cap. 40; 13 citas, 0 sin respaldo) y [[fenomenologia]] (MI cap. 2, ISR cap. 11, *Ritratti di santi* 5, EAC-3/7/10, TBRR, Catholicism, Elegidos en Cristo; 16 citas, 0 sin respaldo).
+- **Retarget con alias:** `maternidad_de_maría` → [[maternidad_divina|maternidad de María]] (11 enlaces en 6 artículos; alias añadido a la ficha).
+- `verificar-enlaces.py --nuevos`: **nuevos 0**; índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 25 de huérfanos maduros — parte 2 (2026-12-23)
+
+- **Artículos nuevos (5):** [[anatemas_eclesiasticos]] (CEC §1463, CIC c. 1364, Denzinger D-326/D-883/D-1473, VocTeoBib; 10 citas, 0 sin respaldo), [[no_tengais_miedo]] (VocTeoBib «temor», JPII LPVC y *La vocación explicada*, León XIV Viaje España 04 y 06; 16 citas, 0 sin respaldo), [[apostolado_juvenil]] (EG 105-106, JPII *Cruzando el umbral* XIX, CapGral 2026 nn. 100-102, Estatutos ECYD; 14 citas, 0 sin respaldo), [[cesar_fernandez]] (persona; Corcuera *El amor es más fuerte* cap. 13; 9 citas, 0 sin respaldo) y [[nobleza_de_alma]] (TPCr n. 435, Tóth *El joven de carácter* cap. I, *Formación religiosa de jóvenes* cap. 19, *La joven de carácter* cap. I; 9 citas, 0 sin respaldo).
+- Fix menor del lote anterior: `[[razón_y_fe]]` → `[[fe_y_razón]]` en `fenomenologia.md`.
+- `verificar-citas.py`: **0 «sin respaldo»** en los cinco artículos. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3276 huérfanos** (base 3635; cerrados 359; 5 menos que los 3281 previos). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 25 de huérfanos maduros — parte 3 (2026-12-23)
+
+- **Artículos nuevos (5):** [[kierkegaard]] (persona; Catholicism 04, And Now I See cap. 11, Advent 29.XI, El hombre espíritu encarnado cap. XII, Vivendo nella carne cap. 16, The Priority of Christ, Cristo y los Fariseos cap. IV; 14 citas, 0 sin respaldo), [[marie_joseph_lagrange]] (persona; Newman on Doctrinal Corruption cap. 5 y bibliografía, Raymond Brown 03; 5 citas, 0 sin respaldo), [[coronacion_de_maria]] (CEC §966, María en la Biblia 10 Asunción, VocTeoBib «mujer», Fulton Sheen índice; 8 citas, 0 sin respaldo), [[estipendio_de_misa]] (CIC cc. 945-953, Comentarios Eunsa; 15 citas, 0 sin respaldo) y [[separacion_conyugal]] (CEC §§1649, 2383, 2385, CIC cc. 1151-1155, Comentarios Eunsa; 16 citas, 0 sin respaldo).
+- `verificar-citas.py`: **0 «sin respaldo»** en los cinco artículos. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3271 huérfanos** (base 3635; cerrados 364; 5 menos que los 3276 previos). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 25 de huérfanos maduros — parte 4 (2026-12-23)
+
+- **Artículos nuevos (5):** [[redemptoris_missio]] (documento; CompDS 50, 415, 523, 538 y The Way of Love 25; 7 citas, 0 sin respaldo), [[religion_y_politica]] (CEC §§2244-2246, CompDS 50, *Paradoxes of Faith* cap. 11, *Seeds of the Word* cap. 6, *La Biblia del ateo* cap. V con aviso de método; 11 citas, 0 sin respaldo), [[abominacion_de_la_desolacion]] (VocTeoBib «anticristo», *Cristo y los Fariseos* cap. 16; 19 citas, 0 sin respaldo), [[desconfianza]] (CEC §2317, DM III, TPCr 06 y 08, *El hombre, espíritu encarnado* cap. IV, *El diario personal del papa Francisco* caps. 2 y 4, Tóth cap. 7, *Conversaciones cruciales* cap. 14; 14 citas, 0 sin respaldo) y [[ora_et_labora]] (CEC §2834, CompDS 266, *Así mueren los santos* VII, *How Saints Die* VI, *The Pivotal Players* 2, Rivero 12; 16 citas, 0 sin respaldo).
+- `verificar-citas.py`: **0 «sin respaldo»** en los cinco artículos. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3266 huérfanos** (base 3635; cerrados 369; 5 menos que los 3271 previos). Índice regenerado, snapshot refrescado y commit local. Sin despliegue.
+
+## Lote 25 de huérfanos maduros — parte 5 (2026-12-23)
+
+- **Artículo nuevo (1):** [[escucha_de_la_palabra]] (CEC §§1167, 2584, 2716 y 2724, VocTeoBib «fe», EG 174, León XIV Viaje España 04, *The Mass* 1958 caps. VII y IX, *Jesús de Nazaret* prólogo, *Aparecida* cap. 6; 17 citas, 0 sin respaldo).
+- **Retargets con alias en el canónico (4 destinos):** `agradecimiento` → [[acción_de_gracias|agradecimiento/gratitud]] (2 enlaces: gratuidad y resumen de Pinocchio), `escuela_antioquena` → [[escuela_exegética_de_antioquía|escuela antioquena]] (2 enlaces en escuela_alejandrina), `jose_maria_escriva` → [[san_josemaría_escrivá|San Josemaría Escrivá]] (2 enlaces en minuto_heroico) y `autonomia_de_las_realidades_temporales` → [[autonomía_de_las_realidades_terrenas|autonomía de las realidades temporales]] (1 enlace en separación_iglesia_estado).
+- `verificar-citas.py`: **0 «sin respaldo»** en el artículo nuevo. `verificar-enlaces.py --nuevos`: **nuevos 0**; detector: **3261 huérfanos** (base 3635; cerrados 374; 5 menos que los 3266 previos). Índice regenerado, snapshot refrescado y commit local. **Se alcanzan 70 conceptos gestionados y se procede al despliegue autorizado.**

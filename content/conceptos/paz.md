@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Paz
 tags: ["moral"]
 
-timestamp: 2026-12-21
+timestamp: 2026-12-23
 description: "Fruto del Espíritu Santo que consiste en la tranquilidad del orden (tranquillitas ordinis): orden del hombre con Dios, consigo mismo y con el prójimo."
 ---
 # Paz
 
 > Área: Moral
-> Última actualización: 2026-12-21
+> Última actualización: 2026-12-23
 
 ## Definición
 
@@ -38,7 +38,7 @@ El VocTeoBib estudia la paz (*shalóm*) desde su sentido radical de plenitud e i
 En el NT, Lucas presenta a Jesús como el rey pacífico cuyo nacimiento es anunciado por los ángeles *Lc 2,14*; Pablo desarrolla el nexo entre paz y redención, enseñando que Cristo «es nuestra paz», que reconcilió a los dos pueblos en un solo cuerpo por la sangre de su cruz *Ef 2,14-22*. Juan profundiza mostrando la paz como fruto del sacrificio de Jesús y don del Espíritu Santo *Jn 14,27* *20,19-23*. La paz es fruto del Espíritu *Gal 5,22*, que anticipa la vida eterna y subsiste en la tribulación.
 ### Según el Concilio Vaticano II (ConcVatII)
 
-GS 78: «La paz no es la mera ausencia de la guerra, ni se reduce al solo equilibrio de las fuerzas adversarias, ni surge de una hegemonía despótica, sino que con toda exactitud y propiedad se llama obra de la justicia.» Es fruto del amor, que sobrepasa lo que la justicia puede realizar. La paz es imagen y efecto de la paz de Cristo, Príncipe de la paz. «La paz jamás es una cosa del todo hecha, sino un perpetuo quehacer.»
+GS 78: «La paz no es la mera ausencia de la guerra, ni se reduce al solo equilibrio de las fuerzas adversarias, ni surge de una hegemonía despótica, sino que con toda exactitud y propiedad se llama obra de la justicia». Es fruto del amor, que sobrepasa lo que la justicia puede realizar. La paz es imagen y efecto de la paz de Cristo, Príncipe de la paz. «La paz jamás es una cosa del todo hecha, sino un perpetuo quehacer.»
 
 GS 77: La Iglesia proclama bienaventurados a los constructores de la paz. Todos los hombres deben cooperar «a cimentar la paz en la justicia y el amor y a aportar los medios de la paz.»
 
@@ -46,7 +46,7 @@ GS 82: Para establecer la paz se requiere una autoridad pública universal recon
 
 ### Según Royo Marín (TPCr)
 
-Royo Marín identifica la paz como uno de los frutos del Espíritu Santo (Gal 5,22) (Parte II). La describe como característica del alma que ha alcanzado el estado de perfección: paz y quietud imperturbables en la unión transformativa. La paz es signo distintivo del espíritu de Dios frente al del demonio. «El espíritu de Dios es violento, pero con violencia dulce, suave y apacible; el demonio alborota y llena de inquietud.»
+Royo Marín identifica la paz como uno de los frutos del Espíritu Santo (Gal 5,22) (Parte II). La describe como característica del alma que ha alcanzado el estado de perfección: paz y quietud imperturbables en la unión transformativa. La paz es signo distintivo del espíritu de Dios frente al del demonio: «el divino Espíritu es, en verdad, violento, pero con violencia dulce, suave y apacible», mientras que «El demonio, por el contrario, alborota y llena de inquietud».
 
 ### Según los Ejercicios Espirituales 2026 a la Curia Romana (EjEsp2026)
 
@@ -54,11 +54,11 @@ Mons. Erik Varden aborda la paz cristiana en el capítulo 1 de los ejercicios. L
 
 Frente a la instrumentalización del Evangelio en las guerras culturales, la Iglesia debe articular la radicalidad de la paz cristiana, enseñando los términos del auténtico [[combate_espiritual]]. La paz cuaresmal no resta nada a la llamada a combatir los vicios y las pasiones nocivas: su lenguaje es «Sí, sí», «No, no». La Iglesia ofrece al comenzar la batalla de cada Cuaresma una melodía pacífica —el Tracto gregoriano del Salmo 90 (*Qui habitat*)— como banda sonora para este tiempo litúrgico.
 
-Citando a San Juan Clímaco: «No hay mayor obstáculo para la presencia del Espíritu en nosotros que la [[ira]]».
+Citando a San Juan Clímaco: «No hay mayor obstáculo para la presencia del Espíritu en nosotros que la ira» (Varden, `02_capitulo_1.md`).
 
 ### Según Juan Pablo II (JPII-JovCh)
 
-Juan Pablo II llama a los jóvenes a reconocer como «engañosas, falsas, incompatibles con su seguimiento, todas las ideologías que proclamen la violencia y el odio como remedio para conseguir la justicia» [JPII-JovCh]. La paz se construye sobre el amor que vence siempre, no sobre el odio o la violencia [JPII-JovCh].
+Juan Pablo II llama a los jóvenes a alejar de su vida el odio y a reconocer «como engañosa, falsa, incompatible con su seguimiento, toda la ideología que proclame la violencia y el odio como remedio para conseguir la injusticia» [JPII-JovCh]. La paz se construye sobre el amor que vence siempre, no sobre el odio o la violencia [JPII-JovCh].
 
 ### Según la Encíclica Magnífica Humanitas (MH)
 
@@ -66,11 +66,11 @@ León XIV desarrolla una extensa reflexión sobre la paz en el capítulo quinto 
 
 ### Según el Viaje Apostólico a España 2026 (L_XIV-ViajeEspaña-2026)
 
-León XIV realizó un fuerte llamamiento por la paz en su discurso ante las Cortes: «La guerra es siempre una derrota de la humanidad» [L_XIV-ViajeEspaña-2026, 06-Parlamento]. Rechazó el rearme y la «lógica belicista que asola el mundo», presentando la paz como responsabilidad colectiva [L_XIV-ViajeEspaña-2026, 06-Parlamento]. Ante las autoridades, propuso abandonar las «narrativas polarizantes» y apostar por el diálogo, la reconciliación y la cultura del encuentro como caminos para la paz [L_XIV-ViajeEspaña-2026, 01-Autoridades].
+León XIV realizó un fuerte llamamiento por la paz en su discurso ante las Cortes: «Toda guerra constituye, en última instancia, una dolorosa derrota de la capacidad de negociar y también de aquella conciencia común de la humanidad que reconoce vínculos de justicia entre las naciones», y advirtió de que «Las armas pueden imponer un silencio temporal; pero nunca podrán edificar una paz auténtica y duradera» [L_XIV-ViajeEspaña-2026, 07-Parlamento]. Le preocupó que «vuelva a presentarse el rearme como respuesta casi inevitable ante la fragilidad del escenario internacional», y recordó que la verdadera seguridad nace de la justicia, del diálogo paciente y del respeto al derecho internacional [L_XIV-ViajeEspaña-2026, 07-Parlamento]. Ante las autoridades, invitó a «abandonar las narrativas divisivas y polarizantes» y animó a cultivar el diálogo y la amistad social [L_XIV-ViajeEspaña-2026, 02-Autoridades].
 
 ### Según la *Redemptor Hominis* (RH)
 
-La *Redemptor Hominis* afirma que la paz se reduce al respeto de los derechos inviolables del hombre: «*opus iustitiae pax*» (la paz es obra de la justicia) [RH §17, citando Is 32,17]. La guerra nace de la violación de estos derechos y lleva consigo aún más graves violaciones de los mismos. La paz es el fruto de la justicia, y el respeto de los derechos humanos constituye «la base misma de la paz social e internacional» [RH §17].
+La *Redemptor Hominis* afirma que la paz se reduce al respeto de los derechos inviolables del hombre —«*opus iustitiae pax*» [RH §17]—; la guerra nace de la violación de estos derechos y lleva consigo aún más graves violaciones de los mismos. El problema de los derechos humanos «está en las bases mismas de la paz social e internacional» [RH §17].
 
 Juan Pablo II vincula la paz con la superación de los regímenes totalitarios que «habían coartado los derechos de los ciudadanos, negándoles el reconocimiento debido de los inviolables derechos del hombre» [RH §17]. La paz verdadera exige la continua revisión de los sistemas y programas desde el punto de vista del bien del hombre y del [[bien_común]] [RH §17].
 
@@ -80,9 +80,9 @@ Juan Pablo II dedicó el Mensaje para la Jornada Mundial de la Paz de 1995 al te
 
 ### Según God Is Near Us — Joseph Ratzinger (GINU)
 
-Ratzinger fórmula en el archivo 10 (*The Way of Peace* / una homilía de Navidad citada) la paz como camino de humildad: «El camino de la paz no es un camino de espinas ni de poder, sino de humildad. The way of peace is not a way of thorns... humility is the way that cuts through to the heart». La noche de Navidad inaugura el camino de la humildad de Dios, que es el camino de la paz para el mundo.
+En el archivo 10 (*Peace from the Lord*), Ratzinger presenta la «paz» como uno de los nombres del sacramento eucarístico: la paz de Cristo no es solo una paz interior ni una paz futura, porque en la asamblea eucarística se repite lo que ocurrió el día de Pascua, cuando el Resucitado vino entre sus discípulos y les dijo «Peace be with you» (Jn 20,19). Allí los creyentes encontraron «the new sphere of peace that faith had opened up», una mesa que trasciende todas las fronteras; con la asamblea eucarística los primeros cristianos «created spheres of peace and built, as it were, highroads of peace through a world of strife» (GINU, archivo 10).
 
-En el archivo 06, la violencia queda ligada al embotamiento de la conciencia y la adoración eucarística aparece como su antídoto: «Cristo entra en el corazón de nuestros hermanos y visita su conciencia. Cuando la conciencia se embota, entra la violencia que asola el mundo. Quien mira el rostro del Señor verá en él el espejo de nuestra violencia, y su conciencia se purificará» (GINU, archivo 06). La adoración, la justicia y la paz convergen: quien contempla a Cristo aprende la medida de la verdadera paz, «que la ira y la violencia asolan».
+En el archivo 06, la violencia queda ligada al embotamiento de la conciencia y la adoración eucarística aparece como su antídoto: «When the conscience becomes dulled, this lets in the violence that lays waste the world»; quien contempla el rostro del Señor «will see in his face the mirror of our violence, a reflection of what sin is, and their conscience will be purified» (GINU, archivo 06). La adoración, la justicia y la paz convergen: la purificación de la conciencia es precondición de toda reforma social, porque «Only morality can set limits to violence and selfishness» (GINU, archivo 06).
 
 8. Las demás fuentes
 
@@ -108,7 +108,7 @@ Este tratamiento de la paz en 2 Samuel enriquece la doctrina católica al mostra
 
 **Los hombres de paz.** El relato lucano muestra quiénes fueron llamados al pesebre: María, la contemplativa; José, el «hombre justo» que sabe oír y ver; los pastores, en la sencillez de su corazón; los Magos, que buscan al verdadero Señor de la tierra; Simeón y Ana, ligados al Templo. En todos ellos Dios desempeña un papel decisivo, y precisamente por eso son hombres de paz (BWC 6).
 
-**Una paz fragmentaria.** La paz que comienza en Belén no es todavía la paz total: donde los hombres siguen a este Dios «comienza una humanidad nueva y una paz en la tierra, aunque sea de modo fragmentario». La plenitud queda para el Reino (BWC 6).
+**Una paz fragmentaria.** La paz que comienza en Belén no es todavía la paz total: «wherever men follow this God, a new humanity begins, and peace on earth begins, even if only in a fragmentary fashion» (BWC 6). La plenitud queda para el Reino.
 
 ### Según *The Cries of Jesus from the Cross* (CJC)
 

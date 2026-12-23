@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Autonomía de las realidades terrenas
+aliases: ["Autonomía de las realidades terrenas", "autonomia_de_las_realidades_temporales"]
 tags: ["doctrina_social"]
 
 timestamp: 2026-05-25

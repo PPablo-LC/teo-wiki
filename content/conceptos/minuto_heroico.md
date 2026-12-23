@@ -27,11 +27,11 @@ En la *Feature* de Alexandra DeSanctis (14_feature_desanctis.md) sobre «la virt
 
 ## Relaciones doctrinales
 
-[[coraje]], [[fortaleza]], [[conversión]], [[ascesis]], [[jose_maria_escriva]], [[perseverancia]]
+[[coraje]], [[fortaleza]], [[conversión]], [[ascesis]], [[san_josemaría_escrivá|San Josemaría Escrivá]], [[perseverancia]]
 
 ## Ver también
 
-[[jose_maria_escriva]], [[fortaleza]], [[coraje]], [[perseverancia]]
+[[san_josemaría_escrivá|San Josemaría Escrivá]], [[fortaleza]], [[coraje]], [[perseverancia]]
 
 ## Referencias
 
