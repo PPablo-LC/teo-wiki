@@ -34,6 +34,10 @@ La primacía romana aparece también en las palabras de San Jerónimo a Dámaso 
 
 ## Perspectivas por fuente
 
+### Según Royo Marín (TPCr, Parte II)
+
+- **El sínodo romano de 382:** «en el sínodo romano celebrado en el año 382 bajo el papa San Dámaso» la Iglesia habló claramente de los dones del Espíritu Santo (Parte II).
+
 ### Según el *Denzinger* (D-58, D-59, D-78, D-79 y D-1976)
 
 - **Epígrafe del concilio:** «SAN LIBERIO, 352-366 SAN DAMASO I, 366-384 CONCILIO ROMANO, 382».
@@ -43,10 +47,6 @@ La primacía romana aparece también en las palabras de San Jerónimo a Dámaso 
 - **Unidad de la Trinidad:** «Si alguno no dijere que el Padre y el Hijo y el Espíritu Santo tienen una sola divinidad, potestad, majestad y potencia, una sola gloria y dominación, un solo reino y una sola voluntad y verdad, es hereje.» (D-78).
 - **Tres personas:** «Si alguno no dijere ser tres personas verdaderas: la del Padre, la del Hijo y la del Espíritu Santo, iguales, siempre vivientes, que todo lo contienen, lo visible y lo invisible, que todo lo pueden, que todo lo juzgan, que todo lo vivifican, que todo lo hacen, que todo lo salvan, es hereje.» (D-79).
 - **Cátedra de Pedro:** «Yo, no siguiendo a nadie antes que a Cristo, me asocio por la comunión a tu beatitud, es decir, a la cátedra de Pedro, yo sé que sobre esa piedra está edificada la Iglesia» (D-1976).
-
-### Según Royo Marín (TPCr, Parte II)
-
-- **El sínodo romano de 382:** «en el sínodo romano celebrado en el año 382 bajo el papa San Dámaso» la Iglesia habló claramente de los dones del Espíritu Santo (Parte II).
 
 ## Distinciones importantes
 

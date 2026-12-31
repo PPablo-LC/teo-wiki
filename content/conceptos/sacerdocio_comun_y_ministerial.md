@@ -2,7 +2,7 @@
 type: Concepto Teológico
 title: "Sacerdocio común y ministerial"
 aliases: ["Sacerdocio común y ministerial", "sacerdocio común de los fieles", "sacerdocio ministerial"]
-description: "Distinción conciliar entre el sacerdocio común de todos los bautizados y el sacerdocio ministerial o jerárquico: diferentes esencialmente y no solo en grado, ordenados uno al otro y participantes ambos del único sacerdocio de Cristo."
+description: "Distinción entre el sacerdocio bautismal de todos los fieles y el sacerdocio ministerial de obispos y presbíteros: participan del único sacerdocio de Cristo de modo esencialmente diferente."
 tags: ["eclesiología", "sacramentos", "ministerio_ordenado"]
 timestamp: 2026-12-31
 ---
@@ -32,12 +32,6 @@ Todavía más: «La participación del fiel en la triple misión —sacerdotal, 
 
 ## Perspectivas por fuente
 
-### Según la *Lumen gentium* (LG §10)
-
-- **Diferencia esencial y ordenación mutua:** «El sacerdocio común de los fieles y el sacerdocio ministerial o jerárquico, aunque diferentes esencialmente y no sólo en grado, se ordenan, sin embargo, el uno al otro» (§10). Ambos «participan a su manera del único sacerdocio de Cristo» (ibíd.).
-- **Misión del ministerial:** «El sacerdocio ministerial, por la potestad sagrada de que goza, forma y dirige el pueblo sacerdotal, confecciona el sacrificio eucarístico en la persona de Cristo y lo ofrece en nombre de todo el pueblo a Dios.» (§10).
-- **Ejercicio de los fieles:** los fieles «en virtud de su sacerdocio regio, concurren a la ofrenda de la Eucaristía» (§10).
-
 ### Según el Catecismo de la Iglesia Católica (CEC §1141, §1268 y §1535)
 
 - **El sacerdocio común es de Cristo:** «es el de Cristo, único Sacerdote, participado por todos sus miembros» (§1141).
@@ -48,6 +42,12 @@ Todavía más: «La participación del fiel en la triple misión —sacerdotal, 
 
 - **Diferencia esencial:** existe «una diferencia esencial —no sólo de grado— entre el sacerdocio ministerial y el sacerdocio común de los fieles».
 - **Participación no jerárquica:** «La participación del fiel en la triple misión —sacerdotal, profética y real— de Cristo no es jerárquica.»
+
+### Según la *Lumen gentium* (LG §10)
+
+- **Diferencia esencial y ordenación mutua:** «El sacerdocio común de los fieles y el sacerdocio ministerial o jerárquico, aunque diferentes esencialmente y no sólo en grado, se ordenan, sin embargo, el uno al otro» (§10). Ambos «participan a su manera del único sacerdocio de Cristo» (ibíd.).
+- **Misión del ministerial:** «El sacerdocio ministerial, por la potestad sagrada de que goza, forma y dirige el pueblo sacerdotal, confecciona el sacrificio eucarístico en la persona de Cristo y lo ofrece en nombre de todo el pueblo a Dios.» (§10).
+- **Ejercicio de los fieles:** los fieles «en virtud de su sacerdocio regio, concurren a la ofrenda de la Eucaristía» (§10).
 
 ## Distinciones importantes
 

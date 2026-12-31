@@ -4,13 +4,13 @@ title: "Rapiña"
 aliases: ["Rapina", "Rapiña"]
 description: "Pecado contra la justicia consistente en arrebatar violentamente lo ajeno; Santo Tomás la distingue del hurto y la considera pecado más grave."
 tags: ["teología_moral", "justicia", "séptimo_mandamiento"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Rapiña
 
 > Área: Teología moral / Justicia
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

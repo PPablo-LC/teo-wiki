@@ -1,6 +1,6 @@
 ---
 type: Documento
-title: "Redemptoris Missio"
+title: "Redemptoris missio"
 aliases: ["Redemptoris missio", "La misión del Redentor"]
 description: "Carta encíclica de Juan Pablo II sobre la misión de la Iglesia, publicada el 7 de diciembre de 1990; insiste en que la misión atañe a todos los cristianos, en la inculturación de la fe y en la peculiaridad de la caridad eclesial."
 tags: ["documentos", "misión", "evangelización"]
@@ -12,11 +12,13 @@ timestamp: 2026-12-23
 > Carta Encíclica sobre la misión de la Iglesia
 > Promulgada: 7 de diciembre de 1990
 > Autor: Juan Pablo II
-> Código: RM
+> Código: RMiss (provisional; no confundir con RM = *Redemptoris Mater*)
 
 ## Identificación
 
 *Redemptoris Missio* (también escrita *Redemptoris missio*, «La misión del Redentor») es la carta encíclica de Juan Pablo II sobre la misión de la Iglesia, publicada el 7 de diciembre de 1990 (Evangelization and Culture 10, nota 2). El Compendio de la Doctrina Social de la Iglesia la cita en varios números (50, 521, 523 y 538) y *The Way of Love* la recuerda al tratar la peculiaridad de la caridad eclesial. La encíclica forma parte del magisterio misionero postconciliar y se lee en continuidad con *Evangelii Nuntiandi* de Pablo VI.
+
+> **Nota de fuente:** esta ficha se ha redactado a partir de citas recogidas en otras fuentes presentes en el vault (CompDS, *The Way of Love*, Evangelization & Culture). El texto íntegro de la encíclica no está todavía incorporado en `raw/`; por eso se usa el código provisional `RMiss` y no `RM`, que en `fuentes.md` corresponde a *Redemptoris Mater*.
 
 ## Contenido principal
 
@@ -32,16 +34,11 @@ Al servicio del Reino, la Iglesia difunde en el mundo los valores evangélicos: 
 
 La encíclica propone la inculturación como camino de la misión: «Con la inculturación, la Iglesia se hace signo más comprensible de lo que es, e instrumento más apto para su misión» (RM 52, citado en CompDS 523). No se trata de imponer una cultura, sino de encarnar el Evangelio en cada pueblo.
 
-### Caridad y comunicación
+### Caridad y testimonio
 
 *Redemptoris Missio* subraya también que la caridad cristiana tiene una peculiaridad propia frente a las demás obras de asistencia social: «In a similar way to John Paul II in the encyclical Redemptoris Missio (1990) on the mission of the Church, Benedict XVI senses the need to reaffirm the peculiarity of the Church’s charitable activity in the present historical situation» (The Way of Love, 25). Y sobre los medios de comunicación: la encíclica es citada entre las fuentes del Compendio que ordenan usar los medios sociales para edificar la comunidad humana (CompDS 415; con RM 37).
 
 ## Perspectivas por fuente
-
-### Según el Magisterio de Juan Pablo II (datos de la encíclica)
-
-- **Publicación:** carta encíclica *Redemptoris Missio*, 7 de diciembre de 1990 (Evangelization and Culture 10, nota 2).
-- **La misión es de todos:** «la misión atañe a todos los cristianos» (RM 2, citado en CompDS 538).
 
 ### Según el Compendio de la Doctrina Social de la Iglesia (CompDS)
 
@@ -49,6 +46,11 @@ La encíclica propone la inculturación como camino de la misión: «Con la incu
 - **Iglesia y política:** «la Iglesia no se confunda con la comunidad política y no esté ligada a ningún sistema político» (CompDS 50).
 - **Inculturación:** «Con la inculturación, la Iglesia se hace signo más comprensible de lo que es, e instrumento más apto para su misión» (RM 52, citado en CompDS 523).
 - **Comunicación social:** los medios se deben usar para edificar la comunidad humana, en los diversos sectores, incluido el religioso (CompDS 415).
+
+### Según la encíclica *Redemptoris missio* (citas recogidas en CompDS y en otras fuentes del vault)
+
+- **Publicación:** carta encíclica *Redemptoris Missio*, 7 de diciembre de 1990 (Evangelization and Culture 10, nota 2).
+- **La misión es de todos:** «la misión atañe a todos los cristianos» (RM 2, citado en CompDS 538).
 
 ### Según *The Way of Love*
 

@@ -4,13 +4,13 @@ title: "Veneración"
 aliases: ["Veneración"]
 description: "Honor respetuoso que se tributa a María y a los santos y a sus imágenes, distinto de la adoración que solo corresponde a Dios."
 tags: ["teología_moral", "mariología", "liturgia"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Veneración
 
 > Área: Teología moral / Mariología
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

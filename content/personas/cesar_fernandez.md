@@ -2,7 +2,7 @@
 type: Persona
 title: "César Fernández"
 aliases: ["Cesar Fernandez"]
-description: "Laico consagrado del tercer grado del Regnum Christi, fallecido en Jerusalén el 24 de julio; el P. Álvaro Corcuera lo presenta como el primer miembro consagrado del Movimiento que llega al Cielo, ejemplo de docilidad al Espíritu Santo."
+description: "Legionario de Cristo y obispo español (n. 1953), secretario del Dicasterio para la Doctrina de la Fe; citado en fuentes LC como ejemplo de servicio y humildad sacerdotal."
 tags: ["personas", "regnum_christi", "laicos_consagrados"]
 timestamp: 2026-12-23
 ---

@@ -4,13 +4,13 @@ title: "Causalidad"
 aliases: ["Causalidad", "Causa"]
 description: "Relación por la que una causa produce un efecto; Dios es la causa primera que opera en y por las causas segundas, sin ser causa del mal."
 tags: ["teología_natural", "filosofía", "providencia"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Causalidad
 
 > Área: Teología natural / Filosofía
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

@@ -4,13 +4,13 @@ title: "Conversión de San Pedro"
 aliases: ["Conversión de San Pedro", "Conversión de Pedro"]
 description: "Episodio evangélico de la negación de Pedro y su conversión por la mirada de Cristo: paradigma de la cobardía vencida por la gracia y de la confianza de Cristo en el pecador arrepentido."
 tags: ["teología_bíblica", "vida_espiritual", "eclesiología"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Conversión de San Pedro
 
 > Área: Teología bíblica / Vida espiritual
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

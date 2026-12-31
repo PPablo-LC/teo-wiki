@@ -4,13 +4,13 @@ title: "Sublimación"
 aliases: ["Sublimación"]
 description: "Elevación de una realidad humana a un nivel superior: en el arte, lo que conduce a través del cuerpo al misterio personal; en la moral, la ordenación de los afectos a un bien mayor."
 tags: ["teología_del_cuerpo", "espiritualidad", "moral", "arte"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Sublimación
 
 > Área: Teología del cuerpo / Espiritualidad
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

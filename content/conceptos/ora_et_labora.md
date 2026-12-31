@@ -14,7 +14,7 @@ timestamp: 2026-12-23
 
 ## Definición
 
-**Ora et labora** («ora y trabaja») es la fórmula que resume el ideal benedictino: la unidad de la [[oración]] y del [[trabajo]]. El Catecismo la cita al comentar la petición del pan cotidiano: «Ora et labora»; y añade: «Orad como si todo dependiese de Dios y trabajad como si todo dependiese de vosotros» (CEC §2834). *Así mueren los santos* la glosa como «el ideal benedictino: cumplir la “obra de Dios” por medio de la oración vivida como un trabajo, y del trabajo realizado como una oración» (cap. VII). No es una simple consigna de organización monástica, sino una espiritualidad de la unidad de vida.
+**Ora et labora** («ora y trabaja») es la fórmula que resume el ideal benedictino: la unidad de la [[oración]] y del [[trabajo]]. El Catecismo la cita al comentar la petición del pan cotidiano: «Ora et labora»; y añade: «Orad como si todo dependiese de Dios y trabajad como si todo dependiese de vosotros» (CEC §2834). *Así mueren los santos* la glosa como «el ideal benedictino: cumplir la “obra de Dios” por medio de la oración vivida como un trabajo, y del trabajo realizado como una oración» (cap. VI). No es una simple consigna de organización monástica, sino una espiritualidad de la unidad de vida.
 
 ## Desarrollo doctrinal
 
@@ -44,7 +44,7 @@ El Catecismo sitúa la fórmula en el contexto del Padre Nuestro: «Después de 
 
 ### Según *Así mueren los santos* y *How Saints Die*
 
-- **Oración vivida como trabajo:** «fue y sigue siendo el ideal benedictino: cumplir la “obra de Dios” por medio de la oración vivida como un trabajo, y del trabajo realizado como una oración, en unidad destinada a favorecer el deseo de Dios» (Así mueren los santos, cap. VII).
+- **Oración vivida como trabajo:** «fue y sigue siendo el ideal benedictino: cumplir la “obra de Dios” por medio de la oración vivida como un trabajo, y del trabajo realizado como una oración, en unidad destinada a favorecer el deseo de Dios» (Así mueren los santos, cap. VI).
 - **Ideal benedictino:** «Ora et labora was and remains the Benedictine ideal: to carry out “the work of God” by means of prayer lived as work, and of work lived as a prayer» (how saints die, cap. VI).
 
 ### Según *The Pivotal Players* (cap. 2)
@@ -76,6 +76,6 @@ El Catecismo sitúa la fórmula en el contexto del Padre Nuestro: «Después de 
 
 - Catecismo de la Iglesia Católica (CEC), §2834.
 - Compendio de la Doctrina Social de la Iglesia (CompDS), n. 266.
-- *Así mueren los santos*, cap. VII; *How Saints Die*, cap. VI.
+- *Así mueren los santos*, cap. VI; *How Saints Die*, cap. VI.
 - *The Pivotal Players*, cap. 2.
 - Antonio Rivero, L.C., *Historia de la Iglesia*, cap. 12.

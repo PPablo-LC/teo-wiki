@@ -4,13 +4,13 @@ title: "Llamada de los apóstoles"
 aliases: ["Llamada de los apóstoles", "Vocación de los apóstoles", "Elección de los Doce"]
 description: "Iniciativa de Jesús que elige a los Doce para estar con Él, anunciar el Evangelio y participar de su misión y de su autoridad."
 tags: ["cristología", "eclesiología", "sagrada_escritura"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Llamada de los apóstoles
 
 > Área: Cristología / Eclesiología
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 
@@ -85,5 +85,5 @@ La llamada de los apóstoles se relaciona con el [[apóstol]], el [[apostolado]]
 
 - Catecismo de la Iglesia Católica, §551-553.
 - *Vocabulario de Teología Bíblica*, «Apóstoles» y «Discípulo».
-- Juan Pablo II, catequesis sobre Jesucristo (CrSJP), 36 («Jesús instaura el Reino de Dios»); catequesis 16 («La venida del Reino y la fundación de la Iglesia»).
+- Juan Pablo II, catequesis sobre Jesucristo (CrSJP), 36 («Jesús instaura el Reino de Dios»); catequesis 16 («(LA VENIDA DEL REINO: FUNDACIÓN DE LA IGLESIA)»).
 - Marcos 2,14-15; Mateo 19,27-28; Apocalipsis 21,14.

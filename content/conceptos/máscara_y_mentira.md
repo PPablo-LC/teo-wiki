@@ -4,13 +4,13 @@ title: "Máscara y mentira"
 aliases: ["Máscara y mentira", "El fariseo como máscara"]
 description: "El fariseísmo como simulación de santidad: el fariseo no lleva antifaz, se ha vuelto todo él máscara y ha empezado por mentirse a sí mismo."
 tags: ["teología_bíblica", "teología_moral", "vida_espiritual"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Máscara y mentira
 
 > Área: Teología bíblica / Vida espiritual
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

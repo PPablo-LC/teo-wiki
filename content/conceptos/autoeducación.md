@@ -4,13 +4,13 @@ title: "Autoeducación"
 aliases: ["Autoeducación", "Autoformación"]
 description: "Trabajo personal y perseverante por el que cada uno forma su carácter y su voluntad, con la gracia de Dios, mediante la lucha contra los defectos y el dominio de sí."
 tags: ["teología_espiritual", "educación", "ascética"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Autoeducación
 
 > Área: Teología espiritual / Educación
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

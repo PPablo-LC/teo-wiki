@@ -4,13 +4,13 @@ title: "Espiritualidad misionera"
 aliases: ["Espiritualidad misionera"]
 description: "Vida espiritual entendida como misión: supera el individualismo y la acedia egoísta, y alimenta el encuentro, el compromiso en el mundo y la pasión evangelizadora."
 tags: ["teología_espiritual", "pastoral", "evangelización"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Espiritualidad misionera
 
 > Área: Teología espiritual / Pastoral
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

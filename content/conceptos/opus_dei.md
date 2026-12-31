@@ -28,15 +28,15 @@ El Código de Derecho Canónico trata las prelaturas personales, y el comentario
 
 ## Perspectivas por fuente
 
+### Según los *Comentarios al CIC-Eunsa* (c. 296)
+
+La prelatura personal se constituye por el acto del Prelado y sus estatutos; los fieles pertenecen a la diócesis y a la prelatura, bajo la jurisdicción del Prelado (cf. c. 296).
+
 ### Según *Evangelization & Culture* n.º 16 (EAC-16)
 
 - **Fórmula benedictina:** «let nothing be preferred to the Work of God» (04_lives).
 - **Definición:** la expresión designa la Liturgia de las Horas (cf. ibíd.).
 - **Monacato:** la Regla caracteriza la vida monástica como «a school for the service of the Lord» (ibíd.).
-
-### Según los *Comentarios al CIC-Eunsa* (c. 296)
-
-La prelatura personal se constituye por el acto del Prelado y sus estatutos; los fieles pertenecen a la diócesis y a la prelatura, bajo la jurisdicción del Prelado (cf. c. 296).
 
 ## Distinciones importantes
 

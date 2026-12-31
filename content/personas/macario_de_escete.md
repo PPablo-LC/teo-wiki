@@ -4,13 +4,13 @@ title: "Macario de Escete"
 aliases: ["Macario de Escete", "Macario el Grande", "Abad Macario"]
 description: "Padre del desierto, el primero que habitó en Escete; Juan Casiano transmite su ayuno sin testigos y el milagro de resurrección ante un hereje eunomiano."
 tags: ["padres_del_desierto", "monacato", "historia_de_la_iglesia"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Macario de Escete
 
 > Área: Patrística / Monacato
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Contexto histórico
 
@@ -76,6 +76,6 @@ Macario de Escete se relaciona con los [[padres_del_desierto]], [[casiano|Juan C
 
 ## Referencias
 
-- Juan Casiano, *Colaciones* I, V («Conferencia del abad Serapión sobre los ocho vicios capitales») y VII («Conferencia del abad Sereno sobre la movilidad del alma»).
-- Juan Casiano, *Colaciones* II, XV («Segunda conferencia del abad Nesteros sobre los carismas divinos»).
+- Juan Casiano, *Colaciones* I, V («CONFERENCIA DEL ABAD SERAPIÓN. DE LOS OCHO VICIOS CAPITALES») y VII («PRIMERA CONFERENCIA DEL ABAD SERENO. DE LA MOVILIDAD DEL ALMA Y DE LOS ESPÍRITUS DEL MAL»).
+- Juan Casiano, *Colaciones* II, XV («SEGUNDA CONFERENCIA DEL ABAD NESTEROS. DE LOS CARISMAS DIVINOS»).
 - Tihamer Tóth, *El joven de carácter* (JvC), cap. III.

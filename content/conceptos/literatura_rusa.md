@@ -4,13 +4,13 @@ title: "Literatura rusa"
 aliases: ["Literatura rusa"]
 description: "La literatura rusa como espejo del sufrimiento y de la condición humana: expresa la capacidad del hombre para el mal y para el bien, y llama a responder al sufrimiento con amor."
 tags: ["análisis_cultural", "teología_de_la_cultura", "sufrimiento"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Literatura rusa
 
 > Área: Teología de la cultura / Literatura
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

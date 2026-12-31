@@ -4,13 +4,13 @@ title: "Analogía personal"
 aliases: ["Analogía personal"]
 description: "Forma de pertenencia recíproca entre el hombre y la mujer en el lenguaje del amor: semejanza y desemejanza a la vez, distinta de la posesión de un objeto."
 tags: ["teología_del_cuerpo", "antropología_teológica", "matrimonio"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Analogía personal
 
 > Área: Teología del cuerpo / Antropología teológica
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 
@@ -55,13 +55,13 @@ La triple concupiscencia —y en especial la concupiscencia de la carne— desfi
 
 ## Relaciones doctrinales
 
-La analogía personal se relaciona con la [[pertenencia]], el [[significado_nupcial_del_cuerpo]], la [[comunión]], la [[concupiscencia_de_la_carne]], el [[amor]], el [[matrimonio]], la [[teología_del_cuerpo]], el [[cuerpo]], la [[donación]] y la [[dignidad_humana]].
+La analogía personal se relaciona con la [[pertenencia]], el [[significado_nupcial_del_cuerpo]], la [[comunión]], la [[concupiscencia_de_la_carne]], el [[amor]], el [[matrimonio]], la [[teología_del_cuerpo]], el [[cuerpo]], la [[donacion|donación]] y la [[dignidad_humana]].
 
 ## Ver también
 
-[[pertenencia]], [[significado_nupcial_del_cuerpo]], [[comunión]], [[concupiscencia_de_la_carne]], [[amor]], [[matrimonio]], [[teología_del_cuerpo]], [[cuerpo]], [[donación]], [[dignidad_humana]]
+[[pertenencia]], [[significado_nupcial_del_cuerpo]], [[comunión]], [[concupiscencia_de_la_carne]], [[amor]], [[matrimonio]], [[teología_del_cuerpo]], [[cuerpo]], [[donacion|donación]], [[dignidad_humana]]
 
 ## Referencias
 
-- Juan Pablo II, *Catequesis sobre la teología del cuerpo*, cap. 33 («La donación mutua del hombre y de la mujer en el matrimonio»).
+- Juan Pablo II, *Catequesis sobre la teología del cuerpo*, cap. 33 («La donación mutua del hombre y la mujer en el matrimonio»).
 - Juan Pablo II, catequesis sobre el amor humano (Catequesis sobre el matrimonio, 04, «Pureza cristiana: el sermón de la montaña I»).

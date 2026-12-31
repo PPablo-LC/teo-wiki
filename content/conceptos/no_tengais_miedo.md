@@ -24,7 +24,7 @@ En la Escritura el temor se equilibra con la [[confianza_en_dios|confianza en Di
 
 ### Juan Pablo II: fortaleza y superación del miedo
 
-En las catequesis *Las siete lámparas de la vida cristiana*, Juan Pablo II explica que la fortaleza «requiere siempre una cierta superación de la debilidad humana y, sobre todo, del miedo» (LPVC). El miedo puede quitar el coraje cívico en climas de amenaza o de persecución; quien traspasa la barrera del miedo rinde testimonio de la verdad y la justicia. El Papa observa que la fortaleza camina junto a la capacidad de sacrificarse y repite la palabra evangélica: «Con frecuencia repite: “No tengáis miedo”» (LPVC).
+En las catequesis *Las siete lámparas de la vida cristiana*, Juan Pablo II explica que la fortaleza «requiere siempre una cierta superación de la debilidad humana y, sobre todo, del miedo» (7_Lamps). El miedo puede quitar el coraje cívico en climas de amenaza o de persecución; quien traspasa la barrera del miedo rinde testimonio de la verdad y la justicia. El Papa observa que la fortaleza camina junto a la capacidad de sacrificarse y repite la palabra evangélica: «Con frecuencia repite: “No tengáis miedo”» (7_Lamps).
 
 ### La llamada a los jóvenes
 
@@ -42,9 +42,9 @@ La palabra no se queda en la protección personal: abre a la misión. León XIV 
 - **Jesús y los apóstoles:** «A los apóstoles, a quienes aguarda la persecución, repite Jesús que no teman a los que matan el cuerpo» (VocTeoBib, «temor», cf. *Mt* 10,26-31).
 - **La fe destierra el miedo:** en la vida de fe, el temor se equilibra gracias a la confianza en Dios (VocTeoBib, «temor»).
 
-### Según Juan Pablo II
+### Según Juan Pablo II (*Las siete lámparas de la vida cristiana* y *La vocación explicada*)
 
-- **Siete lámparas:** la fortaleza «requiere siempre una cierta superación de la debilidad humana y, sobre todo, del miedo»; el Papa «Con frecuencia repite: “No tengáis miedo”» (LPVC, catequesis sobre la fortaleza).
+- **Siete lámparas:** la fortaleza «requiere siempre una cierta superación de la debilidad humana y, sobre todo, del miedo»; el Papa «Con frecuencia repite: “No tengáis miedo”» (7_Lamps, catequesis sobre la fortaleza).
 - **La vocación explicada:** «Jóvenes, ¡alzad con frecuencia los ojos a Jesucristo! ¡No tengáis miedo! Jesús no vino a condenar el amor, sino a liberar el amor de sus equívocos y falsificaciones» (La vocación explicada, 3b).
 
 ### Según León XIV (Viaje Apostólico a España, 2026)
@@ -72,6 +72,6 @@ El «no tengáis miedo» se relaciona con la [[confianza_en_dios]], el [[temor_d
 ## Referencias
 
 - Vocabulario de Teología Bíblica (VocTeoBib), voz «temor».
-- Juan Pablo II, *Las siete lámparas de la vida cristiana*, catequesis sobre la fortaleza (LPVC).
+- Juan Pablo II, *Las siete lámparas de la vida cristiana* (7_Lamps), catequesis sobre la fortaleza (Juan Pablo II).
 - Juan Pablo II, *La vocación explicada*, cap. 3b.
 - León XIV, Viaje Apostólico a España (2026), encuentros 04 y 06.

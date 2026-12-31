@@ -4,13 +4,13 @@ title: "Pornovisión"
 aliases: ["Pornovisión"]
 description: "Término con que Juan Pablo II designa la violación del límite de la vergüenza y de la intimidad del cuerpo en las imágenes audiovisuales."
 tags: ["teología_del_cuerpo", "ética", "arte", "castidad"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Pornovisión
 
 > Área: Teología del cuerpo / Ética de la imagen
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

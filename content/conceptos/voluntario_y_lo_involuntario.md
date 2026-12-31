@@ -2,7 +2,7 @@
 type: Concepto Teológico
 title: "Voluntario y lo involuntario"
 aliases: ["Voluntario y lo involuntario", "voluntario e involuntario"]
-description: "Distinción tomista entre los actos que proceden de un principio interior con conocimiento del fin (voluntario) y los que proceden de un principio exterior o de una ignorancia que priva del conocimiento (involuntario)."
+description: "Categorías de la acción moral: voluntario es lo que procede del interior con conocimiento del fin; lo involuntario se debe a violencia o ignorancia."
 tags: ["teología_moral", "antropología", "filosofía"]
 timestamp: 2026-12-31
 ---

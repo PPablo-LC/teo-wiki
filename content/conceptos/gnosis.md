@@ -32,18 +32,18 @@ El maniqueísmo contiene «el dualismo de los principios coeternos y radicalment
 
 ## Perspectivas por fuente
 
+### Según el *Vocabulario bíblico* (VocTeoBib)
+
+- **Conocer:** en el mundo griego ávido de especulaciones filosóficas y religiosas, san Pablo predica la cruz de Cristo (cf. «conocer»).
+- **Escuchar:** «en los misterios griegos y en la gnosis oriental la relación del hombre con Dios está fundada ante todo en la visión» («escuchar»).
+- **Mediador:** ciertos cristianos, influenciados «por la gnosis pagana de Asia Menor», ponían a Cristo y a los ángeles en el mismo plano («mediador»).
+
 ### Según *Fides et ratio* (FR)
 
 - **Cautela:** «la actitud de cautela que suscitaban en ellos otros elementos del mundo cultural pagano, como por ejemplo la gnosis» (§37).
 - **Definición:** «un conocimiento de tipo superior, esotérico, reservado a unos pocos perfectos» (§37).
 - **Escritura:** advertencia de san Pablo a los Colosenses (Col 2,8) (§37).
 - **Padres:** san Ireneo y Tertuliano manifiestan reservas frente a esa visión cultural (§37).
-
-### Según el *Vocabulario bíblico* (VocTeoBib)
-
-- **Conocer:** en el mundo griego ávido de especulaciones filosóficas y religiosas, san Pablo predica la cruz de Cristo (cf. «conocer»).
-- **Escuchar:** «en los misterios griegos y en la gnosis oriental la relación del hombre con Dios está fundada ante todo en la visión» («escuchar»).
-- **Mediador:** ciertos cristianos, influenciados «por la gnosis pagana de Asia Menor», ponían a Cristo y a los ángeles en el mismo plano («mediador»).
 
 ### Según la *Catequesis sobre el matrimonio* (Juan Pablo II)
 

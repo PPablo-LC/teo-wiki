@@ -4,13 +4,13 @@ title: "Belleza espiritual"
 aliases: ["Belleza espiritual"]
 description: "Belleza del signo que constituye el cuerpo humano en su masculinidad y feminidad, descubierta cuando el corazón se adueña de los impulsos y se abre a la pureza."
 tags: ["teología_del_cuerpo", "antropología_teológica", "estética_teológica"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Belleza espiritual
 
 > Área: Teología del cuerpo / Antropología teológica
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

@@ -28,15 +28,15 @@ La estructura eclesial está ordenada a la plena comunión eclesiástica, que no
 
 ## Perspectivas por fuente
 
+### Según los *Comentarios al CIC-Eunsa* (c. 617)
+
+El orden jurídico eclesial está al servicio de la vida de la Iglesia y de su comunión; su restauración pide la colaboración de todos los fieles (cf. c. 617).
+
 ### Según *Unitatis redintegratio* (UR)
 
 - **Discrepancias:** «ya en lo relativo a la estructura de la Iglesia, se interponen a la plena comunión eclesiástica no pocos obstáculos» (UR 3).
 - **Bautismo:** justificados por la fe en el bautismo, los cristianos quedan incorporados a Cristo (cf. ibíd.).
 - **Ecumenismo:** el movimiento ecumenista trata de superar esos obstáculos (cf. ibíd.).
-
-### Según los *Comentarios al CIC-Eunsa* (c. 617)
-
-El orden jurídico eclesial está al servicio de la vida de la Iglesia y de su comunión; su restauración pide la colaboración de todos los fieles (cf. c. 617).
 
 ## Distinciones importantes
 

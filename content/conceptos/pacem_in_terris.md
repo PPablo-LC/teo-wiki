@@ -32,6 +32,12 @@ El mismo Compendio, citando la encíclica, describe la sociedad humana como «un
 
 ## Perspectivas por fuente
 
+### Según el Compendio de la Doctrina Social de la Iglesia (CompDS)
+
+- **La sociedad humana:** «una realidad de orden principalmente espiritual» (CompDS 386).
+- **Derechos y deberes:** «En la sociedad humana, a un determinado derecho natural de cada hombre corresponde en los demás el deber de reconocerlo y respetarlo» (CompDS, con cita de *Pacem in terris*).
+- **Contradicción práctica:** «quienes, al reivindicar sus derechos, olvidan por completo sus deberes o no les dan la importancia debida, se asemejan a los que derriban con una mano lo que con la otra construyen» (ibíd.).
+
 ### Según Antonio Rivero, *Historia de la Iglesia* (HI cap. 40)
 
 - **Origen de la encíclica:** la crisis de Cuba, «que pudo evitarse gracias a la eficaz mediación entre las dos superpotencias (Estados Unidos y Unión Soviética) promovida personalmente por el papa Juan XXIII», «fue el origen de su encíclica» (cap. 40).
@@ -42,12 +48,6 @@ El mismo Compendio, citando la encíclica, describe la sociedad humana como «un
 
 - **El lugar de la encíclica:** después de *Mater et magistra*, Juan XXIII, «en la Encíclica Pacem in terris, traza los grandes principios para una paz justa y un nuevo orden internacional» (cap. 10).
 - **Continuidad con Pío XII:** retoma y desarrolla «los principios formulados ya en algunas alocuciones importantes de Pío XII» (cap. 10).
-
-### Según el Compendio de la Doctrina Social de la Iglesia (CompDS)
-
-- **La sociedad humana:** «una realidad de orden principalmente espiritual» (CompDS 386).
-- **Derechos y deberes:** «En la sociedad humana, a un determinado derecho natural de cada hombre corresponde en los demás el deber de reconocerlo y respetarlo» (CompDS, con cita de *Pacem in terris*).
-- **Contradicción práctica:** «quienes, al reivindicar sus derechos, olvidan por completo sus deberes o no les dan la importancia debida, se asemejan a los que derriban con una mano lo que con la otra construyen» (ibíd.).
 
 ## Distinciones importantes
 

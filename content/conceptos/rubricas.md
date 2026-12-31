@@ -28,16 +28,16 @@ La Instrucción General del Misal Romano actualiza las rúbricas para que la cel
 
 ## Perspectivas por fuente
 
+### Según los *Comentarios al CIC* (CIC-Eunsa, introducción general)
+
+- **Rúbricas de los libros del Código:** «la diferencia de rúbricas que preceden a cada uno de los distintos Libros del antiguo y del nuevo Código» muestra la diversidad de sus partes (introducción general).
+- **Partes, secciones, títulos y rúbricas:** la comparación de «sus partes, secciones, títulos, y rúbricas» manifiesta la estructura del Código (ibíd.).
+
 ### Según la *Institutio General del Misal Romano* (IGMR, introducción y cap. V)
 
 - **Información sobre las rúbricas:** en los cinco capítulos originales «se han añadido varios párrafos que recogen cualquier información sobre las rúbricas» (introducción).
 - **Ritos de conclusión:** «el número 90 provee un resumen adecuado de los ritos de conclusión» (introducción).
 - **Adaptaciones:** las Conferencias Episcopales preparan adaptaciones de los libros litúrgicos para su aprobación por la Sede Apostólica (cf. cap. V).
-
-### Según los *Comentarios al CIC* (CIC-Eunsa, introducción general)
-
-- **Rúbricas de los libros del Código:** «la diferencia de rúbricas que preceden a cada uno de los distintos Libros del antiguo y del nuevo Código» muestra la diversidad de sus partes (introducción general).
-- **Partes, secciones, títulos y rúbricas:** la comparación de «sus partes, secciones, títulos, y rúbricas» manifiesta la estructura del Código (ibíd.).
 
 ## Distinciones importantes
 

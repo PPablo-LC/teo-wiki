@@ -28,16 +28,16 @@ El comentario al Código de Derecho Canónico recuerda que se pretendía encauza
 
 ## Perspectivas por fuente
 
+### Según los *Comentarios al CIC-Eunsa* (c. 617)
+
+- **Renovación:** se pretendía encauzar la vida eclesial en general y la vida religiosa en particular al margen o contra todo derecho (cf. c. 617).
+- **Colaboración:** la restauración del orden jurídico eclesial requiere la obediencia de los fieles y la responsabilidad de los superiores (cf. ibíd.).
+
 ### Según *Sacrosanctum Concilium* (SC)
 
 - **Epígrafe:** «Liturgia, cumbre y fuente de la vida eclesial».
 - **SC 10:** «la Liturgia es la cumbre a la cual tiende la actividad de la Iglesia y al mismo tiempo la fuente de donde mana toda su fuerza».
 - **Oriente de la actividad:** los trabajos apostólicos se ordenan a la alabanza de Dios en la Iglesia (cf. SC 10).
-
-### Según los *Comentarios al CIC-Eunsa* (c. 617)
-
-- **Renovación:** se pretendía encauzar la vida eclesial en general y la vida religiosa en particular al margen o contra todo derecho (cf. c. 617).
-- **Colaboración:** la restauración del orden jurídico eclesial requiere la obediencia de los fieles y la responsabilidad de los superiores (cf. ibíd.).
 
 ## Distinciones importantes
 

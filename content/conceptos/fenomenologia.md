@@ -94,11 +94,11 @@ En la historia, «los seguidores de la fenomenología realista, como Roman Ingar
 
 ## Relaciones doctrinales
 
-La fenomenología se relaciona con la [[epistemología]], la [[analogía]], el [[personalismo]], la [[antropología_cristiana]], la [[conciencia]] y el [[sentido_religioso]]. Ayuda a comprender la [[experiencia]] y la [[fe_y_razón]].
+La fenomenología se relaciona con la [[epistemologia|epistemología]], la [[analogía]], el [[personalismo]], la [[antropología_cristiana]], la [[conciencia]] y el [[sentido_religioso]]. Ayuda a comprender la [[experiencia]] y la [[fe_y_razón]].
 
 ## Ver también
 
-[[epistemología]], [[personalismo]], [[antropología_cristiana]], [[conciencia]], [[sentido_religioso]], [[experiencia]], [[fe_y_razón]], [[analogía]], [[beata_edith_stein|Edith Stein]]
+[[epistemologia|epistemología]], [[personalismo]], [[antropología_cristiana]], [[conciencia]], [[sentido_religioso]], [[experiencia]], [[fe_y_razón]], [[analogía]], [[beata_edith_stein|Edith Stein]]
 
 ## Referencias
 

@@ -33,6 +33,10 @@ La Mesa del abad, en cambio, tiene la hospitalidad como norma: «La mesa del aba
 
 ## Perspectivas por fuente
 
+### Según Royo Marín, *Teología de la Perfección Cristiana* (TPCr)
+
+- **Éxtasis y refectorio común:** «Durante treinta y cinco años, los superiores le excluyeron de las ceremonias del coro, de las procesiones y hasta del refectorio común, porque, a causa de sus éxtasis continuos, interrumpía la marcha de la comunidad.» (Tercera Parte, Libro II, cap. III). El caso de san José de Cupertino muestra que el refectorio común es un elemento de la vida regular que la autoridad puede dispensar en atención a una gracia extraordinaria.
+
 ### Según la Regla de San Benito (RegSB)
 
 - **El lector de la semana:** «En las mesas de los hermanos no debe faltar la lectura; no se atreva a leer allí el que casualmente tome el libro, sino que el domingo entrará el lector de toda la semana.» (cap. 38).
@@ -49,11 +53,7 @@ La Mesa del abad, en cambio, tiene la hospitalidad como norma: «La mesa del aba
 - **Silencio de los egipcios:** «nadie se atreve a musitar o proferir palabra, salvo aquel que preside su decanía» (ibíd.).
 - **Sonido en lugar de voz:** cuando es preciso pedir algo, se indica mediante un sonido y no con la palabra (ibíd.).
 
-### Según Royo Marín, *Teología de la Perfección Cristiana* (TPCr)
-
-- **Éxtasis y refectorio común:** «Durante treinta y cinco años, los superiores le excluyeron de las ceremonias del coro, de las procesiones y hasta del refectorio común, porque, a causa de sus éxtasis continuos, interrumpía la marcha de la comunidad.» (Tercera Parte, Libro II, cap. III). El caso de san José de Cupertino muestra que el refectorio común es un elemento de la vida regular que la autoridad puede dispensar en atención a una gracia extraordinaria.
-
-### Según Tihámer Tóth, *Pureza y hermosura* (JvC)
+### Según Tihámer Tóth, *Pureza y hermosura* (PyH)
 
 - **Lugar de memoria artística:** «Has visto una copia de la más célebre de sus obras, *La última Cena*, pintada en la pared del refectorio de un convento de Milán.» (cap. IV). El refectorio ha sido también lugar donde la fe se transmite por la imagen y la memoria de la Última Cena.
 
@@ -78,4 +78,4 @@ El refectorio se relaciona con la [[regla_de_san_benito]], el [[monaquismo]], la
 - *La Regla de san Benito*, caps. 38, 41, 43 y 56.
 - Juan Casiano, *Instituciones*, cap. XVII.
 - Royo Marín, *Teología de la Perfección Cristiana* (TPCr), Tercera Parte, Libro II, cap. III.
-- Tihámer Tóth, *Pureza y hermosura* (JvC), cap. IV.
+- Tihámer Tóth, *Pureza y hermosura* (PyH), cap. IV.

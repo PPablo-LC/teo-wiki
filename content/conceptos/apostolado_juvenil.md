@@ -2,7 +2,7 @@
 type: Concepto Teológico
 title: "Apostolado juvenil"
 aliases: ["Pastoral juvenil", "Apostolado con jóvenes"]
-description: "La acción evangelizadora y formativa de la Iglesia con adolescentes y jóvenes; Francisco llama a superar la pastoral juvenil de emergencia y a dar a los jóvenes un protagonismo mayor, y el Regnum Christi la concreta en el ECYD."
+description: "Evangelización y formación de jóvenes; pide acompañamiento y protagonismo, y se concreta en realidades como el ECYD del Regnum Christi."
 tags: ["apostolado", "pastoral", "juventud"]
 timestamp: 2026-12-23
 ---
@@ -28,7 +28,7 @@ Francisco reconoce que «Los jóvenes, en las estructuras habituales, no suelen 
 
 ### El Regnum Christi y el ECYD
 
-El Capítulo General de los Legionarios de Cristo de 2026 sitúa la pastoral vocacional como servicio a los jóvenes: «los jóvenes siguen sedientos de trascendencia, de un «más» que colme el corazón» (CapGral 2026, 100). El modo de tratarlos cambia de enfoque: «de la lógica del reclutamiento a un acompañamiento respetuoso, que ayude a cada persona a discernir su propia» vocación (CapGral 2026, 101); y el método es la fidelidad a la gracia: «La pastoral vocacional que queremos proponer no consiste principalmente en métodos nuevos, sino en custodiar y reavivar el fuego recibido como don de Dios» (CapGral 2026, 102). Los Estatutos del ECYD (documento histórico publicado en WikiLeaks) afirmaban que «ECYD is the most important apostolate of the youth sections of Regnum Christi» (ECYD, art. 5).
+El Capítulo General de los Legionarios de Cristo de 2026 sitúa la pastoral vocacional como servicio a los jóvenes: «los jóvenes siguen sedientos de trascendencia, de un «más» que colme el corazón» (CapGral 2026, 100). El modo de tratarlos cambia de enfoque: pasar «de la lógica del reclutamiento a un acompañamiento respetuoso, que ayude a cada persona a discernir su propia verdad ante Dios» (CapGral 2026, 101); y el método es la fidelidad a la gracia: «La pastoral vocacional que queremos proponer no consiste principalmente en métodos nuevos, sino en custodiar y reavivar el fuego recibido como don de Dios» (CapGral 2026, 102). Los Estatutos del ECYD (documento histórico publicado en WikiLeaks) afirmaban que «ECYD is the most important apostolate of the youth sections of Regnum Christi» (ECYD, art. 5).
 
 ## Perspectivas por fuente
 
@@ -48,10 +48,12 @@ El Capítulo General de los Legionarios de Cristo de 2026 sitúa la pastoral voc
 ### Según el Capítulo General LC 2026
 
 - **Sed de trascendencia:** «los jóvenes siguen sedientos de trascendencia, de un «más» que colme el corazón» (CapGral 2026, 100).
-- **Acompañamiento, no reclutamiento:** «de la lógica del reclutamiento a un acompañamiento respetuoso, que ayude a cada persona a discernir su propia» vocación (CapGral 2026, 101).
+- **Acompañamiento, no reclutamiento:** se pasa «de la lógica del reclutamiento a un acompañamiento respetuoso, que ayude a cada persona a discernir su propia verdad ante Dios» (CapGral 2026, 101).
 - **Fuego recibido:** «La pastoral vocacional que queremos proponer no consiste principalmente en métodos nuevos, sino en custodiar y reavivar el fuego recibido como don de Dios» (CapGral 2026, 102).
 
 ### Según los Estatutos del ECYD (LC-Wik, archivo 08)
+
+*Nota de fuente:* se citan los estatutos del ECYD conservados en el fondo documental `Legionarios_de_Cristo_WikiLeaks` (`LC-Wik`, archivo 08), como testimonio histórico de la formulación institucional de este apostolado; no se afirma aquí su vigencia jurídica actual.
 
 - **Primacía del apostolado:** «ECYD is the most important apostolate of the youth sections of Regnum Christi» (ECYD, art. 5).
 - **Definición:** el ECYD se define como «an international organization of children and adolescents in alliance with Christ» (ECYD, art. 1).
@@ -61,7 +63,7 @@ El Capítulo General de los Legionarios de Cristo de 2026 sitúa la pastoral voc
 
 - **Apostolado juvenil ≠ entretenimiento:** busca la evangelización, la formación de convicciones y el discernimiento vocacional, no solo ocupar el tiempo libre.
 - **Protagonismo ≠ autonomía sin acompañamiento:** EG 106 pide protagonismo, y EG 105-107 pide adultos que escuchen y acompañen.
-- **Reclutamiento ≠ discernimiento:** el CapGral 2026 corrige la lógica del reclutamiento con un acompañamiento respetuoso que ayude a cada persona a discernir su propia vocación.
+- **Reclutamiento ≠ discernimiento:** el CapGral 2026 propone pasar de la lógica del reclutamiento a un acompañamiento respetuoso que ayude a cada persona a discernir su propia verdad ante Dios (CapGral 2026, 101).
 - **ECYD ≠ toda la pastoral juvenil:** el ECYD es una concreción del apostolado juvenil en el Regnum Christi; la Iglesia tiene muchas otras formas eclesiales y movimientos.
 
 ## Relaciones doctrinales
@@ -77,4 +79,4 @@ El apostolado juvenil se relaciona con la [[juventud]], la [[vocación]], la [[p
 - Francisco, *Evangelii Gaudium* (EG), 105-107.
 - Juan Pablo II, *Cruzando el umbral de la esperanza*, XIX.
 - Capítulo General de los Legionarios de Cristo, 2026, nn. 100-102.
-- Estatutos del ECYD (LC-Wik, archivo 08), art. 1 y 5.
+- Estatutos del ECYD (LC-Wik, archivo 08, fondo documental `Legionarios_de_Cristo_WikiLeaks`), art. 1 y 5.

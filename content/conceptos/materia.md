@@ -4,13 +4,13 @@ title: "Materia"
 aliases: ["Materia", "Materia prima"]
 description: "Realidad corporea creada por Dios; en el hombre, la materia es asumida por el alma espiritual de modo que su unión constituye una única naturaleza."
 tags: ["antropología_teológica", "filosofía", "creación"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Materia
 
 > Área: Antropología teológica / Filosofía
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

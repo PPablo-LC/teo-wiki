@@ -4,13 +4,13 @@ title: "Infancia de Jesús"
 aliases: ["Infancia de Jesús"]
 description: "Conjunto de los misterios evangélicos que rodean el nacimiento y los primeros años de Jesús: Navidad, circuncisión, Epifanía, presentación en el Templo y vida oculta en Nazaret."
 tags: ["teología_bíblica", "cristología", "mariología"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Infancia de Jesús
 
 > Área: Teología bíblica / Cristología
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

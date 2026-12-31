@@ -1,16 +1,16 @@
 ---
 type: Concepto Teológico
 title: "Desasosiego"
-aliases: ["Desasosiego", "Inquietud del corazón"]
+aliases: ["Desasosiego"]
 description: "Inquietud del corazón que, según san Agustín, no descansa hasta reposar en Dios; también la turbación que nace del pecado o de la ausencia de Dios."
 tags: ["teología_espiritual", "antropología_teológica", "ascética"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Desasosiego
 
 > Área: Teología espiritual / Antropología teológica
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

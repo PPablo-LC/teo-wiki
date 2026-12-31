@@ -14,7 +14,7 @@ timestamp: 2026-12-23
 
 ## Definición
 
-Las **parábolas de la misericordia** son el conjunto de parábolas con que Jesús revela al Padre como amor y misericordia, especialmente las narradas por san Lucas en el capítulo 15: la oveja perdida (Lc 15,4-7), la dracma perdida (Lc 15,8-10) y el hijo pródigo (Lc 15,11-32). [[Dives in misericordia]] recuerda de ellas que «Basta tener ante los ojos al Buen Pastor en busca de la oveja extraviada» o a la mujer que barre la casa en busca de la moneda. El Catecismo llama a Lucas el evangelista que ha explicado el proceso de la conversión y de la penitencia con el relato llamado «del hijo pródigo», «cuyo centro es "el padre misericordioso"» (CEC §1439).
+Las **parábolas de la misericordia** son el conjunto de parábolas con que Jesús revela al Padre como amor y misericordia, especialmente las narradas por san Lucas en el capítulo 15: la oveja perdida (Lc 15,4-7), la dracma perdida (Lc 15,8-10) y el hijo pródigo (Lc 15,11-32). [[dives_in_misericordia|Dives in misericordia]] recuerda de ellas que «Basta tener ante los ojos al Buen Pastor en busca de la oveja extraviada» o a la mujer que barre la casa en busca de la moneda. El Catecismo llama a Lucas el evangelista que ha explicado el proceso de la conversión y de la penitencia con el relato llamado «del hijo pródigo», «cuyo centro es "el padre misericordioso"» (CEC §1439).
 
 ## Desarrollo doctrinal
 
@@ -39,14 +39,6 @@ La parábola no queda en el anuncio: se prolonga en el sacramento de la Penitenc
 - **Amor sin excepción:** «Jesús ha recordado al final de la parábola de la oveja perdida que este amor es sin excepción» (CEC §605).
 - **En la Penitencia:** el sacerdote es signo e instrumento del Buen Pastor que busca la oveja perdida y del Padre que espera al hijo pródigo (CEC §1465).
 
-### Según *Dives in misericordia* (DM)
-
-- **Parábolas como forma ordinaria:** Jesús enseña la misericordia «en parábolas», «debido a que éstas expresan mejor la esencia misma de las cosas» (DM 4).
-- **El Buen Pastor y la dracma:** «Basta tener ante los ojos al Buen Pastor en busca de la oveja extraviada» o la mujer que busca la dracma perdida (DM 4).
-- **El evangelio de Lucas:** el tercer evangelio «ha merecido ser llamado «el evangelio de la misericordia»» (DM 4).
-- **El hijo pródigo:** «Aquel hijo, que recibe del padre la parte de patrimonio que le corresponde y abandona la casa para malgastarla en un país lejano» representa al hombre de todos los tiempos (DM 6).
-- **Alcance de la parábola:** «La parábola toca indirectamente toda clase de rupturas de la alianza de amor, toda pérdida de la gracia, todo pecado» (DM 6).
-
 ### Según el Vocabulario de Teología Bíblica (VocTeoBib)
 
 - **Los predilectos de Jesús:** los pecadores son «comparables con la oveja o la dracma perdida y hallada» (VocTeoBib, «misericordia»).
@@ -57,6 +49,14 @@ La parábola no queda en el anuncio: se prolonga en el sacramento de la Penitenc
 
 - **Las parábolas y la misericordia:** Jesús «multiplica las parábolas de la misericordia» (TPCr, Parte III, Libro II, cap. II).
 - **Buen Pastor e hijo pródigo:** «como Buen Pastor, va en busca de la oveja extraviada y se la pone gozoso sobre los hombros», y «hace al hijo pródigo una acogida tan cordial que levanta la envidia de su hermano» (TPCr, Parte III, Libro II, cap. II).
+
+### Según *Dives in misericordia* (DM)
+
+- **Parábolas como forma ordinaria:** Jesús enseña la misericordia «en parábolas», «debido a que éstas expresan mejor la esencia misma de las cosas» (DM 4).
+- **El Buen Pastor y la dracma:** «Basta tener ante los ojos al Buen Pastor en busca de la oveja extraviada» o la mujer que busca la dracma perdida (DM 4).
+- **El evangelio de Lucas:** el tercer evangelio «ha merecido ser llamado «el evangelio de la misericordia»» (DM 4).
+- **El hijo pródigo:** «Aquel hijo, que recibe del padre la parte de patrimonio que le corresponde y abandona la casa para malgastarla en un país lejano» representa al hombre de todos los tiempos (DM 6).
+- **Alcance de la parábola:** «La parábola toca indirectamente toda clase de rupturas de la alianza de amor, toda pérdida de la gracia, todo pecado» (DM 6).
 
 ## Distinciones importantes
 

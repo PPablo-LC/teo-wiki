@@ -2,7 +2,7 @@
 type: Persona
 title: "Marie-Joseph Lagrange"
 aliases: ["Père Lagrange", "Padre Lagrange"]
-description: "Exegeta católico francés (1855–1938), figura central de la exégesis católica en la crisis modernista y fundador de la moderna investigación bíblica católica; su «método histórico» respondió a Loisy con mejor crítica y mejor lectura de Newman."
+description: "Exegeta dominico (1855-1938), fundador de la École Biblique; defendió el método histórico al servicio de la fe frente al modernismo de Loisy y abrió camino a la exégesis católica moderna."
 tags: ["personas", "exégesis", "modernismo"]
 timestamp: 2026-12-23
 ---
@@ -18,7 +18,7 @@ Marie-Joseph Lagrange (1855–1938) es una de las figuras centrales de la exége
 
 ## Relevancia teológica
 
-Lagrange defendió que la crítica histórica bien hecha no amenaza la fe, sino que sirve al estudio de la Escritura. En 1903 publicó *La méthode historique: Surtout à propos de l’Ancien Testament* y, el mismo año, reseñó en la *Revue biblique* la obra de Loisy *L’Évangile et l’Église* (Newman on Doctrinal Corruption, cap. 5). Su propuesta fue una respuesta a Loisy: «Like Batiffol, Lagrange notes that for Loisy, it is clear that Jesus, the historical man, had no not...»; esto es, frente a un Jesús reducido al mero hecho histórico, Lagrange enseña a leer el Evangelio con método y con fe. En la historia de la hermenéutica bíblica se le cuenta entre los precursores de la reflexión sobre el sentido pleno: «Modernamente, Newman, Lagrange» figura entre los que llamaron la atención sobre el sentido supraliteral (Raymond Brown, *Hermenéutica bíblica*, 03). La teología católica posterior reconoce su aportación a la unión entre exégesis y teología, y su causa de beatificación se ha promovido en la Iglesia.
+Lagrange defendió que la crítica histórica bien hecha no amenaza la fe, sino que sirve al estudio de la Escritura. En 1903 publicó *La méthode historique: Surtout à propos de l’Ancien Testament* y, el mismo año, reseñó en la *Revue biblique* la obra de Loisy *L’Évangile et l’Église* (Newman on Doctrinal Corruption, cap. 5). Su propuesta fue una respuesta a Loisy: «Like Batiffol, Lagrange notes that for Loisy, it is clear that Jesus, the historical man, had no notion of being divine; the latter was a later theological development that, though legitimate theologically, is not grounded in the Jesus of history.»; esto es, frente a un Jesús reducido al mero hecho histórico, Lagrange enseña a leer el Evangelio con método y con fe. En la historia de la hermenéutica bíblica se le cuenta entre los precursores de la reflexión sobre el sentido pleno: «Modernamente, Newman, Lagrange» figura entre los que llamaron la atención sobre el sentido supraliteral (Raymond Brown, *Hermenéutica bíblica*, 03). La teología católica posterior reconoce su aportación a la unión entre exégesis y teología, y su causa de beatificación se ha promovido en la Iglesia.
 
 ## Perspectivas por fuente
 
@@ -26,7 +26,7 @@ Lagrange defendió que la crítica histórica bien hecha no amenaza la fe, sino 
 
 - **Loisy, Batiffol y Lagrange:** «For Loisy’s contemporaries Pierre Batiffol and Marie-Joseph Lagrange, the answer to Loisy’s concerns is a better use of historical-critical methodology and a richer understanding of what Newman has actually accomplished» (cap. 5).
 - **Método histórico (1903):** Lagrange publicó «La méthode historique: Surtout à propos de l’Ancien Testament» y una reseña de *L’Évangile et l’Église* en la *Revue biblique* (cap. 5).
-- **Límite de Loisy:** «Like Batiffol, Lagrange notes that for Loisy, it is clear that Jesus, the historical man, had no not...» (cap. 5).
+- **Límite de Loisy:** «Like Batiffol, Lagrange notes that for Loisy, it is clear that Jesus, the historical man, had no notion of being divine; the latter was a later theological development that, though legitimate theologically, is not grounded in the Jesus of history.» (cap. 5).
 - **Bibliografía:** Montagnes, *Le Père Lagrange (1855–1938). L’exégèse catholique dans la crise moderniste*, y *The Story of Father Marie-Joseph Lagrange: Founder of Modern Catholic Bible Study*.
 
 ### Según Raymond Brown, *Hermenéutica bíblica*

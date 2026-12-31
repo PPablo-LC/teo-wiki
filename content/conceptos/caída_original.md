@@ -1,6 +1,6 @@
 ---
 type: Concepto Teológico
-title: Caída original
+title: "Caída original"
 aliases: ["Caída", "Caída original"]
 tags: ["dogmática"]
 

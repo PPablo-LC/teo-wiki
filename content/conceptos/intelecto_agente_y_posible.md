@@ -2,7 +2,7 @@
 type: Concepto Teológico
 title: "Intelecto agente y posible"
 aliases: ["Intelecto agente y posible", "entendimiento agente y posible"]
-description: "La distinción tomista entre el entendimiento posible, que está en potencia respecto de lo inteligible, y el entendimiento agente, que abstrae las especies inteligibles y las hace inteligibles en acto."
+description: "Distinción aristotélico-tomista en el alma intelectiva: el intelecto agente abstrae las especies inteligibles y el posible las recibe para conocer."
 tags: ["filosofía", "antropología", "epistemología"]
 timestamp: 2026-12-31
 ---

@@ -4,13 +4,13 @@ title: "Padres"
 aliases: ["Padres", "Los padres"]
 description: "Los progenitores y primeros educadores de los hijos: sujetos del cuarto mandamiento, responsables de la vida, la educación y la iniciación cristiana de sus hijos."
 tags: ["teología_moral", "familia", "educación"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Padres
 
 > Área: Teología moral / Familia
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 

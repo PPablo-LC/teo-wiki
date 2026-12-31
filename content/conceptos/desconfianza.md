@@ -24,7 +24,7 @@ La Escritura presenta la desconfianza de Dios como raíz del pecado. *Dives in m
 
 ### Desconfianza de los demás
 
-En la vida comunitaria, la desconfianza en los demás erosiona la Iglesia y la sociedad. *El diario personal del papa Francisco* denuncia la «curiosidad reduccionista» «con su carga de desconfianza hacia los demás» y relata que Francisco «en los últimos años de su vida se esforzaba por confiar plenamente en sus colaboradores, por evitar sospechas y por delegar sin exigir muchas explicaciones» (El diario personal del papa Francisco, cap. 2). También Tóth, al tratar la pedagogía, advierte que «El que trata a los muchachos con desconfianza, no recibe más que recelo y desconfianza» (Formación religiosa de jóvenes, cap. 7). *Conversaciones cruciales* ofrece un criterio práctico: «no utilice su desconfianza como un garrote, para castigar a otros» (Conversaciones cruciales, cap. 14).
+En la vida comunitaria, la desconfianza en los demás erosiona la Iglesia y la sociedad. *El diario personal del papa Francisco* denuncia la «curiosidad reduccionista» «con su carga de desconfianza hacia los demás» y relata que Francisco «en los últimos años de su vida se esforzaba por confiar plenamente en sus colaboradores, por evitar sospechas y por delegar sin exigir muchas explicaciones» (El diario personal del papa Francisco, cap. 2). También Tóth, al tratar la pedagogía, advierte que «El que trata a los muchachos con desconfianza, no recibe más que recelo y desconfianza» (Formación religiosa de jóvenes, cap. 6). *Conversaciones cruciales* ofrece un criterio práctico: «no utilice su desconfianza como un garrote, para castigar a otros» (Conversaciones cruciales, cap. 14).
 
 ### Desconfianza de sí mismo
 
@@ -36,14 +36,14 @@ La desconfianza en las propias fuerzas puede ser virtud cuando se ordena a la hu
 
 - **Paz y guerra:** «Las injusticias, las desigualdades excesivas de orden económico o social, la envidia, la desconfianza y el orgullo, que existen entre los hombres y las naciones, amenazan sin cesar la paz y causan las guerras» (§2317).
 
-### Según *Dives in misericordia* (DM)
-
-- **Misericordia recordada:** el Antiguo Testamento «la recuerda en los momentos de caída y de desconfianza» (DM, III).
-
 ### Según el Tratado de la Perfección Cristiana (TPCr)
 
 - **Desconfianza en Dios:** la desesperación «hay que transformarla en una discreta desconfianza en nosotros mismos, fundada en nuestros pecados y en la debilidad de nuestras fuerzas, pero plenamente contrarrestada por una confianza omnímoda en el amor y misericordia de Dios» (06).
 - **Pusilanimidad:** la pusilanimidad «es el pecado de los que por excesiva desconfianza en sí mismos o por una humildad mal entendida no hacen fructificar todos los talentos que de Dios han recibido» (08).
+
+### Según *Dives in misericordia* (DM)
+
+- **Misericordia recordada:** el Antiguo Testamento «la recuerda en los momentos de caída y de desconfianza» (DM, III).
 
 ### Según *El hombre, espíritu encarnado* (cap. IV)
 
@@ -54,9 +54,9 @@ La desconfianza en las propias fuerzas puede ser virtud cuando se ordena a la hu
 - **Confiar en los colaboradores:** Francisco «se esforzaba por confiar plenamente en sus colaboradores, por evitar sospechas y por delegar sin exigir muchas explicaciones» (cap. 2).
 - **Renunciar a la desconfianza:** «Si se renuncia a la desconfianza y al desánimo y se confía, si uno se entrega sin poner obstáculos a la acción poderosa de Cristo» (cap. 4).
 
-### Según Tóth, *Formación religiosa de jóvenes* (cap. 7)
+### Según Tóth, *Formación religiosa de jóvenes* (cap. 6)
 
-- **Pedagogía de la confianza:** «El que trata a los muchachos con desconfianza, no recibe más que recelo y desconfianza» (cap. 7).
+- **Pedagogía de la confianza:** «El que trata a los muchachos con desconfianza, no recibe más que recelo y desconfianza» (cap. 6).
 
 ### Según *Conversaciones cruciales* (cap. 14)
 
@@ -84,5 +84,5 @@ La desconfianza se relaciona con la [[confianza]], la [[confianza_en_dios]], la 
 - Tratado de la Perfección Cristiana (TPCr), 06 y 08.
 - *El hombre, espíritu encarnado*, cap. IV.
 - *El diario personal del papa Francisco*, caps. 2 y 4.
-- Tihamer Tóth, *Formación religiosa de jóvenes*, cap. 7.
+- Tihamer Tóth, *Formación religiosa de jóvenes*, cap. 6.
 - *Conversaciones cruciales*, cap. 14.

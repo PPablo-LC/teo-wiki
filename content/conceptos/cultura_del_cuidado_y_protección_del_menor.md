@@ -55,13 +55,13 @@ León XIV describe la respuesta eclesial al abuso con cuatro palabras que estruc
 - **Cultura del cuidado:** «Reconociendo que una cultura del silencio impide superar los patrones que facilitan el abuso, y considerando la importancia que tiene una adecuada rendición de cuentas en la cultura del cuidado y protección de los menores, la Congregación ha generado la página web informativa 0abusos.org.» (cap. III).
 - **Confesión y conversión institucional:** «Reconocemos con honestidad y vergüenza la realidad de los delitos de abuso sexual de menores en nuestra historia, con el deseo sincero de una continuada conversión personal e institucional.» (cap. III).
 - **Compromiso de protección:** «Reiteramos nuestro compromiso de ofrecer ambientes y espacios seguros para los menores de edad y adultos vulnerables, con políticas estrictas de prevención y con protocolos de respuesta rápidos y justos ante cualquier denuncia, que incluye siempre la colaboración con las autoridades civiles y eclesiásticas.» (cap. III).
+- **Objetivo del estudio:** afrontar «con mayor profundidad, justicia, agilidad y capacidad resolutiva los casos de abuso sexual de menores cometidos por algunos miembros de la Congregación en el pasado» (1. Origen y objetivo del estudio).
 - **Anexo I:** «Pasos hacia una nueva cultura del cuidado y protección del menor, el encuentro con las víctimas y el combate sistemático contra el abuso (2014-2019)». El Anexo documenta la implantación de los estándares de prevención, respuesta y supervisión y la acreditación externa de los territorios.
 
 ### Según *Conversión, reparación, proteger y sanar* (CRPS)
 
 - **Gravedad del fenómeno:** el informe recoge las palabras del Papa Francisco sobre «la universalidad de esta plaga, a la vez que confirma su gravedad en nuestras sociedades, no disminuye su monstruosidad dentro de la Iglesia» (CRPS, 1. Origen y objetivo del estudio).
 - **Toda víctima cuenta:** «un solo caso ameritaría que fuera afrontado con la mayor seriedad.» (ibíd.).
-- **Objetivo del estudio:** afrontar «con mayor profundidad, justicia, agilidad y capacidad resolutiva los casos de abuso sexual de menores cometidos por algunos miembros de la Congregación en el pasado» (ibíd.).
 
 ### Según el Viaje apostólico de León XIV a España (2026)
 

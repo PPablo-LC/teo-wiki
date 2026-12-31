@@ -4,13 +4,13 @@ title: "Varón"
 aliases: ["Varón"]
 description: "El varón es la persona humana de sexo masculino, creada por Dios a su imagen junto con la mujer, con igual dignidad y una modalidad propia de donación."
 tags: ["antropología_teológica", "teología_del_cuerpo", "sexualidad"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Varón
 
 > Área: Antropología teológica / Teología del cuerpo
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 
@@ -50,7 +50,7 @@ Esta vocación se realiza sobre todo en la donación de sí: el padre y el espos
 ### Según la Teología del Cuerpo (TOB)
 
 - **Inocencia originaria:** el hombre fue creado varón y mujer a imagen de Dios (TOB cap. 97).
-- **Comunión:** el varón y la mujer están llamados a la comunión de personas, tal como la Primera Carta a los Efesios presenta el misterio de la elección en Cristo (TOB cap. 97).
+- **Comunión:** el hombre fue creado varón y mujer para la comunión de personas; este hecho pertenece al misterio de la creación y al «sacramento primordial» del que habla la carta a los Efesios (cf. Ef 5,22-33; TOB cap. 97).
 
 ### Según *Show Us the Father* (SUF)
 
@@ -81,4 +81,4 @@ El varón se relaciona con la [[mujer]], el [[hombre]], la [[feminidad]], el [[m
 - Catecismo de la Iglesia Católica, §383, §2333 y §2334.
 - *Vocabulario de Teología Bíblica*, «Mujer».
 - Juan Pablo II, *Catequesis sobre la teología del cuerpo*, cap. 97.
-- Devin Schadt, *Show Us the Father* (SUF), secreto 2.
+- Devin Schadt, *Show Us the Father* (SUF), secret 2.

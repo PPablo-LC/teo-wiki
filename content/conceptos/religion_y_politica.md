@@ -2,7 +2,7 @@
 type: Concepto Teológico
 title: "Religión y política"
 aliases: ["Religión y política", "Fe y política"]
-description: "Relación entre la religión y el orden político: la Iglesia no se confunde con la comunidad política, respeta la libertad de los ciudadanos y puede emitir juicio moral sobre cuestiones políticas cuando lo exigen los derechos fundamentales o la salvación de las almas."
+description: "Relación entre fe y vida política: la comunidad política no es competente en religión ni la Iglesia busca poder político; se exige libertad religiosa y cooperación por el bien común."
 tags: ["doctrina_social", "política", "iglesia"]
 timestamp: 2026-12-23
 ---
@@ -70,7 +70,7 @@ En el orden práctico, el espacio público exige respeto y coherencia: «Now the
 
 ## Relaciones doctrinales
 
-La religión y la política se relacionan con la [[libertad_religiosa]], el [[laicismo]], las [[relaciones_iglesia_estado]], la [[secularización]], el [[bien_comun]], la [[comunidad_política]], la [[tolerancia]] y la [[doctrina_social_de_la_iglesia]].
+La religión y la política se relacionan con la [[libertad_religiosa]], el [[laicismo]], las [[relaciones_iglesia_estado]], la [[secularización]], el [[bien_común|bien común]], la [[comunidad_política]], la [[tolerancia]] y la [[doctrina_social_de_la_iglesia]].
 
 ## Ver también
 

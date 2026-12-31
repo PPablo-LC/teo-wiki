@@ -3,13 +3,13 @@ type: Concepto Teológico
 title: Familia
 tags: ["doctrina_social"]
 
-timestamp: 2026-12-21
+timestamp: 2026-12-31
 description: "La familia es la primera sociedad natural, fundada sobre el matrimonio entre un hombre y una mujer, comunidad de vida y amor conyugal, célula primera y vital de la sociedad."
 ---
 # Familia
 
 > Área: Doctrina Social
-> Última actualización: 2026-12-21
+> Última actualización: 2026-12-31
 
 ## Definición
 
@@ -31,7 +31,7 @@ La familia es la primera sociedad natural, titular de derechos propios y origina
 
 ### Según el Concilio Vaticano II (ConcVatII)
 
-Lumen Gentium trata de la [[familia]] cristiana en LG §11 y §41. Del matrimonio cristiano procede la familia, «en la que nacen nuevos ciudadanos de la sociedad humana, quienes, por la gracia del Espíritu Santo, quedan constituidos en el bautismo hijos de Dios, que perpetuarán a través del tiempo el Pueblo de Dios» [ConcVatII, LG §11]. La familia es «una especie de Iglesia doméstica» ([[iglesia_doméstica]]) en la que los padres deben ser los primeros predicadores de la fe [ConcVatII, LG §11].
+Lumen Gentium trata de la [[familia]] cristiana en LG §11 y §41. Del matrimonio cristiano procede la familia, «en la que nacen nuevos ciudadanos de la sociedad humana, quienes, por la gracia del Espíritu Santo, quedan constituidos en el bautismo hijos de Dios, que perpetuarán a través del tiempo el Pueblo de Dios» [ConcVatII, LG §11]. La familia es una especie de «Iglesia doméstica» ([[iglesia_doméstica]]) en la que los padres deben ser los primeros predicadores de la fe [ConcVatII, LG §11].
 
 Los esposos y padres cristianos, «mediante la fidelidad en el amor, deben sostenerse mutuamente en la gracia a lo largo de toda la vida e inculcar la doctrina cristiana y las virtudes evangélicas a los hijos amorosamente recibidos de Dios». De esta manera «ofrecen a todos el ejemplo de un incansable y generoso amor, contribuyen al establecimiento de la fraternidad en la caridad y se constituyen en testigos y colaboradores de la fecundidad de la madre Iglesia» [ConcVatII, LG §41].
 
@@ -43,14 +43,14 @@ GS 47: «El bienestar de la persona y de la sociedad humana y cristiana está es
 
 GS 48: La íntima comunidad conyugal de vida y amor se establece sobre la alianza de los cónyuges. Cristo bendijo abundantemente este amor multiforme, formado a semejanza de su unión con la Iglesia.
 
-GS 52: «La familia es escuela del más rico humanismo.» Requiere clima de benévola comunicación, cooperación de los padres en la educación de los hijos, presencia activa del padre y cuidado de la madre en el hogar. La familia, donde distintas generaciones coinciden y se ayudan mutuamente, «constituye el fundamento de la sociedad». El poder civil debe reconocer y proteger la verdadera naturaleza del matrimonio y de la familia.
+GS 52: «La familia es escuela del más rico humanismo.» Requiere clima de benévola comunicación, cooperación de los padres en la educación de los hijos, presencia activa del padre y cuidado de la madre en el hogar. La familia, donde distintas generaciones coinciden y se ayudan mutuamente, constituye el fundamento de la sociedad. El poder civil debe reconocer y proteger la verdadera naturaleza del matrimonio y de la familia.
 ### Según la Encíclica Magnífica Humanitas (MH)
 
 León XIV aborda la familia en los §§165-169 de *Magnífica Humanitas*, describiéndola como «un bien social primario» y «la primera sociedad natural, dotada de derechos originales, es la célula fundamental e insustituible de toda organización comunitaria» (§165). Advierte que la familia «es, sin embargo, un bien social frágil, que se ve afectado de forma inmediata por las transformaciones económicas y tecnológicas que están cambiando el mundo laboral» (§166). Denuncia el impacto devastador del desempleo y la precariedad en el tejido familiar: «a largo plazo esto socava los cimientos mismos de la convivencia» (§166). Subraya la responsabilidad pública de sostener a las familias con políticas laborales que favorezcan «la continuidad y la calidad del empleo», «ritmos humanos» que equilibren trabajo, servicios y descanso, e inversión en formación accesible (§169).
 
 ### Según el Viaje Apostólico a España 2026 (L_XIV-ViajeEspaña-2026)
 
-León XIV definió la familia como «célula fundamental de la sociedad» en su discurso ante las Cortes, defendiendo la familia fundada en el matrimonio entre un hombre y una mujer como lugar primordial de educación en valores y transmisión de la fe [L_XIV-ViajeEspaña-2026, 06-Parlamento]. Afirmó: «La familia no es un modelo del pasado; es el futuro de toda sociedad que quiera perdurar» [L_XIV-ViajeEspaña-2026, 06-Parlamento]. En diversos encuentros con comunidades cristianas, se refirió a la familia como [[iglesia_doméstica]] [L_XIV-ViajeEspaña-2026].
+León XIV definió la familia como «célula fundamental de la sociedad» en su discurso ante las Cortes, defendiendo la familia fundada en el matrimonio entre un hombre y una mujer como lugar primordial de educación en valores y transmisión de la fe [L_XIV-ViajeEspaña-2026, 06-Parlamento]. Afirmó que la familia no es un modelo del pasado, sino el futuro de toda sociedad que quiera perdurar [L_XIV-ViajeEspaña-2026, 07-parlamento]. En diversos encuentros con comunidades cristianas, se refirió a la familia como [[iglesia_doméstica]] [L_XIV-ViajeEspaña-2026].
 
 ### Según la Familiaris Consortio (FC)
 
@@ -74,7 +74,7 @@ Son muchas las insidias que amenazan la institución familiar: «el aumento de l
 
 Es urgente una amplia catequización sobre el ideal cristiano de la comunión conyugal y de la vida familiar, que incluya «una espiritualidad de la paternidad y la maternidad» [EA §46]. Los padres deben ser «para sus hijos los primeros predicadores de la fe, mediante la palabra y el ejemplo» [EA §46]. En la familia no puede faltar la oración en común: la participación en la Eucaristía, la Reconciliación, la oración cotidiana y obras concretas de caridad [EA §46].
 
-Juan Pablo II concluye la exhortación con una oración por las familias de América, pidiendo que «sean vivo testimonio de amor, de justicia y solidaridad; que sean escuela de respeto, de perdón y mutua ayuda; que sean fuente de vocaciones al sacerdocio, a la vida consagrada» [EA §76, Oración].
+Juan Pablo II concluye la exhortación con una oración por las familias de América, pidiendo que sean vivo testimonio de amor, de justicia y solidaridad, «que sean escuela de respeto», y «fuente de vocaciones» al sacerdocio y a la vida consagrada [EA §76, Oración].
 
 ### Según la Recopilación de mensajes a las mujeres (Muj)
 
@@ -82,17 +82,17 @@ La familia es «la primera y fundamental escuela de paz» [Muj 06 §7]. La madre
 
 ### Según Benedicto XVI (JdN_I)
 
-**La familia en Nazaret (JdN_I, cap. 1):** Jesús no pronunció palabras grandiosas sobre la familia ni creó un movimiento de renovación de la institución familiar. «La familia es, sencillamente, lo que es; y ésta es precisamente la grandiosidad de la Sagrada Familia de Nazaret.» Los miembros de la familia se tratan mutuamente en libertad. María deja que Jesús crezca libremente; el niño no se convierte en la carga ni en el centro de la madre: «el Señor no tenía su centro de gravedad en Él mismo, sino en Dios».
+**La familia en Nazaret (JdN_I, cap. 1):** Jesús no pronunció palabras grandiosas sobre la familia ni creó un movimiento de renovación de la institución familiar. La familia es, sencillamente, lo que es; y ésta es precisamente la grandiosidad de la Sagrada Familia de Nazaret. Los miembros de la familia se tratan mutuamente en libertad. María deja que Jesús crezca libremente; el niño no se convierte en la carga ni en el centro de la madre: el Señor no tenía su centro de gravedad en Él mismo, sino en Dios.
 
-**El «debo estar» misterioso (JdN_I, cap. 1):** Con solo doce años, Jesús despierta angustia y dolor en sus padres. «Todo el que se acerca a Jesús en realidad se aleja del propio padre.» Pero no rechaza a María y José: los acoge, los respeta, los cuida, pero no puede ser «suyo» en sentido exclusivo. «El que no es capaz de separarse del propio padre no es discípulo de Jesús.» María acogió el «debo estar» misterioso con una fe que la hizo «estática» (como la madre del sordomudo), dejando el desenlace en manos de Dios.
+**El misterio de su misión (JdN_I, cap. 1):** Con solo doce años, Jesús despierta angustia y dolor en sus padres. Todo el que se acerca a Jesús en realidad se aleja del propio padre. Pero no rechaza a María y José: los acoge, los respeta, los cuida, pero no puede ser suyo en sentido exclusivo. El que no es capaz de separarse del propio padre no es discípulo de Jesús. María acogió con una fe que la hizo estática (como la madre del sordomudo) el misterio de su misión, dejando el desenlace en manos de Dios.
 
-**La familia en la parábola del hijo pródigo (JdN_I, cap. 1):** La parábola pone al padre en una situación de impotencia total: «¿Qué puede hacer un padre cuando su hijo no le quiere ya?» Pero el padre no se deja vencer por la indiferencia ni el desprecio. La dignidad del hijo y el respeto por su libertad son más fuertes que la tentación de intervenir con la fuerza.
+**La familia en la parábola del hijo pródigo (JdN_I, cap. 1):** La parábola pone al padre en una situación de impotencia total: ¿qué puede hacer un padre cuando su hijo no le quiere ya? Pero el padre no se deja vencer por la indiferencia ni el desprecio. La dignidad del hijo y el respeto por su libertad son más fuertes que la tentación de intervenir con la fuerza.
 
-**San José como modelo de padre (JdN_I, cap. 1):** José «debió de enseñar a Jesús el oficio de carpintero en las largas jornadas de convivencia en el taller». «Cristo conoció la amable pesadez del trabajo y la alegría que produce el deber cumplido.» En Jesús se verificó un crecimiento armónico en todos los órdenes: «sabiduría, estatura y gracia» (Lc 2, 52).
+**San José como modelo de padre (JdN_I, cap. 1):** José debió de enseñar a Jesús el oficio de carpintero en las largas jornadas de convivencia en el taller. Cristo conoció la amable pesadez del trabajo y la alegría que produce el deber cumplido. En Jesús se verificó un crecimiento armónico en todos los órdenes: sabiduría, estatura y gracia (Lc 2, 52).
 
 ### Pontificio Consejo para la Familia — Sexualidad humana: verdad y significado (SHVS)
 
-La familia es «el lugar normal y originario» para la formación de los hijos en las virtudes y, por tanto, en la castidad; como [[iglesia_doméstica]] es «*la escuela más rica en humanidad*» (SHVS 48). Las ciencias psicológicas y la experiencia concuerdan en destacar «la importancia decisiva... del *clima afectivo que reina en la familia*», especialmente en los primeros años (SHVS 50). La familia cristiana es «capaz de ofrecer una atmósfera impregnada de aquel amor a Dios que hace posible el auténtico don recíproco»; es «la primera y fundamental escuela de socialidad» (SHVS 52). El papel de la familia es decisivo en el nacer de las vocaciones; donde existe una pastoral familiar adecuada «florecen las vocaciones» (SHVS 26). La familia debe ser ante todo «casa de fe y de oración» (SHVS 62). Es «el mejor ambiente para cumplir el deber de asegurar una gradual educación de la vida sexual», con «reservas afectivas capaces de llevar a aceptar, sin traumas, aun las realidades más delicadas» (SHVS 64).
+La familia es «el lugar normal y originario» para la formación de los hijos en las virtudes y, por tanto, en la castidad; como [[iglesia_doméstica]] es «*la escuela más rica en humanidad*» (SHVS 48). Las ciencias psicológicas y la experiencia concuerdan en destacar la importancia decisiva, en orden a una armónica y válida educación sexual, del clima afectivo que reina en la familia, especialmente en los primeros años (SHVS 50). La familia cristiana es «capaz de ofrecer una atmósfera impregnada de aquel amor a Dios que hace posible el auténtico don recíproco»; es «la primera y fundamental escuela de socialidad» (SHVS 52). El papel de la familia es decisivo en el nacer de las vocaciones; donde existe una pastoral familiar adecuada «florezcan las vocaciones» (SHVS 26). La familia debe ser ante todo «casa de fe y de oración» (SHVS 62). Es «el mejor ambiente para cumplir el deber de asegurar una gradual educación de la vida sexual», con «reservas afectivas capaces de llevar a aceptar, sin traumas, aun las realidades más delicadas» (SHVS 64).
 
 
 ### Según Mons. Tihamér Tóth — El matrimonio cristiano (EMC)
@@ -122,25 +122,21 @@ En los ejercicios de 1996, la familia emerge como el primer ámbito donde se jue
 En MDO, la familia cristiana se caracteriza por la **hospitalidad**:
 
 - **La primera característica de la familia cristiana es la capacidad de
-  hospitalidad (hospitalidad o adopción)**: «"Non da carne, né da sangue,
-  ma da Dio siamo nati" (*Jn* 1,13); esta es la obra humana y cristiana
-  más grande» (06, 5-11).
+  hospitalidad (hospitalidad o adopción)**: quien acoge como hijo al que no es de su carne y de su sangre realiza lo que dice san Juan: «Non da carne, né da sangue, ma da Dio sono nati» (Jn 1,13) (06, 5-11).
 - **El Concilio da a los padres cristianos como primer ideal la adopción**
   (03, 75; 07, 31-33); el apéndice de 1972 reconoce la ayuda mutua y la
   procreación/educación de la prole como funciones de la familia al
   servicio de la persona (10, 23-35).
 - **La primera comunionalidad es la del marido y la mujer**: la acogida
-  comienza «tra marito e moglie»; de ella nace el equilibrio que es
-  «como una sanidad» (06, 23-25).
+  comienza «tra marito e moglie»; de ella nace el equilibrio moral: «l’equilibrio è come una sanità» (06, 23-25).
 - **La familia es el perno de la sociedad**: «La famiglia è il perno da
   cui parte… tutta l'architettura della società»; el bienestar de la
   familia deriva de la concepción de la sociedad (05, 45-47). Por eso
   existe un [[sindicato_de_las_familias]].
 - **Es «abierta a la vida»** en un doble sentido: a la [[vida]] física y a
   la vida del diverso; Benedicto XVI la presenta «unita e aperta alla
-  vita… attenta alla qualità delle relazioni» (00, 7-9); Scola la llama
-  «via maestra e prima, insostituibile scuola di comunione, la cui legge
-  è il dono totale di sé» (01, 33).
+  vita… attenta alla qualità delle relazioni» (00, 7-9); Scola la llama «via maestra e la prima, insostituibile»
+  escuela de comunión, cuya ley es el don total de sí (01, 33).
 - **Su modelo es la Sagrada Familia y su fundamento la indisolubilidad**,
   que descansa en la misma razón de la virginidad (*Mt* 19,12) (06, 13).
 
@@ -176,56 +172,56 @@ sana la **[[vergüenza]]** que el hijo no puede sanar solo.
 
 ### Según Word on Fire (WOF)
 
-La homilía sobre 1 Sam 1,9-28 advierte que los «valores familiares» bíblicos no son los sentimentales que solemos esperar, sino duros y exigentes. Ana, humillada por Elí, obtiene a Samuel tras años de súplica y, cumplido el voto, lo entrega al templo: pese al vínculo casi místico con el hijo deseado, **lo deja ir** para que encuentre su misión. En la fiesta de la Sagrada Familia el texto se lee junto al de María y José buscando a Jesús durante tres días: también allí un hijo permanece en el templo, y la respuesta del niño —«¿no sabíais que debía estar en la casa de mi Padre?»— relativiza la primacía del sentimiento.
+La homilía sobre 1 Sam 1,9-28 advierte que los «valores familiares» bíblicos no son los sentimentales que solemos esperar, sino duros y exigentes. Ana, humillada por Elí, obtiene a Samuel tras años de súplica y, cumplido el voto, lo entrega al templo: pese al vínculo casi místico con el hijo deseado, **lo deja ir** para que encuentre su misión. En la fiesta de la Sagrada Familia el texto se lee junto al de María y José buscando a Jesús durante tres días: también allí un hijo permanece en el templo, y la respuesta del niño —que debía estar en la casa de su Padre— relativiza la primacía del sentimiento.
 
-Las palabras de Jesús sobre la familia —«deja que los muertos entierren a sus muertos», «¿quiénes son mi madre y mis hermanos?», «no he venido a traer paz sino espada»— insisten en la recta priorización de los bienes espirituales: escuchar la palabra de Dios y hacer su voluntad no puede quedar subordinado a ningún otro bien. De ahí los desórdenes típicos: el padre que realiza sus sueños frustrados en el hijo, la madre que lo empuja a la perfección sin ver que se derrumba, la paz superficial que tolera la disfunción, el hijo que usa a los padres como seguridad. La familia ha de ser, con Juan Pablo II, una *ecclesiola* donde el culto a Dios es el valor supremo y el discernimiento de la misión, la tarea suprema.
+Las palabras de Jesús sobre la familia —dejar que los muertos entierren a sus muertos, preguntar quiénes son su madre y sus hermanos, decir que no ha venido a traer paz sino espada— insisten en la recta priorización de los bienes espirituales: escuchar la palabra de Dios y hacer su voluntad no puede quedar subordinado a ningún otro bien. De ahí los desórdenes típicos: el padre que realiza sus sueños frustrados en el hijo, la madre que lo empuja a la perfección sin ver que se derrumba, la paz superficial que tolera la disfunción, el hijo que usa a los padres como seguridad. La familia ha de ser, con Juan Pablo II, una *ecclesiola* donde el culto a Dios es el valor supremo y el discernimiento de la misión, la tarea suprema.
 
 ### Según *Building a Culture of the Family* (BCF)
 
 Melina recoge el encargo de Juan Pablo II —«el futuro de la humanidad pasa por
 la familia» (FC 86)— y su advertencia ante la «promoción engañosa de modelos
-jurídicos e institucionales» que tienden a disolver «el derecho primordial de
+jurídicos e institucionales» que tienden a disolver el derecho primordial de
 la familia a ser reconocida como sujeto principal de derechos y obligaciones
-sociales»: «los vínculos familiares van primero y abren el camino a otras
-formas de solidaridad». Benedicto XVI vio en las familias cristianas «un
-recurso crucial» para la fe y la misión. El autor sitúa la crisis actual en un
-plano más profundo que el económico o social: se trata de «una verdadera crisis
-del sujeto», porque la libertad se muestra débil, confusa y perdida para
+sociales: los vínculos familiares van primero y abren el camino a otras
+formas de solidaridad. Benedicto XVI vio en las familias cristianas un
+recurso crucial para la fe y la misión. El autor sitúa la crisis actual en un
+plano más profundo que el económico o social: se trata de una verdadera crisis
+del sujeto, porque la libertad se muestra débil, confusa y perdida para
 construir un matrimonio y una familia abiertos a la comunicación de la vida y
 de sus valores fundamentales. La fidelidad ya no da continuidad al afecto
-—queda «fuera del tiempo y por eso también fuera de la moral»—, la paternidad
+—queda fuera del tiempo y por eso también fuera de la moral—, la paternidad
 convierte al hijo en proyecto y a la familia en un «apartamento», y en el fondo
 aparece una crisis de fe: no se tolera «ser hijos». La libertad (*eleutheria*)
-no es ante todo elección, sino «estar y sentirse en casa», como muestra Jn 8,
+no es ante todo elección, sino estar y sentirse en casa, como muestra Jn 8,
 35-36: el hogar es el lugar donde la dignidad y los derechos son reconocidos.
 
 Frente a esa crisis, el autor propone cuatro caminos para reconstruir al sujeto
 moral: una «ética de segunda persona» en la que la norma nace del otro; las
 virtudes, que permiten pasar de la *unio affectiva* a la *unio realis*; el amor
 trinitario, que hace de la acción «filial» en el Espíritu; y la Iglesia, «cuerpo
-de Cristo y sacramento del Reino», donde «no hay judío ni griego, esclavo ni
-libre, varón ni mujer» (Gal 3,28). La Iglesia no es un gueto, sino el lugar
+de Cristo y sacramento del Reino», donde no hay judío ni griego, esclavo ni
+libre, varón ni mujer (Gal 3,28). La Iglesia no es un gueto, sino el lugar
 donde las familias humanas se alimentan para ser a su vez moradas que educan
 para la comunión. Por expresión de san Juan Crisóstomo acogida por el
-Vaticano II (LG 11), la familia se convierte en «una pequeña Iglesia
-doméstica», capaz de educar al cristiano en el don de sí que exigen el
+Vaticano II (LG 11), la familia se convierte en una pequeña Iglesia
+doméstica, capaz de educar al cristiano en el don de sí que exigen el
 matrimonio y la paternidad; es «sacramento de la Trinidad» en el que el amor
 divino se hace presente y se comunica.
 
-Ser esposo es «no poderse encontrar plenamente sino en el don sincero de sí»
+Ser esposo es no poderse encontrar plenamente sino en el don sincero de sí
 (GS 24) y existir como «unidad de los dos» (MD 7). Reconocerse hijo es
-recibirse de Otro: «Don» es el nombre original del ser creado, y «la fe
-engendra la esperanza y la esperanza la caridad» (STh I-II q.66 a.6). Ser
+recibirse de Otro: «Don» es el nombre original del ser creado, y la fe
+engendra la esperanza y la esperanza la caridad (STh I-II q.66 a.6). Ser
 padres no es un proyecto humano a realizar con las propias fuerzas ni un
 derecho absoluto sobre el hijo: es arrodillarse «ante el Padre, de quien toma
-nombre toda familia» (Eph 3,14-15) y recibir al hijo como «un huésped que viene
-de lejos», fruto y don sobreabundante de un amor que tiene en Dios su origen y
-su destino. La familia así fundada es una morada para la esperanza: «porque nos
-ha nacido un niño, se nos ha dado un hijo» (Is 9).
+nombre toda familia» (Eph 3,14-15) y recibir al hijo como un huésped que viene
+de lejos, fruto y don sobreabundante de un amor que tiene en Dios su origen y
+su destino. La familia así fundada es una morada para la esperanza: porque nos
+ha nacido un niño, se nos ha dado un hijo (Is 9).
 
 ### Según *Show Us the Father* (SUF)
 
-La familia es, en este libro, «micro iglesia» y «icono de la Trinidad»: «la familia humana es una versión creada de la Trinidad, y está ordenada por Dios para lanzar a la humanidad a la realidad increada de Dios» (cap. 6). La comunión familiar recuerda perpetuamente el amor eterno de las tres Personas y es el vínculo que une a los hijos con su patria. De ahí la tesis estratégica: «si el mundo ha de convertirse, la Iglesia debe renovarse; si la Iglesia […] la familia; y si la familia, el padre» (cap. 1). El lugar donde esa comunión se vuelve visible es la mesa: la cena familiar es símbolo del altar y la reunión de la familia, símbolo de la Iglesia (cap. 5).
+La familia es, en este libro, «micro iglesia» y «icono de la Trinidad»: la familia humana es una versión creada de la Trinidad, y está ordenada por Dios para lanzar a la humanidad a la realidad increada de Dios (cap. 6). La comunión familiar recuerda perpetuamente el amor eterno de las tres Personas y es el vínculo que une a los hijos con su patria. De ahí la tesis estratégica: si el mundo ha de convertirse, la Iglesia debe renovarse; si la Iglesia, la familia; y si la familia, el padre (cap. 1). El lugar donde esa comunión se vuelve visible es la mesa: la cena familiar es símbolo del altar y la reunión de la familia, símbolo de la Iglesia (cap. 5).
 
 ### Según *Venite ad me* (VAM)
 

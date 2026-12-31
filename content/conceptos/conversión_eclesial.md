@@ -4,13 +4,13 @@ title: "Conversión eclesial"
 aliases: ["Conversión eclesial"]
 description: "Reforma permanente de la Iglesia entera por fidelidad a Jesucristo, que la abre a la misión y la saca de la autopreservación y de la simple administración."
 tags: ["eclesiología", "pastoral", "teología_espiritual"]
-timestamp: 2026-12-31
+timestamp: 2026-12-30
 ---
 
 # Conversión eclesial
 
 > Área: Eclesiología / Pastoral
-> Última actualización: 2026-12-31
+> Última actualización: 2026-12-30
 
 ## Definición
 
