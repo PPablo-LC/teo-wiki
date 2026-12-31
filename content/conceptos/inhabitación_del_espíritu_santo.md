@@ -38,7 +38,7 @@ Jesús promete a los Apóstoles: «Yo rogaré al Padre y os dará otro Abogado q
 
 ## Relaciones doctrinales
 
-[[espíritu_santo]], [[inhabitación_trinitaria]], [[gracia_santificante]], [[filiación_divina]], [[templo_del_espíritu]], [[cuerpo_místico]], [[espíritu_santo_en_cristo]]
+[[espíritu_santo]], [[inhabitación_trinitaria]], [[gracia_santificante]], [[filiación_divina]], [[templo_del_espíritu_santo|templo del Espíritu]], [[cuerpo_místico]], [[espíritu_santo_en_cristo]]
 
 ## Ver también
 

@@ -16,7 +16,7 @@ tags: ["resumen", "gracia", "vida_sobrenatural", "fe", "voluntad"]
 - [[vida_sobrenatural]] · vida de la gracia — el tercer piso
 - [[fe]] · [[entendimiento]] — luz para la razón
 - [[voluntad]] · [[tentación]] — fuerza para resistir
-- [[templo_del_espíritu]] · [[cuerpo]] — dignidad de la pureza
+- [[templo_del_espíritu_santo|templo del Espíritu]] · [[cuerpo]] — dignidad de la pureza
 
 ## El renacuajo y los pisos
 

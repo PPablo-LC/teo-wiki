@@ -84,7 +84,7 @@ La obra de Anscombe conecta con múltiples temas de la teología y la filosofía
 
 ## Ver también
 
-[[consecuencialismo]], [[guerra_justa]], [[conciencia_moral]], [[ley_natural]], [[filosofía_cristiana]], [[principio_de_doble_efecto]], [[ética Sexual]], [[humanae_vitae]], [[wittgenstein]]
+[[consecuencialismo]], [[guerra_justa]], [[conciencia_moral]], [[ley_natural]], [[filosofía_cristiana]], [[doble_efecto|principio de doble efecto]], [[ética Sexual]], [[humanae_vitae]], [[wittgenstein]]
 
 ## Referencias
 

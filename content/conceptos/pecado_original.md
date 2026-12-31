@@ -4,13 +4,13 @@ title: Pecado original
 aliases: ["pecado-original"]
 tags: ["dogmática"]
 
-timestamp: 2026-10-02
+timestamp: 2026-12-31
 description: "El pecado original es el pecado cometido por nuestros primeros padres en el origen de la humanidad; pretensión de «ser como dioses» según Giussani."
 ---
 # Pecado original
 
 > Área: Dogmática
-> Última actualización: 2026-10-02
+> Última actualización: 2026-12-31
 
 ## Definición
 
@@ -134,21 +134,21 @@ La raíz del pecado original se conecta con la filosofía: «el hombre se había
 
 ### Según Para Salvarte (PS)
 
-El P. Jorge Loring explica que «cuando nacemos a la vida natural, nacemos muertos a la vida de la gracia, porque nacemos con el pecado original» (PS §09,43). Dios creó a nuestros primeros padres en gracia, pero ellos, «cediendo a la tentación del demonio, desobedecieron». Este pecado de desobediencia fue el pecado original —un pecado de soberbia—, que «es origen de otros muchos» y «la raíz de los demás pecados de los hombres».
+El P. Jorge Loring explica que «cuando nacemos a la vida natural, nacemos muertos a la vida de la gracia, porque nacemos con el pecado original» (PS §09,43). Dios creó a nuestros primeros padres en gracia, pero ellos, «cediendo a la tentación del demonio desobedecieron». Este pecado de desobediencia fue el pecado original —un pecado de soberbia—, que «es origen de otros muchos» y «la raíz de los demás pecados de los hombres».
 
-Loring subraya que «la realidad del pecado original es dogma de fe», definido por el Concilio de Trento, que «se transmite por generación, por herencia». No es un pecado personal nuestro, sino «contraído», no «cometido»; es un estado, no un acto. Por la solidaridad de Adán con toda la humanidad, su pecado nos privó de los dones extraordinarios que Dios había concedido para sus descendientes. Como ilustra Loring: «Si un monarca concede a una familia un título nobiliario con la condición de que el cabeza de familia no se haga indigno... ¿quién puede protestar si después de una ingratitud retira el título a toda la familia?» (PS §09,43,1-43,2).
+Loring subraya que «la realidad del pecado original es dogma de fe», definido por el Concilio de Trento, que «se transmite por generación, por herencia». No es un pecado personal nuestro, sino «contraído», no «cometido»; es un estado, no un acto. Por la solidaridad de Adán con toda la humanidad, su pecado nos privó de los dones extraordinarios que Dios había concedido para sus descendientes. Como ilustra Loring: «Si un monarca concede a una familia un titulo nobiliario con la condición de que el cabeza de familia no se haga indigno de semejante gracia, ¿quién puede protestar si después de una ingratitud de este cabeza de familia, el monarca retira el título a toda la familia?» (PS §09,43,1-43,2).
 
 ### Según UDE (1994)
 
-Juan Pablo II señala que la realidad del pecado original es rechazada por el pensamiento post-ilustrado. El mundo necesita ser convencido del pecado (Jn 16,8). El pecado original es una resistencia a la paternidad de Dios; tiende a abolir los «rayos de la paternidad» del misterio trinitario. [UDE, Cap. IX, XXXV]
+Juan Pablo II señala que la realidad del pecado original es rechazada por el pensamiento post-ilustrado. El mundo necesita ser convencido del pecado (Jn 16,8). El pecado original es una resistencia a la paternidad de Dios; tiende a abolir los «rayos de paternidad» del misterio trinitario. [UDE, Cap. IX, XXXV]
 
 ### Según el Enchiridion Symbolorum (Denzinger)
 
-El **II Concilio de Orange** (529) definió el pecado original contra los semipelagianos. El canon 1 (D-174) enseña que por el pecado de Adán «fue mudado a peor» todo el hombre, según el cuerpo y el alma, quedando la libertad del alma herida. El canon 2 (D-175) afirma que la prevaricación de Adán dañó no solo a él sino también a su descendencia: el pecado pasó a todo el género humano, y no solo la muerte corporal sino el pecado mismo como muerte del alma. Esta doctrina sigue a San Agustín y complementa la definición del Concilio de Arles (475, D-160a) sobre la transmisión del pecado original.
+El **II Concilio de Orange** (529) definió el pecado original contra los semipelagianos. El canon 1 (D-174) enseña que por el pecado de prevaricación de Adán el hombre entero quedó mudado en peor, según el cuerpo y el alma, y no permaneciendo ilesa la libertad del alma. El canon 2 (D-175) afirma que la prevaricación de Adán dañó no solo a él sino también a su descendencia: el pecado pasó a todo el género humano, y no solo la muerte corporal sino el pecado mismo como muerte del alma. Esta doctrina sigue a San Agustín y complementa la definición del Concilio de Arles (475, D-160a) sobre la transmisión del pecado original.
 
-**Benedicto XII** (1341), Memorial *Iam dudum*: condenó el error de los armenios que negaban el pecado original en los niños, diciendo que «los niños no tienen absolutamente ningún pecado original, ni antes ni después de la pasión de Cristo» (D-532). Afirmaron que Cristo, en su pasión, «borró totalmente el pecado de los primeros padres», de modo que los niños que nacen no están destinados a condenación por el pecado de Adán (D-532). También sostenían que «Cristo se encarnó y padeció por la salvación de los hombres, no porque los hijos propagados de Adán... contraigan el pecado original» (D-536). Benedicto XII rechazó estas proposiciones, afirmando la doctrina católica de la transmisión del pecado original a todos los descendientes de Adán.
+**Benedicto XII** (1341), Memorial *Iam dudum*: condenó el error de los armenios que negaban el pecado original en los niños, diciendo que «los niños no tienen absolutamente ningún pecado original, ni antes ni después de la pasión de Cristo» (D-532). Afirmaron que Cristo, en su pasión, «borró totalmente el pecado de los primeros padres», de modo que los niños que nacen no están destinados a condenación por el pecado de Adán (D-532). También sostenían que Cristo se encarnó y padeció por la salvación de los hombres, «no porque los hijos propagados de Adán y Eva después del pecado de éstos contraigan el pecado original» (D-536). Benedicto XII rechazó estas proposiciones, afirmando la doctrina católica de la transmisión del pecado original a todos los descendientes de Adán.
 
-**León X** (1520), Bula *Exsurge Domine* — Condena de los errores de Lutero sobre el pecado original: Lutero afirmó que «decir que en el niño después del bautismo no permanece el pecado, es conculcar juntamente a Pablo y a Cristo» (D-742 — condenado). Sostuvo que «el incentivo del pecado [fomes peccati], aun cuando no exista pecado alguno actual, retarda al alma que sale del cuerpo la entrada en el cielo» (D-743 — condenado). Estas proposiciones fueron condenadas por negar que el bautismo borra totalmente el pecado original en cuanto a la culpa, y por atribuir al *fomes peccati* —que en el bautizado no es pecado sino inclinación— el poder de impedir la entrada al cielo.
+**León X** (1520), Bula *Exsurge Domine* — Condena de los errores de Lutero sobre el pecado original: Lutero afirmó que «decir que en el niño después del bautismo no permanece el pecado, es conculcar juntamente a Pablo y a Cristo» (D-742 — condenado). Sostuvo que el *fomes peccati* —el incentivo del pecado—, «aun cuando no exista pecado alguno actual, retarda al alma que sale del cuerpo la entrada en el cielo» (D-743 — condenado). Estas proposiciones fueron condenadas por negar que el bautismo borra totalmente el pecado original en cuanto a la culpa, y por atribuir al *fomes peccati* —que en el bautizado no es pecado sino inclinación— el poder de impedir la entrada al cielo.
 
 El **Concilio de Trento** (Sesión V, D-787-D-792) definió 5 cánones sobre el pecado original: (1) Adán perdió la santidad y justicia originales e incurrió en la muerte y esclavitud del diablo (D-788); (2) el pecado de Adán se transmite a toda su descendencia no por imitación sino por propagación (D-789); (3) este pecado no se quita sino por el mérito del único Mediador, Jesucristo, aplicado por el bautismo (D-790); (4) los niños han de ser bautizados para la remisión del pecado original (D-791); (5) el bautismo remite todo el reato del pecado original, aunque permanece la concupiscencia (*fomes*) para el combate (D-792).
 
@@ -181,17 +181,17 @@ PLDC da del pecado original una formulación antropológica y realista (Parte I,
 
 ### Según Evangelization & Culture n.º 1 «Creativity» (EAC-1)
 
-**El árbol como intento de reemplazar a Dios (Kaczor).** ¿Qué significa comer «del árbol del conocimiento del bien y del mal»? Si alguien dice «conozco esta tierra de norte a sur», reclama conocerla en su totalidad; pretender un conocimiento que va de un extremo («bien») al otro («mal») «es otra forma de hablar de conocimiento completo, conocimiento total, conocimiento divino». Pero el conocimiento divino no solo reconoce lo que existe: **crea todo lo que existe**. «Solo Dios tiene conocimiento divino, así que comer del árbol es un intento de volverse Dios». Peterson lo lee como rechazo implícito de Cristo: «La presunción de conocimiento absoluto... es *prima facie* equivalente al rechazo del héroe —al rechazo de Cristo, del Verbo de Dios—».
+**El árbol como intento de reemplazar a Dios (Kaczor).** ¿Qué significa comer «del árbol del conocimiento del bien y del mal»? Si alguien dice «I know this land from north to south», reclama conocerla en su totalidad; pretender un conocimiento que va de un extremo («bien») al otro («mal») «is another way of talking about complete knowledge, total knowledge, divine knowledge». Pero el conocimiento divino no solo reconoce lo que existe: **crea todo lo que existe**. «God alone has divine knowledge, so to eat from the tree is to attempt to become God». Peterson lo lee como rechazo implícito de Cristo: «The presumption of absolute knowledge, which is the cardinal sin of the rational spirit, is therefore prima facie equivalent to rejection of the hero».
 
-**Por qué se prohíbe el árbol (Kaczor).** El intento de hacerse Dios no puede triunfar («criaturas causadas y limitadas como nosotros nunca pueden llegar a ser el Creador increado e ilimitado»), pero sí destruye los bienes propios de la humanidad abrazada: pierde la **humildad** («olvidará que es criatura de carne y barro»), la **justicia** («olvidará dar a Dios y a las demás criaturas lo que les es debido») y el **amor** (pues «el amor se basa en la realidad del amado y en la realidad sobre nosotros mismos»). «No es casualidad que los tiranos más malvados de la historia reclamaran un poder absoluto que pertenece legítimamente solo a Dios».
+**Por qué se prohíbe el árbol (Kaczor).** El intento de hacerse Dios no puede triunfar («Caused and limited creatures such as ourselves can never become the uncaused and unlimited Creator»), pero sí destruye los bienes propios de la humanidad abrazada: pierde la **humildad** («we will forget that we are earthen creatures of flesh and blood»), la **justicia** («we will forget to give God and to our fellow creatures what is their due») y el **amor** (pues «love is based on the reality of the beloved and on the reality about ourselves»). «It is no accident that the most evil tyrants of history claimed an absolute power that rightfully belongs to God alone».
 
 ### Según Evangelization & Culture, Issue 15 «Suffering» (EAC-15)
 
-**El mal como privación del bien (Robert Barron).** Siguiendo a Agustín y Aquino, el mal no es una cosa sino «una falta o privación de un bien que debería estar presente, una *privatio boni*»: el cáncer es malo en la medida en que corrompe órganos y tejidos; la ceguera es un mal porque es la ausencia de la visión; el pecado es «una inclinación o deformación de la voluntad» —en la expresión de Henri de Lubac, «esta misteriosa cojera». Dios, que es el Ser mismo y el fundamento creador de cuanto existe, no puede causar lo que no es; por eso la tradición habla de que Dios «permite» el mal. [EAC-15, 09]
+**El mal como privación del bien (Robert Barron).** Siguiendo a Agustín y Aquino, el mal no es una cosa sino «a lack or a privation of a good that ought to be present, a privatio boni»: el cáncer es malo en la medida en que corrompe órganos y tejidos; la ceguera es un mal porque es la ausencia de la visión; el pecado es «a bending or malformation of the will» —en la expresión de Henri de Lubac, «this mysterious limp». Dios, que es el Ser mismo y el fundamento creador de cuanto existe, no puede causar lo que no es; por eso la tradición habla de que Dios «permite» el mal. [EAC-15, 09]
 
-**El pecado original como origen del sufrimiento (George Weigel, sobre Juan Pablo II).** La humanidad prelapsaria no sufría; la humanidad comenzó a sufrir cuando, como escribió Juan Pablo II en su *Teología del Cuerpo*, la auto-afirmación prevaleció sobre el auto-don cuando Adán y Eva comieron «del árbol del conocimiento del bien y del mal» (Gn 2,17). Sin embargo, el mal que entró en la creación no canceló el bien que Dios había declarado sobre el orden creado en los «seis días» (Gn 1,1-31). El sufrimiento, aunque reflejo de la caída del mundo y de la humanidad, puede «desatar el amor en la persona humana» cuando es infundido por la gracia cruciforme. [EAC-15, 18]
+**El pecado original como origen del sufrimiento (George Weigel, sobre Juan Pablo II).** La humanidad prelapsaria no sufría; la humanidad comenzó a sufrir cuando, como escribió Juan Pablo II en su *Teología del Cuerpo*, la auto-afirmación prevaleció sobre el auto-don cuando Adán y Eva comieron «del árbol del conocimiento del bien y del mal» (Gn 2,17). Sin embargo, el mal que entró en la creación no canceló el bien que Dios había declarado sobre el orden creado en los «seis días» (Gn 1,1-31). El sufrimiento, aunque reflejo de la caída del mundo y de la humanidad, puede «unleash love in the human person» cuando es infundido por la gracia cruciforme. [EAC-15, 18]
 
-**En un mundo caído, sufrimiento y amor están misteriosamente unidos (Edyta McNichol, sobre santa Faustina).** Faustina comprendió que «en un mundo caído, el sufrimiento y el amor están misteriosa pero inextricablemente unidos»: «por el sufrimiento el alma se vuelve semejante al Salvador»; «cuanto mayor es el sufrimiento, más puro el amor». El sufrimiento, arraigado en la condición caída, es el camino por el que se aprende a amar a Dios y a amar como Dios: «no hay camino al cielo excepto el camino de la cruz» [EAC-15, 05].
+**En un mundo caído, sufrimiento y amor están misteriosamente unidos (Edyta McNichol, sobre santa Faustina).** Faustina comprendió que «In a fallen world, suffering and love are mysteriously but inextricably linked»: «Through suffering the soul becomes like the Savior»; «The greater the suffering, the purer the love». El sufrimiento, arraigado en la condición caída, es el camino por el que se aprende a amar a Dios y a amar como Dios: «There is no way to heaven except the way of the cross» [EAC-15, 05].
 
 **La condición caída y la necesidad de redención (Gary Saul Morson).** En la reflexión de Dostoievski sobre la literatura rusa, la doctrina del pecado original expresa que la capacidad del mal es esencial al ser humano —pero también lo es la capacidad del bien: los hombres aman a Sodoma y a la Madona; están sumidos en la pecaminosidad pero también han sido hechos a imagen de Dios [EAC-15, 17].
 
@@ -207,32 +207,33 @@ ODPC describe el pecado original como el «disordine umano»: «l'uomo è di fat
 
 ### Pontificio Consejo para la Familia — Sexualidad humana: verdad y significado (SHVS)
 
-El amor está expuesto, como toda la vida de la persona, «a la fragilidad debida al pecado original»; pero «la redención del Señor ha hecho de la práctica positiva de la castidad una realidad posible y un motivo de alegría» (SHVS 3). El primer principio operativo es doctrinal: «La sexualidad humana es un misterio sagrado que debe ser presentado según la enseñanza doctrinal y moral de la Iglesia, teniendo siempre en cuenta los efectos del pecado original», es decir, «la debilidad humana y la necesidad de la gracia de Dios para superar las tentaciones y evitar el pecado» (SHVS 122-123). El realismo cristiano excluye tanto la ingenuidad como la desconfianza hacia el cuerpo: la sexualidad es un gran don de Dios y no «una realidad vergonzosa o sucia» (SHVS 96).
+El amor está expuesto, como toda la vida de la persona, «a la fragilidad debida al pecado original»; pero «la redención del Señor, ha hecho de la práctica positiva de la castidad una realidad posible y un motivo de alegría» (SHVS 3). El primer principio operativo es doctrinal: «La sexualidad humana es un misterio sagrado que debe ser presentado según la enseñanza doctrinal y moral de la Iglesia, teniendo siempre en cuenta los efectos del pecado original», es decir, «la debilidad humana y la necesidad de la gracia de Dios para superar las tentaciones y evitar el pecado» (SHVS 122-123). El realismo cristiano excluye tanto la ingenuidad como la desconfianza hacia el cuerpo: la sexualidad es un gran don de Dios y no «una realidad vergonzosa o sucia» (SHVS 96).
 
 
 
 ### Il senso di Dio e l'uomo moderno — Luigi Giussani (SDL)
 
-**El límite negado (parte seconda).** La sugerencia de la serpiente —«seréis como dioses, conocedores del bien y del mal» (Gn 3,5)— es «la tentación de transgredir el límite que constituye la condición de la criatura»; la Torre de Babele es «la versión, en términos sociales, del pecado original, del pecado contra el misterio» — «la pretensión de dictar a Dios lo que tiene que ver con el hombre» (02). La mentalidad moderna insiste en que el bien «coincide con el instinto» y que pecar es solo una «estructura de la libertad» con que el instinto se autojustifica: así se olvida «el límite, el pecado original» — en la fórmula de Rabelais «Faz lo que quieras…» al himno a Lauso el Ovidio («¡vigílate, joven!»), el hombre pretende dominarlo todo como nuevo Prometeo (06).
+**El límite negado (parte seconda).** La sugerencia de la serpiente —«seréis como dioses, conocedores del bien y del mal» (Gn 3,5)— es la tentación de transgredir el límite que constituye la condición de la criatura; la Torre de Babele es «la versione, in termini sociali, del peccato originale, del peccato contro il mistero» — «l’estremo tentativo che la presunzione umana compie di dettare al divino quel che possa fare e quel che non possa fare» (02). La mentalidad moderna insiste en que el bien coincide con el instinto y que pecar es solo una estructura de la libertad con que el instinto se autojustifica: así se olvida el límite, el pecado original — en la fórmula de Rabelais «Fa’ ciò che vuoi, perché per natura l’uomo è spinto ad atti virtuosi» o en la de Ovidio «Vedo ciò che è meglio e faccio il peggio», el hombre pretende dominarlo todo como nuevo Prometeo (06).
 ### Según La convenienza umana della fede (CUDF)
 
 Giussani aborda el pecado original desde la experiencia, no desde la
-especulación. «El mal que hay en nosotros tiene “mil siglos”, dice la *Ballata
-dell'uomo vecchio*, resonando lo que decimos en el *Miserere* de Adriana
-Mascagni: “recuerda que yo nací en el pecado”» (02, 107).
+especulación. El mal que hay en nosotros tiene «mille secoli», dice la *Ballata
+dell’uomo vecchio*, resonando lo que decimos en el *Miserere* de Adriana
+Mascagni: recordar que «io nacqui nel peccato» (02, 107).
 
-**La otra observación.** «Pero a esta permanencia existencial del mal — frente a la
-cual somos tan débiles, impotentes — corresponde la otra observación: “Esto tú lo
-sabes, pero te quedas aquí”. A la permanencia de nuestra debilidad corresponde la
-permanencia de su presencia. Por eso, “si tú quieres, me salvarás”» (02, 107).
+**La otra observación.** A esa permanencia existencial del mal —frente a la cual
+somos tan débiles, impotentes— corresponde la otra observación: que tú lo sabes,
+pero te quedas aquí; a la permanencia de nuestra debilidad corresponde la
+permanencia de su presencia; por eso, si tú quieres, me salvarás (02, 107).
 
-**El mal es el límite de la alegría.** «El mal es lo que es contrario a la alegría, es
+**El mal es el límite de la alegría.** El mal es lo que es contrario a la alegría, es
 exactamente el límite de la alegría, es lo que la impide, porque la alegría está en
-la verdad» (03, 63).
+la verdad (03, 63).
 
-**La raíz es el olvido, no la fragilidad.** «El pecado no es la incoherencia y la
-fragilidad, que tienen una consanguinidad tan grande y evidente con nuestra nulidad
-que dan lástima, sino el intento de aniquilar la percepción de ese algo grande» (01,
+**La raíz es el olvido, no la fragilidad.** «non l’incoerenza e la
+fragilità, che hanno una consanguineità così grande ed evidente con la nostra nullità
+da destare compassione, ma il tentativo di annichilire la percezione di questo qualcosa di grande»,
+concluye Giussani: el pecado no es la debilidad, sino la indiferencia al Destino (01,
 109).
 
 ### Giussani — *Quasi Tischreden*, vol. 4 (QT4)
@@ -248,7 +249,7 @@ Robert Barron lee Gn 3 como el relato de la **incapacidad de confiar** en el Mis
 
 La serpiente siembra la sospecha de que Dios y el hombre son rivales en un juego de suma cero. Eva come para protegerse de Dios y, al instante, «se abren sus ojos» a la vergüenza (Gn 3,7). El primer fruto del pecado es la autoconciencia avergonzada; el segundo, las dos estrategias que Barron considera estructura permanente del pecado: **asir** (*grasping*) y **esconderse** (*hiding*). Los vestidos, los bienes, los ejércitos y las instituciones son descendientes del taparrabos de Adán: blindajes del ego que ocultan la capacidad de amar. La pregunta de Dios —«¿Dónde estás?»— deshace la ilusión de que existe un lugar donde esconderse (Sal 139). El resultado es el *curvatus in se*: perdido el vínculo con el Misterio, el ego pierde el vínculo con todo lo demás, y la culpa se reparte proyectándose en la mujer, en la serpiente y, en último término, en Dios.
 
-Barron aplica al decreto tridentino (DS 788) un criterio terapéutico. La pérdida de la «santidad» es la pérdida de la perspectiva divina sobre el mundo; la pérdida de la «justicia» es la ruptura del equilibrio relacional entre Dios y el hombre; la «ira de Dios» no es un cambio de humor divino, sino el nombre de la separación (como dos personas enojadas que dejan de hablarse), y tiene finalidad salvífica. La transmisión «por propagación y no por imitación» se ilumina con la ontología de la interdependencia de Alfred North Whitehead: si la realidad es una red de «entidades actuales» que se prehenden mutuamente, ningún acto humano deja de afectar al organismo entero de la humanidad. El pecado original es así un campo de fuerza negativo, una atmósfera que se sedimenta en instituciones, lenguajes y costumbres, y que nos encuentra antes de que podamos elegirlo.
+Barron aplica al decreto tridentino (DS 788) un criterio terapéutico. La pérdida de la «santidad» es la pérdida de la perspectiva divina sobre el mundo; la pérdida de la «justicia» es la ruptura del equilibrio relacional entre Dios y el hombre; la «ira de Dios» no es un cambio de humor divino, sino el nombre de la separación (como dos personas enojadas que dejan de hablarse), y tiene finalidad salvífica. La transmisión «por propagación y no por imitación» se ilumina con la ontología de la interdependencia de Alfred North Whitehead: si la realidad es una red de «actual entities» que se prehenden mutuamente, ningún acto humano deja de afectar al organismo entero de la humanidad. El pecado original es así un campo de fuerza negativo, una atmósfera que se sedimenta en instituciones, lenguajes y costumbres, y que nos encuentra antes de que podamos elegirlo.
 
 De ahí la conclusión: la **auto-salvación es imposible**, porque el ego no puede curarse con más ego. Lutero es el ejemplo clásico del esfuerzo heroico y fracasado, y el símil de la familia disfuncional —quien nace en ella no puede salir por sus fuerzas— explica por qué la salvación solo puede venir de una irrupción desde fuera: la gracia.
 

@@ -95,7 +95,7 @@ En clave de fe, el acto moral del cristiano es acto de la persona transformada p
 
 ## Ver también
 
-[[acto_humano]], [[conciencia_moral]], [[ley_natural]], [[libertad_humana]], [[imputabilidad]], [[principio_de_doble_efecto]]
+[[acto_humano]], [[conciencia_moral]], [[ley_natural]], [[libertad_humana]], [[imputabilidad]], [[doble_efecto|principio de doble efecto]]
 
 ## Referencias
 

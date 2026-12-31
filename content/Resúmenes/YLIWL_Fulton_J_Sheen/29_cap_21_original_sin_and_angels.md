@@ -16,7 +16,7 @@ tags: ["resumen", "ángeles", "pecado_original", "libertad", "demonio"]
 - [[prueba]] · [[libertad]] — «No one shall be crowned unless he has struggled» (2 Tm 2,5)
 - [[demonio]] · lucifer — *Non serviam*
 - [[pecado]] · [[perdón]] — el ángel ve todas las consecuencias
-- [[pecado_original]] · [[caída]] — el desorden anterior al hombre
+- [[pecado_original]] · [[caída_original|caída]] — el desorden anterior al hombre
 
 ## Conocer a Dios por sus obras
 

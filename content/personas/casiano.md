@@ -1,6 +1,7 @@
 ---
 type: Persona
 title: "Casiano"
+aliases: ["Juan Casiano", "Juan Casiano el Asceta"]
 tags: ["persona"]
 
 timestamp: 2026-10-19

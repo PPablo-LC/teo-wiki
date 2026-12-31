@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: "Doble Efecto"
+aliases: ["Principio de doble efecto", "Principio del doble efecto"]
 description: "Principio moral que permite un acto con dos efectos (uno bueno y otro malo) bajo ciertas condiciones: acto bueno, intención recta, proporcionalidad."
 tags: ["moral", "teología_moral", "principios"]
 timestamp: 2026-08-06

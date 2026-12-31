@@ -52,10 +52,10 @@ La constitución pastoral pide a los esposos que, al conjugar el amor conyugal c
 
 ## Relaciones doctrinales
 
-Esta doctrina pertenece a la moral conyugal y se apoya en la [[teología_del_cuerpo]], en la [[castidad_conyugal]] y en la [[paternidad_responsable]]. Se opone a la [[contracepción]] y al [[aborto]], y se ordena al bien del [[matrimonio]] y de la familia. Presupone la [[libertad]] y el dominio de sí, y se relaciona con la [[conciencia_moral]].
+Esta doctrina pertenece a la moral conyugal y se apoya en la [[teología_del_cuerpo]], en la [[castidad_conyugal]] y en la [[paternidad_responsable]]. Se opone a la [[anticoncepción|contracepción]] y al [[aborto]], y se ordena al bien del [[matrimonio]] y de la familia. Presupone la [[libertad]] y el dominio de sí, y se relaciona con la [[conciencia_moral]].
 
 ## Ver también
-[[teología_del_cuerpo]], [[castidad_conyugal]], [[paternidad_responsable]], [[matrimonio]], [[contracepción]], [[aborto]], [[humanae_vitae]]
+[[teología_del_cuerpo]], [[castidad_conyugal]], [[paternidad_responsable]], [[matrimonio]], [[anticoncepción|contracepción]], [[aborto]], [[humanae_vitae]]
 
 ## Referencias
 

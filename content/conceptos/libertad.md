@@ -3,14 +3,14 @@ type: Concepto Teológico
 title: Libertad
 tags: ["moral_fundamental", "antropología_teológica"]
 
-timestamp: 2026-12-21
+timestamp: 2026-12-23
 description: "Facultad de la voluntad por la cual el hombre puede determinar sus propios actos hacia su fin último sin coacción externa ni necesidad interna. Pinckaers distingue dos concepciones antitéticas: libertad de indiferencia y libertad de calidad; Giussani la presenta como capacidad del fin último."
 ---
 
 # Libertad
 
 > Área: Moral Fundamental / Antropología Teológica
-> Última actualización: 2026-12-21
+> Última actualización: 2026-12-23
 
 ## Definición
 
@@ -58,13 +58,13 @@ Pinckaers dedica los capítulos XIV-XVI de *Las Fuentes de la Moral Cristiana* a
 | **Desarrollo** | No hay desarrollo intrínseco (cada elección es un nuevo inicio) | Tres etapas: disciplina (1ª), virtud/progreso (2ª), madurez (3ª) |
 | **Tradición** | Nominalismo, manuales de moral (ss. XIV-XX) | Patrística, escolástica, santo Tomás |
 
-**Implicaciones teológicas.** Pinckaers muestra que estas dos concepciones no son meramente filosóficas, sino que generan dos modos radicalmente distintos de entender la vida cristiana. La libertad de indiferencia lleva a una moral centrada en el cumplimiento de preceptos y en la evitación del pecado, donde la gracia y los dones del Espíritu Santo son accesorios. La libertad de calidad sitúa en el centro la bienaventuranza, las virtudes, los dones y la acción del Espíritu Santo, presentando la vida moral como un crecimiento progresivo hacia la madurez en Cristo. La opción entre ambas —concluye Pinckaers— «será sin duda determinante para el resurgimiento que ha de llegar a la moral cristiana» (cap. XIV).
+**Implicaciones teológicas.** Pinckaers muestra que estas dos concepciones no son meramente filosóficas, sino que generan dos modos radicalmente distintos de entender la vida cristiana. La libertad de indiferencia lleva a una moral centrada en el cumplimiento de preceptos y en la evitación del pecado, donde la gracia y los dones del Espíritu Santo son accesorios. La libertad de calidad sitúa en el centro la bienaventuranza, las virtudes, los dones y la acción del Espíritu Santo, presentando la vida moral como un crecimiento progresivo hacia la madurez en Cristo. La opción entre ambas —concluye Pinckaers— resultará sin duda determinante para el resurgimiento que ha de llegar a la moral cristiana (cap. XIV).
 
 **La libertad de indiferencia en detalle.** Históricamente situada en Ockham (caps. X, XIV), esta concepción rompe con las inclinaciones naturales, elimina las virtudes del núcleo de la libertad, atomiza el obrar moral (cada acto es un átomo aislado), y concibe la ley como obligación exterior impuesta por la omnipotencia divina. La libertad se identifica con la voluntad como poder de autodeterminación indiferente ante los opuestos. De aquí surge la moral de la obligación, que centra la reflexión moral en el deber y los mandamientos más que en el fin último y las virtudes. La gracia y los dones del Espíritu Santo pasan a ser accesorios o ayudas exteriores para cumplir la ley.
 
 **La libertad de calidad en detalle.** Expuesta a través de ejemplos (la libertad del músico virtuoso, del hablante experto en su lengua, del valiente que domina sus miedos), esta concepción entiende la libertad como una capacidad que se desarrolla en tres etapas (cap. XV): disciplina o primera etapa (el Decálogo como pedagogía), progreso y virtud o segunda etapa (las virtudes como hábitos que expanden la libertad), y madurez o tercera etapa (la edad adulta en Cristo, donde se obra el bien con espontaneidad). La libertad se funda en las inclinaciones naturales a la verdad y al bien. No se opone a la naturaleza, sino que se apoya en ella. La elección libre es un acto conjunto de la inteligencia y la voluntad (*intellectus appetitivus*, cap. XVI): el entendimiento intelectual propone el bien y la voluntad tiende a él. La sindéresis, hábito de los primeros principios de la razón práctica, orienta la libertad desde dentro. La orientación al bien es constitutiva de la libertad; la posibilidad de hacer el mal no pertenece a su esencia, sino que es una deficiencia o debilidad. La gracia no se añade desde fuera, sino que sana, eleva y perfecciona esta libertad.
 
-**La encrucijada actual.** Pinckaers sostiene que la crisis de la moral cristiana contemporánea —visible en la disociación entre fe y vida, en el subjetivismo moral y en la reducción de la moral a un código de obligaciones— podría ser un momento favorable para hacer emerger de nuevo la doctrina de la libertad de calidad, que considera «más rica y más adecuada que la libertad de indiferencia» para dar cuenta de la vida cristiana como seguimiento de Cristo y crecimiento en el Espíritu. La cuestión de la libertad —afirma— nos coloca ante «una opción actual que será sin duda determinante para el resurgimiento que ha de llegar a la moral cristiana» (cap. XIV).
+**La encrucijada actual.** Pinckaers sostiene que la crisis de la moral cristiana contemporánea —visible en la disociación entre fe y vida, en el subjetivismo moral y en la reducción de la moral a un código de obligaciones— podría ser un momento favorable para hacer emerger de nuevo la doctrina de la libertad de calidad, que considera «más rica y más adecuada que la libertad de indiferencia» para dar cuenta de la vida cristiana como seguimiento de Cristo y crecimiento en el Espíritu. La cuestión de la libertad —afirma— nos coloca ante una opción actual que resultará sin duda determinante para el resurgimiento que ha de llegar a la moral cristiana (cap. XIV).
 
 ### Según los Ejercicios Espirituales 2026 a la Curia Romana (EjEsp2026)
 
@@ -88,13 +88,13 @@ Tóth considera que la verdadera libertad es la libertad del alma pura. El mayor
 
 ### Según el Viaje Apostólico a España 2026 (L_XIV-ViajeEspaña-2026)
 
-En su discurso ante el Parlamento español, León XIV ofreció una definición de la libertad que retoma la tradición clásica: «La libertad no es hacer lo que se quiere, sino querer lo que se debe» [L_XIV-ViajeEspaña-2026, Parlamento — discurso]. Presentó la libertad como orientada al bien, no como elección arbitraria. Defendió la libertad religiosa como la primera libertad, por tocar la relación fundamental del hombre con Dios [L_XIV-ViajeEspaña-2026, Parlamento — discurso].
+En su discurso ante el Parlamento español, León XIV recordó que «Ser libre no significa únicamente estar libre de coacciones o disponer de muchas posibilidades de elección; significa poder reconocer el bien y adherirse a él responsablemente» [L_XIV-ViajeEspaña-2026, Parlamento — discurso]. Presentó así la libertad como orientada al bien, no como elección arbitraria. Defendió la libertad religiosa como la primera libertad, por tocar la relación fundamental del hombre con Dios [L_XIV-ViajeEspaña-2026, Parlamento — discurso].
 
 ### Según Evangelization & Culture n.º 10 «Freedom» (EAC-10)
 
 El fascículo décimo de la revista del Word on Fire Institute está dedicado íntegramente a este concepto:
 
-- **Whittaker Chambers:** «La libertad es una necesidad del alma y nada más»; es tendiendo hacia Dios que el alma busca continuamente la condición de libertad; «Dios solo es el incitador y garante de la libertad». El Occidente está en crisis en la medida en que es indiferente a Dios.
+- **Whittaker Chambers:** «Freedom is a need of the soul, and nothing else»; es tendiendo hacia Dios que el alma busca continuamente la condición de libertad; «Dios solo es el incitador y garante de la libertad». El Occidente está en crisis en la medida en que es indiferente a Dios.
 - **Juan Pablo II en Baltimore (1995):** en democracia moderna la libertad sigue siendo vital cuando se ejerce «el derecho a hacer lo que debemos»; los Fundadores americanos sabían que sin virtud moral la democracia no puede ser un régimen de libertad sostenida.
 - **Definición positiva:** la libertad como espacio intencional para el don: Bernanos — la santidad como «la única aventura»; Haley Stewart: los santos son más libres que sus opresores porque han ordenado sus deseos (MLK, Pablo de Tarso, Tomás Moro); «un libertino, no un hombre verdaderamente libre» (Henry Crawford).
 - **Obediencia como empeñamiento:** Hna. Mary Madeline Todd OP: «el acto más libre no es el más autónomo sino el más donante»; Cristo entregando su vida por propia voluntad (Jn 10,18) muestra la altura a que la libertad humana puede aspirar.
@@ -102,9 +102,9 @@ El fascículo décimo de la revista del Word on Fire Institute está dedicado í
 
 ### Según Evangelization & Culture n.º 14 «Joy» (EAC-14)
 
-Worner (04_midnight_oil.md) presenta las reglas no como límites sino como protección de la libertad. Chesterton lo expresa con su imagen del patio de recreo: «La doctrina y la disciplina católicas pueden ser muros, pero son los muros de un patio de recreo». Worner lo confirma desde la experiencia: «Las reglas, descubrimos, nunca nos retuvieron — nos liberaron para entrar en la plenitud».
+Worner (04_midnight_oil.md) presenta las reglas no como límites sino como protección de la libertad. Chesterton lo expresa con su imagen del patio de recreo: «Catholic doctrine and discipline may be walls; but they are the walls of a playground». Y añade: «The rules, we come to discover, never held us back—they liberated us to enter into fullness».
 
-Esta libertad interior dispone a recibir la gracia: «La alegría es a menudo antagonizada por la ansiedad. No hay suficiente espacio en la sala para ambas». Desprenderse de las preocupaciones es condición para la alegría: «Disfrutar libremente de las gracias de Dios requiere disipar las preocupaciones díscolas y los temores infundados».
+Esta libertad interior dispone a recibir la gracia: «Joy is often antagonized by anxiety. There is just not enough space in the room for both». Desprenderse de las preocupaciones es condición para la alegría: «To freely enjoy God’s graces (much less to truly see them) requires a certain dispelling of peevish worries and groundless fears».
 
 [EAC-14, 04_midnight_oil.md]
 
@@ -112,39 +112,39 @@ Esta libertad interior dispone a recibir la gracia: «La alegría es a menudo an
 
 Dietrich von Hildebrand («Minds: Technology & Its Dangers») y Fr. Anselm Ramelow, OP («AI as a Challenge to Human Freedom») abordan la libertad humana en el contexto de la inteligencia artificial.
 
-**Libertad como conformación a la voluntad de Dios (von Hildebrand):** El hombre tiene «una concepción errónea de la libertad. En vez de comprender la libertad como la gran capacidad de conformarse consciente y libremente con la voluntad de Dios, cree que la libertad implica una soberanía arbitraria en la que el hombre puede seguir sus caprichos». Esta actitud de soberanía arbitraria es fomentada por el progreso tecnológico, que nos lleva a creer que podemos controlar cada vez más esferas de la vida. Es «la vieja tentación de Satanás: *Eritis sicut Dei*» [EAC-19, 11_minds.md].
+**Libertad como conformación a la voluntad de Dios (von Hildebrand):** El hombre tiene «He has a wrong conception of freedom. Instead of understanding freedom as the great capacity to conform consciously and freely to the will of God, he believes that freedom implies a sovereign mastership in which man can arbitrarily follow his likings». Esta actitud de soberanía arbitraria es fomentada por el progreso tecnológico, que nos lleva a creer que podemos controlar cada vez más esferas de la vida. Es la vieja tentación de Satanás: «It is the old temptation of Satan: Eritis sicut Dei» [EAC-19, 11_minds.md].
 
-**La libertad y la sabiduría, no el capricho (Ramelow):** «La libertad tiene que ver con la sabiduría, no con el capricho; es racional y, por esa razón, predecible. La virtud es seguir el bien moral conocido racionalmente de manera consistente, no caprichosamente. Esta consistencia no nos priva de libertad; más bien, la incrementa». Los algoritmos que predicen nuestras elecciones no distinguen entre regularidades provenientes de inclinaciones depravadas y aquellas resultado de la sabiduría y la virtud; pero para nosotros, esa distinción es crucial [EAC-19, 15_feature_ramelow.md].
+**La libertad y la sabiduría, no el capricho (Ramelow):** «But freedom has to do with wisdom rather than caprice; it is rational and, for that reason, predictable. Virtue is to follow the rationally known moral good consistently, not capriciously. This consistency does not deprive us of our freedom; rather, it increases it». Los algoritmos que predicen nuestras elecciones no distinguen entre regularidades provenientes de inclinaciones depravadas y aquellas resultado de la sabiduría y la virtud; pero para nosotros, esa distinción es crucial [EAC-19, 15_feature_ramelow.md].
 
 ### Según Evangelization & Culture n.º 20 «Sport» (EAC-20)
 
 **La libertad alcanzada mediante las reglas del juego (03_word_from_institute.md):** Matthew Petrusek articula una teología de la libertad deportiva convergente con la tradición católica:
 
-- Las reglas hacen posible la libertad: «las reglas no solo hacen posible la práctica del juego, sino la existencia del mismo juego».
-- «La libertad sin reglas solo favorece a los tiranos — el tirano externo que controla mentes y cuerpos y el tirano interno que se deleita en hacernos esclavos adictos al orgullo autodestructivo».
+- Las reglas hacen posible la libertad: «It is the rules that not only make the playing of the game possible but also the existence of the game itself».
+- «Freedom without rules only favors the tyrants— both the external tyrant who desires control of our minds and bodies and the infinitely more dangerous internal tyrant who delights in making us slavish addicts to self-destructive pride».
 - Ganar no es jugar con las propias reglas, sino «jugar según las reglas de forma única y por amor a la bondad del juego».
 
 Bishop Robert Barron (01_from_the_desk.md) completa esta visión: «somos libres en la fe en la medida en que internalizamos los objetivos que gobiernan el juego». La libertad no es ausencia de reglas, sino dominio de las reglas que han sido interiorizadas.
 
 **La libertad en las tres vías (23_soul.md):** Fr. Stephen Gadberry muestra que la libertad deportiva se desarrolla según las tres vías espirituales:
 
-- *Vía purgativa:* aprender las reglas del juego — «inicialmente, esto parece algo que nos esclaviza, cuando en realidad es lo que realmente nos libera. Cuando los límites están claramente definidos y aceptados, tenemos más libertad dentro del campo de juego».
+- *Vía purgativa:* aprender las reglas del juego — «Initially, this seems like something that enslaves us, when in reality it is what truly sets us free. When the boundaries are clearly defined and accepted, we have more freedom within the field of play».
 - *Vía iluminativa:* perfeccionar las habilidades con la práctica, pasando de evitar el mal a elegir el bien porque da vida.
-- *Vía unitiva:* jugar por el juego mismo — «la mayor libertad que un atleta o aficionado puede tener, cuando llega al punto de jugar el juego simplemente por el placer de jugar».
+- *Vía unitiva:* jugar por el juego mismo — «This is the greatest freedom an athlete or fan can have, when they come to the point of playing the game simply for the sake of playing the game».
 
 ### Según Il senso religioso (SR)
 
 **El fracaso de la libertad sin pregunta de fondo (cap. VIII).** Giussani muestra que la reducción de la pregunta última «elimina la libertad»: sin referencia al significado, la libertad se degrada a pura satisfacción. En cambio, «la verdad os hará libres» (Gv 8,32): la libertad verdadera es capacidad del fin último (*compimento*), adhesión a lo que satisface la exigencia del corazón. La libertad se realiza adhiriéndose al Misterio; la fe es un gesto de libertad, no su negación (SR, `15_capitolo_ottavo.md`, §31-75).
 
-**La opción de fondo (cap. XII).** La libertad se juega en la «aventura de la interpretación»: ante el enigma de lo real, el hombre elige obrar «pane al pane, vino al vino» (reducir la realidad a lo utilizable) o abrirse a la totalidad. Se llega a Dios también con la libertad: la elección de fondo no es un presupuesto sino el primer uso responsable de la libertad (SR, `19_capitolo_dodicesimo.md`, §10-30).
+**La opción de fondo (cap. XII).** La libertad se juega en «L'AVVENTURA DELL'INTERPRETAZIONE»: ante el enigma de lo real, el hombre elige obrar «pane al pane, vino al vino» (reducir la realidad a lo utilizable) o abrirse a la totalidad. Se llega a Dios también con la libertad: la elección de fondo no es un presupuesto sino el primer uso responsable de la libertad (SR, `19_capitolo_dodicesimo.md`, §10-30).
 
 **Educación a la libertad (cap. XIII).** La libertad se educa como responsabilidad: la libertad se juega como interpretación del signo, y educarla es educar la atención, la aceptación y la hipótesis positiva. Cita a Newman (*Apología pro vita sua*): el yo y Dios son los dos seres evidentes; la libertad crece en la medida en que el hombre adhiere al ser y a su significado (SR, `20_capitolo_tredicesimo.md`, §1-9, 66-93).
 
 ### Giussani — Affezione e dimora (AED)
 
-En *Affezione e dimora*, la libertad se juega ante el Misterio. El pecado original es la posibilidad de decir «no» que permanece inerente a cada relación: «la libertad es la sfida del Essere a la libertad» — el positivo es «el Misterio que se presenta a la libertad», y la tentación es querer sistemas tan perfectos que «sería inútil ser buenos» (AED, 23, 181). La libertad, sin embargo, está hecha para la adhesión: «la libertad debe favorecer la implicación afectiva total»; el mal es «nuestra libertad fallida», porque «la libertad es reconocer y recibir al otro» (AED, 09, 121; AED, 12, 167).
+En *Affezione e dimora*, la libertad se juega ante el Misterio. El pecado original es la posibilidad de decir «no» que permanece inerente a cada relación: «la sfida che l’Essere lancia alla tua libertà»; el positivo es acogerla, y la tentación es querer sistemas tan perfectos que «sarebbe inutile essere buoni» («La sfida dell’Essere alla libertà», AED, 23, 181). La libertad, sin embargo, está hecha para la adhesión: «La libertà deve favorire l’implicazione affettiva totale»; el mal es que «Il nostro male è la nostra mancata libertà», porque «La libertà è riconoscere e ricevere quello che avviene: l’altro» (AED, 09, 121; AED, 12, 173).
 
-El fruto maduro de la libertad es el vínculo: «el vínculo es el resultado, la obra de la libertad» — no su negación, como cree «la conciencia religiosa enfadada» (AED, 28, 73-75). Quien vive la raíz de la compañía «es libre»: «libre no de lo que los otros son, sino de lo que los otros hacen, del modo de actuar de los otros» (AED, 31, 209). La libertad se ejerce, en fin, en el sacrificio: «el sacrificio quiere decir usar las cosas según la armonía general… es para la libertad»; la medida de todo es la gloria de Dios (AED, 16, 125).
+El fruto maduro de la libertad es el vínculo: «il legame è l’esito, è l’opera della libertà» — no su negación, contra lo que piensan quienes ven en el vínculo una amenaza (cf. AED, 28, 73-75). Quien vive la raíz de la compañía es «libero di fronte a tutti gli altri»: «È libero non da quello che gli altri sono» (AED, 31, 207.221). La libertad se ejerce, en fin, en el sacrificio: «Il sacrificio vuol dire usare le cose secondo l’armonia generale», pues la posibilidad de ir contra el orden «è per la libertà»; la medida de todo es la gloria de Dios (AED, 16, 127-131).
 
 ### Giussani — All'origine della pretesa cristiana (ODPC)
 
@@ -152,7 +152,7 @@ ODPC contiene la definición más sintética de la libertad en Giussani: «la li
 
 ### Il senso di Dio e l'uomo moderno — Luigi Giussani (SDL)
 
-- **Parte prima, Cap. 3 (archivo `06_parte_prima_è_l_umanità_che_ha_abbandonato_la_chiesa.md`)** — frente a la libertad moderna entendida como «ausencia de lazos, abandono al propio impulso de instinto, imagen u opinión», para el cristianismo «la libertad es energía de adhesión al real, al ser: adhesión a otro que nos completa, que hace crecer y realiza la persona». Es «una fuerza afectiva que conduce a un Tú último», energía constructiva del yo mediante la adhesión a otro.
+- **Parte prima, Cap. 3 (archivo `06_parte_prima_è_l_umanità_che_ha_abbandonato_la_chiesa.md`)** — frente a la libertad moderna entendida como «assenza di legami», «abbandono di sé esclusivamente al proprio impeto di reazione, d’istinto, d’immagine, di opinione», para el cristianismo «la libertà è energia di adesione al reale, all’essere. È adesione ad altro da sé, che compie, fa crescere, costruisce e realizza la nostra persona». Es «una forza affettiva che conduce ad un «Tu» ultimo», energía constructiva del yo mediante la adhesión a otro.
 - **Parte prima, Cap. 6** — la opción de la penumbra: la posición moderna ante el misterio (Dios/no-Dios) no es fruto de razonamiento sino de una «opción», de una opción de libertad (Althusser); quien se vuelve de espaldas a la luz convierte la realidad en vestíbulo de oscuridad. La libertad se educa dando «energía de adhesión al ser»: su lugar natural es la comunidad humana (SDL 02, `02_parte_seconda_conoscenza_e_mistero.md`), que sostiene ante el vacío del riesgo.
 ### Giussani — Realtà e giovinezza. La sfida (REG)
 
@@ -163,7 +163,7 @@ Elementos centrales en REG:
 - **La libertad y el [[misterio]]**: sin referencia al sentido, la libertad se degrada; el anuncio de Jesús comienza con «Cambiate mentalità», que apela a la libertad y a la [[conversión]] (9).
 - **La libertad y el [[infierno]]**: «L'inferno è il concetto più importante nella concezione cristiana dell'uomo […] perché senza l'inferno non ci sarebbe libertà» (9).
 - **Libertad y [[poder]]**: los instrumentos de comunicación social son «strumenti del potere»; la libertad se defiende como [[libertad_de_educación]] (9).
-- **La libertad y el uso de los bienes**: contra «l'equivoco del possesso», la libertad usa la inteligencia y los bienes según el destino y la [[compañía]] (7).
+- **La libertad y el uso de los bienes**: contra la confusión entre felicidad y posesión, la libertad usa la inteligencia y los bienes según el destino y la [[compañía]] (7).
 - **La rebelión**: «La resistenza a aderire è una potenziale ribellione a Dio» (8).
 
 ### Giussani — *Quasi Tischreden*, vol. 4 (QT4)
@@ -184,7 +184,7 @@ Selman recoge la defensa tomista de la libertad frente a dos equívocos. Contra 
 
 ### Attraverso la compagnia dei credenti (TACDC)
 
-Carrón destaca que el encuentro con Cristo deja libre a la persona para acogerlo: «Lui attraverso lei mi ha attirata a Sé. Senza catene... lasciandomi libera di scegliere ancora quel dono» (TACDC, 01_prefazione_il_crocevia_tra_lessere_e_il_nulla.md, l. 33). Asimismo, la amistad se funda en una libertad compartida orientada al destino: «la vera natura dell’amicizia è vivere liberamente insieme per il destino» (TACDC, 01_prefazione_il_crocevia_tra_lessere_e_il_nulla.md, l. 55).
+Carrón destaca que el encuentro con Cristo deja libre a la persona para acogerlo: «lasciandomi libera di scegliere ancora quel dono che in passato più volte non avevo accolto. Io dicevo di essere lontana da Dio, e Lui attraverso lei mi ha attirata a Sé. Senza catene» (TACDC, 01_prefazione_il_crocevia_tra_lessere_e_il_nulla.md, l. 33). Asimismo, la amistad se funda en una libertad compartida orientada al destino: «la vera natura dell’amicizia è vivere liberamente insieme per il destino» (TACDC, 01_prefazione_il_crocevia_tra_lessere_e_il_nulla.md, l. 55).
 
 ### Según Entre chicos por primera vez (ECP)
 
@@ -236,7 +236,7 @@ libertad sino poseerla: «to serve Him is to reign».
 
 Sheen no sistematiza la libertad, pero la trata en cuatro lugares complementarios. El primero es el **diagnóstico cultural**: la negación de la culpa personal vuelve al hombre disponible para la servidumbre. Comentando a Dostoievski —«The time will come when men will say there is no guilt, there is no sin, there is no crime; there is only hunger. Men will come crawling to the feet of a dictator and say, “Take our freedom. Give us bread”»—, concluye: «The denial of personal guilt makes men ready to surrender their liberty» (39). La libertad se pierde antes por dentro que por fuera: primero se renuncia a la responsabilidad y luego se entrega el poder a quien la asuma.
 
-El segundo es su **análisis de las garantías**: la libertad necesita dos soportes, uno económico y otro espiritual. El económico es la propiedad privada —«something outside of himself which he can call his own»—; el espiritual, el alma, que hace al hombre independiente del tirano, y la religión, que se la entrega en posesión interior (§41; véase [[comunismo]]). Quien suprime ambos puede esclavizar sin resistencia.
+El segundo es su **análisis de las garantías**: la libertad necesita dos soportes, uno económico y otro espiritual. El económico es la propiedad privada —«Private property is the external guarantee of human freedom»—; el espiritual, el alma, que hace al hombre independiente del tirano, y la religión, que se la entrega en posesión interior (§42; véase [[comunismo]]). Quien suprime ambos puede esclavizar sin resistencia.
 
 El tercero es la **relación entre gracia y libertad**, formulada con una imagen que resume el respeto divino: «God forces Himself on no one; He breaks down no doors» (18). Dios no entró en la humanidad sin preguntar: envió un ángel a consultar a una Mujer como representante del género humano —«Will you freely give me a human nature?»— y la Encarnación se realizó por el acto libre de María (18). La gracia no sustituye la libertad ni la violenta; la supone.
 
@@ -254,12 +254,12 @@ Queda el precio. El episodio del tributo del templo (Mt 17,23-25) muestra que la
 
 ### Según *Una presenza che cambia* (UPC)
 
-- **Libertad y comunionalidad.** La libertad no es un *cric-crac* ni un automatismo: es «una propuesta sugestiva que se acepta o se rechaza». Su condición afectiva es la **comunionalidad**: el calor de las presencias que rodean al yo lo despierta del sueño —o lo encuentra con «el codo delante del hocico» y se rebela— (cap. 11).
-- **Un hombre solo es un hombre muerto.** «No puede hacer nada, nada lo solicita, no tiene ninguna propuesta, no sabe dónde poner el pie»: por eso la Escritura dice que «no es bueno que el hombre esté solo» (Gn 2,18) (cap. 11).
-- **El aspecto más grande de la libertad es recibir.** «Si recibe, puede construir; si no recibe, está bloqueada; si reconoce, puede caminar junto a otros» (cap. 10).
-- **Aceptar o pretender.** La libertad se juega en la aceptación; la aceptación se enciende de petición, pero «si no queda aceptación se vuelve pretensión». La forma más simple de aceptar el sacramento es pedirlo (caps. 9, 14).
+- **Libertad y comunionalidad.** La libertad no es un *cric-crac* ni un automatismo: «La libertà è una proposta suggestiva che o è accettata o è rifiutata». Su condición afectiva es la **comunionalidad**: el calor de las presencias que rodean al yo lo despierta del sueño —o lo encuentra con «mettere il gomito davanti agli occhi» y se rebela— (cap. 11).
+- **Un hombre solo es un hombre muerto.** No puede hacer nada, nada lo solicita, no tiene ninguna propuesta y no sabe dónde poner el pie: por eso la Escritura dice que «no es bueno que el hombre esté solo» (Gn 2,18) (cap. 11).
+- **El aspecto más grande de la libertad es recibir.** «Se riceve, può costruire; se non riceve, è bloccata. Se riconosce, può camminare insieme» (cap. 14).
+- **Aceptar o pretender.** La libertad se juega en la aceptación; la aceptación se enciende de petición, pero si no queda aceptación se vuelve pretensión. La forma más simple de aceptar el sacramento es pedirlo (caps. 9, 14).
 - **Sin posibilidad de rechazo no hay felicidad.** Una felicidad que no sea querida no es felicidad: sin infierno no se podría concebir la libertad (Péguy, cap. 11).
-- **Adherir permaneciendo libres.** La participación en los gestos de la comunidad «debe ser libre a toda costa»; se puede adherir ofreciendo un sacrificio o diciendo un Ave María, sin que nadie sea forzado a adherir «como quieren ellos» (cap. 16).
+- **Adherir permaneciendo libres.** La participación en los gestos de la comunidad debe ser libre a toda costa; se puede adherir ofreciendo un sacrificio o diciendo un Ave María, sin que nadie sea forzado a adherir «como quieren ellos» (cap. 16).
 - **Gracia y libertad.** Es falso oponerlas, pero queda la dialéctica: la libertad puede ser tan maligna que no acepte la gracia; el fruto del sacramento no es automático ni mágico (cap. 9).
 
 Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/15_capitulo_11_comunionalidad_el_despertar_del_yo.md`, `19_capitulo_15_darse_cuenta.md`.
@@ -276,7 +276,7 @@ Referencia: `wiki/Resúmenes/Una_presenza_che_cambia/15_capitulo_11_comunionalid
 ### Según *Vivendo nella carne* (VNC)
 
 - **La libertad no es elegir, sino adherir.** «La libertà non è scegliere, ma aderire a qualcosa che sceglie un Altro per te»; ese Otro se hace entender «attraverso le circostanze» (cap. 5).
-- **La circunstancia es el momento más sano de la libertad.** «Nella contingenza dentro la quale ci siamo venuti a trovare è il momento più sano della nostra libertà. Anche quando vi ci troviamo a nostro dispetto» (cap. 5).
+- **La circunstancia es el momento más sano de la libertad.** «Nella contingenza dentro la quale ci siamo venuti a trovare» —la adhesión— «è il momento più sano della nostra libertà. Anche quando vi ci troviamo a nostro dispetto» (cap. 5).
 - **Libertad es amor.** «La libertà è amore, la vera libertà è l'amare»: la libertad se juega en acoger, no en pretender (cap. 9).
 - **La libertad se emplea en el encuentro.** «Usare tutta la sua libertà per l'incontro fatto»: usar la libertad es «accogliere, ricevere, accettare di ricevere» (cap. 14).
 

@@ -45,11 +45,11 @@ HI presenta a León III en el capítulo dedicado a Carlomagno y Bizancio. De él
 
 ## Relaciones
 
-[[carlomagno|carlos_magno]], [[sacro_imperio]], [[estados_pontificios]], [[adopcionismo]], [[virginidad_de_maría]], [[papado]]
+[[carlomagno|carlos_magno]], [[sacro_imperio_romano_germánico|Sacro Imperio]], [[estados_pontificios]], [[adopcionismo]], [[virginidad_de_maría]], [[papado]]
 
 ## Ver también
 
-[[carlomagno|carlos_magno]], [[sacro_imperio]], [[adopcionismo]], [[iconoclasia]], [[papado]]
+[[carlomagno|carlos_magno]], [[sacro_imperio_romano_germánico|Sacro Imperio]], [[adopcionismo]], [[iconoclasia]], [[papado]]
 
 ## Referencias
 

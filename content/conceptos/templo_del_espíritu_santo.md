@@ -1,6 +1,7 @@
 ---
 type: Concepto Teológico
 title: Templo del Espíritu Santo
+aliases: ["Templo del Espíritu", "Templo del Espíritu Santo"]
 tags: ["dogmática", "ascética"]
 
 timestamp: 2026-10-13
